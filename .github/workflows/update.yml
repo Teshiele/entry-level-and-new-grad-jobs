@@ -1,0 +1,36 @@
+# Fetches the list from joinippo.com twice a day, after ippo's own refreshes. No keys or passwords are needed.
+name: Update the list
+on:
+  schedule:
+    - cron: "20 4,12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the files
+        run: |
+          set -euo pipefail
+          get() { curl -fsS --retry 5 --retry-delay 20 --retry-all-errors -A "ippo-open-list" "https://joinippo.com/open-list/$1" -o "$2"; }
+          new=$(mktemp -d)
+          get files.txt "$new/files.txt"
+          while read -r f; do
+            [[ "$f" =~ ^[A-Za-z-]+\.md$ ]] || { echo "Unexpected file name: $f"; exit 1; }
+            get "$f" "$new/$f"
+            # A list always starts with its title. Anything else is an error page.
+            head -c 2 "$new/$f" | grep -q '^# ' || { echo "$f is not a list"; exit 1; }
+            sleep 1
+          done < "$new/files.txt"
+          rm -f "$new/files.txt" ./*.md
+          mv "$new"/*.md .
+      - name: Save what changed
+        run: |
+          git config user.name "ippo"
+          git config user.email "hello@joinippo.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Jobs open on $(date -u +'%-d %B %Y')"; git push -q; }
