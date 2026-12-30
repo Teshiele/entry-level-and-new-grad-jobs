@@ -1,15 +1,16 @@
 # Graduate and entry-level jobs in Italy 2027, in most fields
 
-**912 jobs for the first few years of a career are open in Italy on [ippo](https://joinippo.com/it)**, 29 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,903 jobs for the first few years of a career are open in Italy on [ippo](https://joinippo.com/it)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 3 years of experience](#jobs-asking-for-1-to-3-years-of-experience) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
 **Well-known employers with student and graduate jobs open now:** Amazon, Citi, Oliver Wyman, EY, KPMG.
 
 ## Good to know
 
-- [First jobs and internships in Italy where English is enough](https://joinippo.com/it/jobs-for-english-speakers): English is enough for 211 of the 912 first jobs and internships open in Italy on ippo (23%), at 90 employers. That means the ad is in English and doesn't ask for Italian. Most of them are in Milan (104), Bologna (18) and Rome (17).
-- [Internships in Italy where English is enough](https://joinippo.com/it/jobs-for-english-speakers/internships): English is enough for 70 of the 305 internships and student jobs open in Italy on ippo (23%), at 31 employers. That means the ad is in English and doesn't ask for Italian. 
+- [Remote entry-level jobs in Italy](https://joinippo.com/it/remote-jobs): 64 remote jobs for the first years of a career are open in Italy on ippo, at 37 employers. 7 are for students and graduates, and 57 ask for 1 to 5 years of experience, 7 of them for up to one year. That is 3% of all first jobs and internships there, and another 18% are hybrid.
+- [First jobs and internships in Italy where English is enough](https://joinippo.com/it/jobs-for-english-speakers): English is enough for 461 of the 1,902 first jobs and internships open in Italy on ippo (24%), at 182 employers. That means the ad is in English and doesn't ask for Italian. Most of them are in Milan (195), Rome (56) and Bologna (25).
+- [Internships in Italy where English is enough](https://joinippo.com/it/jobs-for-english-speakers/internships): English is enough for 94 of the 361 internships and student jobs open in Italy on ippo (26%), at 40 employers. That means the ad is in English and doesn't ask for Italian. 
 - [Where in Italy would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/it/living): On €32,000 a year, Turin leaves the most after tax and a room, about €1,550 a month. Milan leaves the least, about €1,340.
 - [Could I live and work in Milan? Visa, take-home pay after a room, and open jobs](https://joinippo.com/it/living/milan): Yes, in a shared apartment. You'd take home about €2,040 a month after tax and social insurance. A typical room is €704, which leaves about €1,340 for bills, travel, food and everything else.
 - [Could I live and work in Rome? Visa, take-home pay after a room, and open jobs](https://joinippo.com/it/living/rome): Yes, in a shared apartment. You'd take home about €2,020 a month after tax and social insurance. A typical room is €615, which leaves about €1,400 for bills, travel, food and everything else.
@@ -18,118 +19,144 @@
 
 ### Sales
 
-Open now on ippo: [33 entry-level jobs](https://joinippo.com/it/fields/sales_business_development/entry_level), [5 graduate schemes](https://joinippo.com/it/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [57 entry-level jobs](https://joinippo.com/it/fields/sales_business_development/entry_level), [9 graduate programmes](https://joinippo.com/it/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Ebury** | [Junior FX Sales - Fintech](https://joinippo.com/listing/junior-fx-sales-fintech-ebury-331a51) | Milan | €30k/yr |  | 29 Dec |
-| **F&F** | [Addetto/a ufficio commerciale junior](https://joinippo.com/listing/addetto-a-ufficio-commerciale-junior-f-and-f-4a6dce) | Italy-wide or remote | €1.5k–€1.7k/mo |  | 28 Dec |
-| **F&F** | [Selezionatore/trice junior per distribuzione commerciale](https://joinippo.com/listing/selezionatore-trice-junior-per-distribuzione-commerciale-f-and-f-b7e85a) | Rome | €1.5k–€1.8k/mo |  | 28 Dec |
-| **ALDI / HOFER** | [Apprendista Addetto Vendite (m/f/x) - Faenza (RA)](https://joinippo.com/listing/apprendista-addetto-vendite-m-f-x-faenza-ra-aldi-hofer-ca1875) | Italy-wide or remote | €15k/yr | 23 Jan | 24 Dec |
-| **ALDI / HOFER** | [Apprendista Addetto Vendite (m/f/x) - Castelfranco Emilia (MO)](https://joinippo.com/listing/apprendista-addetto-vendite-m-f-x-castelfranco-emilia-mo-aldi-hofer-74682a) | Italy-wide or remote | €13k/yr | 22 Jan | 24 Dec |
-| **Lidl** | [Addetta/o Vendite part-time in apprendistato](https://joinippo.com/listing/addetta-o-vendite-part-time-in-apprendistato-lidl-5d7da7) | Italy-wide or remote | €980.06–€1.2k/mo | 31 Jan | 24 Dec |
-| **Lidl** | [Addetta/o Vendite part-time in apprendistato (30h)](https://joinippo.com/listing/addetta-o-vendite-part-time-in-apprendistato-30h-lidl-c40742) | Italy-wide or remote | €1.2k–€1.4k/mo | 31 Dec | 24 Dec |
-| **Tailor&Fox Srl** | [INSIDE SALES / COMMERCIALE JUNIOR - Settore Valvole](https://joinippo.com/listing/inside-sales-commerciale-junior-settore-valvole-tailor-and-fox-srl-a79697) | Milan | €35k–€45k/yr |  | 24 Dec |
-| **Marsh McLennan** | [Sales Graduate Programme @MARSH](https://joinippo.com/listing/sales-graduate-programme-marsh-marsh-mclennan-6fe4e9) | Milan, Florence +3 more | €29k/yr |  | 23 Dec |
-| **Marsh McLennan** | [Junior Sales - Graduate Programme](https://joinippo.com/listing/junior-sales-graduate-programme-marsh-mclennan-8fab55) | Italy-wide or remote | €29k/yr |  | 23 Dec |
-| **Zeeco** | [Junior Sales & Applications Engineer - Incinerators](https://joinippo.com/listing/junior-sales-and-applications-engineer-incinerators-zeeco-3aeaaf) | Milan | €30k–€35k/yr |  | 21 Dec |
-| **Zeeco** | [Junior Sales & Applications Engineer - Flares](https://joinippo.com/listing/junior-sales-and-applications-engineer-flares-zeeco-ed4fb3) | Milan | €30k–€35k/yr |  | 21 Dec |
+| **PAR** | [Addetto/a commerciale junior retail](https://joinippo.com/listing/addetto-a-commerciale-junior-retail-par-8cfa75) | Rome | €1.5k–€1.6k/mo |  | 30 Dec |
+| **Twins** | [Addetto/a vendite livello junior per GDO](https://joinippo.com/listing/addetto-a-vendite-livello-junior-per-gdo-twins-62cc90) | Italy-wide or remote | €1.4k–€1.6k/mo |  | 30 Dec |
+| **Twins** | [Addetto/a vendite junior per punto vendita](https://joinippo.com/listing/addetto-a-vendite-junior-per-punto-vendita-twins-65b3f9) | Italy-wide or remote | €1.5k–€2.2k/mo |  | 30 Dec |
+| **HEALTH CITY** | [Addetto/a vendite fotovoltaico junior](https://joinippo.com/listing/addetto-a-vendite-fotovoltaico-junior-health-city-a22cf2) | Italy-wide or remote | €1.5k–€2.6k/mo |  | 30 Dec |
+| **MADE** | [Addetto/a vendite arredamento livello junior](https://joinippo.com/listing/addetto-a-vendite-arredamento-livello-junior-made-1f8653) | Varese | €1.5k–€1.8k/mo |  | 30 Dec |
+| **Eventus** | [Impiegato/a vendite junior e-commerce](https://joinippo.com/listing/impiegato-a-vendite-junior-e-commerce-eventus-c3ed74) | Padua | €1.5k–€1.8k/mo |  | 30 Dec |
+| **Eventus** | [Commerciale interno junior per servizi](https://joinippo.com/listing/commerciale-interno-junior-per-servizi-eventus-f26eb6) | Italy-wide or remote | €1.5k–€1.7k/mo |  | 30 Dec |
+| **Lidl** | [Addetta/o Vendite part-time in apprendistato](https://joinippo.com/listing/addetta-o-vendite-part-time-in-apprendistato-lidl-30577c) | Italy-wide or remote, Milan | €980.06–€1.2k/mo | 31 Jan | 30 Dec |
+| **Lidl** | [Addetta/o Vendite part-time in apprendistato (30h) Nuova apertura L'Aquila](https://joinippo.com/listing/addetta-o-vendite-part-time-in-apprendistato-30h-nuova-apert-lidl-de6730) | L'Aquila | €1.2k–€1.4k/mo | 1 Jan | 30 Dec |
+| **ALDI / HOFER** | [Apprendista Addetto Vendite (m/f/x) - Pedrengo (BG)](https://joinippo.com/listing/apprendista-addetto-vendite-m-f-x-pedrengo-bg-aldi-hofer-7e0eb4) | Pedrengo | €13k/yr | 28 Jan | 30 Dec |
+| **AIR** | [Addetto/a comunicazione junior per attività commerciali](https://joinippo.com/listing/addetto-a-comunicazione-junior-per-attivita-commerciali-air-e3e920) | Rome | €1.4k–€1.7k/mo |  | 30 Dec |
+| **AMAfit** | [Gestore clienti junior nel settore commerciale](https://joinippo.com/listing/gestore-clienti-junior-nel-settore-commerciale-amafit-73cf70) | Italy-wide or remote | €1.4k–€1.7k/mo |  | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [33 entry-level jobs](https://joinippo.com/it/fields/consulting_strategy/entry_level).
+Open now on ippo: [41 entry-level jobs](https://joinippo.com/it/fields/consulting_strategy/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **F&F** | [Addetto/a risorse umane junior per studio consulenziale](https://joinippo.com/listing/addetto-a-risorse-umane-junior-per-studio-consulenziale-f-and-f-71037b) | Rome | €1.4k–€1.7k/mo | 28 Dec |
+| **F&F** | [Addetto/a consulenza clienti junior per agenzia marketing](https://joinippo.com/listing/addetto-a-consulenza-clienti-junior-per-agenzia-marketing-f-and-f-e16c3c) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
+| **F&F** | [Commerciale/a junior per consulenza alle imprese](https://joinippo.com/listing/commerciale-a-junior-per-consulenza-alle-imprese-f-and-f-ddcd54) | Italy-wide or remote | €1.6k–€2.1k/mo | 30 Dec |
+| **HEALTH CITY** | [Addetto/a alla consulenza clienti junior](https://joinippo.com/listing/addetto-a-alla-consulenza-clienti-junior-health-city-b4b910) | Catania | €1.4k–€1.7k/mo | 30 Dec |
+| **MADE** | [Impiegato/a commerciale junior per consulenza](https://joinippo.com/listing/impiegato-a-commerciale-junior-per-consulenza-made-e8e27c) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
+| **AIR** | [Addetto/a alla consulenza clienti junior](https://joinippo.com/listing/addetto-a-alla-consulenza-clienti-junior-air-f169f5) | Rome | €1.5k–€1.6k/mo | 30 Dec |
+| **AMAfit** | [Addetto/a personale junior per consulenza aziendale](https://joinippo.com/listing/addetto-a-personale-junior-per-consulenza-aziendale-amafit-a8467d) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
+| **AMAfit** | [Addetto/a alla consulenza clienti junior](https://joinippo.com/listing/addetto-a-alla-consulenza-clienti-junior-amafit-6a05b0) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
 | **KPMG** | [Junior Consultant \| Customer Advisory](https://joinippo.com/listing/junior-consultant-customer-advisory-kpmg-ccceb9) | Bologna | €30k/yr | 24 Dec |
 | **KPMG** | [Junior Public Sector Consultant \| Triveneto](https://joinippo.com/listing/junior-public-sector-consultant-triveneto-kpmg-ee7006) | Padua, Verona | €30k/yr | 24 Dec |
-| **RÖDL** | [Junior Transfer Pricing Consultant (m/f/d)](https://joinippo.com/listing/junior-transfer-pricing-consultant-m-f-d-rodl-91ff5b) | Italy-wide or remote |  | 24 Dec |
+| **RÖDL** | [Junior Transfer Pricing Consultant (m/f/d)](https://joinippo.com/listing/junior-transfer-pricing-consultant-m-f-d-rodl-91ff5b) | Bolzano |  | 24 Dec |
 | **Marsh McLennan** | [Property Risk Engineer Advisory Associate Consultant](https://joinippo.com/listing/property-risk-engineer-advisory-associate-consultant-marsh-mclennan-d0279f) | Rome | €28k/yr | 23 Dec |
 | **Marsh McLennan** | [Associate Consultant - Business Resilience & Digital Risk](https://joinippo.com/listing/associate-consultant-business-resilience-and-digital-risk-marsh-mclennan-963c5c) | Rome | €28k/yr | 23 Dec |
-| **Lipari Consulting** | [Junior Business Consultant](https://joinippo.com/listing/junior-business-consultant-lipari-consulting-1b5c5a) | Milan | €22k–€25k/yr | 20 Dec |
-| **Advancy Partners** | [Junior Consultant (full-time)](https://joinippo.com/listing/milan-junior-consultant-full-time-advancy-partners-555f1c) | Milan |  | 20 Dec |
-| **Veeva** | [Associate Consultant - Entry-Level Technology Consulting](https://joinippo.com/listing/associate-consultant-entry-level-technology-consulting-veeva-65c2a7) | Milan |  | 20 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [32 entry-level jobs](https://joinippo.com/it/fields/accounting_finance/entry_level).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Junior Tax Incentives \| Firenze](https://joinippo.com/listing/junior-tax-incentives-firenze-kpmg-180d2e) | Florence |  |  | 24 Dec |
-| **KPMG** | [Junior Auditor](https://joinippo.com/listing/junior-auditor-kpmg-79b459) | Ancona, Bari +6 more | €26k–€29k/yr |  | 24 Dec |
-| **Volkswagen Group** | [Planning & Reporting Controller Jr](https://joinippo.com/listing/planning-and-reporting-controller-jr-volkswagen-group-2287b8) | Milan |  | 31 Dec | 24 Dec |
-| **RÖDL** | [Junior Tax Consultant (m/f/d)](https://joinippo.com/listing/junior-tax-consultant-m-f-d-rodl-f1cf26) | Italy-wide or remote |  |  | 24 Dec |
-| **Fives** | [Junior Controller](https://joinippo.com/listing/junior-controller-fives-e654d1) | Monza |  |  | 24 Dec |
-| **Tenaris** | [Accounting Analyst - Global Trainee](https://joinippo.com/listing/accounting-analyst-global-trainee-tenaris-6ace41) | Italy-wide or remote |  | 31 May | 24 Dec |
-| **Barilla Group** | [Junior Plant Controller](https://joinippo.com/listing/junior-plant-controller-barilla-group-055c50) | Parma | €30k/yr |  | 24 Dec |
-| **OTB** | [Junior Business Controller](https://joinippo.com/listing/junior-business-controller-otb-b0c11c) | Italy-wide or remote | €25k–€27k/yr | 31 Jan | 24 Dec |
-| **Ingersoll Rand** | [Junior Controller](https://joinippo.com/listing/junior-controller-ingersoll-rand-dc771c) | Italy-wide or remote | €25k–€35k/yr |  | 24 Dec |
-| **Jobgether** | [Junior Bookkeeper / Part Time / Remote](https://joinippo.com/listing/junior-bookkeeper-part-time-remote-jobgether-5338dd) | Italy-wide or remote |  |  | 24 Dec |
-| **EY** | [Junior Proposal Specialist - Deal Activation Area](https://joinippo.com/listing/junior-proposal-specialist-deal-activation-area-ey-040c6e) | Rome |  | 26 Feb | 20 Dec |
-| **EY** | [Junior Consultant Corporate Tax - Milano](https://joinippo.com/listing/junior-consultant-corporate-tax-milano-ey-de4eea) | Treviso |  | 31 Dec | 20 Dec |
 
 ### Software & IT
 
-Open now on ippo: [24 entry-level jobs](https://joinippo.com/it/fields/technology_software/entry_level), [5 graduate schemes](https://joinippo.com/it/fields/technology_software/graduate_scheme).
+Open now on ippo: [32 entry-level jobs](https://joinippo.com/it/fields/technology_software/entry_level), [5 graduate programmes](https://joinippo.com/it/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Amazon** | [Graduate Solutions Architect, EMEA Cloud Sales Center Technology](https://joinippo.com/listing/graduate-solutions-architect-emea-cloud-sales-center-technol-amazon-ad6438) | Milan | €4.2k/mo |  | 30 Dec |
+| **RINA** | [Junior Site Software Application Engineer](https://joinippo.com/listing/junior-site-software-application-engineer-rina-3c3c14) | Rome | €32k–€36k/yr | 12 Jan | 30 Dec |
+| **Leyton** | [Junior Business Developer](https://joinippo.com/listing/junior-business-developer-leyton-2919f3) | Florence | €28k–€35k/yr |  | 30 Dec |
+| **Agile Lab** | [Software Engineer Junior (On site - Rome) - BackEnd](https://joinippo.com/listing/software-engineer-junior-on-site-rome-backend-agile-lab-b0ddf4) | Rome | €39k–€49k/yr |  | 30 Dec |
 | **Lipari Consulting** | [Junior Backend Developer](https://joinippo.com/listing/junior-backend-developer-lipari-consulting-0efefc) | Milan | €22k–€25k/yr |  | 28 Dec |
 | **KPMG** | [Junior Full Stack Developer (focus backend) \| GenAI e AgenticAI](https://joinippo.com/listing/junior-full-stack-developer-focus-backend-genai-e-agenticai-kpmg-86b35b) | Milan |  |  | 24 Dec |
 | **KPMG** | [Junior Developer \| SAP BTP](https://joinippo.com/listing/junior-developer-sap-btp-kpmg-abb61b) | Milan |  |  | 24 Dec |
 | **RÖDL** | [Junior Digital Transformation Developer](https://joinippo.com/listing/junior-digital-transformation-developer-rodl-260c01) | Milan | €28k–€32k/yr |  | 24 Dec |
 | **Danfoss** | [Junior Software Engineer (React)](https://joinippo.com/listing/junior-software-engineer-react-danfoss-1b3606) | Mestre |  |  | 24 Dec |
-| **AVL** | [Junior IT Help Desk](https://joinippo.com/listing/junior-it-help-desk-avl-cec942) | Italy-wide or remote |  |  | 24 Dec |
+| **AVL** | [Junior IT Help Desk](https://joinippo.com/listing/junior-it-help-desk-avl-cec942) | Cavriago |  |  | 24 Dec |
+| **Gruppo Cassa Centrale** | [Junior Pianificazione e Coordinamento - IT e Security](https://joinippo.com/listing/junior-pianificazione-e-coordinamento-it-e-security-gruppo-cassa-centrale-feaa60) | Trento | €36k/yr | 31 Jan | 24 Dec |
 | **ION Group** | [Software/Artificial Intelligence Engineer - Graduate Development Program](https://joinippo.com/listing/software-artificial-intelligence-engineer-graduate-developme-ion-group-e5521c) | Pisa | €34k–€38k/yr |  | 21 Dec |
-| **ION Group** | [Software Developer/Engineer - Graduate Development Program](https://joinippo.com/listing/software-developer-engineer-graduate-development-program-ion-group-0bb84f) | Pisa, Milan +2 more | €34k–€38k/yr |  | 21 Dec |
-| **EY** | [Junior Consultant Technology Risk](https://joinippo.com/listing/junior-consultant-technology-risk-ey-c565c5) | Bologna |  | 31 Dec | 20 Dec |
-| **Jensen Hughes** | [Junior Prevenzione Incendi (Associate Fire Protection Engineer)](https://joinippo.com/listing/junior-prevenzione-incendi-associate-fire-protection-enginee-jensen-hughes-b4f8e2) | Milan | €28k–€32k/yr |  | 20 Dec |
-| **InterSystems** | [Junior Product Specialist](https://joinippo.com/listing/junior-product-specialist-intersystems-7c1d4c) | Milan |  |  | 20 Dec |
-| **BIP** | [IoT Junior Developer](https://joinippo.com/listing/iot-junior-developer-bip-6e5e4c) | Rome, Milan | €28k–€35k/yr |  | 20 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [36 entry-level jobs](https://joinippo.com/it/fields/accounting_finance/entry_level).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **KPMG** | [Junior Accountant - Milano](https://joinippo.com/listing/junior-accountant-milano-kpmg-29847e) | Milan |  |  | 30 Dec |
+| **Eventus** | [Addetto/a contabilità e pratiche amministrative junior](https://joinippo.com/listing/addetto-a-contabilita-e-pratiche-amministrative-junior-eventus-2431f8) | Padua | €1.5k–€1.8k/mo |  | 30 Dec |
+| **KPMG** | [Junior Tax Incentives \| Firenze](https://joinippo.com/listing/junior-tax-incentives-firenze-kpmg-180d2e) | Florence |  |  | 24 Dec |
+| **Volkswagen Group** | [Planning & Reporting Controller Jr](https://joinippo.com/listing/planning-and-reporting-controller-jr-volkswagen-group-2287b8) | Milan |  | 31 Dec | 24 Dec |
+| **RÖDL** | [Junior Tax Consultant (m/f/d)](https://joinippo.com/listing/junior-tax-consultant-m-f-d-rodl-f1cf26) | Bolzano |  |  | 24 Dec |
+| **Fives** | [Junior Controller](https://joinippo.com/listing/junior-controller-fives-e654d1) | Monza |  |  | 24 Dec |
+| **Tenaris** | [Accounting Analyst - Global Trainee](https://joinippo.com/listing/accounting-analyst-global-trainee-tenaris-6ace41) | Dalmine |  | 31 May | 24 Dec |
+| **Barilla Group** | [Junior Plant Controller](https://joinippo.com/listing/junior-plant-controller-barilla-group-055c50) | Parma | €30k/yr |  | 24 Dec |
+| **OTB** | [Junior Business Controller](https://joinippo.com/listing/junior-business-controller-otb-b0c11c) | Breganze | €25k–€27k/yr | 31 Jan | 24 Dec |
+| **Ingersoll Rand** | [Junior Controller](https://joinippo.com/listing/junior-controller-ingersoll-rand-dc771c) | Isola Vicentina | €25k–€35k/yr |  | 24 Dec |
+| **Jobgether** | [Junior Bookkeeper / Part Time / Remote](https://joinippo.com/listing/junior-bookkeeper-part-time-remote-jobgether-5338dd) | Italy-wide or remote |  |  | 24 Dec |
+| **EY** | [Junior Proposal Specialist - Deal Activation Area](https://joinippo.com/listing/junior-proposal-specialist-deal-activation-area-ey-040c6e) | Rome |  | 26 Feb | 20 Dec |
 
 ### Data & AI
 
-Open now on ippo: [21 entry-level jobs](https://joinippo.com/it/fields/data_analytics_ai/entry_level), [4 graduate schemes](https://joinippo.com/it/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [22 entry-level jobs](https://joinippo.com/it/fields/data_analytics_ai/entry_level), [4 graduate programmes](https://joinippo.com/it/fields/data_analytics_ai/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Gruppo Credem** | [Junior Business Analyst: progetti digitali, processi e AI applicata](https://joinippo.com/listing/junior-business-analyst-progetti-digitali-processi-e-ai-appl-gruppo-credem-f7ff81) | REGGIO EMILIA | €35k–€38k/yr | 26 Dec |
-| **Gruppo Credem** | [Junior Data Engineer & Cloud Analytics (GCP / BigQuery)](https://joinippo.com/listing/junior-data-engineer-and-cloud-analytics-gcp-bigquery-gruppo-credem-6a01c0) | REGGIO EMILIA | €35k–€38k/yr | 26 Dec |
+| **Nomios** | [Junior IT System Administrator (Corporate IT) categorie protette ai sensi della Legge 68/99 – art. 18](https://joinippo.com/listing/junior-it-system-administrator-corporate-it-categorie-protet-nomios-aefba7) | Rome |  | 30 Dec |
+| **Gruppo Credem** | [Junior Business Analyst: progetti digitali, processi e AI applicata](https://joinippo.com/listing/junior-business-analyst-progetti-digitali-processi-e-ai-appl-gruppo-credem-f7ff81) | Reggio Emilia | €35k–€38k/yr | 26 Dec |
+| **Gruppo Credem** | [Junior Data Engineer & Cloud Analytics (GCP / BigQuery)](https://joinippo.com/listing/junior-data-engineer-and-cloud-analytics-gcp-bigquery-gruppo-credem-6a01c0) | Reggio Emilia | €35k–€38k/yr | 26 Dec |
 | **KPMG** | [Junior AI Consultant](https://joinippo.com/listing/junior-ai-consultant-kpmg-596f88) | Turin | €800–€1k/mo | 24 Dec |
 | **KPMG** | [Junior Data Engineer](https://joinippo.com/listing/junior-data-engineer-kpmg-1d2420) | Milan, Turin | €800–€1k/mo | 24 Dec |
 | **ION Group** | [Data Engineer/Analyst - Graduate Development Program](https://joinippo.com/listing/data-engineer-analyst-graduate-development-program-ion-group-ad5c71) | Trento, Milan +1 more | €34k–€38k/yr | 21 Dec |
 | **ION Group** | [AI Engineer - Graduate Development Program](https://joinippo.com/listing/ai-engineer-graduate-development-program-ion-group-80864c) | Trento, Milan | €34k–€38k/yr | 21 Dec |
 | **Prima** | [Data Scientist GenAI](https://joinippo.com/listing/data-scientist-genai-prima-cc7516) | Milan | €38k–€55k/yr | 20 Dec |
-| **BIP** | [Junior Software Developer – BIP AI LAB](https://joinippo.com/listing/junior-software-developer-bip-ai-lab-bip-fbbd45) | Italy-wide or remote | €28k–€35k/yr | 20 Dec |
-| **BIP** | [Junior Data Scientist – BIP AI LAB](https://joinippo.com/listing/junior-data-scientist-bip-ai-lab-bip-3a82e8) | Italy-wide or remote | €28k–€35k/yr | 20 Dec |
+| **BIP** | [Junior Software Developer – BIP AI LAB](https://joinippo.com/listing/junior-software-developer-bip-ai-lab-bip-fbbd45) | Bari | €28k–€35k/yr | 20 Dec |
+| **BIP** | [Junior Data Scientist – BIP AI LAB](https://joinippo.com/listing/junior-data-scientist-bip-ai-lab-bip-3a82e8) | Bari | €28k–€35k/yr | 20 Dec |
 
 ### Engineering
 
-Open now on ippo: [21 entry-level jobs](https://joinippo.com/it/fields/engineering/entry_level).
+Open now on ippo: [23 entry-level jobs](https://joinippo.com/it/fields/engineering/entry_level).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Atlas** | [Operaio/a metalmeccanico junior cnc](https://joinippo.com/listing/operaio-a-metalmeccanico-junior-cnc-atlas-4fd7d1) | Italy-wide or remote | €1.5k–€1.8k/mo |  | 30 Dec |
 | **Tailor&Fox Srl** | [MANUTENTORE ELETTROMECCANICO JUNIOR - Settore Alimentare](https://joinippo.com/listing/manutentore-elettromeccanico-junior-settore-alimentare-tailor-and-fox-srl-ba6939) | Italy-wide or remote | €25k–€30k/yr |  | 28 Dec |
 | **Webuild** | [Ingegnere Meccanico Junior - Impianti e Macchine](https://joinippo.com/listing/ingegnere-meccanico-junior-impianti-e-macchine-webuild-0192ac) | Messina | €40k–€50k/yr |  | 24 Dec |
 | **Webuild** | [Ingegnere Elettrico Junior - Impianti e Macchine](https://joinippo.com/listing/ingegnere-elettrico-junior-impianti-e-macchine-webuild-c3b909) | Messina | €40k–€50k/yr |  | 24 Dec |
 | **Perfetti Van Melle** | [Manutentore Meccanico Junior](https://joinippo.com/listing/manutentore-meccanico-junior-perfetti-van-melle-6568f4) | Lainate | €32k/yr |  | 24 Dec |
 | **Humanitas** | [Specialista Impianti Elettrici e Speciali Junior](https://joinippo.com/listing/specialista-impianti-elettrici-e-speciali-junior-humanitas-554cad) | Rozzano | €25k–€30k/yr |  | 24 Dec |
 | **Humanitas** | [Specialista Impianti Meccanici Junior](https://joinippo.com/listing/specialista-impianti-meccanici-junior-humanitas-cac4e4) | Rozzano | €25k–€30k/yr |  | 24 Dec |
-| **Ball Corporation** | [Elettricista apprendista](https://joinippo.com/listing/elettricista-apprendista-ball-corporation-4ac0ad) | Italy-wide or remote | €25k/yr |  | 24 Dec |
+| **Ball Corporation** | [Elettricista apprendista](https://joinippo.com/listing/elettricista-apprendista-ball-corporation-4ac0ad) | Nogara | €25k/yr |  | 24 Dec |
 | **RINA** | [Junior Site Quality Engineer](https://joinippo.com/listing/junior-site-quality-engineer-rina-93bc07) | La Spezia | €32k–€40k/yr | 7 Jan | 24 Dec |
 | **Teoresi** | [Neolaureati in Ingegneria Elettronica](https://joinippo.com/listing/neolaureati-in-ingegneria-elettronica-teoresi-f9c39b) | Bologna |  |  | 24 Dec |
 | **Teoresi** | [Neolaureati in Ingegneria dell'Automazione/Meccatronica](https://joinippo.com/listing/neolaureati-in-ingegneria-dell-automazione-meccatronica-teoresi-c2f04c) | Bologna |  |  | 24 Dec |
-| **Fives** | [Junior Project Structural Engineer](https://joinippo.com/listing/junior-project-structural-engineer-fives-61f295) | Italy-wide or remote |  |  | 24 Dec |
-| **Tenaris** | [Process Engineer - Global Trainee Program](https://joinippo.com/listing/process-engineer-global-trainee-program-tenaris-32d9c4) | Italy-wide or remote | €35k/yr | 31 Mar | 24 Dec |
+| **Fives** | [Junior Project Structural Engineer](https://joinippo.com/listing/junior-project-structural-engineer-fives-61f295) | Lonate Pozzolo |  |  | 24 Dec |
 
-### Retail, FMCG & hospitality
+### Marketing & PR
 
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/it/fields/retail_fmcg_hospitality/entry_level).
+Open now on ippo: [22 entry-level jobs](https://joinippo.com/it/fields/marketing_advertising_pr/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Zero Energy** | [Addetto/a marketing punti vendita junior](https://joinippo.com/listing/addetto-a-marketing-punti-vendita-junior-zero-energy-704366) | Italy-wide or remote | €1.5k–€1.8k/mo | 30 Dec |
+| **PAR** | [Addetto/a comunicazione junior per canali digitali](https://joinippo.com/listing/addetto-a-comunicazione-junior-per-canali-digitali-par-b4608a) | Italy-wide or remote | €1.5k–€1.6k/mo | 30 Dec |
+| **PAR** | [Addetto/a ufficio comunicazione con inserimento junior](https://joinippo.com/listing/addetto-a-ufficio-comunicazione-con-inserimento-junior-par-6bda0b) | Italy-wide or remote | €1.5k–€1.6k/mo | 30 Dec |
+| **Twins** | [Junior communication specialist per utilities](https://joinippo.com/listing/junior-communication-specialist-per-utilities-twins-948399) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
+| **set up** | [Addetto/a comunicazione junior per servizi telefonici](https://joinippo.com/listing/addetto-a-comunicazione-junior-per-servizi-telefonici-set-up-0e5ddc) | Italy-wide or remote | €1.4k–€2k/mo | 30 Dec |
+| **F&F** | [Specialista comunicazione junior per grossista alimentare](https://joinippo.com/listing/specialista-comunicazione-junior-per-grossista-alimentare-f-and-f-db8df9) | Rome | €1.5k–€1.7k/mo | 30 Dec |
+| **HEALTH CITY** | [Junior communication specialist a tempo pieno](https://joinippo.com/listing/junior-communication-specialist-a-tempo-pieno-health-city-8fe3de) | Catania | €1.4k–€1.7k/mo | 30 Dec |
+| **HEALTH CITY** | [Junior communication specialist per commercio all'ingrosso](https://joinippo.com/listing/junior-communication-specialist-per-commercio-all-ingrosso-health-city-afc49f) | Italy-wide or remote | €1.4k–€1.7k/mo | 30 Dec |
+| **MADE** | [Specialista comunicazione junior per servizi benessere](https://joinippo.com/listing/specialista-comunicazione-junior-per-servizi-benessere-made-ca2b8e) | Varese | €1.5k–€1.7k/mo | 30 Dec |
+| **Eventus** | [Impiegato/a di segreteria marketing junior](https://joinippo.com/listing/impiegato-a-di-segreteria-marketing-junior-eventus-a65aa7) | Ferrara | €1.4k–€1.8k/mo | 30 Dec |
+| **Eventus** | [Marketing junior per sviluppo commerciale](https://joinippo.com/listing/marketing-junior-per-sviluppo-commerciale-eventus-233616) | Italy-wide or remote | €1.4k–€1.6k/mo | 30 Dec |
+| **AIR** | [Junior communication specialist per gestione flussi](https://joinippo.com/listing/junior-communication-specialist-per-gestione-flussi-air-000e93) | Rome | €1.4k–€1.7k/mo | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [17 entry-level jobs](https://joinippo.com/it/fields/retail_fmcg_hospitality/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Zero Energy** | [Addetto/a accoglienza hotel junior](https://joinippo.com/listing/addetto-a-accoglienza-hotel-junior-zero-energy-39226c) | Padua | €1.5k–€1.7k/mo | 30 Dec |
+| **Eventus** | [Operatore/trice magazzino junior per retail](https://joinippo.com/listing/operatore-trice-magazzino-junior-per-retail-eventus-f75520) | Vicenza | €1.5k–€1.8k/mo | 30 Dec |
+| **Lungarno Collection** | [Junior Sous Chef – Borgo San Jacopo](https://joinippo.com/listing/junior-sous-chef-borgo-san-jacopo-lungarno-collection-f16965) | Florence |  | 30 Dec |
 | **Finiper** | [Junior Buyer - Food](https://joinippo.com/listing/junior-buyer-food-finiper-4fc35f) | Italy-wide or remote |  | 24 Dec |
 | **Finiper** | [Junior Buyer Ortofrutta](https://joinippo.com/listing/junior-buyer-ortofrutta-finiper-91cf5e) | Italy-wide or remote | €40k–€50k/yr | 24 Dec |
 | **Groupama** | [Buyer Junior Sost. Maternità](https://joinippo.com/listing/buyer-junior-sost-maternita-groupama-1d8b47) | Rome | €35k/yr | 23 Dec |
@@ -138,49 +165,61 @@ Open now on ippo: [11 entry-level jobs](https://joinippo.com/it/fields/retail_fm
 | **Groupama** | [Buyer Junior](https://joinippo.com/listing/buyer-junior-groupama-b80281) | Rome | €37k/yr | 20 Dec |
 | **Experimental** | [Junior Host/Hostess M/F - Experimental Roma](https://joinippo.com/listing/junior-host-hostess-m-f-experimental-roma-experimental-c2f5de) | Rome |  | 20 Dec |
 
-### Operations & supply chain
-
-Open now on ippo: [7 entry-level jobs](https://joinippo.com/it/fields/operations_supply_chain/entry_level), [3 graduate schemes](https://joinippo.com/it/fields/operations_supply_chain/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Junior Consultant \| Supply Chain & Industry 4.0](https://joinippo.com/listing/junior-consultant-supply-chain-and-industry-4-0-kpmg-0243f2) | Bologna | €30k/yr |  | 24 Dec |
-| **Grünenthal** | [Graduate Programme Global Operations \| Operational Excellence Origgio Site](https://joinippo.com/listing/graduate-programme-global-operations-operational-excellence-grunenthal-1d4497) | Varese | €35k/yr |  | 24 Dec |
-| **Nexi** | [Nexi Graduate Program - Operations Italy](https://joinippo.com/listing/nexi-graduate-program-operations-italy-nexi-671f02) | Italy-wide or remote | €37k/yr |  | 23 Dec |
-| **ION Group** | [Business Analyst - Graduate Development Program](https://joinippo.com/listing/business-analyst-graduate-development-program-ion-group-bf37a5) | Pisa, Milan +2 more | €34k–€38k/yr |  | 21 Dec |
-| **CXG** | [Freelance Operations and Community Associate - German Speaker](https://joinippo.com/listing/freelance-operations-and-community-associate-german-speaker-cxg-a3bf0b) | Italy-wide or remote |  |  | 20 Dec |
-| **Reale Group** | [Junior Business Analyst](https://joinippo.com/listing/junior-business-analyst-reale-group-04db8d) | Turin |  | 30 Mar | 20 Dec |
-
-### Science & research
-
-Open now on ippo: [9 entry-level jobs](https://joinippo.com/it/fields/science_research/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Nokia** | [R&D SW Trainee](https://joinippo.com/listing/r-and-d-sw-trainee-nokia-1df41b) | Italy-wide or remote | 23 Dec |
-
 ### HR & recruitment
 
-Open now on ippo: [6 entry-level jobs](https://joinippo.com/it/fields/hr_recruitment/entry_level), [1 graduate scheme](https://joinippo.com/it/fields/hr_recruitment/graduate_scheme).
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/it/fields/hr_recruitment/entry_level), [6 graduate programmes](https://joinippo.com/it/fields/hr_recruitment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **fiver** | [Addetto/a risorse umane junior](https://joinippo.com/listing/addetto-a-risorse-umane-junior-fiver-45c101) | Brescia | €1.5k–€1.7k/mo |  | 30 Dec |
+| **HEALTH CITY** | [Addetto/a risorse umane junior](https://joinippo.com/listing/addetto-a-risorse-umane-junior-health-city-e650df) | Catania | €1.5k–€1.7k/mo |  | 30 Dec |
+| **Eventus** | [Selezionatore/trice junior per ufficio Risorse Umane](https://joinippo.com/listing/selezionatore-trice-junior-per-ufficio-risorse-umane-eventus-b53772) | Italy-wide or remote | €1.5k–€1.7k/mo |  | 30 Dec |
 | **F&F** | [Addetto/a Risorse Umane junior per rete vendita](https://joinippo.com/listing/addetto-a-risorse-umane-junior-per-rete-vendita-f-and-f-74ee81) | Rome | €1.5k–€1.7k/mo |  | 28 Dec |
 | **F&F** | [Addetto/a risorse umane junior](https://joinippo.com/listing/addetto-a-risorse-umane-junior-f-and-f-3c1b54) | Rome | €1.5k–€1.9k/mo |  | 28 Dec |
 | **Nexi** | [Nexi Graduate Program - HR/Talent](https://joinippo.com/listing/nexi-graduate-program-hr-talent-italy-nexi-2130e0) | Italy-wide or remote | €37k/yr |  | 26 Dec |
 | **Puig** | [Regional HR Graduate](https://joinippo.com/listing/regional-hr-graduate-puig-3e05aa) | Milan |  |  | 24 Dec |
 | **EY** | [Junior HR Administration](https://joinippo.com/listing/junior-hr-administration-bari-ey-9abe16) | Bari |  | 30 Jun | 20 Dec |
 | **EY** | [Junior HR Administration - Milano/Roma](https://joinippo.com/listing/junior-hr-administration-milano-roma-ey-4a25f4) | Rome |  | 30 Jun | 20 Dec |
+| **IHG** | [Human Resources Trainee - Six Senses Rome](https://joinippo.com/listing/human-resources-trainee-six-senses-rome-ihg-dd78b3) | Rome |  | 18 Jan | 20 Dec |
+| **Vertiv** | [HR Leadership Development Program (2027)](https://joinippo.com/listing/hr-leadership-development-program-2027-vertiv-fb10f3) | Bologna |  |  | 20 Dec |
 
-### Marketing & PR
+### Operations & supply chain
 
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/it/fields/marketing_advertising_pr/entry_level).
+Open now on ippo: [11 entry-level jobs](https://joinippo.com/it/fields/operations_supply_chain/entry_level), [3 graduate programmes](https://joinippo.com/it/fields/operations_supply_chain/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **set up** | [Impiegato/a acquisti junior per industria alimentare](https://joinippo.com/listing/impiegato-a-acquisti-junior-per-industria-alimentare-set-up-91550c) | Italy-wide or remote | €1.5k–€1.8k/mo |  | 30 Dec |
+| **MADE** | [Quality Inspector Junior per Logistica](https://joinippo.com/listing/quality-inspector-junior-per-logistica-made-9e6331) | Pavia | €1.4k–€1.7k/mo |  | 30 Dec |
+| **Eventus** | [Addetto/a front office logistico junior](https://joinippo.com/listing/addetto-a-front-office-logistico-junior-eventus-368cea) | Ferrara | €1.4k–€1.7k/mo |  | 30 Dec |
+| **KPMG** | [Junior Consultant \| Supply Chain & Industry 4.0](https://joinippo.com/listing/junior-consultant-supply-chain-and-industry-4-0-kpmg-0243f2) | Bologna | €30k/yr |  | 24 Dec |
+| **Grünenthal** | [Graduate Programme Global Operations \| Operational Excellence Origgio Site](https://joinippo.com/listing/graduate-programme-global-operations-operational-excellence-grunenthal-1d4497) | Varese | €35k/yr |  | 24 Dec |
+| **Nexi** | [Nexi Graduate Program - Operations Italy](https://joinippo.com/listing/nexi-graduate-program-operations-italy-nexi-671f02) | Italy-wide or remote | €37k/yr |  | 23 Dec |
+| **ION Group** | [Business Analyst - Graduate Development Program](https://joinippo.com/listing/business-analyst-graduate-development-program-ion-group-bf37a5) | Pisa, Milan +3 more | €34k–€38k/yr |  | 21 Dec |
+| **CXG** | [Freelance Operations and Community Associate - German Speaker](https://joinippo.com/listing/freelance-operations-and-community-associate-german-speaker-cxg-a3bf0b) | Italy-wide or remote |  |  | 20 Dec |
+| **Reale Group** | [Junior Business Analyst](https://joinippo.com/listing/junior-business-analyst-reale-group-04db8d) | Turin |  | 30 Mar | 20 Dec |
+| **Gruppo BCC Iccrea** | [Logistics Service Management Junior](https://joinippo.com/listing/logistics-service-management-junior-gruppo-bcc-iccrea-6f08e9) | Rome |  | 30 Dec | 20 Dec |
+
+### Science & research
+
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/it/fields/science_research/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Nokia** | [R&D SW Trainee](https://joinippo.com/listing/r-and-d-sw-trainee-nokia-1df41b) | Vimercate | 23 Dec |
+| **Ipsos** | [Junior Researcher Innovation Nicotine Products](https://joinippo.com/listing/junior-researcher-innovation-nicotine-products-ipsos-8d7d5a) | Milan | 20 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/it/fields/insurance_actuarial/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **BIP** | [Junior Brand Strategist](https://joinippo.com/listing/junior-brand-strategist-bip-6d060e) | Milan | €28k–€33k/yr | 20 Dec |
-| **BIP** | [Junior Marketing Strategist](https://joinippo.com/listing/junior-marketing-strategist-bip-921a5b) | Milan | €28k–€33k/yr | 20 Dec |
-| **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-cb8c0b) | Milan, Rome +10 more |  | 20 Dec |
+| **KPMG** | [Junior - Actuarial Services \| Roma](https://joinippo.com/listing/junior-actuarial-services-roma-kpmg-7c724c) | Rome | €30k/yr | 24 Dec |
+| **Scania** | [Junior Credit Underwriter](https://joinippo.com/listing/junior-credit-underwriter-scania-7aeaf0) | Brugherio | €33k–€40k/yr | 24 Dec |
+| **Marsh McLennan** | [Reinsurance Broker Graduate](https://joinippo.com/listing/reinsurance-broker-graduate-marsh-mclennan-21714e) | Milan |  | 23 Dec |
+| **UNIPOL** | [Junior Claims Handler \| RCG e Infortuni](https://joinippo.com/listing/junior-claims-handler-rcg-e-infortuni-unipol-02216a) | Milan |  | 20 Dec |
+| **SCOR** | [Junior Medical Underwriter](https://joinippo.com/listing/junior-medical-underwriter-scor-829925) | Milan |  | 20 Dec |
 
 ### Energy & environment
 
@@ -190,7 +229,7 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/it/fields/energy_env
 |---|---|---|---|---|
 | **Dentons** | [Trainee - Energy Sector Group](https://joinippo.com/listing/trainee-energy-sector-group-dentons-905d54) | Rome |  | 24 Dec |
 | **Dentons** | [Junior Associate - Energy Sector Group](https://joinippo.com/listing/junior-associate-energy-sector-group-dentons-b8b90f) | Rome |  | 24 Dec |
-| **BIP** | [Neolaureato/a in Ingegneria Ambientale/Idraulica – Energy & Utilities sector](https://joinippo.com/listing/neolaureato-a-in-ingegneria-ambientale-idraulica-energy-and-bip-f7863a) | Italy-wide or remote | €1k/mo | 23 Dec |
+| **BIP** | [Neolaureato/a in Ingegneria Ambientale/Idraulica – Energy & Utilities sector](https://joinippo.com/listing/neolaureato-a-in-ingegneria-ambientale-idraulica-energy-and-bip-f7863a) | Milan, Bari | €1k/mo | 23 Dec |
 
 ### Law
 
@@ -201,24 +240,33 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/it/fields/law/entry_
 | **Younited** | [Junior Team Leader - Legal Recovery](https://joinippo.com/listing/junior-team-leader-legal-recovery-younited-c6b684) | Rome | €34k–€38k/yr | 21 Dec |
 | **Photosol** | [Junior Legal counsel (F/M)](https://joinippo.com/listing/junior-legal-counsel-f-m-photosol-b83d36) | Milan |  | 20 Dec |
 
-### Insurance & actuarial
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/it/fields/insurance_actuarial/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **KPMG** | [Junior - Actuarial Services \| Roma](https://joinippo.com/listing/junior-actuarial-services-roma-kpmg-7c724c) | Rome | €30k/yr | 24 Dec |
-| **Scania** | [Junior Credit Underwriter](https://joinippo.com/listing/junior-credit-underwriter-scania-7aeaf0) | Italy-wide or remote | €33k–€40k/yr | 24 Dec |
-| **Marsh McLennan** | [Reinsurance Broker Graduate](https://joinippo.com/listing/reinsurance-broker-graduate-marsh-mclennan-21714e) | Milan |  | 23 Dec |
-
 ### Creative arts & design
 
-Open now on ippo: [1 entry-level job](https://joinippo.com/it/fields/creative_arts_design/entry_level), [1 graduate scheme](https://joinippo.com/it/fields/creative_arts_design/graduate_scheme).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/it/fields/creative_arts_design/entry_level), [1 graduate programme](https://joinippo.com/it/fields/creative_arts_design/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **ION Group** | [Product Designer - Graduate Development Program](https://joinippo.com/listing/product-designer-graduate-development-program-italy-ion-group-6d6d5e) | Milan, Pisa | €34k–€38k/yr |  | 21 Dec |
+| **Technip Energies** | [Piping Designer Jr.](https://joinippo.com/listing/piping-designer-jr-technip-energies-092b68) | Fano |  | 31 Dec | 20 Dec |
+| **SalesValley** | [Graphic Designer Junior – Design di prodotto & oggettistica](https://joinippo.com/listing/graphic-designer-junior-design-di-prodotto-and-oggettistica-salesvalley-9c0b43) | Italy-wide or remote | €21k–€23k/yr |  | 20 Dec |
+
+### Banking & investment
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/it/fields/banking_investment/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Dentons** | [Junior Associate - Corporate M&A](https://joinippo.com/listing/junior-associate-corporate-m-and-a-dentons-8b43e9) | Milan | 24 Dec |
+| **GFT Technologies** | [Junior PMO - Banking](https://joinippo.com/listing/junior-pmo-banking-gft-technologies-29b8bd) | Milan | 24 Dec |
+
+### Construction & property
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/it/fields/construction_property/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **ION Group** | [Product Designer - Graduate Development Program](https://joinippo.com/listing/product-designer-graduate-development-program-italy-ion-group-6d6d5e) | Milan, Pisa | €34k–€38k/yr | 21 Dec |
-| **SalesValley** | [Graphic Designer Junior – Design di prodotto & oggettistica](https://joinippo.com/listing/graphic-designer-junior-design-di-prodotto-and-oggettistica-salesvalley-9c0b43) | Italy-wide or remote | €21k–€23k/yr | 20 Dec |
+| **Bureau Veritas** | [Junior Surveyor Precious Metals](https://joinippo.com/listing/junior-surveyor-precious-metals-bureau-veritas-c743f5) | Cagliari | €25k/yr | 24 Dec |
+| **UNIPOL** | [Junior Claims Handler \| Sinistri Property](https://joinippo.com/listing/junior-claims-handler-sinistri-property-unipol-1b8e78) | Milan |  | 20 Dec |
 
 ### Media & journalism
 
@@ -229,416 +277,436 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/it/fields/media_jour
 | **Fever** | [Junior Event Producer (Fixed Term Contract)](https://joinippo.com/listing/junior-event-producer-fixed-term-contract-fever-ce1aac) | Milan | 24 Dec |
 | **VML** | [Junior Event Producer Intern\_VML Health](https://joinippo.com/listing/junior-event-producer-intern-vml-health-vml-d46efe) | Milan | 20 Dec |
 
-### Construction & property
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/it/fields/construction_property/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Bureau Veritas** | [Junior Surveyor Precious Metals](https://joinippo.com/listing/junior-surveyor-precious-metals-bureau-veritas-c743f5) | Cagliari | €25k/yr | 24 Dec |
-
-### Banking & investment
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/it/fields/banking_investment/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Dentons** | [Junior Associate - Corporate M&A](https://joinippo.com/listing/junior-associate-corporate-m-and-a-dentons-8b43e9) | Milan | 24 Dec |
-| **GFT Technologies** | [Junior PMO - Banking](https://joinippo.com/listing/junior-pmo-banking-gft-technologies-29b8bd) | Milan | 24 Dec |
-
 ### Cyber security
 
 Open now on ippo: [1 entry-level job](https://joinippo.com/it/fields/cyber_security/entry_level).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Gruppo Cassa Centrale** | [Junior Pianificazione e Coordinamento - IT e Security](https://joinippo.com/listing/junior-pianificazione-e-coordinamento-it-e-security-gruppo-cassa-centrale-feaa60) | Trento | €36k/yr | 31 Jan | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Satispay** | [Junior Defensive Security Engineer](https://joinippo.com/listing/junior-defensive-security-engineer-satispay-d4d0c9) | Milan | €32k–€42k/yr | 30 Dec |
 
-## Jobs asking for 1 to 3 years of experience
-
-### Sales
-
-Open now on ippo: [70 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/sales_business_development).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Wetravel** | [Account Manager - EMEA](https://joinippo.com/listing/account-manager-emea-wetravel-693560) | Italy-wide or remote |  |  | 28 Dec |
-| **Groupon** | [Enterprise Key Account Manager (Fixed-Term Contract, 12 months)](https://joinippo.com/listing/enterprise-key-account-manager-fixed-term-contract-12-months-groupon-ba9924) | Milan |  |  | 27 Dec |
-| **Schaeffler** | [Field Sales Engineer MRO Steel, Cement and Paper](https://joinippo.com/listing/field-sales-engineer-mro-steel-cement-and-paper-schaeffler-aa511a) | Italy-wide or remote |  |  | 24 Dec |
-| **RATIONAL** | [Regional Sales Manager Sicilia 2](https://joinippo.com/listing/regional-sales-manager-sicilia-2-rational-e7c86c) | Mestre | €35k–€42k/yr |  | 24 Dec |
-| **Gruppo AB** | [Service Sales Engineer](https://joinippo.com/listing/service-sales-engineer-gruppo-ab-b1c71e) | Italy-wide or remote |  | 31 Dec | 24 Dec |
-| **Dolce & Gabbana** | [E- Commerce Customer Service Specialist (German/French speaker)](https://joinippo.com/listing/e-commerce-customer-service-specialist-german-french-speaker-dolce-and-gabbana-4207e1) | Italy-wide or remote | €32k/yr | 28 Feb | 24 Dec |
+## Jobs asking for 1 to 5 years of experience
 
 ### Operations & supply chain
 
-Open now on ippo: [61 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/operations_supply_chain).
+Open now on ippo: [240 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/operations_supply_chain).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Office Assistant](https://joinippo.com/listing/office-assistant-como-kpmg-85fbc0) | Como |  | 31 Jan | 24 Dec |
-| **Vodafone** | [Voice Core Operations Specialist](https://joinippo.com/listing/voice-core-operations-specialist-vodafone-27533b) | Rome |  |  | 24 Dec |
-| **Finiper** | [Specialista Controllo Qualità Alimentare](https://joinippo.com/listing/specialista-controllo-qualita-alimentare-finiper-af1aa4) | Italy-wide or remote | €30k–€35k/yr |  | 24 Dec |
-| **Webuild** | [Specialist Technical Coordination](https://joinippo.com/listing/specialist-technical-coordination-webuild-65d09e) | Milan | €42k–€48k/yr |  | 24 Dec |
-| **Value Retail** | [Private Clients Coordinator](https://joinippo.com/listing/private-clients-coordinator-value-retail-5624d0) | Italy-wide or remote | €30k–€37k/yr | 31 Dec | 24 Dec |
-| **Humanitas** | [Study Coordinator](https://joinippo.com/listing/study-coordinator-humanitas-30bf81) | Italy-wide or remote |  | 15 Jan | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **KPMG** | [Assistant Manager/Manager \| Customer Advisory](https://joinippo.com/listing/assistant-manager-manager-customer-advisory-kpmg-6a9d46) | Rome | €38k–€51k/yr | 30 Dec |
+| **KPMG** | [Deal Advisory - Value Creation Operations Improvement Manager](https://joinippo.com/listing/deal-advisory-value-creation-operations-improvement-manager-kpmg-7f69be) | Milan |  | 30 Dec |
+| **Amazon** | [Logistics Coordinator (contratto determinato di 6 mesi)](https://joinippo.com/listing/logistics-coordinator-contratto-determinato-di-6-mesi-amazon-2e8f67) | Lombardy (Milan) |  | 30 Dec |
+| **Amazon** | [Speed Analyst, EU Same Day- Speed Planning](https://joinippo.com/listing/speed-analyst-eu-same-day-speed-planning-amazon-059d7c) | Emilia-Romagna (Bologna) | €24k/yr | 30 Dec |
+| **MAS Management Network** | [Business Analyst Fashion & Luxury - Operations / ERP](https://joinippo.com/listing/business-analyst-fashion-and-luxury-operations-erp-mas-management-network-ace693) | Novara |  | 30 Dec |
+| **Tuidi** | [Project Manager](https://joinippo.com/listing/project-manager-tuidi-ba6415) | Italy-wide or remote | €32k–€36k/yr | 30 Dec |
+
+### Sales
+
+Open now on ippo: [236 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/sales_business_development).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **WeRoad** | [Sales Assistant - German Speaker](https://joinippo.com/listing/sales-assistant-german-speaker-weroad-d41b8e) | Milan | €800/mo | 30 Dec |
+| **WeRoad** | [Sales Assistant - French Speaker](https://joinippo.com/listing/sales-assistant-french-speaker-weroad-d86ae8) | Milan |  | 30 Dec |
+| **Unobravo International** | [Account Executive - Public Administration](https://joinippo.com/listing/account-executive-public-administration-unobravo-international-9c74fd) | Rome | €50k–€65k/yr | 30 Dec |
+| **Tailor&Fox Srl** | [Responsabile Commerciale BU - Tecnologie per l'Edilizia](https://joinippo.com/listing/responsabile-commerciale-bu-tecnologie-per-l-edilizia-tailor-and-fox-srl-71a869) | Monza | €50k–€60k/yr | 30 Dec |
+| **Tailor&Fox Srl** | [LUXURY SALES ADVISOR - High Jewelry](https://joinippo.com/listing/luxury-sales-advisor-high-jewelry-tailor-and-fox-srl-095a09) | Milan | €40k/yr | 30 Dec |
+| **SalesValley** | [Account Executive B2B SaaS \| Ristorazione \| Milano (ibrido)](https://joinippo.com/listing/account-executive-b2b-saas-ristorazione-milano-ibrido-salesvalley-a6851e) | Milan | €38k–€43k/yr | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [58 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/technology_software).
+Open now on ippo: [187 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/technology_software).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **KPMG** | [Java Developer](https://joinippo.com/listing/java-developer-kpmg-25f8d0) | Rome | €33k–€41k/yr |  | 24 Dec |
-| **KPMG** | [Data Engineer \| Fullstack Developer](https://joinippo.com/listing/data-engineer-fullstack-developer-kpmg-dd0c34) | Turin | €30k–€34k/yr |  | 24 Dec |
-| **Amazon** | [IT Support Technician, OpsTech Solution](https://joinippo.com/listing/it-support-technician-opstech-solution-amazon-54f595) | Lombardy (Milan), Italy-wide or remote | €26k/yr |  | 24 Dec |
-| **Valentino** | [Digital Factory Project Manager - Client Technology](https://joinippo.com/listing/digital-factory-project-manager-client-technology-valentino-7387be) | Milan | €37k–€40k/yr | 28 Jan | 24 Dec |
-| **Dolce & Gabbana** | [IT Industrial Business Analyst](https://joinippo.com/listing/it-industrial-business-analyst-dolce-and-gabbana-6e04d6) | Italy-wide or remote | €28k/yr | 28 Feb | 24 Dec |
-| **Dolce & Gabbana** | [E-Commerce Business Analyst (Salesforce Commerce Cloud & OMS)](https://joinippo.com/listing/e-commerce-business-analyst-salesforce-commerce-cloud-and-om-dolce-and-gabbana-9cbd9f) | Milan | €35k/yr | 29 Jan | 24 Dec |
+| **EY** | [Cloud Infrastructure Engineer](https://joinippo.com/listing/cloud-infrastructure-engineer-ey-70fb15) | Milan |  | 28 Feb | 30 Dec |
+| **EY** | [Technology Consulting - ServiceNow Developer](https://joinippo.com/listing/technology-consulting-servicenow-developer-ey-9d9dbc) | Rome, Bari |  | 29 Jan | 30 Dec |
+| **KPMG** | [Enterprise & IT Architect](https://joinippo.com/listing/enterprise-and-it-architect-kpmg-8ab5de) | Rome | €31k–€51k/yr |  | 30 Dec |
+| **KPMG** | [Analyst AMS SAP FI-CO](https://joinippo.com/listing/analyst-ams-sap-fi-co-kpmg-a9ffd2) | Naples | €25k–€32k/yr |  | 30 Dec |
+| **Amazon** | [Software Development Engineer II, Display Protocols](https://joinippo.com/listing/software-development-engineer-ii-display-protocols-amazon-81624a) | Asti |  |  | 30 Dec |
+| **Amazon** | [IT Support Engineer I](https://joinippo.com/listing/it-support-engineer-i-amazon-9abdfd) | Novara | €31k/yr |  | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [50 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/engineering).
+Open now on ippo: [146 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/engineering).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Quality & Risk Management - Junior Specialist](https://joinippo.com/listing/quality-and-risk-management-junior-specialist-kpmg-a9701c) | Milan |  | 28 Feb | 24 Dec |
-| **Webuild** | [Supplier Development & Quality Engineer](https://joinippo.com/listing/supplier-development-and-quality-engineer-webuild-cc59fe) | Milan | €45k–€52k/yr |  | 24 Dec |
-| **Schaeffler** | [Industrial Lifetime Solution - Field Service Technician](https://joinippo.com/listing/industrial-lifetime-solution-field-service-technician-schaeffler-db56f0) | Italy-wide or remote | €40k–€55k/yr |  | 24 Dec |
-| **KWS Saat** | [Station Technician](https://joinippo.com/listing/station-technician-kws-saat-28bb57) | Italy-wide or remote | €27k–€43k/yr |  | 24 Dec |
-| **Humanitas** | [Application Maintenance JR Specialist](https://joinippo.com/listing/application-maintenance-jr-specialist-humanitas-8e57f9) | Turin | €22k–€27k/yr |  | 24 Dec |
-| **AVL** | [Electrical Systems Design Engineer](https://joinippo.com/listing/electrical-systems-design-engineer-avl-6bdd0e) | Turin, Bolzano |  | 31 Dec | 24 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [44 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Belmond** | [Payroll Clerk \| Splendido, a Belmond Hotel, Portofino](https://joinippo.com/listing/payroll-clerk-splendido-a-belmond-hotel-portofino-belmond-a6a348) | Genoa | €24k–€25k/yr |  | 29 Dec |
-| **Finiper** | [Buyer Ortofrutta](https://joinippo.com/listing/buyer-ortofrutta-finiper-c44ed1) | Italy-wide or remote | €45k–€55k/yr |  | 24 Dec |
-| **Lidl** | [Buyer Food appartenente alle categorie protette (Legge 68/99)](https://joinippo.com/listing/buyer-food-appartenente-alle-categorie-protette-legge-68-99-lidl-561334) | Italy-wide or remote | €45k/yr | 19 Jan | 24 Dec |
-| **Dolce & Gabbana** | [Business Processes Analyst - Retail & POS](https://joinippo.com/listing/business-processes-analyst-retail-and-pos-dolce-and-gabbana-7a4ab9) | Milan | €35k/yr | 28 Jan | 24 Dec |
-| **adidas** | [Visual Merchandiser - Milano Corso Vittorio Emanuele](https://joinippo.com/listing/visual-merchandiser-milano-corso-vittorio-emanuele-adidas-933d55) | Milan | €25k/yr |  | 24 Dec |
-| **Minor Hotels Europe & Americas** | [Cuoco Breakfast - Part Time 30h - Porta Rossa Hotel Firenze Colbert Collection](https://joinippo.com/listing/cuoco-breakfast-part-time-30h-porta-rossa-hotel-firenze-colb-minor-hotels-europe-and-ameri-cfc46b) | Florence |  |  | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Empatica** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-empatica-7c35c8) | Milan | €35k–€45k/yr | 30 Dec |
+| **Leaf Space** | [Ground Station Systems Engineer](https://joinippo.com/listing/ground-station-systems-engineer-leaf-space-297cac) | Italy-wide or remote | €35k–€40k/yr | 30 Dec |
+| **Imesa SpA** | [Automation Application Engineer](https://joinippo.com/listing/automation-application-engineer-imesa-spa-562fc5) | Italy-wide or remote | €28k–€35k/yr | 30 Dec |
+| **Imesa SpA** | [Field Service Engineer](https://joinippo.com/listing/field-service-engineer-imesa-spa-c1e04b) | Italy-wide or remote | €32k–€39k/yr | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [40 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/accounting_finance).
+Open now on ippo: [118 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/accounting_finance).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **KPMG** | [Payroll Specialist \| Milano](https://joinippo.com/listing/payroll-specialist-milano-kpmg-65dda9) | Milan | €25k–€33k/yr |  | 24 Dec |
-| **KPMG** | [Tender Specialist Gare Nazionali - Roma](https://joinippo.com/listing/tender-specialist-gare-nazionali-roma-kpmg-e7cfd5) | Rome |  | 29 Jan | 24 Dec |
-| **RÖDL** | [Contabile (m/f/d) con Partita Iva](https://joinippo.com/listing/contabile-m-f-d-con-partita-iva-rodl-b6554a) | Padua |  |  | 24 Dec |
-| **Prada** | [Accounts Payable Specialist](https://joinippo.com/listing/accounts-payable-specialist-prada-9b5aca) | Milan | €35k–€41k/yr | 8 Feb | 24 Dec |
-| **Prada** | [Finance SAC & Group Reporting Specialist](https://joinippo.com/listing/finance-sac-and-group-reporting-specialist-prada-ed95d3) | Milan | €38k–€48k/yr | 30 Dec | 24 Dec |
-| **Oberalp** | [Contabilitá/Accounting](https://joinippo.com/listing/contabilita-accounting-oberalp-a0cd5e) | Bolzano | €28k/yr |  | 24 Dec |
+| **EY** | [Junior Tax Consultant Global Mobility Milano](https://joinippo.com/listing/junior-tax-consultant-global-mobility-milano-ey-90c509) | Milan |  | 31 Jan | 30 Dec |
+| **EY** | [Junior Controller Milano](https://joinippo.com/listing/junior-controller-milano-ey-d1d2df) | Milan |  | 31 Dec | 30 Dec |
+| **KPMG** | [Junior IT Application Specialist - Area Payroll](https://joinippo.com/listing/junior-it-application-specialist-area-payroll-kpmg-faf38a) | Milan |  | 31 Dec | 30 Dec |
+| **Actual Talent** | [Confidential Industrial Controller](https://joinippo.com/listing/confidential-industrial-controller-italy-actual-talent-386480) | Milan | €45k–€50k/yr |  | 30 Dec |
+| **Unobravo International** | [Accountant](https://joinippo.com/listing/accountant-unobravo-international-c93ca0) | Milan | €30k–€40k/yr |  | 30 Dec |
+| **SD Worx** | [SAP HCM Consultant (Payroll & Time Management) - German speaking](https://joinippo.com/listing/sap-hcm-consultant-payroll-and-time-management-german-speaki-sd-worx-774a62) | Turin, Trento +7 more | €49k–€60k/yr |  | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **KPMG** | [Junior Specialist - Internal Events](https://joinippo.com/listing/junior-specialist-internal-events-kpmg-0a51c9) | Milan |  | 31 Jan | 30 Dec |
+| **Belmond** | [Facility Manager - Hotel Splendido, a Belmond Hotel Portofino](https://joinippo.com/listing/facility-manager-hotel-splendido-a-belmond-hotel-portofino-belmond-54fcd1) | Genoa |  |  | 30 Dec |
+| **Belmond** | [Maitre, Season 2027 - Villa Beatrice, a Belmond Hotel Portofino](https://joinippo.com/listing/maitre-season-2027-villa-beatrice-a-belmond-hotel-portofino-belmond-14a072) | Genoa |  |  | 30 Dec |
+| **set up** | [Scaffalista con esperienza di 1-2 anni nel retail](https://joinippo.com/listing/scaffalista-con-esperienza-di-1-2-anni-nel-retail-set-up-e50f6e) | Bologna | €1.4k–€2k/mo |  | 30 Dec |
+| **Eventus** | [Responsabile store per negozi specializzati](https://joinippo.com/listing/responsabile-store-per-negozi-specializzati-eventus-62d8c9) | Vicenza | €1.9k–€2.6k/mo |  | 30 Dec |
+| **Cold Culture** | [Doorman - Milan Porta Ticinese Store (40h)](https://joinippo.com/listing/doorman-milan-porta-ticinese-store-40h-cold-culture-1ee730) | Milan |  |  | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [29 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/consulting_strategy).
+Open now on ippo: [79 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **KPMG** | [IT Strategy Consultant](https://joinippo.com/listing/it-strategy-consultant-kpmg-aa92a4) | Bologna | €30k–€34k/yr |  | 24 Dec |
-| **KPMG** | [Legal Labour Consultant - Milano](https://joinippo.com/listing/legal-labour-consultant-milano-kpmg-352739) | Milan |  |  | 24 Dec |
-| **Kroll** | [Analyst, Valuation Services](https://joinippo.com/listing/analyst-valuation-services-kroll-d2d445) | Milan |  |  | 24 Dec |
-| **BIP** | [Marketing, Digital CRM & CEX Consultant](https://joinippo.com/listing/marketing-digital-crm-and-cex-consultant-bip-7870b8) | Italy-wide or remote | €28k–€33k/yr | 30 Dec | 24 Dec |
-| **BIP** | [Junior Tech Project Manager (Consultant) - Government & Public Services](https://joinippo.com/listing/junior-tech-project-manager-consultant-government-and-public-bip-07378b) | Cagliari | €28k–€33k/yr |  | 24 Dec |
-| **Laminar Projects** | [Innovative Project Planner (German and Italian Speaking) - Bolzano / Trento](https://joinippo.com/listing/innovative-project-planner-german-and-italian-speaking-bolza-laminar-projects-811da2) | Bolzano, Trento |  |  | 24 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [28 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Pirelli** | [Regional Marketing Analyst - Europe](https://joinippo.com/listing/regional-marketing-analyst-europe-pirelli-9ad64d) | Milan | €34k/yr |  | 24 Dec |
-| **Oberalp** | [Marketing Specialist Under Armour](https://joinippo.com/listing/marketing-specialist-under-armour-oberalp-7c8a80) | Bolzano | €35k/yr |  | 24 Dec |
-| **Oberalp** | [Salewa Product Marketing Specialist](https://joinippo.com/listing/salewa-product-marketing-specialist-oberalp-9879ab) | Bolzano | €32k/yr |  | 24 Dec |
-| **Lidl** | [Junior Content Management Specialist](https://joinippo.com/listing/junior-content-management-specialist-lidl-b35ef8) | Italy-wide or remote | €29k/yr | 22 Feb | 24 Dec |
-| **Inspired Education** | [Junior Marketing Project Manager](https://joinippo.com/listing/junior-marketing-project-manager-inspired-education-7de400) | Milan | €25k/yr |  | 24 Dec |
-| **Meliá Hotels International** | [Marketing Executive Luxury Cluster](https://joinippo.com/listing/marketing-executive-luxury-cluster-melia-hotels-international-f9257c) | Milan | €24k/yr | 18 Jan | 24 Dec |
+| **EY** | [Application Consultant T&A - Milano](https://joinippo.com/listing/application-consultant-t-and-a-milano-ey-ffaa78) | Milan |  | 30 Jul | 30 Dec |
+| **Unobravo International** | [L. 68/99 - Strategy Associate](https://joinippo.com/listing/l-68-99-strategy-associate-unobravo-international-0065c6) | Milan | €50k–€60k/yr |  | 30 Dec |
+| **Unobravo International** | [Strategic Finance Associate](https://joinippo.com/listing/strategic-finance-associate-unobravo-international-04584f) | Milan | €50k–€60k/yr |  | 30 Dec |
+| **HRSpecialist Italia** | [Consulente Commerciale (P.IVA o disponibilità ad aprirla)](https://joinippo.com/listing/consulente-commerciale-p-iva-o-disponibilita-ad-aprirla-hrspecialist-italia-665cb6) | Bergamo, Brescia +33 more |  |  | 30 Dec |
+| **HRSpecialist Italia** | [Rivoluziona l'Energia delle PMI: Diventa il Nostro Consulente Commerciale (P.IVA o disponibilità ad aprirla)](https://joinippo.com/listing/rivoluziona-l-energia-delle-pmi-diventa-il-nostro-consulente-hrspecialist-italia-0fc72c) | Bergamo, Brescia +8 more |  |  | 30 Dec |
+| **Twins** | [Addetto/a vendita assistita per servizi consulenziali](https://joinippo.com/listing/addetto-a-vendita-assistita-per-servizi-consulenziali-twins-bacb68) | Italy-wide or remote | €1.4k–€1.7k/mo |  | 30 Dec |
 
 ### Data & AI
 
-Open now on ippo: [23 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/data_analytics_ai).
+Open now on ippo: [78 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **KPMG** | [Data Engineer](https://joinippo.com/listing/data-engineer-kpmg-0c9eb9) | Verona, Bologna +1 more | €30k–€34k/yr |  | 24 Dec |
-| **KPMG** | [Cloud & Data Architect](https://joinippo.com/listing/cloud-and-data-architect-kpmg-873093) | Rome | €33k–€51k/yr |  | 24 Dec |
-| **Pirelli** | [Computer Vision System Engineer](https://joinippo.com/listing/computer-vision-system-engineer-pirelli-47fb8e) | Milan | €35k/yr |  | 24 Dec |
-| **Lidl** | [Total Rewards & People Analytics Specialist](https://joinippo.com/listing/total-rewards-and-people-analytics-specialist-lidl-285668) | Italy-wide or remote | €29k/yr | 8 Jan | 24 Dec |
-| **Humanitas** | [Digital Analytics & Automation Specialist](https://joinippo.com/listing/digital-analytics-and-automation-specialist-humanitas-622c2c) | Rozzano | €32k–€40k/yr |  | 24 Dec |
-| **Mistral AI** | [Applied AI, Forward Deployed Engineer - CyberSecurity (Europe)](https://joinippo.com/listing/applied-ai-forward-deployed-engineer-cybersecurity-europe-mistral-ai-610602) | Milan |  |  | 24 Dec |
+| **EY** | [Data Engineer \| AI & Machine Learning](https://joinippo.com/listing/data-engineer-ai-and-machine-learning-ey-829c43) | Milan |  | 26 Feb | 30 Dec |
+| **EY** | [Data Engineer](https://joinippo.com/listing/data-engineer-ey-73736d) | Milan |  | 31 Dec | 30 Dec |
+| **KPMG** | [Assistant Manager Data&Analytics](https://joinippo.com/listing/assistant-manager-data-and-analytics-kpmg-8d4afc) | Verona | €38k–€51k/yr |  | 30 Dec |
+| **KPMG** | [HR Operations & Data Analytics](https://joinippo.com/listing/hr-operations-and-data-analytics-kpmg-7ac412) | Milan |  |  | 30 Dec |
+| **B&A Consulting Srl** | [Data Analyst](https://joinippo.com/listing/data-analyst-b-and-a-consulting-srl-e9d8d6) | Milan |  |  | 30 Dec |
+| **Tether Operations** | [AI Researcher (100% remote - Worldwide)](https://joinippo.com/listing/ai-researcher-100-remote-worldwide-tether-operations-131b63) | Rome |  |  | 30 Dec |
 
-### Law
+### Marketing & PR
 
-Open now on ippo: [15 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/law).
+Open now on ippo: [70 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/marketing_advertising_pr).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Legal Compliance Consultant \| Firenze](https://joinippo.com/listing/legal-compliance-consultant-firenze-kpmg-ced373) | Florence |  |  | 24 Dec |
-| **Webuild** | [Compliance Analyst](https://joinippo.com/listing/compliance-analyst-webuild-bcdd30) | Rome | €35k–€44k/yr |  | 24 Dec |
-| **Lidl** | [HR Legal Specialist Sede Regionale Anagni](https://joinippo.com/listing/hr-legal-specialist-sede-regionale-anagni-lidl-7d34d0) | Italy-wide or remote | €37k/yr | 5 Jan | 24 Dec |
-| **Lidl** | [Legal Specialist - Area Privacy - Appartenente alle Categorie Protette (Legge 68/99)](https://joinippo.com/listing/legal-specialist-area-privacy-appartenente-alle-categorie-pr-lidl-fce247) | Italy-wide or remote | €37k/yr | 5 Jan | 24 Dec |
-| **Enpal** | [Avvocato/a civilista, consulenza legale](https://joinippo.com/listing/avvocato-a-civilista-consulenza-legale-enpal-eaed6e) | Milan |  |  | 24 Dec |
-| **UNIPOL** | [Specialista Compliance Distribuzione Assicurativa](https://joinippo.com/listing/specialista-compliance-distribuzione-assicurativa-unipol-059b33) | BOLOGNA |  |  | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **KPMG** | [Deal Advisory - Value Creation Revenue Growth Manager](https://joinippo.com/listing/deal-advisory-value-creation-revenue-growth-manager-kpmg-4fea51) | Milan |  | 30 Dec |
+| **Belmond** | [Communications Manager \| Season 2027 \| Castello di Casole](https://joinippo.com/listing/communications-manager-season-2027-castello-di-casole-belmond-69ce62) | Siena |  | 30 Dec |
+| **Unobravo International** | [L. 68/99 - Paid Social & Display Manager](https://joinippo.com/listing/l-68-99-paid-social-and-display-manager-unobravo-international-98bdb1) | Milan | €40k–€52k/yr | 30 Dec |
+| **MARCHI & FILDI S.P.A** | [Sampling & Color Card Coordinator](https://joinippo.com/listing/sampling-and-color-card-coordinator-marchi-and-fildi-s-p-a-552054) | Italy-wide or remote |  | 30 Dec |
+| **Leaf Space** | [RF Engineer – Satellite Communications](https://joinippo.com/listing/rf-engineer-satellite-communications-leaf-space-435afe) | Italy-wide or remote | €35k–€40k/yr | 30 Dec |
+| **Launchmetrics** | [Brand Insights Manager](https://joinippo.com/listing/brand-insights-manager-launchmetrics-300e52) | Milan |  | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [12 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Koç Holding** | [Talent & Development Process Specialist Job](https://joinippo.com/listing/talent-and-development-process-specialist-job-koc-holding-f7c0a6) | Milan | €36k–€42k/yr |  | 24 Dec |
-| **Iperal Supermercati** | [Talent Iperal](https://joinippo.com/listing/talent-iperal-iperal-supermercati-b3a73a) | Italy-wide or remote, Milan |  |  | 24 Dec |
-| **Webuild** | [Analyst HR- Bidding Interface](https://joinippo.com/listing/analyst-hr-bidding-interface-webuild-e2a5ac) | Rome | €38k/yr |  | 24 Dec |
-| **Valentino** | [Digital HR Specialist - Workday 1](https://joinippo.com/listing/digital-hr-specialist-workday-1-valentino-272310) | Milan |  | 25 Jan | 24 Dec |
-| **Ingersoll Rand** | [HR Generalist](https://joinippo.com/listing/hr-generalist-ingersoll-rand-043d50) | Italy-wide or remote | €35k–€45k/yr |  | 24 Dec |
-| **UNIPOL** | [Executive Compensation Specialist](https://joinippo.com/listing/executive-compensation-specialist-unipol-05686a) | Milan |  |  | 24 Dec |
-
-### Science & research
-
-Open now on ippo: [11 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/science_research).
+Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Puratos** | [R&D Manager Bakery](https://joinippo.com/listing/r-and-d-manager-bakery-puratos-4476ab) | Parma | €28k–€35k/yr | 24 Dec |
-| **Pirelli** | [R&D Motorsport - Predevelopment & FEA Specialist](https://joinippo.com/listing/r-and-d-motorsport-predevelopment-and-fea-specialist-pirelli-76a2fe) | Milan | €31k/yr | 24 Dec |
-| **ams OSRAM** | [Electronics Laboratory Technician (d/m/f)](https://joinippo.com/listing/electronics-laboratory-technician-d-m-f-ams-osram-e8b6d2) | Pavia |  | 24 Dec |
-| **Westinghouse** | [Chemical Analyst](https://joinippo.com/listing/chemical-analyst-westinghouse-1925f7) | Italy-wide or remote | €37k–€49k/yr | 24 Dec |
-| **Bridgestone** | [R&D Tire Mechanics Engineer](https://joinippo.com/listing/r-and-d-tire-mechanics-engineer-bridgestone-23ea29) | Rome | €38k–€47k/yr | 24 Dec |
-| **SYNLAB** | [Impiegato Assistente d laboratorio, HUB Anat. Patologica](https://joinippo.com/listing/impiegato-assistente-d-laboratorio-hub-anat-patologica-synlab-65d161) | Italy-wide or remote | €25k/yr | 24 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [11 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Tenaris** | [Design Engineering Specialist](https://joinippo.com/listing/design-engineering-specialist-tenaris-db9820) | Italy-wide or remote | €42k/yr | 2 Jun | 24 Dec |
-| **Perfetti Van Melle** | [DESIGNER](https://joinippo.com/listing/designer-perfetti-van-melle-bd88ae) | Milan | €26k/yr |  | 24 Dec |
-| **Bonfiglioli** | [Firmware Designer](https://joinippo.com/listing/firmware-designer-bonfiglioli-441be4) | Italy-wide or remote | €38k–€46k/yr |  | 24 Dec |
-
-### Cyber security
-
-Open now on ippo: [10 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/cyber_security).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Pirelli** | [Cyber Tyre Algorithms Engineer](https://joinippo.com/listing/cyber-tyre-algorithms-engineer-pirelli-f5ce0f) | Milan | €32k/yr | 24 Dec |
-| **BIP** | [Cybersecurity Architect - Categoria protetta L.68/99](https://joinippo.com/listing/cybersecurity-architect-categoria-protetta-l-68-99-bip-702ede) | Palermo, Rome +1 more | €28k–€45k/yr | 24 Dec |
-| **BIP** | [Data Security](https://joinippo.com/listing/data-security-bip-89afe5) | Milan, Rome | €28k–€45k/yr | 24 Dec |
-| **ION Group** | [Security Governance Analyst](https://joinippo.com/listing/security-governance-analyst-italy-ion-group-5aeb35) | Milan | €40k–€50k/yr | 24 Dec |
-| **ION Group** | [Vulnerability Governance Analyst](https://joinippo.com/listing/vulnerability-governance-analyst-italy-ion-group-275e8d) | Milan | €40k–€50k/yr | 24 Dec |
-| **Objectway** | [Analista Organizzativo](https://joinippo.com/listing/analista-organizzativo-objectway-ad3356) | Milan | €30k–€35k/yr | 24 Dec |
-
-### Banking & investment
-
-Open now on ippo: [9 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/banking_investment).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **KPMG** | [M&A Legal Consultant - Milano](https://joinippo.com/listing/m-and-a-legal-consultant-milano-kpmg-79f023) | Milan |  | 24 Dec |
-| **Worldline** | [AML Specialist - fixed term contract](https://joinippo.com/listing/aml-specialist-fixed-term-contract-worldline-a1d738) | Rome | €35k/yr | 24 Dec |
-| **Groupama** | [Account PMO \| Project & Portfolio Management Specialist](https://joinippo.com/listing/account-pmo-project-and-portfolio-management-specialist-groupama-68e0ed) | Rome | €40k/yr | 24 Dec |
-| **Heritage Holdings** | [Investment Lab Analyst](https://joinippo.com/listing/investment-lab-analyst-heritage-holdings-689254) | Milan |  | 24 Dec |
-| **Heritage Holdings** | [Portfolio Monitoring Analyst](https://joinippo.com/listing/portfolio-monitoring-analyst-heritage-holdings-ca29ef) | Milan |  | 24 Dec |
-| **Allianz** | [Surety Risk, Claims & Portfolio Analyst](https://joinippo.com/listing/surety-risk-claims-and-portfolio-analyst-allianz-54d531) | VICENZA | €35k–€45k/yr | 24 Dec |
+| **M+C Saatchi Group** | [People Partner](https://joinippo.com/listing/people-partner-m-c-saatchi-group-81fcc7) | Milan | €40k/yr | 30 Dec |
+| **Lungarno Collection** | [Compensation & Benefits Manager](https://joinippo.com/listing/compensation-and-benefits-manager-lungarno-collection-lungarno-collection-871e3d) | Florence | €42k–€45k/yr | 30 Dec |
+| **F&F** | [Recruiter junior per contact center](https://joinippo.com/listing/recruiter-junior-per-contact-center-f-and-f-8163cc) | Rome | €1.4k–€1.8k/mo | 30 Dec |
+| **Infront** | [Associate General Services (m/f/d) 100%](https://joinippo.com/listing/associate-general-services-m-f-d-100-infront-89425b) | Milan | €28k–€30k/yr | 30 Dec |
+| **SANTAGOSTINO** | [HR Recruiting Specialist](https://joinippo.com/listing/hr-recruiting-specialist-santagostino-4d1c23) | Milan | €29k–€35k/yr | 30 Dec |
+| **TransPerfect** | [Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://joinippo.com/listing/transperfect-exciting-remote-game-linguist-opportunity-zhcn-transperfect-dd98a3) | Rome |  | 30 Dec |
 
 ### Construction & property
 
-Open now on ippo: [7 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/construction_property).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Amazon** | [Design and Construction Manager, Construction Project team](https://joinippo.com/listing/design-and-construction-manager-construction-project-team-amazon-656a6c) | Milan | €32k/yr |  | 24 Dec |
-| **Tenaris** | [Facility Management Specialist](https://joinippo.com/listing/facility-management-specialist-tenaris-3f12a7) | Italy-wide or remote | €42k/yr | 2 Jun | 24 Dec |
-| **Webuild** | [Facility Management Analyst](https://joinippo.com/listing/facility-management-analyst-webuild-46193d) | Milan | €37k–€41k/yr |  | 24 Dec |
-| **Wood** | [Home Office Construction Engineer](https://joinippo.com/listing/home-office-construction-engineer-wood-27e5d1) | Milan | €38k/yr |  | 24 Dec |
-| **Laminar Projects** | [Seasoned Construction Engineer - BECOME A GREAT PLANNER - Italy (Hybrid)](https://joinippo.com/listing/seasoned-construction-engineer-become-a-great-planner-italy-laminar-projects-50d36b) | Milan, Turin +3 more |  |  | 24 Dec |
-
-### Pharma & biotech
-
-Open now on ippo: [6 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/pharma_biotech).
+Open now on ippo: [36 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/construction_property).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Thermo Fisher Scientific** | [CRA - FSP - Italy](https://joinippo.com/listing/cra-fsp-italy-thermo-fisher-scientific-7a9621) | Milan |  | 24 Dec |
-| **Penumbrainc** | [Clinical Specialist (m/f/d) \| Southern Italy - ideally in or around Naples](https://joinippo.com/listing/clinical-specialist-m-f-d-southern-italy-ideally-in-or-aroun-penumbrainc-57abf7) | Naples |  | 24 Dec |
-| **Cagents** | [Quality Assurance Engineer (Batch Record and Change Control)](https://joinippo.com/listing/quality-assurance-engineer-batch-record-and-change-control-cagents-434b93) | Milan | €34k–€45k/yr | 24 Dec |
-| **ClinChoice** | [Pharmacovigilance Safety Consultant](https://joinippo.com/listing/pharmacovigilance-safety-consultant-clinchoice-447e92) | Italy-wide or remote |  | 24 Dec |
-| **Fortrea** | [Clinical Research Associate II - FSO Model](https://joinippo.com/listing/clinical-research-associate-ii-fso-model-italy-fortrea-2c4dcd) | Milan | €35k–€53k/yr | 24 Dec |
-| **Deaa6Ad2 D184 436B B69E 17F761Da1D94** | [Global Care Navigator](https://joinippo.com/listing/global-care-navigator-italy-deaa6ad2-d184-436b-b69e-17f761da1d94-02a398) | Rome | €37k–€40k/yr | 24 Dec |
+| **Amazon** | [Construction Project Manager](https://joinippo.com/listing/construction-project-manager-amazon-2754bc) | Milan |  | 30 Dec |
+| **InPost Italy** | [Facility Specialist](https://joinippo.com/listing/facility-specialist-inpost-italy-0b088f) | Italy-wide or remote |  | 30 Dec |
+| **Gruppo Montenegro** | [HSE Specialist](https://joinippo.com/listing/hse-specialist-gruppo-montenegro-9d8414) | Italy-wide or remote | €34k–€37k/yr | 30 Dec |
+| **brumbrum SpA** | [Facility Manager](https://joinippo.com/listing/facility-manager-brumbrum-spa-aa46b1) | Reggio Emilia |  | 30 Dec |
+| **Boggi Milano** | [Construction Procurement Specialist](https://joinippo.com/listing/construction-procurement-specialist-boggi-milano-03d84c) | Monza |  | 30 Dec |
+| **Kroll** | [Analyst, Valuer – Real Estate for Lending](https://joinippo.com/listing/analyst-valuer-real-estate-for-lending-kroll-aa7fc7) | Padua | €33k–€45k/yr | 30 Dec |
+
+### Law
+
+Open now on ippo: [32 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/law).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **KPMG** | [Legal Public Sector Consultant \| Roma](https://joinippo.com/listing/legal-public-sector-consultant-roma-kpmg-5a354e) | Rome |  | 30 Dec |
+| **Leroy Merlin Italia** | [Legal Advisor](https://joinippo.com/listing/legal-advisor-leroy-merlin-italia-080890) | Rozzano | €36k–€54k/yr | 30 Dec |
+| **MailerLite** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-mailerlite-2d53ac) | Rome | €42k–€53k/yr | 30 Dec |
+| **Boggi Milano** | [Legal Specialist](https://joinippo.com/listing/legal-specialist-boggi-milano-071908) | Milan |  | 30 Dec |
+| **Franklin Electric** | [Regulatory Compliance Program Specialist](https://joinippo.com/listing/regulatory-compliance-program-specialist-franklin-electric-239c6d) | Veneto (Venice, Padua, Verona), Italy-wide or remote |  | 30 Dec |
+| **FIELD** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-field-027ebb) | Rome |  | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [31 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-c90e4a) | Bolzano |  | 30 Dec |
+| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-1d8183) | Milan, Rome |  | 30 Dec |
+| **Deerns Groep BV** | [Design Project Manager MEP](https://joinippo.com/listing/design-project-manager-mep-deerns-groep-bv-07661a) | Rome |  | 30 Dec |
+| **Kirey** | [AVEVA E3D Administrator / P&ID Consultant](https://joinippo.com/listing/aveva-e3d-administrator-p-and-id-consultant-kirey-afdac9) | Italy-wide or remote | €47k–€50k/yr | 30 Dec |
+| **Wood** | [E&I Plant Designer- Life Sciences](https://joinippo.com/listing/e-and-i-plant-designer-life-sciences-wood-20d04f) | Milan | €40k/yr | 30 Dec |
+| **Jensen Hughes** | [Sprinkler Designer/Fire Engineer](https://joinippo.com/listing/sprinkler-designer-fire-engineer-jensen-hughes-d65419) | Milan |  | 30 Dec |
+
+### Science & research
+
+Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/science_research).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **LEO Pharma** | [Finished Product Laboratory Technician](https://joinippo.com/listing/finished-product-laboratory-technician-leo-pharma-4244eb) | Segrate | €32k–€38k/yr |  | 30 Dec |
+| **European Space Agency** | [Soils and Minerals Applications Scientist](https://joinippo.com/listing/soils-and-minerals-applications-scientist-european-space-agency-d652ad) | Frascati |  | 10 Jan | 30 Dec |
+| **European Space Agency** | [EO Atmospheric Scientist](https://joinippo.com/listing/eo-atmospheric-scientist-european-space-agency-c943f5) | Frascati |  | 7 Jan | 30 Dec |
+| **Bolton** | [R&D Manager](https://joinippo.com/listing/r-and-d-manager-bolton-101a47) | Cermenate | €50k/yr |  | 30 Dec |
+| **Ball Corporation** | [Chemical Specialist Launch Team](https://joinippo.com/listing/chemical-specialist-launch-team-ball-corporation-dce215) | Italy-wide or remote | €54k–€77k/yr |  | 30 Dec |
+| **Chiesi** | [R&D Category Manager - Temporary](https://joinippo.com/listing/r-and-d-category-manager-temporary-chiesi-c2c501) | Parma | €46k–€58k/yr |  | 30 Dec |
+
+### Banking & investment
+
+Open now on ippo: [25 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/banking_investment).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **KPMG** | [M&A Tax Consultant](https://joinippo.com/listing/m-and-a-tax-consultant-bologna-kpmg-adad71) | Bologna |  |  | 30 Dec |
+| **AUCTUS Capital Partners AG** | [Investment Manager (m/w/d) Renewables](https://joinippo.com/listing/investment-manager-m-w-d-renewables-auctus-capital-partners-ag-79c94a) | Bolzano |  |  | 30 Dec |
+| **UNIPOL** | [Solvency II Analyst](https://joinippo.com/listing/solvency-ii-analyst-unipol-488523) | Milan |  |  | 30 Dec |
+| **Illy Selezione** | [Home Portfolio Innovation Manager](https://joinippo.com/listing/home-portfolio-innovation-manager-illy-selezione-0c437b) | Trieste | €40k–€47k/yr | 19 Jan | 30 Dec |
+| **Reale Group** | [Specialista Crediti - Filiale Torino](https://joinippo.com/listing/specialista-crediti-filiale-torino-reale-group-5d0b9e) | Turin | €38k/yr | 31 Dec | 30 Dec |
+| **Gruppo BCC Iccrea** | [Credit Monitoring Specialist](https://joinippo.com/listing/credit-monitoring-specialist-gruppo-bcc-iccrea-8285f0) | Udine |  | 4 Jan | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [6 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/insurance_actuarial).
+Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Legrand Group** | [Project Quality Assurance](https://joinippo.com/listing/project-quality-assurance-legrand-group-66e871) | Italy-wide or remote |  | 30 Dec |
+| **UNIPOL** | [Analista Funzionale \| Core Insurance](https://joinippo.com/listing/analista-funzionale-core-insurance-unipol-00dd98) | Milan |  | 30 Dec |
+| **UNIPOL** | [Area Underwriter \| PMI, Professionisti ed Enti Pubblici - Lombardia Ovest e Milano Brianza](https://joinippo.com/listing/area-underwriter-pmi-professionisti-ed-enti-pubblici-lombard-unipol-ae818e) | Milan |  | 30 Dec |
+| **Zurich** | [Surety Underwriter](https://joinippo.com/listing/surety-underwriter-zurich-9b68d0) | Milan | €45k–€50k/yr | 30 Dec |
+| **Pirelli** | [Risk & Insurance Specialist](https://joinippo.com/listing/risk-and-insurance-specialist-pirelli-2dd133) | Milan | €40k/yr | 30 Dec |
+| **Bolton** | [Global Quality Assurance Coordinator](https://joinippo.com/listing/global-quality-assurance-coordinator-bolton-a630d8) | Milan | €45k/yr | 30 Dec |
+
+### Cyber security
+
+Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/cyber_security).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Webuild** | [Insurance Specialist - Bidding & Start-up](https://joinippo.com/listing/insurance-specialist-bidding-and-start-up-webuild-db5d3f) | Milan | €43k–€46k/yr |  | 24 Dec |
-| **Alfasigma** | [Associate, Quality Assurance Temporary 6 Months](https://joinippo.com/listing/associate-quality-assurance-temporary-6-months-alfasigma-ddb3a4) | Italy-wide or remote | €32k/yr |  | 24 Dec |
-| **UNIPOL** | [Non Motor Pricing Actuary](https://joinippo.com/listing/non-motor-pricing-actuary-unipol-da9f55) | Turin |  |  | 24 Dec |
-| **Gruppo Hera** | [Specialista Quality Assurance - Bologna](https://joinippo.com/listing/specialista-quality-assurance-bologna-gruppo-hera-82d461) | Italy-wide or remote | €35k–€40k/yr | 30 Dec | 24 Dec |
+| **EY** | [Product Security Engineer](https://joinippo.com/listing/product-security-engineer-ey-39b586) | Rome |  | 31 Dec | 30 Dec |
+| **EY** | [Junior Consultant Cyber IAM](https://joinippo.com/listing/junior-consultant-cyber-iam-ey-73799d) | Rome |  | 31 Dec | 30 Dec |
+| **KPMG** | [Manager Cyber Security - Roma 1](https://joinippo.com/listing/manager-cyber-security-roma-1-kpmg-b9b2dd) | Rome | €50k–€59k/yr |  | 30 Dec |
+| **SD Worx** | [Application Security Expert](https://joinippo.com/listing/application-security-expert-sd-worx-891988) | Milan, Asti +7 more |  |  | 30 Dec |
+| **Nomios** | [SOC Analyst L2](https://joinippo.com/listing/soc-analyst-l2-nomios-824800) | Rome |  |  | 30 Dec |
+| **Honeywell** | [Field Service Engineer - Service Coordination e OT Cybersecurity m/f/d](https://joinippo.com/listing/field-service-engineer-service-coordination-e-ot-cybersecuri-honeywell-c2286b) | Monza, Sesto San Giovanni | €48k/yr |  | 30 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [3 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/energy_environment).
+Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/energy_environment).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Gruppo Hera** | [Impiegato/a Tecnico Impianti GAS - Pesaro (PU)](https://joinippo.com/listing/impiegato-a-tecnico-impianti-gas-pesaro-pu-gruppo-hera-0da790) | Rest of Italy | €31k–€35k/yr | 30 Dec | 24 Dec |
-| **Technip Energies** | [Environmental Engineer - T.EN Italy Solutions](https://joinippo.com/listing/environmental-engineer-t-en-italy-solutions-technip-energies-4c7e25) | Rome | €33k–€37k/yr | 31 Jan | 24 Dec |
-| **Sungrow Italy S.r.l** | [Product Manager PV](https://joinippo.com/listing/product-manager-pv-italy-sungrow-italy-s-r-l-7922e3) | Milan |  |  | 24 Dec |
+| **S.A. Studio Santagostino Srl** | [PROGRAMMATORE PLC - settore energy/chimica/oil&gas](https://joinippo.com/listing/programmatore-plc-settore-energy-chimica-oil-and-gas-s-a-studio-santagostino-srl-5d06ae) | Milan | €35k–€45k/yr |  | 30 Dec |
+| **Photosol** | [Secondary Permitting Project Manager – Renewable Energy (F/M)](https://joinippo.com/listing/secondary-permitting-project-manager-renewable-energy-f-m-photosol-1a939b) | Milan |  |  | 30 Dec |
+| **Socomec** | [Health Safety & Environment Specialist](https://joinippo.com/listing/health-safety-and-environment-specialist-socomec-936c2f) | Isola Vicentina | €33k/yr |  | 30 Dec |
+| **Gruppo Hera** | [Progettista Cabine Primarie AT/MT](https://joinippo.com/listing/progettista-cabine-primarie-at-mt-bologna-gruppo-hera-60253d) | Bologna, Modena | €50k–€60k/yr | 30 Jan | 30 Dec |
+| **UNDP** | [Energy Analyst - \[Open to Tier 0, 1 & 2 applicants\]](https://joinippo.com/listing/energy-analyst-open-to-tier-0-1-and-2-applicants-undp-59636a) | Rome |  | 2 Jan | 30 Dec |
+| **Arcadis** | [Renewable Energy Consultant](https://joinippo.com/listing/renewable-energy-consultant-arcadis-978f0f) | Milan | €35k–€45k/yr |  | 30 Dec |
 
 ### Teaching & education
 
-Open now on ippo: [3 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/education_teaching).
+Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/education_teaching).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Valentino** | [Digital Learning Specialist - fixed term (6 months)](https://joinippo.com/listing/digital-learning-specialist-fixed-term-6-months-valentino-9c3de7) | Rome |  | 31 Jan | 24 Dec |
-| **Reale Group** | [Agile Coach/Scrum Master](https://joinippo.com/listing/agile-coach-scrum-master-reale-group-d391b1) | Turin |  | 27 Feb | 24 Dec |
-| **Obicà Mozzarella Bar** | [Trainer operativo (Sala)](https://joinippo.com/listing/trainer-operativo-sala-obica-mozzarella-bar-318a6d) | Milan | €27k–€28k/yr |  | 24 Dec |
+| **Kids&Us** | [Academic Coordinator – Kids&Us Milano Andrea Doria](https://joinippo.com/listing/academic-coordinator-kids-and-us-milano-andrea-doria-kids-and-us-fc372c) | Milan | €22k/yr |  | 30 Dec |
+| **Kids&Us** | [Academic Coordinator](https://joinippo.com/listing/academic-coordinator-kids-and-us-876b3f) | Trento | €22k/yr |  | 30 Dec |
+| **IRFID srl** | [Docente- Psicologo esperto in autismo e supporto alle famiglie](https://joinippo.com/listing/docente-psicologo-esperto-in-autismo-e-supporto-alle-famigli-irfid-srl-63da8e) | Italy-wide or remote |  |  | 30 Dec |
+| **IRFID srl** | [Docente in Terapia Manuale Ortopedica – Concetto Maitland](https://joinippo.com/listing/docente-in-terapia-manuale-ortopedica-concetto-maitland-irfid-srl-d71f1e) | Italy-wide or remote |  |  | 30 Dec |
+| **JTI** | [Field Execution & Coach Associate](https://joinippo.com/listing/field-execution-and-coach-associate-jti-7aada0) | Milan | €34k–€44k/yr | 17 Jan | 30 Dec |
+| **Inspired Education** | [Learning Support Assistant - 1:1 support](https://joinippo.com/listing/learning-support-assistant-1-1-support-inspired-education-145ad6) | Como |  | 31 Dec | 30 Dec |
 
-### Agriculture & veterinary
+### Pharma & biotech
 
-Open now on ippo: [2 jobs asking for 1 to 3 years](https://joinippo.com/it/early-careers/agriculture_veterinary).
+Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/pharma_biotech).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **RÖDL** | [Avvocato/a (m/f/d) - Dipartimento di diritto alimentare e dei dispositivi farmaceutici](https://joinippo.com/listing/avvocato-a-m-f-d-dipartimento-di-diritto-alimentare-e-dei-di-rodl-76cc70) | Milan |  |  | 24 Dec |
-| **Meliá Hotels International** | [Resident Manager - Villa Agrippina Gran Melia](https://joinippo.com/listing/resident-manager-villa-agrippina-gran-melia-italy-melia-hotels-international-b3c769) | Rome | €50k/yr | 31 Dec | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Wood** | [Electrical Engineer- Life Science](https://joinippo.com/listing/electrical-engineer-life-science-wood-56e175) | Milan | €40k/yr | 30 Dec |
+| **Penumbra** | [Clinical Trial Coordinator II (m/f/d)](https://joinippo.com/listing/clinical-trial-coordinator-ii-m-f-d-penumbra-d52e19) | Italy-wide or remote |  | 30 Dec |
+| **Sanofi** | [Clinical Science Associate Respiratory - Veneto e Friuli Venezia Giulia](https://joinippo.com/listing/clinical-science-associate-respiratory-veneto-e-friuli-venez-sanofi-cd6f6b) | Milan |  | 30 Dec |
+| **Sanofi** | [Clinical Science Associate NP/EoE - Piemonte, Liguria](https://joinippo.com/listing/clinical-science-associate-np-eoe-piemonte-liguria-sanofi-f37a4f) | Milan |  | 30 Dec |
+| **Chiesi** | [Clinical Innovation Project Manager - Temporary](https://joinippo.com/listing/clinical-innovation-project-manager-temporary-chiesi-efea34) | Parma |  | 30 Dec |
+| **Teoresi** | [Business Development Manager Life Science - MedTech](https://joinippo.com/listing/business-development-manager-life-science-medtech-teoresi-c1766c) | Bologna |  | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Infront** | [Executive Producer (m/f/d) 80–100%](https://joinippo.com/listing/executive-producer-m-f-d-80-100-infront-2cd1f3) | Milan | €70k/yr | 30 Dec |
+| **Imesa SpA** | [Area Manager Nord Italia - Quadri elettrici Media Tensione Secondaria](https://joinippo.com/listing/area-manager-nord-italia-quadri-elettrici-media-tensione-sec-imesa-spa-045b2b) | Milan |  | 30 Dec |
+| **Idealista** | [AML Specialist - Idealista Mediazione Creditizia](https://joinippo.com/listing/aml-specialist-idealista-mediazione-creditizia-idealista-e481fd) | Milan | €32k–€35k/yr | 30 Dec |
+| **Gruppo DigiTouch** | [Media Advisor](https://joinippo.com/listing/media-advisor-gruppo-digitouch-42a8fd) | Milan | €37k/yr | 30 Dec |
+| **WPP Media** | [Manager, Engagement Media Solutions](https://joinippo.com/listing/manager-engagement-media-solutions-italy-wpp-media-40ff56) | Milan |  | 30 Dec |
+| **WPP Media** | [Manager, eCommerce](https://joinippo.com/listing/manager-ecommerce-italy-wpp-media-d24a94) | Milan |  | 30 Dec |
 
 ### Healthcare
 
-Open now on ippo: [1 job asking for 1 to 3 year](https://joinippo.com/it/early-careers/healthcare_nursing).
+Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/healthcare_nursing).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Chiesi** | [Global Manager of Scientific Communications & Medical Education](https://joinippo.com/listing/global-manager-of-scientific-communications-and-medical-educ-chiesi-4454b1) | Italy-wide or remote | 24 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **PAION Pharma** | [MSL \| Medical Science Liaison (m/f/d)](https://joinippo.com/listing/msl-medical-science-liaison-m-f-d-italy-paion-pharma-04ed00) | Italy-wide or remote |  |  | 30 Dec |
+| **SYNLAB** | [Medical Marketing Manager](https://joinippo.com/listing/medical-marketing-manager-synlab-a8c95c) | Italy-wide or remote |  | 31 Dec | 30 Dec |
+| **Penumbra** | [Medical Education Representative / Medical Events Specialist (m/f/d) – based in Milan](https://joinippo.com/listing/medical-education-representative-medical-events-specialist-m-penumbra-14dde4) | Milan |  |  | 30 Dec |
+| **Revolution Medicines** | [Medical Science Liaison](https://joinippo.com/listing/medical-science-liaison-italy-revolution-medicines-ce5f2e) | Milan |  |  | 30 Dec |
+| **Grifols** | [Medical Scientific Liaison (MSL) Italy](https://joinippo.com/listing/medical-scientific-liaison-msl-italy-grifols-d33ee0) | Italy-wide or remote |  |  | 30 Dec |
+| **Gruppo AB** | [Health & Safety Specialist](https://joinippo.com/listing/health-and-safety-specialist-gruppo-ab-f3b13f) | Orzinuovi | €35k–€40k/yr | 11 Jan | 30 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Novo Nordisk** | [Government Affairs Manager](https://joinippo.com/listing/government-affairs-manager-novo-nordisk-fb1f7f) | Rome | €64k–€100k/yr | 30 Dec |
+
+### Agriculture & veterinary
+
+Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/it/early-careers/agriculture_veterinary).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Nestlé** | [Informatore Veterinario Purina - Lombardia](https://joinippo.com/listing/informatore-veterinario-purina-lombardia-nestle-ad890b) | Assago | €40k–€49k/yr |  | 30 Dec |
+| **RÖDL** | [Avvocato/a (m/f/d) - Dipartimento di diritto alimentare e dei dispositivi farmaceutici](https://joinippo.com/listing/avvocato-a-m-f-d-dipartimento-di-diritto-alimentare-e-dei-di-rodl-76cc70) | Milan |  |  | 24 Dec |
+| **Meliá Hotels International** | [Resident Manager - Villa Agrippina Gran Melia](https://joinippo.com/listing/resident-manager-villa-agrippina-gran-melia-italy-melia-hotels-international-b3c769) | Rome | €50k/yr | 31 Dec | 24 Dec |
 
 ## Internships and placements
 
 ### Operations & supply chain
 
-Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/operations_supply_chain/summer_internship), [59 internships](https://joinippo.com/it/fields/operations_supply_chain/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/operations_supply_chain/summer_internship), [83 internships](https://joinippo.com/it/fields/operations_supply_chain/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **KPMG** | [Turnaround Operations Intern](https://joinippo.com/listing/turnaround-operations-intern-milan-kpmg-17257b) | Milan | €30k/yr |  | 24 Dec |
-| **Worldline** | [Internship - Operations Backoffice (M/F)](https://joinippo.com/listing/internship-operations-backoffice-m-f-worldline-13ad22) | Milan |  |  | 24 Dec |
-| **Prada** | [Store Operations Transformation Intern](https://joinippo.com/listing/store-operations-transformation-intern-prada-141c08) | Milan |  | 31 Dec | 24 Dec |
-| **Prada** | [RM Purchasing Intern](https://joinippo.com/listing/rm-purchasing-intern-prada-c6e1a7) | Novara |  |  | 24 Dec |
-| **Pirelli** | [Internship - Supply Chain Capacity Planning & Moulds](https://joinippo.com/listing/internship-supply-chain-capacity-planning-and-moulds-pirelli-faf801) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship Purchasing - Sourcing Excellence](https://joinippo.com/listing/internship-purchasing-sourcing-excellence-pirelli-502ea0) | Milan |  |  | 24 Dec |
+| **SANTAGOSTINO** | [Operations B2B Intern](https://joinippo.com/listing/operations-b2b-intern-santagostino-e64214) | Milan | €800–€1k/mo |  | 30 Dec |
+| **Knauf Group** | [Material Management Intern](https://joinippo.com/listing/material-management-intern-knauf-group-034346) | Italy-wide or remote |  |  | 30 Dec |
+| **Kuoni Tumlare** | [Internship - Operations Automation Support](https://joinippo.com/listing/internship-operations-automation-support-kuoni-tumlare-a7f11b) | Rome | €800/mo |  | 30 Dec |
+| **Debitos** | [Italian working student at our office in Fintech District S32(m/w/d)](https://joinippo.com/listing/italian-working-student-at-our-office-in-fintech-district-s3-debitos-70f871) | Italy-wide or remote |  |  | 30 Dec |
+| **Campari Group** | [Supply Chain Performance & Inventory Governance Intern](https://joinippo.com/listing/supply-chain-performance-and-inventory-governance-intern-campari-group-1bdd75) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **Campari Group** | [Global Procurement Intern](https://joinippo.com/listing/global-procurement-intern-campari-group-bf5039) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [52 internships](https://joinippo.com/it/fields/marketing_advertising_pr/internship).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Vorwerk** | [Advisor Marketing Folletto (stage)](https://joinippo.com/listing/advisor-marketing-folletto-stage-vorwerk-07a18f) | Milan |  | 24 Dec |
-| **Vorwerk** | [Brand & Communication Folletto (stage)](https://joinippo.com/listing/brand-and-communication-folletto-stage-vorwerk-966f26) | Milan |  | 24 Dec |
-| **Volkswagen Group** | [Internship in Digital Communication](https://joinippo.com/listing/internship-in-digital-communication-volkswagen-group-ba7404) | Italy-wide or remote | 31 Dec | 24 Dec |
-| **Prada** | [Clienteling & Campaign Intern](https://joinippo.com/listing/clienteling-and-campaign-intern-prada-31d025) | Milan |  | 24 Dec |
-| **Prada** | [Marketing Operations Intern](https://joinippo.com/listing/marketing-operations-intern-prada-99e902) | Milan |  | 24 Dec |
-| **Pirelli** | [Internship - Trade & Operative Marketing Prestige](https://joinippo.com/listing/internship-trade-and-operative-marketing-prestige-pirelli-a6ff7b) | Milan |  | 24 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [41 internships](https://joinippo.com/it/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [57 internships](https://joinippo.com/it/fields/marketing_advertising_pr/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **TEAM LEWIS** | [Stage curriculare - Content creator (Video & Social Media)](https://joinippo.com/listing/stage-curriculare-content-creator-video-and-social-media-team-lewis-e364e6) | Milan |  |  | 30 Dec |
+| **tesa** | [Shopper & Customer Marketing Intern](https://joinippo.com/listing/shopper-and-customer-marketing-intern-tesa-110c9b) | Milan | €800/mo |  | 30 Dec |
+| **Theras** | [Category & Trade Marketing Intern - Stage](https://joinippo.com/listing/category-and-trade-marketing-intern-stage-theras-be74b4) | Milan | €750/mo |  | 30 Dec |
+| **Campari Group** | [Channel and Customer Marketing Off-Trade Intern](https://joinippo.com/listing/channel-and-customer-marketing-off-trade-intern-campari-group-aa4845) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **Amplifon** | [Italy Communication Intern](https://joinippo.com/listing/italy-communication-intern-amplifon-ea59dd) | Milan |  |  | 30 Dec |
+| **Vorwerk** | [Advisor Marketing Folletto (stage)](https://joinippo.com/listing/advisor-marketing-folletto-stage-vorwerk-07a18f) | Milan |  |  | 24 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [56 internships](https://joinippo.com/it/fields/retail_fmcg_hospitality/internship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Campari Group** | [Consumer Events Intern](https://joinippo.com/listing/consumer-events-intern-campari-group-825b8c) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
 | **Prada** | [Beauty Retail and Performance Intern](https://joinippo.com/listing/beauty-retail-and-performance-intern-prada-d76ccc) | Milan |  | 31 Dec | 24 Dec |
 | **Prada** | [Retail Analyst Intern](https://joinippo.com/listing/retail-analyst-intern-prada-1ad3ef) | Milan |  | 31 Dec | 24 Dec |
 | **Pirelli** | [Internship - Buyer (Digital)](https://joinippo.com/listing/internship-buyer-digital-pirelli-4d8851) | Milan |  |  | 24 Dec |
 | **Pirelli** | [Internship - Industrial Services Buyer](https://joinippo.com/listing/internship-industrial-services-buyer-pirelli-bdae26) | Milan |  |  | 24 Dec |
 | **Nestlé** | [Stage Retail Supply Planner Nespresso](https://joinippo.com/listing/stage-retail-supply-planner-nespresso-nestle-a1de1a) | Assago | €900/mo |  | 24 Dec |
-| **Minor Hotels Europe & Americas** | [Curricular Internship Meeting & Events - NH Collection Genova Marina](https://joinippo.com/listing/curricular-internship-meeting-and-events-nh-collection-genov-minor-hotels-europe-and-ameri-6ce3a3) | Genoa |  |  | 24 Dec |
 
 ### Sales
 
-Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/sales_business_development/summer_internship), [32 internships](https://joinippo.com/it/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/it/fields/sales_business_development/placement_year).
+Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/sales_business_development/summer_internship), [35 internships](https://joinippo.com/it/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/it/fields/sales_business_development/placement_year).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Kings League** | [Internship - Partnership activation - Kings League Italy](https://joinippo.com/listing/internship-partnership-activation-kings-league-italy-kings-league-d889c1) | Milan |  |  | 30 Dec |
+| **Boggi Milano** | [Stage – B2B & Corporate Partnerships](https://joinippo.com/listing/stage-b2b-and-corporate-partnerships-boggi-milano-a3b953) | Milan |  |  | 30 Dec |
+| **Gruppo DigiTouch** | [Stage Account Executive](https://joinippo.com/listing/stage-account-executive-gruppo-digitouch-e2dc3d) | Milan |  |  | 30 Dec |
+| **Bastil Srl** | [Stage Sales & Business Development](https://joinippo.com/listing/stage-sales-and-business-development-bastil-srl-f00a95) | Milan, Rome | €500/mo |  | 30 Dec |
 | **JD Sports** | [Stage Sales Assistant (Full Time) - Antegnate C.C. "Gran Shopping"](https://joinippo.com/listing/stage-sales-assistant-full-time-antegnate-c-c-gran-shopping-jd-sports-46064f) | Bergamo | €600–€800/mo |  | 27 Dec |
 | **DNV** | [Sales Internship](https://joinippo.com/listing/sales-internship-dnv-711aa5) | Italy-wide or remote |  | 31 Jan | 26 Dec |
-| **Worldline** | [Partnership Support Intern (M/F)](https://joinippo.com/listing/partnership-support-intern-m-f-worldline-fa910b) | Milan |  |  | 24 Dec |
-| **Worldline** | [Internship - Business Development (M/F)](https://joinippo.com/listing/internship-business-development-m-f-worldline-783088) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship - Costumer & Sales Force Operations](https://joinippo.com/listing/internship-costumer-and-sales-force-operations-pirelli-143bf9) | Milan |  |  | 24 Dec |
-| **Lavazza** | [Commercial Project Intern](https://joinippo.com/listing/commercial-project-intern-lavazza-bc4c76) | Italy-wide or remote |  | 31 Dec | 24 Dec |
-
-### Data & AI
-
-Open now on ippo: [31 internships](https://joinippo.com/it/fields/data_analytics_ai/internship).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code & AI](https://joinippo.com/listing/junior-consultant-intern-microsoft-business-applications-low-kpmg-240be2) | Rome | €800–€1k/mo |  | 24 Dec |
-| **KPMG** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://joinippo.com/listing/junior-consultant-sap-btp-data-and-analytics-intern-kpmg-dbc132) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship - Quality Data Analytics](https://joinippo.com/listing/internship-quality-data-analytics-pirelli-4d0979) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship Marketing Reporting and Data Automation](https://joinippo.com/listing/internship-marketing-reporting-and-data-automation-pirelli-3065a1) | Milan |  |  | 24 Dec |
-| **Alfasigma** | [Data Protection Intern](https://joinippo.com/listing/data-protection-intern-alfasigma-d39680) | Bologna | €800/mo | 27 Jan | 24 Dec |
-| **Nestlé** | [Stage Sales Data & Customer Master Data - Purina Grocery](https://joinippo.com/listing/stage-sales-data-and-customer-master-data-purina-grocery-nestle-339f94) | Assago | €900/mo |  | 24 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [31 internships](https://joinippo.com/it/fields/accounting_finance/internship).
+Open now on ippo: [36 internships](https://joinippo.com/it/fields/accounting_finance/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **SANTAGOSTINO** | [Accounting Internship](https://joinippo.com/listing/accounting-internship-santagostino-395afc) | Milan | €800–€1k/mo |  | 30 Dec |
+| **Leroy Merlin Italia** | [Stage Accounting](https://joinippo.com/listing/stage-accounting-leroy-merlin-italia-31b385) | Rozzano |  |  | 30 Dec |
+| **Campari Group** | [Group FP&A Reporting Intern](https://joinippo.com/listing/group-fp-and-a-reporting-intern-campari-group-94afbf) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **Campari Group** | [Group Treasury Intern](https://joinippo.com/listing/group-treasury-intern-campari-group-a32a62) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **Bastil Srl** | [Accounting Operations Intern](https://joinippo.com/listing/accounting-operations-intern-bastil-srl-88ba3f) | Milan |  |  | 30 Dec |
 | **KPMG** | [Internship Financial Risk](https://joinippo.com/listing/internship-financial-risk-verona-kpmg-a59d45) | Verona | €800/mo |  | 24 Dec |
-| **Volkswagen Group** | [STAGE - Planning & Reporting Controller Jr](https://joinippo.com/listing/stage-planning-and-reporting-controller-jr-volkswagen-group-557894) | Milan |  | 31 Dec | 24 Dec |
-| **RÖDL** | [Stage Audit (m/f/d)](https://joinippo.com/listing/stage-audit-m-f-d-rodl-e7ee8f) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship - Internal Audit](https://joinippo.com/listing/internship-internal-audit-pirelli-13c42d) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship - Finance](https://joinippo.com/listing/internship-finance-pirelli-793a31) | Milan |  |  | 24 Dec |
-| **Humanitas** | [Accounting Intern](https://joinippo.com/listing/accounting-intern-humanitas-53ddc0) | Assago | €700/mo |  | 24 Dec |
+
+### Data & AI
+
+Open now on ippo: [32 internships](https://joinippo.com/it/fields/data_analytics_ai/internship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Theras** | [Business Intelligence Intern - Stage](https://joinippo.com/listing/business-intelligence-intern-stage-theras-dbc253) | Milan | €750/mo |  | 30 Dec |
+| **Campari Group** | [Global Data Governance & Data Quality Intern](https://joinippo.com/listing/global-data-governance-and-data-quality-intern-campari-group-65da4e) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **Campari Group** | [Global Insight & Analytics Intern](https://joinippo.com/listing/global-insight-and-analytics-intern-campari-group-2aae81) | Sesto San Giovanni |  | 22 Jan | 30 Dec |
+| **KPMG** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code & AI](https://joinippo.com/listing/junior-consultant-intern-microsoft-business-applications-low-kpmg-240be2) | Rome | €800–€1k/mo |  | 24 Dec |
+| **KPMG** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://joinippo.com/listing/junior-consultant-sap-btp-data-and-analytics-intern-kpmg-dbc132) | Milan |  |  | 24 Dec |
+| **Pirelli** | [Internship - Quality Data Analytics](https://joinippo.com/listing/internship-quality-data-analytics-pirelli-4d0979) | Milan |  |  | 24 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [29 internships](https://joinippo.com/it/fields/hr_recruitment/internship), [1 research internship](https://joinippo.com/it/fields/hr_recruitment/research_internship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **One Works S. p. A** | [HR Intern (Curricular Internship)](https://joinippo.com/listing/hr-intern-curricular-internship-one-works-s-p-a-d13501) | Milan |  |  | 30 Dec |
+| **Leroy Merlin Italia** | [Stage Hr Generalist Rozzano](https://joinippo.com/listing/stage-hr-generalist-rozzano-leroy-merlin-italia-cc92a9) | Rozzano |  |  | 30 Dec |
+| **Leroy Merlin Italia** | [Stage Risorse Umane Negozio](https://joinippo.com/listing/stage-risorse-umane-negozio-leroy-merlin-italia-ef6f1b) | Genoa | €800/mo |  | 30 Dec |
+| **Bricocenter Italia** | [Tirocinio Curriculare/Professionalizzante Psicologia](https://joinippo.com/listing/tirocinio-curriculare-professionalizzante-psicologia-bricocenter-italia-591443) | Rozzano |  |  | 30 Dec |
+| **Humanitas** | [Stage HR Employee Relations](https://joinippo.com/listing/stage-hr-employee-relations-humanitas-531b22) | Assago | €700/mo |  | 24 Dec |
+| **Meliá Hotels International** | [HR Trainee - Tenuta di Artimino Member of Meliá Collection](https://joinippo.com/listing/hr-trainee-tenuta-di-artimino-member-of-melia-collection-melia-hotels-international-62a284) | Carmignano | €600/mo | 31 Jan | 24 Dec |
 
 ### Engineering
 
-Open now on ippo: [24 internships](https://joinippo.com/it/fields/engineering/internship), [1 placement year](https://joinippo.com/it/fields/engineering/placement_year).
+Open now on ippo: [28 internships](https://joinippo.com/it/fields/engineering/internship), [1 placement year](https://joinippo.com/it/fields/engineering/placement_year).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Prada** | [STAGE Lean Manufacturing](https://joinippo.com/listing/stage-lean-manufacturing-prada-9b72b7) | Italy-wide or remote |  | 30 Dec | 24 Dec |
+| **Boggi Milano** | [Stage curriculare - Production Engineer stageur](https://joinippo.com/listing/stage-curriculare-production-engineer-stageur-boggi-milano-2802c3) | Milan |  |  | 30 Dec |
+| **Prada** | [STAGE Lean Manufacturing](https://joinippo.com/listing/stage-lean-manufacturing-prada-9b72b7) | Terranuova Bracciolini |  | 30 Dec | 24 Dec |
 | **Pirelli** | [Internship - Manufacturing Curing & Moulds](https://joinippo.com/listing/internship-manufacturing-curing-and-moulds-pirelli-5e2474) | Milan |  |  | 24 Dec |
 | **Pirelli** | [Internship - Manufacturing Capacity Planning](https://joinippo.com/listing/internship-manufacturing-capacity-planning-pirelli-cba62f) | Milan |  |  | 24 Dec |
 | **Ferrari** | [Vehicle Assembly Process Engineering Internship](https://joinippo.com/listing/vehicle-assembly-process-engineering-internship-maranello-ferrari-d5d8db) | Maranello |  | 6 Jan | 24 Dec |
 | **Vestas** | [Manufacturing Data Collection & Time Observation Intern](https://joinippo.com/listing/manufacturing-data-collection-and-time-observation-intern-vestas-ece321) | Taranto | €800/mo |  | 24 Dec |
-| **Bureau Veritas** | [Stage - Civil Engineer Support](https://joinippo.com/listing/stage-civil-engineer-support-bureau-veritas-4acf18) | Milan | €800/mo |  | 24 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [21 internships](https://joinippo.com/it/fields/hr_recruitment/internship), [1 research internship](https://joinippo.com/it/fields/hr_recruitment/research_internship).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Humanitas** | [Stage HR Employee Relations](https://joinippo.com/listing/stage-hr-employee-relations-humanitas-531b22) | Assago | €700/mo |  | 24 Dec |
-| **Meliá Hotels International** | [HR Trainee - Tenuta di Artimino Member of Meliá Collection](https://joinippo.com/listing/hr-trainee-tenuta-di-artimino-member-of-melia-collection-melia-hotels-international-62a284) | Italy-wide or remote | €600/mo | 31 Jan | 24 Dec |
-| **Bureau Veritas** | [Stage - HR Administration Support](https://joinippo.com/listing/stage-hr-administration-support-bureau-veritas-f473c9) | Milan | €700–€900/mo |  | 24 Dec |
-| **SMA Solar Technology** | [HR Intern](https://joinippo.com/listing/hr-intern-sma-solar-technology-d628b9) | Milan | €800/mo |  | 24 Dec |
-| **CRIF** | [Internship HR Training](https://joinippo.com/listing/internship-hr-training-crif-825cc6) | Bologna | €700/mo | 28 Feb | 24 Dec |
-| **Amazon** | [Operations Human Resources Partner Intern (6 Months) - 2027](https://joinippo.com/listing/operations-human-resources-partner-intern-6-months-2027-amazon-07069f) | Piedmont (Turin) |  |  | 23 Dec |
 
 ### Software & IT
 
-Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/technology_software/summer_internship), [16 internships](https://joinippo.com/it/fields/technology_software/internship), [1 research internship](https://joinippo.com/it/fields/technology_software/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/technology_software/summer_internship), [18 internships](https://joinippo.com/it/fields/technology_software/internship), [1 research internship](https://joinippo.com/it/fields/technology_software/research_internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Lungarno Collection** | [Stage IT - Firenze](https://joinippo.com/listing/stage-it-firenze-lungarno-collection-5b07bf) | Florence | €750/mo |  | 30 Dec |
 | **KPMG** | [Junior ServiceNow Developer (Internship)](https://joinippo.com/listing/junior-servicenow-developer-internship-kpmg-ef13bc) | Naples | €24k/yr |  | 24 Dec |
 | **KPMG** | [Software Engineer Intern - Digital Assurance Team](https://joinippo.com/listing/software-engineer-intern-digital-assurance-team-kpmg-5817f6) | Milan |  |  | 24 Dec |
 | **Prada** | [IT Infrastructure Business Analyst Intern](https://joinippo.com/listing/it-infrastructure-business-analyst-intern-prada-403512) | Milan |  | 31 Dec | 24 Dec |
 | **Pirelli** | [Internship - Modeling Tools & Support Developer](https://joinippo.com/listing/internship-modeling-tools-and-support-developer-pirelli-53f0f8) | Milan |  |  | 24 Dec |
 | **Pirelli** | [Salesforce Developer - Internship](https://joinippo.com/listing/salesforce-developer-internship-pirelli-fa2829) | Bari |  |  | 24 Dec |
-| **Ferrari** | [Cost Engineering Analyst Internship](https://joinippo.com/listing/cost-engineering-analyst-internship-maranello-ferrari-e8b69a) | Maranello |  | 31 Dec | 24 Dec |
 
 ### Consulting
 
@@ -657,18 +725,18 @@ Open now on ippo: [16 internships](https://joinippo.com/it/fields/consulting_str
 
 Open now on ippo: [9 internships](https://joinippo.com/it/fields/science_research/internship), [1 placement year](https://joinippo.com/it/fields/science_research/placement_year), [2 research internships](https://joinippo.com/it/fields/science_research/research_internship).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Pirelli** | [Internship Tread Modeling R&D](https://joinippo.com/listing/internship-tread-modeling-r-and-d-pirelli-4ecf98) | Milan |  |  | 24 Dec |
-| **Pirelli** | [Internship - R&D Motorsport Vehicle Dynamics](https://joinippo.com/listing/internship-r-and-d-motorsport-vehicle-dynamics-pirelli-8a96e4) | Milan |  |  | 24 Dec |
-| **OTB** | [Footwear Materials R&D Intern](https://joinippo.com/listing/footwear-materials-r-and-d-intern-otb-c8e7d9) | Italy-wide or remote | €500–€700/mo |  | 24 Dec |
-| **Amazon** | [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://joinippo.com/listing/2027-applied-scientist-internship-phd-amazon-university-tale-amazon-a2dc78) | Turin | €3.5k/mo |  | 23 Dec |
-| **Gruppo Hera** | [Tirocinio Tecnico/a Laboratorio Chimico - Caorso (PC)](https://joinippo.com/listing/tirocinio-tecnico-a-laboratorio-chimico-caorso-pc-gruppo-hera-aa2c12) | PIACENZA |  | 30 Jan | 23 Dec |
-| **UL Solutions** | [Mechanical Laboratory Intern](https://joinippo.com/listing/mechanical-laboratory-intern-ul-solutions-70f147) | Como | €600/mo |  | 20 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Theras** | [Tirocinio in Theras - Area R&D e Open Innovation](https://joinippo.com/listing/tirocinio-in-theras-area-r-and-d-e-open-innovation-theras-99a576) | Emilia-Romagna (Bologna) |  | 30 Dec |
+| **Huawei Technologies Italia** | [Internship Opportunities at Huawei Italy Research Centers](https://joinippo.com/listing/internship-opportunities-at-huawei-italy-research-centers-huawei-technologies-italia-be3d9a) | Milan, Pisa |  | 30 Dec |
+| **Pirelli** | [Internship Tread Modeling R&D](https://joinippo.com/listing/internship-tread-modeling-r-and-d-pirelli-4ecf98) | Milan |  | 24 Dec |
+| **Pirelli** | [Internship - R&D Motorsport Vehicle Dynamics](https://joinippo.com/listing/internship-r-and-d-motorsport-vehicle-dynamics-pirelli-8a96e4) | Milan |  | 24 Dec |
+| **OTB** | [Footwear Materials R&D Intern](https://joinippo.com/listing/footwear-materials-r-and-d-intern-otb-c8e7d9) | Marostica | €500–€700/mo | 24 Dec |
+| **Amazon** | [2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition](https://joinippo.com/listing/2027-applied-scientist-internship-phd-amazon-university-tale-amazon-a2dc78) | Turin | €3.5k/mo | 23 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/banking_investment/summer_internship), [9 internships](https://joinippo.com/it/fields/banking_investment/internship), [1 placement year](https://joinippo.com/it/fields/banking_investment/placement_year).
+Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/banking_investment/summer_internship), [10 internships](https://joinippo.com/it/fields/banking_investment/internship), [1 placement year](https://joinippo.com/it/fields/banking_investment/placement_year).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -677,7 +745,16 @@ Open now on ippo: [1 summer internship](https://joinippo.com/it/fields/banking_i
 | **Dentons** | [Internship - Banking and Finance](https://joinippo.com/listing/internship-banking-and-finance-dentons-32c2d7) | Milan |  |  | 24 Dec |
 | **Dentons** | [Internship - Corporate M&A](https://joinippo.com/listing/internship-corporate-m-and-a-dentons-b48a06) | Milan |  |  | 24 Dec |
 | **CRIF** | [Internship Curriculare ESG Quant](https://joinippo.com/listing/internship-curriculare-esg-quant-crif-5156af) | Bologna |  | 31 Jan | 24 Dec |
-| **Brembo** | [Stage Mergers & Acquisitions](https://joinippo.com/listing/stage-mergers-and-acquisitions-brembo-ba40b7) | BERGAMO |  |  | 23 Dec |
+| **Brembo** | [Stage Mergers & Acquisitions](https://joinippo.com/listing/stage-mergers-and-acquisitions-brembo-ba40b7) | Bergamo |  |  | 23 Dec |
+
+### Media & journalism
+
+Open now on ippo: [7 internships](https://joinippo.com/it/fields/media_journalism_publishing/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Leroy Merlin Italia** | [Stage Media Marketing](https://joinippo.com/listing/stage-media-marketing-leroy-merlin-italia-b86364) | Rozzano | 30 Dec |
+| **WPP Media** | [Intern, Media Operations Analysis](https://joinippo.com/listing/intern-media-operations-analysis-italy-wpp-media-1c9bbc) | Milan | 20 Dec |
 
 ### Law
 
@@ -685,18 +762,20 @@ Open now on ippo: [6 internships](https://joinippo.com/it/fields/law/internship)
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Theras** | [Product Compliance Specialist - Stage](https://joinippo.com/listing/product-compliance-specialist-stage-theras-0e2562) | Milan | 30 Dec |
 | **Dentons** | [Curricular Internship - Public Procurement Law (Public Law and Regulatory)](https://joinippo.com/listing/curricular-internship-public-procurement-law-public-law-and-dentons-a7f392) | Milan | 24 Dec |
 | **Dentons** | [Curricular Internship - White Collar Crime / Compliance / ESG](https://joinippo.com/listing/curricular-internship-white-collar-crime-compliance-esg-dentons-a8b959) | Milan | 24 Dec |
-| **Oberalp** | [Quality & Compliance Technical Hardware Internship](https://joinippo.com/listing/quality-and-compliance-technical-hardware-internship-oberalp-40f84f) | Italy-wide or remote | 24 Dec |
-| **Theras** | [Product Compliance Specialist - Stage](https://joinippo.com/listing/product-compliance-specialist-stage-theras-f1b3ab) | Milan | 20 Dec |
+| **Oberalp** | [Quality & Compliance Technical Hardware Internship](https://joinippo.com/listing/quality-and-compliance-technical-hardware-internship-oberalp-40f84f) | Montebelluna | 24 Dec |
 
-### Media & journalism
+### Insurance & actuarial
 
-Open now on ippo: [5 internships](https://joinippo.com/it/fields/media_journalism_publishing/internship).
+Open now on ippo: [5 internships](https://joinippo.com/it/fields/insurance_actuarial/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **WPP Media** | [Intern, Media Operations Analysis](https://joinippo.com/listing/intern-media-operations-analysis-italy-wpp-media-1c9bbc) | Milan | 20 Dec |
+| **Zurich** | [ZURICH BANK \| Stage Insurance Products 1](https://joinippo.com/listing/zurich-bank-stage-insurance-products-1-zurich-55b716) | Milan | 30 Dec |
+| **Marsh McLennan** | [Insurance Administration & Operations Internship](https://joinippo.com/listing/insurance-administration-and-operations-internship-marsh-mclennan-9ffe58) | Milan | 23 Dec |
+| **Zurich** | [ZURICH BANK \| Stage Insurance Products](https://joinippo.com/listing/zurich-bank-stage-insurance-products-zurich-dcd987) | Milan | 23 Dec |
 
 ### Public sector & policy
 
@@ -708,15 +787,15 @@ Open now on ippo: [4 internships](https://joinippo.com/it/fields/public_sector_p
 | **BIP** | [Internship - Government & Public Services](https://joinippo.com/listing/internship-government-and-public-services-bip-0d72d9) | Rome | €1k/mo | 20 Dec |
 | **BIP** | [Internship STEM Background - Government & Public Services (Milano)](https://joinippo.com/listing/internship-stem-background-government-and-public-services-mi-bip-faccab) | Milan | €800–€1k/mo | 20 Dec |
 
-### Cyber security
+### Creative arts & design
 
-Open now on ippo: [4 internships](https://joinippo.com/it/fields/cyber_security/internship).
+Open now on ippo: [4 internships](https://joinippo.com/it/fields/creative_arts_design/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **CRIF** | [Information Security Governance Internship](https://joinippo.com/listing/information-security-governance-internship-crif-17a3c1) | Bologna | €800/mo | 28 Feb | 24 Dec |
-| **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship](https://joinippo.com/listing/physical-security-specialist-intern-2027-internship-amazon-00ff42) | Milan |  |  | 23 Dec |
-| **Legrand Group** | [Cybersecurity Assessment Internship](https://joinippo.com/listing/cybersecurity-assessment-internship-legrand-group-912c48) | Lombardy (Milan) |  |  | 20 Dec |
+| **TEAM LEWIS** | [Stage curriculare - Graphic Designer](https://joinippo.com/listing/stage-curriculare-graphic-designer-team-lewis-0b755f) | Milan |  |  | 30 Dec |
+| **Valentino** | [Interior & Product Design Intern](https://joinippo.com/listing/interior-and-product-design-intern-valentino-cccf7a) | Milan | €800/mo | 11 Feb | 24 Dec |
+| **Valentino** | [Graphic Design Intern](https://joinippo.com/listing/graphic-design-intern-valentino-d2289e) | Milan | €800/mo | 18 Jan | 24 Dec |
 
 ### Energy & environment
 
@@ -724,26 +803,17 @@ Open now on ippo: [3 internships](https://joinippo.com/it/fields/energy_environm
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Brembo** | [Stage Area Energy](https://joinippo.com/listing/stage-area-energy-brembo-39e522) | Italy-wide or remote | 20 Dec |
-| **Brembo** | [Stage Environment & Energy](https://joinippo.com/listing/stage-environment-and-energy-brembo-09505a) | Italy-wide or remote | 20 Dec |
+| **Brembo** | [Stage Area Energy](https://joinippo.com/listing/stage-area-energy-brembo-39e522) | Stezzano | 20 Dec |
+| **Brembo** | [Stage Environment & Energy](https://joinippo.com/listing/stage-environment-and-energy-brembo-09505a) | Stezzano | 20 Dec |
 
-### Insurance & actuarial
+### Cyber security
 
-Open now on ippo: [3 internships](https://joinippo.com/it/fields/insurance_actuarial/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Marsh McLennan** | [Insurance Administration & Operations Internship](https://joinippo.com/listing/insurance-administration-and-operations-internship-marsh-mclennan-9ffe58) | Milan | 23 Dec |
-| **Zurich** | [ZURICH BANK \| Stage Insurance Products](https://joinippo.com/listing/zurich-bank-stage-insurance-products-zurich-dcd987) | Milan | 23 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [3 internships](https://joinippo.com/it/fields/creative_arts_design/internship).
+Open now on ippo: [2 internships](https://joinippo.com/it/fields/cyber_security/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Valentino** | [Interior & Product Design Intern](https://joinippo.com/listing/interior-and-product-design-intern-valentino-cccf7a) | Milan | €800/mo | 11 Feb | 24 Dec |
-| **Valentino** | [Graphic Design Intern](https://joinippo.com/listing/graphic-design-intern-valentino-d2289e) | Milan | €800/mo | 18 Jan | 24 Dec |
+| **CRIF** | [Information Security Governance Internship](https://joinippo.com/listing/information-security-governance-internship-crif-17a3c1) | Bologna | €800/mo | 28 Feb | 24 Dec |
+| **Legrand Group** | [Cybersecurity Assessment Internship](https://joinippo.com/listing/cybersecurity-assessment-internship-legrand-group-912c48) | Erba |  |  | 20 Dec |
 
 ### Agriculture & veterinary
 
@@ -755,7 +825,7 @@ Open now on ippo: [1 internship](https://joinippo.com/it/fields/agriculture_vete
 
 ## How this list is made
 
-- The jobs come from employers' own careers sites, which [ippo](https://joinippo.com) reads twice a day. This list is made again every day from what is open then, so closed jobs drop out.
+- The jobs come from employers' own careers sites, which [ippo](https://joinippo.com) reads. It adds new jobs and takes down closed ones twice a day, and this list is made again every day from what is open then.
 - It shows the newest jobs, at most two of one employer in each table. All of them are on ippo, where you can filter by city, pay, closing date, visa sponsorship and more.
 - Pay, places and closing dates are what the employer's ad says. Where the ad gives none, the box is empty.
 - ippo is free, and you don't need an account to look or apply. Nobody pays to be in this list. Not affiliated with the employers listed.
