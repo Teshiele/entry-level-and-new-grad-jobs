@@ -19,7 +19,7 @@ Open now on ippo: [43 entry-level jobs](https://joinippo.com/ie/types/entry_leve
 
 | Employer | Job | Field | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|---|
-| **Enva** | [Graduate Engineer Water & WasteWater](https://joinippo.com/listing/graduate-engineer-water-and-wastewater-enva-fc75d7) | Energy & environment | Cork |  |  | 30 Dec |
+| **Enva** | [Graduate Engineer Water & WasteWater](https://joinippo.com/listing/graduate-engineer-water-and-wastewater-enva-fc75d7) | Engineering | Cork |  |  | 30 Dec |
 | **Curtins** | [Graduate Engineer](https://joinippo.com/listing/graduate-engineer-curtins-c09404) | Engineering | Dublin |  |  | 30 Dec |
 | **DJH** | [Audit Trainee](https://joinippo.com/listing/audit-trainee-djh-8d141e) | Accounting & finance | Dublin |  | 4 Jan | 30 Dec |
 | **DJH** | [Trainee Accountant](https://joinippo.com/listing/trainee-accountant-djh-38aa79) | Accounting & finance | Dublin |  | 4 Jan | 30 Dec |
@@ -42,7 +42,7 @@ Open now on ippo: [43 entry-level jobs](https://joinippo.com/ie/types/entry_leve
 | **Percona** | [PostgreSQL Database Support Engineer - EMEA (Remote)](https://joinippo.com/listing/postgresql-database-support-engineer-emea-remote-percona-117d28) | Data & AI | Dublin |  |  | 20 Dec |
 | **Vialto Partners** | [Global Mobility Tax Associate (Graduate)](https://joinippo.com/listing/global-mobility-tax-associate-graduate-vialto-partners-c60972) | Accounting & finance | Dublin |  |  | 20 Dec |
 | **SCOR** | [SCOR Actuarial Graduate Program - Intake September 2026](https://joinippo.com/listing/scor-actuarial-graduate-program-intake-september-2026-scor-4d4e4d) | Insurance & actuarial | Dublin |  |  | 20 Dec |
-| **Farrans** | [Graduate Engineer](https://joinippo.com/listing/graduate-engineer-ireland-farrans-2f72d2) | Software & IT | Ireland-wide or remote |  |  | 20 Dec |
+| **Farrans** | [Graduate Engineer](https://joinippo.com/listing/graduate-engineer-ireland-farrans-2f72d2) | Engineering | Ireland-wide or remote |  |  | 20 Dec |
 | **Vertiv** | [HR Leadership Development Program (2027)](https://joinippo.com/listing/hr-leadership-development-program-2027-vertiv-17c440) | HR & recruitment | Letterkenny |  |  | 20 Dec |
 | **Arcadis** | [Graduate Electrical Engineer APM](https://joinippo.com/listing/graduate-electrical-engineer-apm-arcadis-1c443f) | Engineering | Cork |  | 8 Jan | 20 Dec |
 | **Arcadis** | [Graduate Structural Engineer APM](https://joinippo.com/listing/graduate-structural-engineer-apm-arcadis-2d4ac5) | Engineering | Cork |  | 8 Jan | 20 Dec |
@@ -54,7 +54,7 @@ Open now on ippo: [43 entry-level jobs](https://joinippo.com/ie/types/entry_leve
 
 ### Software & IT
 
-Open now on ippo: [136 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/technology_software).
+Open now on ippo: [134 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/technology_software).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Open now on ippo: [136 jobs asking for 1 to 5 years](https://joinippo.com/ie/ear
 
 ### Sales
 
-Open now on ippo: [132 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/sales_business_development).
+Open now on ippo: [131 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/sales_business_development).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Open now on ippo: [132 jobs asking for 1 to 5 years](https://joinippo.com/ie/ear
 
 ### Operations & supply chain
 
-Open now on ippo: [126 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/operations_supply_chain).
+Open now on ippo: [128 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -90,6 +90,19 @@ Open now on ippo: [126 jobs asking for 1 to 5 years](https://joinippo.com/ie/ear
 | **Aramark** | [Administrator](https://joinippo.com/listing/administrator-aramark-f815e9) | Cork | 30 Dec |
 | **Walls Construction** | [BIM Coordinator](https://joinippo.com/listing/bim-coordinator-walls-construction-148a13) | Dublin | 30 Dec |
 | **Ethos** | [Project Coordinator (Pre-Construction)](https://joinippo.com/listing/project-coordinator-pre-construction-ethos-5df741) | Dublin | 30 Dec |
+
+### Engineering
+
+Open now on ippo: [50 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/engineering).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Anduril Industries** | [Manufacturing, Quality & Test Engineer](https://joinippo.com/listing/manufacturing-quality-and-test-engineer-anduril-industries-b105ea) | Dublin | 30 Dec |
+| **Anduril Industries** | [Manufacturing Test and Quality Technician](https://joinippo.com/listing/manufacturing-test-and-quality-technician-anduril-industries-89dd03) | Dublin | 30 Dec |
+| **Amazon** | [Power Shelf Support Engineer, In Rack Power](https://joinippo.com/listing/power-shelf-support-engineer-in-rack-power-amazon-d6c9f3) | Dublin | 30 Dec |
+| **Ethos** | [Power Systems Engineer](https://joinippo.com/listing/power-systems-engineer-ethos-5889aa) | Dublin | 30 Dec |
+| **Ethos** | [Project Design Engineer - Mechanical](https://joinippo.com/listing/project-design-engineer-mechanical-ethos-592186) | Dublin | 30 Dec |
+| **OnTarget Communications** | [Aircraft Plumbing & Sanitary Systems Technician](https://joinippo.com/listing/aircraft-plumbing-and-sanitary-systems-technician-ontarget-communications-673282) | Dublin | 30 Dec |
 
 ### Data & AI
 
@@ -104,22 +117,9 @@ Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 | **CSC** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-csc-8af689) | Dublin | €35k–€50k/yr | 30 Dec |
 | **The Citco Group Limited** | [Data & Reporting Specialist - CLM](https://joinippo.com/listing/data-and-reporting-specialist-clm-the-citco-group-limited-dba238) | Dublin |  | 30 Dec |
 
-### Accounting & finance
-
-Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/accounting_finance).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Anduril Industries** | [Accounts Payable Specialist](https://joinippo.com/listing/accounts-payable-specialist-anduril-industries-80869a) | Dublin |  | 30 Dec |
-| **BOYLE Sports** | [Security Auditor](https://joinippo.com/listing/security-auditor-boyle-sports-0e5b65) | Dundalk |  | 30 Dec |
-| **Landmark Technologies** | [Accounts Assistant](https://joinippo.com/listing/accounts-assistant-landmark-technologies-4378d8) | Dublin |  | 30 Dec |
-| **Distilled** | [Credit Controller](https://joinippo.com/listing/credit-controller-distilled-ec2e49) | Dublin |  | 30 Dec |
-| **Moore** | [Accountant](https://joinippo.com/listing/accountant-moore-cdf256) | Galway | 31 Dec | 30 Dec |
-| **Moore** | [Tax Manager (Consultancy)](https://joinippo.com/listing/tax-manager-consultancy-moore-ce4556) | Cork, Dublin | 31 Dec | 30 Dec |
-
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [40 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -130,18 +130,18 @@ Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 | **Football Association of Ireland** | [Events Assistant](https://joinippo.com/listing/events-assistant-football-association-of-ireland-7719a0) | Ireland-wide or remote | 6 Jan | 30 Dec |
 | **Cantor Fitzgerald/BGC** | [Events & Sponsorship Executive](https://joinippo.com/listing/events-and-sponsorship-executive-cantor-fitzgerald-bgc-8be779) | Ireland-wide or remote |  | 30 Dec |
 
-### Engineering
+### Accounting & finance
 
-Open now on ippo: [40 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/engineering).
+Open now on ippo: [39 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/accounting_finance).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Anduril Industries** | [Manufacturing, Quality & Test Engineer](https://joinippo.com/listing/manufacturing-quality-and-test-engineer-anduril-industries-b105ea) | Dublin | 30 Dec |
-| **Anduril Industries** | [Manufacturing Test and Quality Technician](https://joinippo.com/listing/manufacturing-test-and-quality-technician-anduril-industries-89dd03) | Dublin | 30 Dec |
-| **Ethos** | [Power Systems Engineer](https://joinippo.com/listing/power-systems-engineer-ethos-5889aa) | Dublin | 30 Dec |
-| **Ethos** | [Project Design Engineer - Mechanical](https://joinippo.com/listing/project-design-engineer-mechanical-ethos-592186) | Dublin | 30 Dec |
-| **OnTarget Communications** | [Aircraft Plumbing & Sanitary Systems Technician](https://joinippo.com/listing/aircraft-plumbing-and-sanitary-systems-technician-ontarget-communications-673282) | Dublin | 30 Dec |
-| **Gdg** | [Structural Engineer](https://joinippo.com/listing/structural-engineer-gdg-a9ff30) | Ireland-wide or remote | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Anduril Industries** | [Accounts Payable Specialist](https://joinippo.com/listing/accounts-payable-specialist-anduril-industries-80869a) | Dublin |  | 30 Dec |
+| **BOYLE Sports** | [Security Auditor](https://joinippo.com/listing/security-auditor-boyle-sports-0e5b65) | Dundalk |  | 30 Dec |
+| **Landmark Technologies** | [Accounts Assistant](https://joinippo.com/listing/accounts-assistant-landmark-technologies-4378d8) | Dublin |  | 30 Dec |
+| **Distilled** | [Credit Controller](https://joinippo.com/listing/credit-controller-distilled-ec2e49) | Dublin |  | 30 Dec |
+| **Moore** | [Accountant](https://joinippo.com/listing/accountant-moore-cdf256) | Galway | 31 Dec | 30 Dec |
+| **Moore** | [Tax Manager (Consultancy)](https://joinippo.com/listing/tax-manager-consultancy-moore-ce4556) | Cork, Dublin | 31 Dec | 30 Dec |
 
 ### Marketing & PR
 
@@ -158,20 +158,33 @@ Open now on ippo: [32 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 
 ### Banking & investment
 
-Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/banking_investment).
+Open now on ippo: [30 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/banking_investment).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Citi** | [Securities & Derivatives Analyst](https://joinippo.com/listing/securities-and-derivatives-analyst-citi-5c67d0) | Dublin | €36k–€47k/yr |  | 30 Dec |
-| **Delta Capita** | [Credit Analyst - Middle Office](https://joinippo.com/listing/credit-analyst-middle-office-delta-capita-d03840) | Ireland-wide or remote |  |  | 30 Dec |
-| **TTEP UK&I Investments** | [Gas and Power Trader Analyst](https://joinippo.com/listing/gas-and-power-trader-analyst-dublin-ttep-uk-and-i-investments-03c878) | Dublin |  |  | 30 Dec |
-| **Arthur Cox** | [Associate Lawyer \| Restructuring & Insolvency (1-5 PQE)](https://joinippo.com/listing/associate-lawyer-restructuring-and-insolvency-1-5-pqe-arthur-cox-ecf279) | Dublin |  | 1 Feb | 30 Dec |
-| **Arthur Cox** | [Associate Lawyer - Corporate M&A (2-5 years PQE)](https://joinippo.com/listing/associate-lawyer-corporate-m-and-a-2-5-years-pqe-arthur-cox-49dc91) | Dublin |  | 17 Jan | 30 Dec |
-| **JPMorgan Chase** | [Fund Servicing Associate](https://joinippo.com/listing/fund-servicing-associate-jpmorgan-chase-e26920) | Dublin |  |  | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Citi** | [Securities & Derivatives Analyst](https://joinippo.com/listing/securities-and-derivatives-analyst-citi-5c67d0) | Dublin | €36k–€47k/yr | 30 Dec |
+| **Delta Capita** | [Credit Analyst - Middle Office](https://joinippo.com/listing/credit-analyst-middle-office-delta-capita-d03840) | Ireland-wide or remote |  | 30 Dec |
+| **TTEP UK&I Investments** | [Gas and Power Trader Analyst](https://joinippo.com/listing/gas-and-power-trader-analyst-dublin-ttep-uk-and-i-investments-03c878) | Dublin |  | 30 Dec |
+| **JPMorgan Chase** | [Fund Servicing Associate](https://joinippo.com/listing/fund-servicing-associate-jpmorgan-chase-e26920) | Dublin |  | 30 Dec |
+| **Goldman Sachs** | [Asset & Wealth Management, Business Controls Associate](https://joinippo.com/listing/asset-and-wealth-management-business-controls-associate-dubl-goldman-sachs-9679d0) | Dublin |  | 30 Dec |
+| **Cantor Fitzgerald/BGC** | [Wealth Advisor](https://joinippo.com/listing/wealth-advisor-cantor-fitzgerald-bgc-84fa9b) | Cork, Dublin |  | 30 Dec |
+
+### Law
+
+Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/law).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Arthur Cox** | [Associate Lawyer \| Restructuring & Insolvency (1-5 PQE)](https://joinippo.com/listing/associate-lawyer-restructuring-and-insolvency-1-5-pqe-arthur-cox-ecf279) | Dublin | 1 Feb | 30 Dec |
+| **Arthur Cox** | [Associate Lawyer - Real Estate (1-5PQE)](https://joinippo.com/listing/associate-lawyer-real-estate-1-5pqe-arthur-cox-0ca66e) | Dublin | 26 Feb | 30 Dec |
+| **Elgin Energy** | [In-House Solicitor – Development & Projects](https://joinippo.com/listing/in-house-solicitor-development-and-projects-elgin-energy-f2107c) | Dublin |  | 30 Dec |
+| **Dillon Eustace** | [Compliance Officer](https://joinippo.com/listing/compliance-officer-dillon-eustace-1dbadf) | Dublin |  | 30 Dec |
+| **Cafico International** | [Company Secretary](https://joinippo.com/listing/company-secretary-cafico-international-b261d0) | Dublin |  | 30 Dec |
+| **Goldman Sachs** | [Compliance, Regional Country Compliance, Associate](https://joinippo.com/listing/compliance-regional-country-compliance-associate-dublin-goldman-sachs-8f302e) | Dublin |  | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [21 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/consulting_strategy).
+Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -181,32 +194,6 @@ Open now on ippo: [21 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 | **Arthur Cox** | [Innovation Consultant (Hybrid / Permanent)](https://joinippo.com/listing/innovation-consultant-hybrid-permanent-arthur-cox-33b364) | Dublin | 18 Jan | 30 Dec |
 | **Cantor Fitzgerald/BGC** | [Governance Advisory Associate](https://joinippo.com/listing/governance-advisory-associate-cantor-fitzgerald-bgc-96ff3d) | Dublin |  | 30 Dec |
 | **WSP** | [Assistant Land Consultant](https://joinippo.com/listing/assistant-land-consultant-wsp-8ce4f0) | Dublin |  | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/construction_property).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **SPAR** | [Assistant Site Manager (Full-Time), Flexi, Parkway, Co. Limerick](https://joinippo.com/listing/assistant-site-manager-full-time-flexi-parkway-co-limerick-spar-f97602) | Limerick |  |  | 30 Dec |
-| **Pale Blue Dot® Recruitment** | [Facilities Technician](https://joinippo.com/listing/facilities-technician-pale-blue-dot-recruitment-788d88) | Galway |  |  | 30 Dec |
-| **Arthur Cox** | [Associate Lawyer - Real Estate (1-5PQE)](https://joinippo.com/listing/associate-lawyer-real-estate-1-5pqe-arthur-cox-0ca66e) | Dublin |  | 26 Feb | 30 Dec |
-| **Orchard Community Care** | [Property Managers](https://joinippo.com/listing/property-managers-orchard-community-care-2c4fe9) | Dublin, Limerick +1 more | €70k/yr |  | 30 Dec |
-| **daa** | [Construction Planner](https://joinippo.com/listing/construction-planner-daa-8a0efd) | Dublin |  |  | 30 Dec |
-| **daa** | [Solutions Architect](https://joinippo.com/listing/solutions-architect-daa-2f6644) | Dublin |  | 31 Dec | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [17 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **SACYR** | [Design Coordinator (Temporary - 6 months)](https://joinippo.com/listing/design-coordinator-temporary-6-months-sacyr-d49623) | Dublin |  |  | 30 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-1f0df4) | Dublin |  |  | 30 Dec |
-| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-e7f4d3) | Dublin |  |  | 30 Dec |
-| **WSP** | [Design Coordinator, Rail](https://joinippo.com/listing/design-coordinator-rail-dublin-wsp-7a0e35) | Dublin |  |  | 30 Dec |
-| **EOS** | [Project Design Engineer](https://joinippo.com/listing/project-design-engineer-eos-d2c0df) | Dublin |  |  | 30 Dec |
-| **ESB** | [Cable Route Designer](https://joinippo.com/listing/cable-route-designer-esb-905047) | Dublin | €51k–€61k/yr | 8 Jan | 30 Dec |
 
 ### Cyber security
 
@@ -221,18 +208,18 @@ Open now on ippo: [17 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 | **BLP Digital** | [Information Security Engineer](https://joinippo.com/listing/information-security-engineer-blp-digital-4d2ba7) | Dublin |  | 30 Dec |
 | **Perplexity** | [Member of Technical Staff (Software Engineer, Cybersecurity Products)](https://joinippo.com/listing/member-of-technical-staff-software-engineer-cybersecurity-pr-perplexity-9c6af0) | Dublin |  | 30 Dec |
 
-### Law
+### Construction & property
 
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/law).
+Open now on ippo: [17 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/construction_property).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Elgin Energy** | [In-House Solicitor – Development & Projects](https://joinippo.com/listing/in-house-solicitor-development-and-projects-elgin-energy-f2107c) | Dublin |  | 30 Dec |
-| **Dillon Eustace** | [Compliance Officer](https://joinippo.com/listing/compliance-officer-dillon-eustace-1dbadf) | Dublin |  | 30 Dec |
-| **Cafico International** | [Company Secretary](https://joinippo.com/listing/company-secretary-cafico-international-b261d0) | Dublin |  | 30 Dec |
-| **Goldman Sachs** | [Compliance, Regional Country Compliance, Associate](https://joinippo.com/listing/compliance-regional-country-compliance-associate-dublin-goldman-sachs-8f302e) | Dublin |  | 30 Dec |
-| **Cantor Fitzgerald/BGC** | [Compliance Manager](https://joinippo.com/listing/compliance-manager-cantor-fitzgerald-bgc-fe7654) | Dublin |  | 30 Dec |
-| **Coinbase** | [Compliance, International Investigations Associate](https://joinippo.com/listing/compliance-international-investigations-associate-coinbase-b197bd) | Ireland-wide or remote | €67k/yr | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **SPAR** | [Assistant Site Manager (Full-Time), Flexi, Parkway, Co. Limerick](https://joinippo.com/listing/assistant-site-manager-full-time-flexi-parkway-co-limerick-spar-f97602) | Limerick |  |  | 30 Dec |
+| **Pale Blue Dot® Recruitment** | [Facilities Technician](https://joinippo.com/listing/facilities-technician-pale-blue-dot-recruitment-788d88) | Galway |  |  | 30 Dec |
+| **Orchard Community Care** | [Property Managers](https://joinippo.com/listing/property-managers-orchard-community-care-2c4fe9) | Dublin, Limerick +1 more | €70k/yr |  | 30 Dec |
+| **daa** | [Construction Planner](https://joinippo.com/listing/construction-planner-daa-8a0efd) | Dublin |  |  | 30 Dec |
+| **Farrans** | [Estimator](https://joinippo.com/listing/estimator-farrans-a05a6b) | Ireland-wide or remote |  |  | 30 Dec |
+| **Vertiv** | [Facilities Coordinator](https://joinippo.com/listing/facilities-coordinator-vertiv-f65d78) | Ireland-wide or remote, Letterkenny |  | 7 Jan | 30 Dec |
 
 ### HR & recruitment
 
@@ -251,18 +238,18 @@ Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 
 Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/energy_environment).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **HLM Architects** | [Environmental Designer - Embodied Carbon Specialist](https://joinippo.com/listing/environmental-designer-embodied-carbon-specialist-hlm-architects-f73f18) | Dublin |  | 30 Dec |
-| **Ethos** | [Sustainability Consultant (LEED AP)](https://joinippo.com/listing/sustainability-consultant-leed-ap-ethos-82d81c) | Dublin |  | 30 Dec |
-| **Emperor** | [Sustainability Consultant](https://joinippo.com/listing/sustainability-consultant-emperor-ef35a6) | Dublin |  | 30 Dec |
-| **Arthur Cox** | [Associate (Environment & Planning): 2-6PQE](https://joinippo.com/listing/associate-environment-and-planning-2-6pqe-arthur-cox-1046e2) | Dublin | 5 Jan | 30 Dec |
-| **Uisce Éireann** | [Innealtóir Bóithre agus Fóntais /Roads and Utilities Engineer](https://joinippo.com/listing/innealtoir-boithre-agus-fontais-roads-and-utilities-engineer-uisce-eireann-97c7b1) | Ireland-wide or remote | 5 Jan | 30 Dec |
-| **ASM** | [Environmental, Health & Safety Specialist](https://joinippo.com/listing/environmental-health-and-safety-specialist-asm-00b0bc) | Dublin |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **HLM Architects** | [Environmental Designer - Embodied Carbon Specialist](https://joinippo.com/listing/environmental-designer-embodied-carbon-specialist-hlm-architects-f73f18) | Dublin |  |  | 30 Dec |
+| **Ethos** | [Sustainability Consultant (LEED AP)](https://joinippo.com/listing/sustainability-consultant-leed-ap-ethos-82d81c) | Dublin |  |  | 30 Dec |
+| **Emperor** | [Sustainability Consultant](https://joinippo.com/listing/sustainability-consultant-emperor-ef35a6) | Dublin |  |  | 30 Dec |
+| **Arthur Cox** | [Associate (Environment & Planning): 2-6PQE](https://joinippo.com/listing/associate-environment-and-planning-2-6pqe-arthur-cox-1046e2) | Dublin |  | 5 Jan | 30 Dec |
+| **ASM** | [Environmental, Health & Safety Specialist](https://joinippo.com/listing/environmental-health-and-safety-specialist-asm-00b0bc) | Dublin |  |  | 30 Dec |
+| **ESB** | [GT - Renewables Site Manager, Northern Region](https://joinippo.com/listing/gt-renewables-site-manager-northern-region-esb-bdf4aa) | Ireland-wide or remote | €62k–€73k/yr | 7 Jan | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/insurance_actuarial).
+Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -270,8 +257,8 @@ Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/ie/earl
 | **Zurich** | [Actuarial Analyst](https://joinippo.com/listing/actuarial-analyst-zurich-cecd9c) | Dublin | 16 Jan | 30 Dec |
 | **PartnerRe** | [Reserving Actuary, Life & Health](https://joinippo.com/listing/reserving-actuary-life-and-health-partnerre-a2ccb6) | Dublin |  | 30 Dec |
 | **PartnerRe** | [Valuation Actuaries, Life & Health](https://joinippo.com/listing/valuation-actuaries-life-and-health-partnerre-b21bc5) | Dublin |  | 30 Dec |
-| **AstraZeneca** | [Manager, External Quality Assurance](https://joinippo.com/listing/manager-external-quality-assurance-astrazeneca-db54a2) | Blanchardstown |  | 30 Dec |
 | **Marsh McLennan** | [Product Owner](https://joinippo.com/listing/product-owner-marsh-mclennan-c986f4) | Dublin |  | 24 Dec |
+| **Allianz** | [Marine Underwriter](https://joinippo.com/listing/marine-underwriter-allianz-ab7f39) | Dublin |  | 24 Dec |
 
 ### Science & research
 
@@ -286,9 +273,22 @@ Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/ie/early
 | **AstraZeneca** | [QC Analyst - 24 Month Secondment/FTC](https://joinippo.com/listing/qc-analyst-24-month-secondment-ftc-astrazeneca-c854ea) | Athlone |  |  | 30 Dec |
 | **AstraZeneca** | [QC Analyst, Chemistry](https://joinippo.com/listing/qc-analyst-chemistry-astrazeneca-031e25) | Blanchardstown |  |  | 24 Dec |
 
+### Creative arts & design
+
+Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **SACYR** | [Design Coordinator (Temporary - 6 months)](https://joinippo.com/listing/design-coordinator-temporary-6-months-sacyr-d49623) | Dublin | 30 Dec |
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-1f0df4) | Dublin | 30 Dec |
+| **WSP** | [Design Coordinator, Rail](https://joinippo.com/listing/design-coordinator-rail-dublin-wsp-7a0e35) | Dublin | 30 Dec |
+| **Whippy** | [Product Designer](https://joinippo.com/listing/product-designer-whippy-7405e0) | Dublin | 30 Dec |
+| **BJAK** | [Product Designer (UI/UX)](https://joinippo.com/listing/product-designer-ui-ux-bjak-db152f) | Ireland-wide or remote | 30 Dec |
+| **BJAK** | [Mobile UI Designer](https://joinippo.com/listing/mobile-ui-designer-bjakcareer-015cbd) | Ireland-wide or remote | 24 Dec |
+
 ### Healthcare
 
-Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/healthcare_nursing).
+Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -301,7 +301,7 @@ Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/ie/early
 
 ### Pharma & biotech
 
-Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/pharma_biotech).
+Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/ie/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -309,7 +309,6 @@ Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/ie/early
 | **Spectrum Life** | [Adult, Children and Young People’s Digital Psychotherapist](https://joinippo.com/listing/adult-children-and-young-people-s-digital-psychotherapist-spectrum-life-aab6a5) | Ireland-wide or remote | 30 Dec |
 | **Spectrum Life** | [Associate Neurodiversity Clinician — OT / SLT](https://joinippo.com/listing/associate-neurodiversity-clinician-ot-slt-spectrum-life-27ba56) | Ireland-wide or remote | 30 Dec |
 | **LotusWorks** | [Calibration Technician](https://joinippo.com/listing/calibration-technician-lotusworks-5b45ad) | Dublin, Grange Castle +2 more | 24 Dec |
-| **ICG Medical** | [Clinical Registered Manager](https://joinippo.com/listing/clinical-registered-manager-icg-medical-af807c) | Ireland-wide or remote | 24 Dec |
 
 ### Teaching & education
 
@@ -377,11 +376,11 @@ Open now on ippo: [15 summer internships](https://joinippo.com/ie/types/summer_i
 | **Amazon** | [Network Development Engineer Intern](https://joinippo.com/listing/network-development-engineer-intern-amazon-bd2d74) | Software & IT | Dublin |  |  | 20 Dec |
 | **Amazon** | [System Engineer internship 2027 (6 months), ESC Managed Operations](https://joinippo.com/listing/system-engineer-internship-2027-6-months-esc-managed-operati-amazon-be7b5e) | Software & IT | Dublin |  |  | 20 Dec |
 | **Honeywell** | [Intern Masters AI (m/f/d)](https://joinippo.com/listing/intern-masters-ai-m-f-d-honeywell-24481d) | Data & AI | Dublin |  |  | 20 Dec |
-| **Farrans** | [Placement (1 year) Engineer](https://joinippo.com/listing/placement-1-year-engineer-ireland-farrans-ea2dbb) | Software & IT | Ireland-wide or remote |  |  | 20 Dec |
-| **Farrans** | [Summer Placement Quantity Surveyor](https://joinippo.com/listing/summer-placement-quantity-surveyor-ireland-farrans-47ec01) | Banking & investment | Ireland-wide or remote |  |  | 20 Dec |
+| **Farrans** | [Placement (1 year) Engineer](https://joinippo.com/listing/placement-1-year-engineer-ireland-farrans-ea2dbb) | Engineering | Ireland-wide or remote |  |  | 20 Dec |
+| **Farrans** | [Summer Placement Quantity Surveyor](https://joinippo.com/listing/summer-placement-quantity-surveyor-ireland-farrans-47ec01) | Construction & property | Ireland-wide or remote |  |  | 20 Dec |
 | **Vertiv** | [Student Placement - Electrical & Electronics Engineer](https://joinippo.com/listing/student-placement-electrical-and-electronics-engineer-vertiv-36fbcc) | Engineering | Ireland-wide or remote |  | 4 Jan | 20 Dec |
 | **Vertiv** | [Student Placement Mechanical Engineering](https://joinippo.com/listing/student-placement-mechanical-engineering-vertiv-010068) | Engineering | Ireland-wide or remote |  | 4 Jan | 20 Dec |
-| **Arcadis** | [Summer Intern - Instrumentation Engineer APM](https://joinippo.com/listing/summer-intern-instrumentation-engineer-apm-arcadis-fab80e) | Creative arts & design | Cork |  | 8 Jan | 20 Dec |
+| **Arcadis** | [Summer Intern - Instrumentation Engineer APM](https://joinippo.com/listing/summer-intern-instrumentation-engineer-apm-arcadis-fab80e) | Engineering | Cork |  | 8 Jan | 20 Dec |
 | **Arcadis** | [Summer Intern - Structural Engineer APM](https://joinippo.com/listing/summer-intern-structural-engineer-apm-arcadis-b0024b) | Engineering | Cork |  | 8 Jan | 20 Dec |
 | **Citi** | [Banking, Corporate Banking, Summer Analyst, Dublin - Ireland, 2027](https://joinippo.com/listing/banking-corporate-banking-summer-analyst-dublin-ireland-2027-citi-8553a0) | Banking & investment | Dublin | €90k/yr |  | 19 Dec |
 | **Stripe** | [Software Engineer, Intern (Summer or Winter)](https://joinippo.com/listing/software-engineer-intern-summer-or-winter-stripe-fe3273) | Software & IT | Dublin |  |  | 19 Dec |

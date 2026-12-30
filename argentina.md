@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Argentina 2027, in most fields
 
-**317 jobs for the first few years of a career are open in Argentina on [ippo](https://joinippo.com/ar)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**351 jobs for the first few years of a career are open in Argentina on [ippo](https://joinippo.com/ar)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -31,94 +31,94 @@ Open now on ippo: [12 entry-level jobs](https://joinippo.com/ar/types/entry_leve
 
 ### Software & IT
 
-Open now on ippo: [86 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/technology_software).
+Open now on ippo: [89 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/technology_software).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TransPerfect** | [Solutions Architect - BA](https://joinippo.com/listing/solutions-architect-ba-transperfect-82e625) | Buenos Aires | 30 Dec |
 | **Kruger NearShore LLC - Rekluti** | [IA COMMUNITY](https://joinippo.com/listing/ia-community-kruger-nearshore-llc-rekluti-c80521) | Córdoba, Buenos Aires | 30 Dec |
 | **Claro** | [Ingeniero de Preventa Cloud](https://joinippo.com/listing/ingeniero-de-preventa-cloud-claro-7f08d2) | Buenos Aires | 30 Dec |
 | **Altscore** | [Delivery Engineer](https://joinippo.com/listing/delivery-engineer-altscore-0afa8c) | Buenos Aires | 30 Dec |
 | **Algomarketing®** | [Iterable Lifecycle QA Specialist- LATAM (Argentina/Colombia)](https://joinippo.com/listing/iterable-lifecycle-qa-specialist-latam-argentina-colombia-algomarketing-3f6e76) | Across Argentina | 30 Dec |
 | **Softgic** | [1999 IT Support Tier 2](https://joinippo.com/listing/1999-it-support-tier-2-softgic-8c251e) | Across Argentina | 30 Dec |
-| **Huzzle** | [Fullstack Engineer](https://joinippo.com/listing/fullstack-engineer-huzzle-907e31) | Across Argentina | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [57 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/marketing_advertising_pr).
+Open now on ippo: [61 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Trafilea** | [Growth Marketer Native Ads](https://joinippo.com/listing/growth-marketer-native-ads-trafilea-8e63d1) | Buenos Aires | 30 Dec |
+| **Trafilea** | [Growth Marketer Retention - Apparel](https://joinippo.com/listing/growth-marketer-retention-apparel-trafilea-4b130a) | Buenos Aires | 30 Dec |
+| **TransPerfect** | [SEO/GEO Specialist](https://joinippo.com/listing/seo-geo-specialist-buenos-aires-transperfect-94a390) | Buenos Aires | 30 Dec |
+| **SAMY** | [Campaign Manager (Influencer Facing)](https://joinippo.com/listing/campaign-manager-influencer-facing-samy-a0ab88) | Buenos Aires | 30 Dec |
+| **Power Digital** | [Paid Advertising Strategist - Ecommerce](https://joinippo.com/listing/paid-advertising-strategist-ecommerce-power-digital-c0fcf4) | Across Argentina | 30 Dec |
 | **Hire Hangar** | [Growth Engineer (AEO/SEO & Agentic Tools)](https://joinippo.com/listing/growth-engineer-aeo-seo-and-agentic-tools-hire-hangar-e6c05f) | Buenos Aires | 30 Dec |
-| **Cocos Capital** | [Growth Associate](https://joinippo.com/listing/growth-associate-cocos-capital-c1e758) | Buenos Aires | 30 Dec |
-| **Bitfinex** | [Marketing Project Coordinator - (100% remote Worldwide - LATAM timezone)](https://joinippo.com/listing/marketing-project-coordinator-100-remote-worldwide-latam-tim-bitfinex-75614d) | Buenos Aires | 30 Dec |
-| **DEPT®** | [Associate, Paid Search](https://joinippo.com/listing/associate-paid-search-dept-929522) | Buenos Aires, Mar del Plata | 30 Dec |
-| **Claro** | [Analista de Marketing Servicios Digitales](https://joinippo.com/listing/analista-de-marketing-servicios-digitales-claro-389731) | Buenos Aires | 30 Dec |
-| **WonderLab** | [Marketing Digital](https://joinippo.com/listing/marketing-digital-wonderlab-b5da69) | Buenos Aires | 30 Dec |
-
-### Sales
-
-Open now on ippo: [38 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/sales_business_development).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Huzzle** | [Sales Development Representative - Education Industry](https://joinippo.com/listing/sales-development-representative-education-industry-huzzle-0e3714) | Across Argentina | 30 Dec |
-| **Dolce & Gabbana** | [Client Advisor (vacante temporal)](https://joinippo.com/listing/client-advisor-vacante-temporal-buenos-aires-dolce-and-gabbana-6a9889) | Buenos Aires | 30 Dec |
-| **Campari Group** | [Key Account Executive - Litoral](https://joinippo.com/listing/key-account-executive-litoral-campari-group-65cfb7) | Buenos Aires | 30 Dec |
-| **BIC** | [Sales Executive](https://joinippo.com/listing/sales-executive-cordoba-bic-b6a45d) | Córdoba | 30 Dec |
-| **Huzzle** | [Email Marketing Account Manager](https://joinippo.com/listing/email-marketing-account-manager-huzzle-2ec30f) | Across Argentina | 30 Dec |
-| **INHAUS** | [Sales Executive \| Suprabond](https://joinippo.com/listing/sales-executive-suprabond-inhaus-573f2a) | Córdoba | 30 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [37 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/operations_supply_chain).
+Open now on ippo: [40 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TransPerfect** | [Digital Project Manager](https://joinippo.com/listing/digital-project-manager-transperfect-f4578f) | Buenos Aires | 30 Dec |
+| **Teleflex** | [Product Specialist Interventional](https://joinippo.com/listing/product-specialist-interventional-teleflex-db0af1) | Buenos Aires | 30 Dec |
 | **Minor Hotels Europe & Americas** | [Office Coordinator](https://joinippo.com/listing/office-coordinator-buenos-aires-argentina-minor-hotels-europe-and-americas-ec6454) | Buenos Aires | 30 Dec |
 | **INHAUS** | [Administrativo/a de Ventas \| Merclin](https://joinippo.com/listing/administrativo-a-de-ventas-merclin-inhaus-7808ff) | Buenos Aires | 30 Dec |
 | **RDA Mobility** | [Analista de Cobranzas (Plazo Fijo)](https://joinippo.com/listing/analista-de-cobranzas-plazo-fijo-rda-mobility-bb5140) | Munro | 30 Dec |
 | **Grobocopatel** | [Operador Logistico](https://joinippo.com/listing/operador-logistico-grobocopatel-25659e) | Across Argentina | 30 Dec |
-| **Huzzle** | [Client Success Manager - Logistics](https://joinippo.com/listing/client-success-manager-logistics-huzzle-e5ab38) | Across Argentina | 30 Dec |
-| **Huzzle** | [Logistics Coordinator - Spanish and English](https://joinippo.com/listing/logistics-coordinator-spanish-and-english-huzzle-55d755) | Across Argentina | 30 Dec |
 
-### Accounting & finance
+### Sales
 
-Open now on ippo: [30 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/accounting_finance).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Latino Legends** | [Accounting & HR Assistant](https://joinippo.com/listing/accounting-and-hr-assistant-latino-legends-f27593) | Buenos Aires | US$1.5k–US$1.8k/mo |  | 30 Dec |
-| **Cocos Capital** | [Strategic Finance Associate (FP&A & Corporate Development)](https://joinippo.com/listing/strategic-finance-associate-fp-and-a-and-corporate-developme-cocos-capital-01b417) | Buenos Aires |  |  | 30 Dec |
-| **CMA CGM Group** | [Analista Administrativo Contable ( Lic. Maternidad)](https://joinippo.com/listing/analista-administrativo-contable-lic-maternidad-cma-cgm-group-846590) | Garin |  |  | 30 Dec |
-| **Cargill** | [Treasury Associate](https://joinippo.com/listing/treasury-associate-cargill-6f51de) | Rosario |  |  | 30 Dec |
-| **Cargill** | [Junior Analyst Accounting Ag & Trading Argentina](https://joinippo.com/listing/junior-analyst-accounting-ag-and-trading-argentina-cargill-df3ada) | Rosario |  |  | 30 Dec |
-| **Meliá Hotels International** | [Pago a Proveedores / Accounts Payable Assistant - Casa Lucía, member of Meliá Collection](https://joinippo.com/listing/pago-a-proveedores-accounts-payable-assistant-casa-lucia-mem-melia-hotels-international-44e4ae) | Buenos Aires |  | 20 Jan | 30 Dec |
-
-### Data & AI
-
-Open now on ippo: [22 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/data_analytics_ai).
+Open now on ippo: [39 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Talent Sam** | [Business Development Representative (BDR)](https://joinippo.com/listing/business-development-representative-bdr-talent-sam-b4b282) | Buenos Aires | 30 Dec |
+| **ScholarshipOwl** | [Sales Development Representative - Remote](https://joinippo.com/listing/sales-development-representative-remote-scholarshipowl-557ef9) | Buenos Aires | 30 Dec |
+| **Xometry** | [Sales Operations Specialist](https://joinippo.com/listing/sales-operations-specialist-xometry-e18930) | Buenos Aires | 30 Dec |
+| **Veeam Software** | [Associate Account Executive, Velocity Inside Sales](https://joinippo.com/listing/associate-account-executive-velocity-inside-sales-veeam-software-4ff2a1) | Buenos Aires | 30 Dec |
+| **Huzzle** | [Sales Development Representative - Education Industry](https://joinippo.com/listing/sales-development-representative-education-industry-huzzle-0e3714) | Across Argentina | 30 Dec |
+| **Dolce & Gabbana** | [Client Advisor (vacante temporal)](https://joinippo.com/listing/client-advisor-vacante-temporal-buenos-aires-dolce-and-gabbana-6a9889) | Buenos Aires | 30 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [32 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/accounting_finance).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **TransPerfect** | [Payroll Analyst - US support](https://joinippo.com/listing/payroll-analyst-us-support-buenos-aires-transperfect-1d3ecc) | Buenos Aires |  | 30 Dec |
+| **TransPerfect** | [Quality and Regulatory Affairs Auditor](https://joinippo.com/listing/quality-and-regulatory-affairs-auditor-buenos-aires-transperfect-748608) | Buenos Aires |  | 30 Dec |
+| **Latino Legends** | [Accounting & HR Assistant](https://joinippo.com/listing/accounting-and-hr-assistant-latino-legends-f27593) | Buenos Aires | US$1.5k–US$1.8k/mo | 30 Dec |
+| **Cocos Capital** | [Strategic Finance Associate (FP&A & Corporate Development)](https://joinippo.com/listing/strategic-finance-associate-fp-and-a-and-corporate-developme-cocos-capital-01b417) | Buenos Aires |  | 30 Dec |
+| **CMA CGM Group** | [Analista Administrativo Contable ( Lic. Maternidad)](https://joinippo.com/listing/analista-administrativo-contable-lic-maternidad-cma-cgm-group-846590) | Garin |  | 30 Dec |
+| **Cargill** | [Treasury Associate](https://joinippo.com/listing/treasury-associate-cargill-6f51de) | Rosario |  | 30 Dec |
+
+### Data & AI
+
+Open now on ippo: [23 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **WPP Media** | [Analista BI](https://joinippo.com/listing/analista-bi-wpp-media-6d1e97) | Buenos Aires | 30 Dec |
 | **Citi** | [Reference Data Services Analyst](https://joinippo.com/listing/reference-data-services-analyst-citi-5e5e9a) | Buenos Aires | 30 Dec |
 | **Softgic** | [Desarrollador .NET / C\# – Power BI & SQL Server 1987 Argentina, Guatemala, Perú y Honduras](https://joinippo.com/listing/desarrollador-net-c-power-bi-and-sql-server-1987-argentina-g-softgic-b2cb83) | Buenos Aires | 30 Dec |
 | **Huzzle** | [Business development representative - AI SaaS](https://joinippo.com/listing/business-development-representative-ai-saas-huzzle-f7ca33) | Across Argentina | 30 Dec |
 | **Global66** | [Data Engineer](https://joinippo.com/listing/data-engineer-global66-2b4246) | Across Argentina | 30 Dec |
 | **Trafilea** | [AI Project Manager](https://joinippo.com/listing/ai-project-manager-trafilea-5b177d) | Buenos Aires | 30 Dec |
-| **Tether Operations** | [AI Harness Engineer (100% Remote, Worldwide)](https://joinippo.com/listing/ai-harness-engineer-100-remote-worldwide-tether-operations-a925b8) | Buenos Aires | 30 Dec |
 
 ### Creative arts & design
 
-Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/creative_arts_design).
+Open now on ippo: [21 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Trafilea** | [Designer Specialist](https://joinippo.com/listing/designer-specialist-trafilea-02a175) | Buenos Aires | 30 Dec |
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-e19981) | Buenos Aires | 30 Dec |
 | **Huzzle** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-huzzle-44fc7d) | Across Argentina | 30 Dec |
 | **Huzzle** | [Remote UI/UX Designer](https://joinippo.com/listing/remote-ui-ux-designer-huzzle-8197f9) | Across Argentina | 30 Dec |
 | **Trafilea** | [Creative Strategist - Acquisition](https://joinippo.com/listing/creative-strategist-acquisition-trafilea-fef176) | Buenos Aires | 30 Dec |
 | **SAMY** | [Video Editor & Motion Designer — Mid-Level](https://joinippo.com/listing/video-editor-and-motion-designer-mid-level-samy-b3a917) | Buenos Aires | 30 Dec |
-| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-336951) | Buenos Aires | 30 Dec |
-| **VML** | [Creative Photo Retoucher](https://joinippo.com/listing/creative-photo-retoucher-vml-536185) | Buenos Aires | 30 Dec |
 
 ### HR & recruitment
 
@@ -148,16 +148,29 @@ Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/ar/earl
 
 ### Media & journalism
 
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/media_journalism_publishing).
+Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Talent Sam** | [Digital Media Analyst](https://joinippo.com/listing/digital-media-analyst-talent-sam-46095f) | Buenos Aires | 30 Dec |
 | **Venue Brand Experience** | [Producers](https://joinippo.com/listing/producers-venue-brand-experience-952559) | Buenos Aires | 30 Dec |
 | **Cocomore AG** | [Online Editor for International Clients – Parental Leave Cover (m/f/d)](https://joinippo.com/listing/online-editor-for-international-clients-parental-leave-cover-cocomore-ag-7769e2) | Córdoba | 30 Dec |
 | **WPP Media** | [Planificador de Medios (para Rosario)](https://joinippo.com/listing/planificador-de-medios-para-rosario-wpp-media-26ba3e) | Buenos Aires | 30 Dec |
 | **WPP Media** | [Planificador de Medios (Cordoba, Rosario, Mendoza)](https://joinippo.com/listing/planificador-de-medios-cordoba-rosario-mendoza-wpp-media-634561) | Buenos Aires | 30 Dec |
 | **Power Digital** | [Paid Media Strategist, Fashion](https://joinippo.com/listing/paid-media-strategist-fashion-power-digital-67ff4a) | Across Argentina | 30 Dec |
-| **Power Digital** | [Media Supervisor, Lifestyle](https://joinippo.com/listing/media-supervisor-lifestyle-power-digital-8f647e) | Across Argentina | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Princess Cruises** | [Jr Asst Food Beverage Manager - SP](https://joinippo.com/listing/jr-asst-food-beverage-manager-sp-princess-cruises-b700d9) | Buenos Aires | 30 Dec |
+| **Princess Cruises** | [Asst Purser - SP](https://joinippo.com/listing/asst-purser-sp-princess-cruises-08444d) | Buenos Aires | 30 Dec |
+| **Minor Hotels Europe & Americas** | [Guest Relations Manager - NH Buenos Aires City](https://joinippo.com/listing/guest-relations-manager-nh-buenos-aires-city-buenos-aires-minor-hotels-europe-and-americas-3823f0) | Buenos Aires | 30 Dec |
+| **Minor Hotels Europe & Americas** | [Organizer - Hotel por determinar](https://joinippo.com/listing/organizer-hotel-por-determinar-buenos-aires-minor-hotels-europe-and-americas-ca09f4) | Buenos Aires | 30 Dec |
+| **EY** | [Analista eventual para Valuation Capital Equipment](https://joinippo.com/listing/ey-analista-eventual-para-valuation-capital-equipment-ey-059926) | Buenos Aires | 30 Dec |
+| **Campari Group** | [Perfect Store & eRetail, Nuevos Negocios](https://joinippo.com/listing/perfect-store-and-eretail-nuevos-negocios-campari-group-18f338) | Buenos Aires | 30 Dec |
 
 ### Consulting
 
@@ -171,7 +184,7 @@ Open now on ippo: [13 jobs asking for 1 to 5 years](https://joinippo.com/ar/earl
 
 ### Law
 
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/law).
+Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/law).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -190,18 +203,17 @@ Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/ar/early
 |---|---|---|---|
 | **Zella Technologies** | [Support & Systems Engineer (Level 2 / Level 3)](https://joinippo.com/listing/support-and-systems-engineer-level-2-level-3-zella-technologies-61a495) | Córdoba | 30 Dec |
 | **OnTarget Communications** | [Aircraft Plumbing & Sanitary Systems Technician](https://joinippo.com/listing/aircraft-plumbing-and-sanitary-systems-technician-ontarget-communications-944dc2) | Buenos Aires | 30 Dec |
+| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-336951) | Buenos Aires | 30 Dec |
 | **Aspenview Technology Partners** | [Agentic Delivery Systems Engineer](https://joinippo.com/listing/agentic-delivery-systems-engineer-aspenview-technology-partners-a95b9f) | Buenos Aires | 30 Dec |
 
-### Retail, FMCG & hospitality
+### Banking & investment
 
-Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/banking_investment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Minor Hotels Europe & Americas** | [Guest Relations Manager - NH Buenos Aires City](https://joinippo.com/listing/guest-relations-manager-nh-buenos-aires-city-buenos-aires-minor-hotels-europe-and-americas-3823f0) | Buenos Aires | 30 Dec |
-| **Minor Hotels Europe & Americas** | [Organizer - Hotel por determinar](https://joinippo.com/listing/organizer-hotel-por-determinar-buenos-aires-minor-hotels-europe-and-americas-ca09f4) | Buenos Aires | 30 Dec |
-| **EY** | [Analista eventual para Valuation Capital Equipment](https://joinippo.com/listing/ey-analista-eventual-para-valuation-capital-equipment-ey-059926) | Buenos Aires | 30 Dec |
-| **Campari Group** | [Perfect Store & eRetail, Nuevos Negocios](https://joinippo.com/listing/perfect-store-and-eretail-nuevos-negocios-campari-group-18f338) | Buenos Aires | 30 Dec |
+| **Teleflex** | [Credit & Collections Assistant](https://joinippo.com/listing/credit-and-collections-assistant-teleflex-135e12) | Buenos Aires | 30 Dec |
+| **Cargill** | [CTC Ag & T NA Credit Associate Specialist](https://joinippo.com/listing/ctc-ag-and-t-na-credit-associate-specialist-cargill-7d24fa) | Rosario | 30 Dec |
 
 ### Pharma & biotech
 
@@ -214,13 +226,14 @@ Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/ar/early
 | **TransPerfect** | [Quality Assurance Partner - Life Sciences](https://joinippo.com/listing/quality-assurance-partner-life-sciences-buenos-aires-transperfect-7f8327) | Buenos Aires | 30 Dec |
 | **TransPerfect** | [Quality Assurance Representative - Life Sciences](https://joinippo.com/listing/quality-assurance-representative-life-sciences-buenos-aires-transperfect-8be9e5) | Buenos Aires | 30 Dec |
 
-### Banking & investment
+### Science & research
 
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/banking_investment).
+Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Cargill** | [CTC Ag & T NA Credit Associate Specialist](https://joinippo.com/listing/ctc-ag-and-t-na-credit-associate-specialist-cargill-7d24fa) | Rosario | 30 Dec |
+| **Umicore** | [Analista de Microbiología (Analytical Laboratory Technician) 1](https://joinippo.com/listing/analista-de-microbiologia-analytical-laboratory-technician-1-umicore-db1581) | Pilar | 30 Dec |
+| **Umicore** | [Analista de P&T (Analytical Laboratory Technician)](https://joinippo.com/listing/analista-de-p-and-t-analytical-laboratory-technician-umicore-92532b) | Pilar | 30 Dec |
 
 ### Insurance & actuarial
 
@@ -232,21 +245,15 @@ Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/ar/early
 | **Zurich** | [Coordinador de Asistencia al Viajero](https://joinippo.com/listing/coordinador-de-asistencia-al-viajero-zurich-1dc342) | Buenos Aires | 28 Jan | 30 Dec |
 | **MAPFRE** | [Suscriptor/a de Contratos de Reaseguro](https://joinippo.com/listing/suscriptor-a-de-contratos-de-reaseguro-argentina-mapfre-713d5f) | Across Argentina |  | 30 Dec |
 
-### Science & research
+### Energy & environment
 
-Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/science_research).
+Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/energy_environment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Umicore** | [Analista de P&T (Analytical Laboratory Technician)](https://joinippo.com/listing/analista-de-p-and-t-analytical-laboratory-technician-umicore-92532b) | Pilar | 30 Dec |
-
-### Public sector & policy
-
-Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/public_sector_policy).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Policy, Risk and Control (PRC) Methodology Analyst](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-analyst-ey-27206e) | Buenos Aires | 1 Jun | 30 Dec |
+| **Princess Cruises** | [Utility Dining Attendant - SP](https://joinippo.com/listing/utility-dining-attendant-sp-princess-cruises-783064) | Buenos Aires | 30 Dec |
+| **Princess Cruises** | [Utility Beverage Attendant - SP](https://joinippo.com/listing/utility-beverage-attendant-sp-princess-cruises-204e76) | Buenos Aires | 30 Dec |
+| **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-518b51) | Across Argentina | 30 Dec |
 
 ### Healthcare
 
@@ -256,6 +263,14 @@ Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/ar/early
 |---|---|---|---|---|
 | **Mindray** | [Marketing Specialist - Medical Imaging](https://joinippo.com/listing/marketing-specialist-medical-imaging-mindray-5a60ab) | Buenos Aires | 1 Feb | 30 Dec |
 | **Hire Hangar** | [Patient Coordinator](https://joinippo.com/listing/patient-coordinator-hire-hangar-e5fa24) | Buenos Aires |  | 30 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/ar/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [Policy, Risk and Control (PRC) Methodology Analyst](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-analyst-ey-27206e) | Buenos Aires | 1 Jun | 30 Dec |
 
 ### Charity & NGO
 
@@ -273,13 +288,21 @@ Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/ar/early-c
 |---|---|---|---|---|
 | **Nestlé** | [Regulatory Affairs Specialist (Veterinarios)](https://joinippo.com/listing/regulatory-affairs-specialist-veterinarios-nestle-be9e42) | Buenos Aires | 5 Jan | 30 Dec |
 
-### Energy & environment
+### Psychology & social care
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/ar/early-careers/energy_environment).
+Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/ar/early-careers/psychology_social_care).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-518b51) | Across Argentina | 30 Dec |
+| **Princess Cruises** | [Youth Staff - SP](https://joinippo.com/listing/youth-staff-sp-princess-cruises-e7bca9) | Buenos Aires | 30 Dec |
+
+### Construction & property
+
+Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/ar/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Rise Collective** | [Property Onboarding Specialist (PMS & OTA Integrations)](https://joinippo.com/listing/property-onboarding-specialist-pms-and-ota-integrations-rise-collective-c68044) | Buenos Aires | 30 Dec |
 
 ## Internships and placements
 

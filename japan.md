@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Japan 2027, in most fields
 
-**601 jobs for the first few years of a career are open in Japan on [ippo](https://joinippo.com/jp)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**623 jobs for the first few years of a career are open in Japan on [ippo](https://joinippo.com/jp)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -15,7 +15,7 @@ Open now on ippo: [9 entry-level jobs](https://joinippo.com/jp/types/entry_level
 | **Clarksons** | [Junior Commercial Shipping Analyst](https://joinippo.com/listing/junior-commercial-shipping-analyst-clarksons-d736f7) | Sales | Tokyo |  |  | 30 Dec |
 | **Emerson** | [Graduate Sales Engineer](https://joinippo.com/listing/graduate-sales-engineer-emerson-4eb830) | Software & IT | Tokyo |  |  | 30 Dec |
 | **EF / Hult** | [Operations Trainee, Educational Tours](https://joinippo.com/listing/operations-trainee-educational-tours-ef-hult-7f4280) | Operations & supply chain | Tokyo | ¥2.5M/yr | 31 Jul | 30 Dec |
-| **Harmonic Inc.** | [Network Design and Integration Engineer (Graduate Welcome)](https://joinippo.com/listing/network-design-and-integration-engineer-graduate-welcome-harmonic-inc-332b83) | Creative arts & design | Across Japan |  |  | 30 Dec |
+| **Harmonic Inc.** | [Network Design and Integration Engineer (Graduate Welcome)](https://joinippo.com/listing/network-design-and-integration-engineer-graduate-welcome-harmonic-inc-332b83) | Software & IT | Across Japan |  |  | 30 Dec |
 | **AppTweak** | [Business Development Representative, Entry-Level - 営業職](https://joinippo.com/listing/business-development-representative-entry-level-apptweak-448ba2) | Sales | Tokyo |  |  | 30 Dec |
 | **CXG** | [Operations Trainee (Part-Time)](https://joinippo.com/listing/operations-trainee-part-time-cxg-77faf1) | Operations & supply chain | Across Japan |  |  | 30 Dec |
 | **Schonfeld** | [Junior Executive Assistant](https://joinippo.com/listing/junior-executive-assistant-schonfeld-ecd0a4) | Banking & investment | Tokyo |  |  | 30 Dec |
@@ -26,42 +26,42 @@ Open now on ippo: [9 entry-level jobs](https://joinippo.com/jp/types/entry_level
 
 ### Sales
 
-Open now on ippo: [131 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/sales_business_development).
+Open now on ippo: [140 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/sales_business_development).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **GenScript** | [Sales Account Manager](https://joinippo.com/listing/sales-account-manager-japan-genscript-137c42) | Across Japan | 30 Dec |
-| **CodeRabbit** | [Sales Development Representative](https://joinippo.com/listing/sales-development-representative-japan-tokyo-coderabbit-cc1ad7) | Tokyo | 30 Dec |
-| **Checkout.com** | [Business Development Representative](https://joinippo.com/listing/business-development-representative-checkout-com-ff1046) | Tokyo | 30 Dec |
-| **B. Braun** | [Sales](https://joinippo.com/listing/sales-b-braun-d3c09c) | Tokyo | 30 Dec |
-| **AMETEK** | [Account Manager](https://joinippo.com/listing/account-manager-ametek-17a177) | Tokyo, Across Japan | 30 Dec |
-| **Anthropic** | [Business Development Representative](https://joinippo.com/listing/business-development-representative-anthropic-8fcbbc) | Tokyo | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **WASABIT株式会社** | [Tokyo Campervans - Customer Support Specialist](https://joinippo.com/listing/tokyo-campervans-customer-support-specialist-wasabit-1365d2) | Tokyo |  | 30 Dec |
+| **TransPerfect** | [Account Manager/アカウントマネジャー － 英語力生かせます！](https://joinippo.com/listing/account-manager-transperfect-27654c) | Tokyo | ¥5M/yr | 30 Dec |
+| **TransPerfect** | [Account Manager - Trial Interactive/eClinical platform](https://joinippo.com/listing/account-manager-trial-interactive-eclinical-platform-transperfect-d847e1) | Tokyo |  | 30 Dec |
+| **Veeva** | [Customer Support Associate / Specialist - Global Service Centre](https://joinippo.com/listing/customer-support-associate-specialist-global-service-centre-veeva-bbbcfd) | Tokyo |  | 30 Dec |
+| **Tanium** | [Commercial Account Executive](https://joinippo.com/listing/commercial-account-executive-tanium-83530b) | Osaka |  | 30 Dec |
+| **Suvoda** | [Travel & Customer Service Coordinator (Korean & English)](https://joinippo.com/listing/travel-and-customer-service-coordinator-korean-and-english-suvoda-01c92e) | Tokyo |  | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [99 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/technology_software).
+Open now on ippo: [108 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/technology_software).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Reflexivity** | [DevOps Engineer, Enterprise](https://joinippo.com/listing/devops-engineer-enterprise-tokyo-reflexivity-b599ff) | Tokyo | ¥13.4M–¥15.4M/yr | 30 Dec |
+| **TSMC** | [JASM - IT - User Support Engineer (6615)](https://joinippo.com/listing/jasm-it-user-support-engineer-6615-tsmc-0a46d3) | Kumamoto |  | 30 Dec |
 | **Datadog** | [Sales Engineer - Enterprise](https://joinippo.com/listing/sales-engineer-enterprise-datadog-2ce139) | Tokyo |  | 30 Dec |
 | **Novo Nordisk** | [QA Professional, Koriyama Factory](https://joinippo.com/listing/qa-professional-koriyama-factory-novo-nordisk-0d5e99) | Koriyama |  | 30 Dec |
 | **Celestica** | [Associate, IT Solutions](https://joinippo.com/listing/associate-it-solutions-celestica-168a64) | Across Japan |  | 30 Dec |
 | **Celestica** | [Associate, IT Infrastructure](https://joinippo.com/listing/associate-it-infrastructure-celestica-77d80a) | Across Japan |  | 30 Dec |
-| **TSMC** | [JASM - 品質管理エンジニア（Quality Management Engineer）](https://joinippo.com/listing/jasm-quality-management-engineer-tsmc-bbfc33) | Kumamoto | 30 Apr | 30 Dec |
-| **Avolta** | [IT POS & Infrastructure Specialist](https://joinippo.com/listing/it-pos-and-infrastructure-specialist-avolta-7f3288) | Across Japan |  | 30 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [95 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/operations_supply_chain).
+Open now on ippo: [103 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Point72** | [Administrative Assistant, 12 months Fixed Term Contract](https://joinippo.com/listing/administrative-assistant-12-months-fixed-term-contract-point72-089f05) | Across Japan |  | 30 Dec |
+| **TSMC** | [F23\_Assistant Administrator](https://joinippo.com/listing/f23-assistant-administrator-tsmc-7bbab9) | Kumamoto |  | 30 Dec |
+| **TSMC** | [JASM\_HR\_Mobility Administrative Assistant (Contractor)7750](https://joinippo.com/listing/jasm-hr-mobility-administrative-assistant-contractor-7750-tsmc-0e2e3e) | Kumamoto |  | 30 Dec |
 | **Koala** | [Marketplace Operations Specialist](https://joinippo.com/listing/marketplace-operations-specialist-koala-92c66d) | Tokyo |  | 30 Dec |
 | **International SOS** | [Operations Specialist](https://joinippo.com/listing/operations-specialist-international-sos-544f97) | Tokyo |  | 30 Dec |
 | **Getinge** | [QRC, PMS Specialist](https://joinippo.com/listing/qrc-pms-specialist-getinge-a021c5) | Tokyo | ¥5.5M–¥7.8M/yr | 30 Dec |
-| **adidas** | [Assistant Manager Originals & Lifestyle\_Wholesale](https://joinippo.com/listing/assistant-manager-originals-and-lifestyle-wholesale-adidas-5510ea) | Tokyo |  | 30 Dec |
-| **Waymo** | [Certified Operations Manager - Autonomous Vehicle Operations / 運行管理責任者（有資格者） - 自律走行車両の運行](https://joinippo.com/listing/certified-operations-manager-autonomous-vehicle-operations-waymo-af559e) | Tokyo |  | 30 Dec |
 
 ### Data & AI
 
@@ -78,16 +78,16 @@ Open now on ippo: [53 jobs asking for 1 to 5 years](https://joinippo.com/jp/earl
 
 ### Engineering
 
-Open now on ippo: [38 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/engineering).
+Open now on ippo: [46 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/engineering).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **SRM Technologies** | [Automotive Test Conductor](https://joinippo.com/listing/automotive-test-conductor-srm-technologies-383b57) | Across Japan | 30 Dec |
+| **TSMC** | [Process Engineer\_EBO](https://joinippo.com/listing/process-engineer-ebo-tsmc-5f7347) | Kumamoto | 30 Dec |
+| **TSMC** | [JASM - Quality & Reliability - Chemical Analysis Engineer (6523)](https://joinippo.com/listing/jasm-quality-and-reliability-chemical-analysis-engineer-6523-tsmc-114849) | Kumamoto | 30 Dec |
 | **ASM** | [Field Service Engineer / フィールドサービスエンジニア](https://joinippo.com/listing/field-service-engineer-asm-918c2d) | Hiroshima, Kawasaki +4 more | 30 Dec |
 | **ASM** | [Engineer, Field Service](https://joinippo.com/listing/engineer-field-service-asm-32423c) | Kumamoto | 30 Dec |
 | **Synspective** | [Satellite Systems Engineer](https://joinippo.com/listing/satellite-systems-engineer-synspective-2d95e3) | Tokyo | 30 Dec |
-| **Nearfield Instruments** | [Field Service Engineer - Semiconductor Metrology](https://joinippo.com/listing/field-service-engineer-semiconductor-metrology-japan-nearfield-instruments-b29128) | Across Japan | 30 Dec |
-| **Cherokee Federal** | [Supply Technician – SMAG Plant/COMSEC](https://joinippo.com/listing/supply-technician-smag-plant-comsec-cherokee-federal-71e27e) | Across Japan | 30 Dec |
-| **Cherokee Federal** | [Supply Technician – Deployed Support](https://joinippo.com/listing/supply-technician-deployed-support-cherokee-federal-240d52) | Across Japan | 30 Dec |
 
 ### Banking & investment
 
@@ -104,7 +104,7 @@ Open now on ippo: [35 jobs asking for 1 to 5 years](https://joinippo.com/jp/earl
 
 ### Marketing & PR
 
-Open now on ippo: [34 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/marketing_advertising_pr).
+Open now on ippo: [33 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Open now on ippo: [34 jobs asking for 1 to 5 years](https://joinippo.com/jp/earl
 
 ### Accounting & finance
 
-Open now on ippo: [31 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/accounting_finance).
+Open now on ippo: [30 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/accounting_finance).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -130,33 +130,59 @@ Open now on ippo: [31 jobs asking for 1 to 5 years](https://joinippo.com/jp/earl
 
 ### HR & recruitment
 
-Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/hr_recruitment).
+Open now on ippo: [30 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **WASABIT株式会社** | [WASABIT Remote Work - Talent Acquisition Specialist](https://joinippo.com/listing/wasabit-remote-work-talent-acquisition-specialist-wasabit-6d4824) | Tokyo |  | 30 Dec |
 | **TransPerfect** | [Vendor Manager (Vendor Recruiter) - Japanese/English speaker](https://joinippo.com/listing/vendor-manager-vendor-recruiter-japanese-english-speaker-transperfect-ddf0fd) | Tokyo | ¥4M–¥4.5M/yr | 30 Dec |
 | **Woven by Toyota** | [HR Operations Analyst](https://joinippo.com/listing/hr-operations-analyst-woven-by-toyota-7da61d) | Tokyo |  | 30 Dec |
 | **Fanatics Collectibles** | [HR Manager](https://joinippo.com/listing/hr-manager-fanatics-collectibles-c5cfed) | Tokyo |  | 30 Dec |
 | **Databricks** | [GTM Talent Sourcer (Contract)](https://joinippo.com/listing/gtm-talent-sourcer-contract-databricks-aea1b7) | Tokyo |  | 30 Dec |
 | **Cloudflare** | [People Operations Specialist, Japanese Speaker (12-months contract)](https://joinippo.com/listing/people-operations-specialist-japanese-speaker-12-months-cont-cloudflare-8cbf2a) | Tokyo |  | 30 Dec |
-| **Cloudflare** | [HR Operations Specialist, Japanese Speaker (12-months contract)](https://joinippo.com/listing/hr-operations-specialist-japanese-speaker-12-months-contract-cloudflare-4365a5) | Tokyo |  | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [27 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/consulting_strategy).
+Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Woven by Toyota** | [Business Consultant for Woven Inventor Garage Laboratory (Weekend shift)](https://joinippo.com/listing/business-consultant-for-woven-inventor-garage-laboratory-wee-woven-by-toyota-69a946) | Susono | 30 Dec |
 | **Nexus** | [Bilingual Microsoft 365 Consultant](https://joinippo.com/listing/bilingual-microsoft-365-consultant-nexus-15008e) | Tokyo | 30 Dec |
 | **Nexus** | [Salesforce Consultant](https://joinippo.com/listing/salesforce-consultant-nexus-097279) | Tokyo | 30 Dec |
 | **Woven by Toyota** | [Business Consultant for Woven Inventor Garage Laboratory](https://joinippo.com/listing/business-consultant-for-woven-inventor-garage-laboratory-woven-by-toyota-b4dab2) | Susono | 30 Dec |
-| **Woven by Toyota** | [Assistant Manager, Business Strategy & Operations](https://joinippo.com/listing/assistant-manager-business-strategy-and-operations-woven-by-toyota-cb54d7) | Tokyo | 30 Dec |
 | **Veeva** | [Consultant - Veeva QualityOne](https://joinippo.com/listing/consultant-veeva-qualityone-veeva-bff16b) | Tokyo | 30 Dec |
 | **Veeva** | [Solution Consultant](https://joinippo.com/listing/solution-consultant-veeva-54dae1) | Tokyo | 30 Dec |
 
+### Healthcare
+
+Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **International SOS** | [Healthcare Coordinating Specialist](https://joinippo.com/listing/healthcare-coordinating-specialist-international-sos-cc91c2) | Tokyo |  | 30 Dec |
+| **Amgen** | [Medical Science Liaison (Bone)](https://joinippo.com/listing/medical-science-liaison-bone-amgen-3494ca) | Tokyo |  | 30 Dec |
+| **TransPerfect** | [Business Development Executive - Trial Interactive/eClinical platform](https://joinippo.com/listing/business-development-executive-trial-interactive-eclinical-p-transperfect-b65099) | Tokyo |  | 30 Dec |
+| **Takeda** | [MSL, Japan Medical Affairs, Japan Oncology Business Unit / 日本オンコロジー事業部(JOBU) メディカルアフェアーズ部 メディカルサイエンスリエゾン](https://joinippo.com/listing/msl-japan-medical-affairs-japan-oncology-business-unit-jobu-takeda-c3d9c7) | Tokyo |  | 30 Dec |
+| **TSMC** | [Dedicated Occupational Doctor](https://joinippo.com/listing/dedicated-occupational-doctor-tsmc-64c9e8) | Kumamoto |  | 30 Dec |
+| **Lundbeck** | [Medical Science Liaison, Epilepsy](https://joinippo.com/listing/medical-science-liaison-epilepsy-lundbeck-ecb01f) | Minato-ku | 31 Mar | 30 Dec |
+
+### Science & research
+
+Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/science_research).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fitch** | [Market Research Associate, Investor Development](https://joinippo.com/listing/market-research-associate-investor-development-tokyo-fitch-a97da0) | Tokyo | 30 Dec |
+| **Element Biosciences** | [Field Applications Scientist - APJ](https://joinippo.com/listing/field-applications-scientist-apj-element-biosciences-bbeb7e) | Tokyo | 30 Dec |
+| **ASM** | [Manager I, Process Engineering R&D \| PEALD](https://joinippo.com/listing/manager-i-process-engineering-r-and-d-peald-asm-6a7297) | Tokyo, Tama | 30 Dec |
+| **Takeda** | [Specialist, Physiochemical QC Analyst, Injection / 注射剤のQC理化学試験者](https://joinippo.com/listing/specialist-physiochemical-qc-analyst-injection-qc-takeda-e331d7) | Osaka | 30 Dec |
+| **Barco** | [R&D Program Manager](https://joinippo.com/listing/r-and-d-program-manager-barco-443c76) | Tokyo | 30 Dec |
+| **Bloomberg** | [Bloomberg Intelligence APAC Capital Goods Analyst](https://joinippo.com/listing/bloomberg-intelligence-apac-capital-goods-analyst-bloomberg-022d09) | Tokyo | 30 Dec |
+
 ### Creative arts & design
 
-Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/creative_arts_design).
+Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -164,73 +190,8 @@ Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/jp/earl
 | **Woven by Toyota** | [UX/UIデザイナー・Mobility City Development](https://joinippo.com/listing/ux-ui-mobility-city-development-woven-by-toyota-ed1d9b) | Tokyo | 30 Dec |
 | **Woven by Toyota** | [UX/UI Designer, Mobility City Development](https://joinippo.com/listing/ux-ui-designer-mobility-city-development-woven-by-toyota-274518) | Tokyo | 30 Dec |
 | **Lalamove** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-lalamove-0fe8d9) | Tokyo | 30 Dec |
-| **Tenstorrent** | [Technical Program Manager SOC & Digital Design](https://joinippo.com/listing/technical-program-manager-soc-and-digital-design-tenstorrent-0af76e) | Tokyo | 30 Dec |
 | **Scopely** | [Technical Artist - Pokémon GO \| テクニカルアーティスト - ポケモンGO](https://joinippo.com/listing/technical-artist-pokemon-go-go-scopely-e72769) | Tokyo | 30 Dec |
-
-### Healthcare
-
-Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **International SOS** | [Healthcare Coordinating Specialist](https://joinippo.com/listing/healthcare-coordinating-specialist-international-sos-cc91c2) | Tokyo |  | 30 Dec |
-| **Amgen** | [Medical Science Liaison (Bone)](https://joinippo.com/listing/medical-science-liaison-bone-amgen-3494ca) | Tokyo |  | 30 Dec |
-| **Takeda** | [MSL, Japan Medical Affairs, Japan Oncology Business Unit / 日本オンコロジー事業部(JOBU) メディカルアフェアーズ部 メディカルサイエンスリエゾン](https://joinippo.com/listing/msl-japan-medical-affairs-japan-oncology-business-unit-jobu-takeda-c3d9c7) | Tokyo |  | 30 Dec |
-| **Takeda** | [Specialist, Physiochemical QC Analyst, Injection / 注射剤のQC理化学試験者](https://joinippo.com/listing/specialist-physiochemical-qc-analyst-injection-qc-takeda-e331d7) | Osaka |  | 30 Dec |
-| **TSMC** | [Dedicated Occupational Doctor](https://joinippo.com/listing/dedicated-occupational-doctor-tsmc-64c9e8) | Kumamoto |  | 30 Dec |
-| **Lundbeck** | [Medical Science Liaison, Epilepsy](https://joinippo.com/listing/medical-science-liaison-epilepsy-lundbeck-ecb01f) | Minato-ku | 31 Mar | 30 Dec |
-
-### Science & research
-
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/science_research).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Fitch** | [Market Research Associate, Investor Development](https://joinippo.com/listing/market-research-associate-investor-development-tokyo-fitch-a97da0) | Tokyo |  | 30 Dec |
-| **Element Biosciences** | [Field Applications Scientist - APJ](https://joinippo.com/listing/field-applications-scientist-apj-element-biosciences-bbeb7e) | Tokyo |  | 30 Dec |
-| **ASM** | [Manager I, Process Engineering R&D \| PEALD](https://joinippo.com/listing/manager-i-process-engineering-r-and-d-peald-asm-6a7297) | Tokyo, Tama |  | 30 Dec |
-| **Barco** | [R&D Program Manager](https://joinippo.com/listing/r-and-d-program-manager-barco-443c76) | Tokyo |  | 30 Dec |
-| **Element Solutions** | [Materials Planner](https://joinippo.com/listing/materials-planner-element-solutions-71f242) | Kawasaki | 13 Mar | 30 Dec |
-| **Bloomberg** | [Bloomberg Intelligence APAC Capital Goods Analyst](https://joinippo.com/listing/bloomberg-intelligence-apac-capital-goods-analyst-bloomberg-022d09) | Tokyo |  | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/construction_property).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Niseko Alpine Developments NISADE** | [Front Office Manager](https://joinippo.com/listing/front-office-manager-niseko-alpine-developments-nisade-f57bcf) | Across Japan | ¥4.3M–¥5.2M/yr | 30 Dec |
-| **Niseko Alpine Developments NISADE** | [Luxury Resort Villa & Condo Owner Relations](https://joinippo.com/listing/luxury-resort-villa-and-condo-owner-relations-niseko-alpine-developments-nisade-df64c5) | Niseko | ¥3.1M–¥3.8M/yr | 30 Dec |
-| **Woven by Toyota** | [Embedded SWE, AD/ADAS Architecture Design](https://joinippo.com/listing/embedded-swe-ad-adas-architecture-design-woven-by-toyota-b9b0c1) | Tokyo |  | 30 Dec |
-| **Monks** | [Associate HRBP/人事ビジネスパートナー（アソシエイト）](https://joinippo.com/listing/associate-hrbp-monks-889a40) | Tokyo |  | 30 Dec |
-| **Databricks** | [Delivery Solutions Architect](https://joinippo.com/listing/delivery-solutions-architect-databricks-dd2beb) | Tokyo |  | 30 Dec |
-| **Notion** | [Mid-Market Outcomes Architect](https://joinippo.com/listing/mid-market-outcomes-architect-notion-752510) | Tokyo |  | 30 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **International SOS** | [Lifestyle Concierge (Japanese Speaking)](https://joinippo.com/listing/lifestyle-concierge-japanese-speaking-international-sos-a1d85e) | Across Japan |  | 30 Dec |
-| **CIC** | [Event Coordinator](https://joinippo.com/listing/event-coordinator-osaka-jp-cic-f854b4) | Osaka |  | 30 Dec |
-| **Shiji Group** | [Hospitality Implementation Consultant, Daylight PMS](https://joinippo.com/listing/hospitality-implementation-consultant-daylight-pms-shiji-group-d4cd0a) | Tokyo |  | 30 Dec |
-| **Prada** | [IT Retail Business Systems Manager / Assistant Manager](https://joinippo.com/listing/it-retail-business-systems-manager-assistant-manager-prada-269b4e) | Tokyo | 31 Dec | 30 Dec |
-| **Mahle** | [Kawagoe Polymer Buyer](https://joinippo.com/listing/kawagoe-polymer-buyer-mahle-436270) | Kawagoe | 31 Dec | 30 Dec |
-| **Mahle** | [Kawagoe Plant Metal Buyer](https://joinippo.com/listing/kawagoe-plant-metal-buyer-mahle-bdc9bb) | Kawagoe | 31 Dec | 30 Dec |
-
-### Pharma & biotech
-
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/pharma_biotech).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Fortrea** | [Clinical Research Associate I](https://joinippo.com/listing/clinical-research-associate-i-fortrea-5eb315) | Tokyo | 30 Dec |
-| **Fortrea** | [Clinical Research Associate II](https://joinippo.com/listing/clinical-research-associate-ii-fortrea-f63c3e) | Tokyo | 30 Dec |
-| **Nexus** | [Pharmacovigilance Specialist（医薬品安全性監視スペシャリスト）](https://joinippo.com/listing/pharmacovigilance-specialist-nexus-d313c5) | Osaka, Tokyo | 30 Dec |
-| **HealthMinds Consulting** | [Medical Writer, Pharma Promotional Content](https://joinippo.com/listing/medical-writer-pharma-promotional-content-japan-healthminds-consulting-b9fb53) | Tokyo | 30 Dec |
-| **Takeda** | [Technical Analyst, QC EM, Injection Drug, Osaka Site Quality / 大阪工場 注射剤のEM(環境モニタリング) 技術分析者 （契約社員）](https://joinippo.com/listing/technical-analyst-qc-em-injection-drug-osaka-site-quality-em-takeda-285b2f) | Osaka | 30 Dec |
-| **Takeda** | [Associate Scientist, Analytical Development, Pharmaceutical Sciences](https://joinippo.com/listing/associate-scientist-analytical-development-pharmaceutical-sc-takeda-85b6b9) | Fujisawa | 30 Dec |
+| **Scopely** | [Technical VFX Artist - Pokémon GO \| テクニカル VFX アーティスト - ポケモンGO](https://joinippo.com/listing/technical-vfx-artist-pokemon-go-vfx-go-scopely-a13b3e) | Tokyo | 30 Dec |
 
 ### Law
 
@@ -244,6 +205,31 @@ Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/jp/early
 | **Deutsche Bank** | [AFC &amp; Compliance Officer](https://joinippo.com/listing/afc-and-amp-compliance-officer-deutsche-bank-1dcd90) | Tokyo | 30 Dec |
 | **Element Solutions** | [Regulatory Specialist](https://joinippo.com/listing/regulatory-specialist-element-solutions-16fda5) | Kawasaki | 30 Dec |
 | **Bloomberg** | [APAC Electronic Trading Compliance Officer](https://joinippo.com/listing/apac-electronic-trading-compliance-officer-bloomberg-383eb1) | Tokyo | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **International SOS** | [Lifestyle Concierge (Japanese Speaking)](https://joinippo.com/listing/lifestyle-concierge-japanese-speaking-international-sos-a1d85e) | Across Japan |  | 30 Dec |
+| **CIC** | [Event Coordinator](https://joinippo.com/listing/event-coordinator-osaka-jp-cic-f854b4) | Osaka |  | 30 Dec |
+| **Shiji Group** | [Hospitality Implementation Consultant, Daylight PMS](https://joinippo.com/listing/hospitality-implementation-consultant-daylight-pms-shiji-group-d4cd0a) | Tokyo |  | 30 Dec |
+| **Prada** | [IT Retail Business Systems Manager / Assistant Manager](https://joinippo.com/listing/it-retail-business-systems-manager-assistant-manager-prada-269b4e) | Tokyo | 31 Dec | 30 Dec |
+| **HSH** | [Assistant Manager - Reservations](https://joinippo.com/listing/assistant-manager-reservations-hsh-44225e) | Tokyo |  | 30 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/pharma_biotech).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fortrea** | [Clinical Research Associate I](https://joinippo.com/listing/clinical-research-associate-i-fortrea-5eb315) | Tokyo | 30 Dec |
+| **Fortrea** | [Clinical Research Associate II](https://joinippo.com/listing/clinical-research-associate-ii-fortrea-f63c3e) | Tokyo | 30 Dec |
+| **Nexus** | [Pharmacovigilance Specialist（医薬品安全性監視スペシャリスト）](https://joinippo.com/listing/pharmacovigilance-specialist-nexus-d313c5) | Osaka, Tokyo | 30 Dec |
+| **HealthMinds Consulting** | [Medical Writer, Pharma Promotional Content](https://joinippo.com/listing/medical-writer-pharma-promotional-content-japan-healthminds-consulting-b9fb53) | Tokyo | 30 Dec |
+| **Takeda** | [Technical Analyst, QC EM, Injection Drug, Osaka Site Quality / 大阪工場 注射剤のEM(環境モニタリング) 技術分析者 （契約社員）](https://joinippo.com/listing/technical-analyst-qc-em-injection-drug-osaka-site-quality-em-takeda-285b2f) | Osaka | 30 Dec |
+| **Takeda** | [Associate Scientist, Analytical Development, Pharmaceutical Sciences](https://joinippo.com/listing/associate-scientist-analytical-development-pharmaceutical-sc-takeda-85b6b9) | Fujisawa | 30 Dec |
 
 ### Insurance & actuarial
 
@@ -279,6 +265,16 @@ Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/jp/early
 | **Fever** | [Event Producer](https://joinippo.com/listing/event-producer-fever-755ab0) | Osaka, Across Japan +1 more | 30 Dec |
 | **Crunchyroll** | [Associate Producer I](https://joinippo.com/listing/associate-producer-i-crunchyroll-de022a) | Tokyo | 30 Dec |
 
+### Construction & property
+
+Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/construction_property).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Niseko Alpine Developments NISADE** | [Front Office Manager](https://joinippo.com/listing/front-office-manager-niseko-alpine-developments-nisade-f57bcf) | Across Japan | ¥4.3M–¥5.2M/yr | 30 Dec |
+| **Niseko Alpine Developments NISADE** | [Luxury Resort Villa & Condo Owner Relations](https://joinippo.com/listing/luxury-resort-villa-and-condo-owner-relations-niseko-alpine-developments-nisade-df64c5) | Niseko | ¥3.1M–¥3.8M/yr | 30 Dec |
+| **Monks** | [Associate HRBP/人事ビジネスパートナー（アソシエイト）](https://joinippo.com/listing/associate-hrbp-monks-889a40) | Tokyo |  | 30 Dec |
+
 ### Teaching & education
 
 Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/jp/early-careers/education_teaching).
@@ -296,9 +292,9 @@ Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/jp/early
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TSMC** | [JASM - Industrial Safety ＆ Environmental Protection - Emergency Response Center Assistant Eng (6674)](https://joinippo.com/listing/jasm-industrial-safety-and-environmental-protection-emergenc-tsmc-c367c0) | Kumamoto | 30 Dec |
 | **Synspective** | [Dynamics & Environment Modeling Engineer / ダイナミクス・環境モデリングエンジニア](https://joinippo.com/listing/dynamics-and-environment-modeling-engineer-synspective-cc0a10) | Tokyo | 30 Dec |
 | **Woven by Toyota** | [SIL Environment Development Engineer, Automated Driving](https://joinippo.com/listing/sil-environment-development-engineer-automated-driving-woven-by-toyota-be93c0) | Tokyo | 30 Dec |
-| **STACK Infrastructure** | [Critical Environment – Controls Engineer](https://joinippo.com/listing/critical-environment-controls-engineer-stack-infrastructure-aa955b) | Inzai, Tokyo | 30 Dec |
 
 ### Public sector & policy
 

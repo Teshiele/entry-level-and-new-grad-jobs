@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Chile 2027, in most fields
 
-**175 jobs for the first few years of a career are open in Chile on [ippo](https://joinippo.com/cl)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**181 jobs for the first few years of a career are open in Chile on [ippo](https://joinippo.com/cl)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -37,31 +37,31 @@ Open now on ippo: [32 jobs asking for 1 to 5 years](https://joinippo.com/cl/earl
 | **Josa Seguridad S,A** | [Guardia de Seguridad](https://joinippo.com/listing/guardia-de-seguridad-josa-seguridad-s-a-0355c9) | Santiago |  | 30 Dec |
 | **Huzzle** | [Client Success Manager - Logistics](https://joinippo.com/listing/client-success-manager-logistics-huzzle-f83a64) | Across Chile |  | 30 Dec |
 
-### Software & IT
-
-Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/technology_software).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **ANDRITZ** | [Automation & Digitalization Engineer](https://joinippo.com/listing/automation-and-digitalization-engineer-andritz-97e689) | Santiago | 1 Jan | 30 Dec |
-| **Huzzle** | [CMS Developer](https://joinippo.com/listing/cms-developer-huzzle-b6ff8f) | Across Chile |  | 30 Dec |
-| **Global66** | [Offensive Security Engineer – Red Team](https://joinippo.com/listing/offensive-security-engineer-red-team-global66-99ffed) | Santiago |  | 30 Dec |
-| **Trafilea** | [Shopify Expert](https://joinippo.com/listing/shopify-expert-trafilea-02f18d) | Santiago |  | 30 Dec |
-| **Trafilea** | [Security Engineer](https://joinippo.com/listing/security-engineer-trafilea-c5184e) | Santiago |  | 30 Dec |
-| **OnTarget Communications** | [IT Business Process Engineer - Aviation](https://joinippo.com/listing/it-business-process-engineer-aviation-ontarget-communications-f6192d) | Santiago |  | 30 Dec |
-
 ### Sales
 
-Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/sales_business_development).
+Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/sales_business_development).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Talent Sam** | [Customer Service Manager](https://joinippo.com/listing/customer-service-manager-talent-sam-57ddc3) | Santiago |  | 30 Dec |
+| **Talent Sam** | [Customer Success Manager](https://joinippo.com/listing/customer-success-manager-talent-sam-f03b7a) | Santiago |  | 30 Dec |
+| **SAMY** | [Account Manager](https://joinippo.com/listing/account-manager-samy-69a7a1) | Santiago |  | 30 Dec |
 | **Global66** | [Sales Specialist Hunter B2B](https://joinippo.com/listing/sales-specialist-hunter-b2b-global66-8e06f5) | Santiago, Las Condes |  | 30 Dec |
 | **Mindray** | [Endoscopy Sales](https://joinippo.com/listing/endoscopy-sales-mindray-53feed) | Santiago | 9 Jan | 30 Dec |
 | **24 Hours Group** | [Office- based\_CSR (Santiago de los Caballeros, DR)](https://joinippo.com/listing/office-based-csr-santiago-de-los-caballeros-dr-24-hours-group-e50199) | Santiago |  | 30 Dec |
-| **Huzzle** | [Remote Sales Development Representative - German Speaker](https://joinippo.com/listing/remote-sales-development-representative-german-speaker-huzzle-4da483) | Across Chile |  | 30 Dec |
-| **Huzzle** | [Remote Account Executive - SaaS](https://joinippo.com/listing/remote-account-executive-saas-huzzle-7b12dc) | Across Chile |  | 30 Dec |
-| **LIFULL Connect** | [Sales Executive- Hunter Chile](https://joinippo.com/listing/sales-executive-hunter-chile-lifull-connect-1abb39) | Santiago |  | 30 Dec |
+
+### Software & IT
+
+Open now on ippo: [28 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/technology_software).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Huzzle** | [CMS Developer](https://joinippo.com/listing/cms-developer-huzzle-b6ff8f) | Across Chile | 30 Dec |
+| **Global66** | [Offensive Security Engineer – Red Team](https://joinippo.com/listing/offensive-security-engineer-red-team-global66-99ffed) | Santiago | 30 Dec |
+| **Trafilea** | [Shopify Expert](https://joinippo.com/listing/shopify-expert-trafilea-02f18d) | Santiago | 30 Dec |
+| **Trafilea** | [Security Engineer](https://joinippo.com/listing/security-engineer-trafilea-c5184e) | Santiago | 30 Dec |
+| **OnTarget Communications** | [IT Business Process Engineer - Aviation](https://joinippo.com/listing/it-business-process-engineer-aviation-ontarget-communications-f6192d) | Santiago | 30 Dec |
+| **Resourceful Talent Group** | [Solutions Engineer - API & CRM Integrations](https://joinippo.com/listing/solutions-engineer-api-and-crm-integrations-resourceful-talent-group-8fe103) | Santiago | 30 Dec |
 
 ### Marketing & PR
 
@@ -69,12 +69,12 @@ Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/cl/earl
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **SAMY** | [Campaign Manager (Influencer Facing)](https://joinippo.com/listing/campaign-manager-influencer-facing-samy-154280) | Santiago | 30 Dec |
 | **Hire Hangar** | [Growth Engineer (AEO/SEO & Agentic Tools)](https://joinippo.com/listing/growth-engineer-aeo-seo-and-agentic-tools-hire-hangar-8ef57f) | Santiago | 30 Dec |
 | **Huzzle** | [Meta Ads Specialist](https://joinippo.com/listing/meta-ads-specialist-huzzle-e14374) | Across Chile | 30 Dec |
 | **David Kennedy Recruitment** | [Affiliate Manager (LATAM)](https://joinippo.com/listing/affiliate-manager-latam-david-kennedy-recruitment-d5e2f2) | Santiago, Valparaíso +1 more | 30 Dec |
 | **Power Digital** | [CPG Paid Advertising Strategist, Client Experience](https://joinippo.com/listing/cpg-paid-advertising-strategist-client-experience-power-digital-694497) | Across Chile | 30 Dec |
 | **Power Digital** | [Paid Advertising Strategist, Leadgen](https://joinippo.com/listing/paid-advertising-strategist-leadgen-power-digital-b82bd8) | Across Chile | 30 Dec |
-| **Flix** | [Offline Marketing and b2b sales manager](https://joinippo.com/listing/offline-marketing-and-b2b-sales-manager-flix-6a7a1e) | Santiago | 30 Dec |
 
 ### Data & AI
 
@@ -91,29 +91,29 @@ Open now on ippo: [13 jobs asking for 1 to 5 years](https://joinippo.com/cl/earl
 
 ### Engineering
 
-Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/engineering).
+Open now on ippo: [13 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/engineering).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Ingersoll Rand** | [Field Service Technician](https://joinippo.com/listing/field-service-technician-ingersoll-rand-86a1e9) | Santiago |  | 30 Dec |
 | **Etex** | [Process Engineer II](https://joinippo.com/listing/process-engineer-ii-etex-a4ad4b) | Maipú | 27 Feb | 30 Dec |
 | **Nestlé** | [Quality Engineer](https://joinippo.com/listing/quality-engineer-nestle-380d6a) | Graneros | 5 Jan | 30 Dec |
+| **ANDRITZ** | [Automation & Digitalization Engineer](https://joinippo.com/listing/automation-and-digitalization-engineer-andritz-97e689) | Santiago | 1 Jan | 30 Dec |
 | **OnTarget Communications** | [Aircraft Plumbing & Sanitary Systems Technician](https://joinippo.com/listing/aircraft-plumbing-and-sanitary-systems-technician-ontarget-communications-4b050b) | Santiago |  | 30 Dec |
-| **Join ready** | [SonarQube Administrator – Code Quality Engineer - Chile y Perú](https://joinippo.com/listing/sonarqube-administrator-code-quality-engineer-chile-y-peru-join-ready-cf8df9) | Santiago |  | 30 Dec |
-| **Nordex** | [Service Technician\_Antofagasta](https://joinippo.com/listing/service-technician-antofagasta-nordex-f7e1c2) | Antofagasta | 1 Jan | 30 Dec |
+| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-7d1d10) | Santiago |  | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/accounting_finance).
+Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/cl/early-careers/accounting_finance).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Mindwork** | [Encargado de Administración y Finanzas](https://joinippo.com/listing/encargado-de-administracion-y-finanzas-mindwork-94bb53) | Puerto Montt |  | 30 Dec |
-| **Mindwork** | [Coordinador de Administración y Finanzas](https://joinippo.com/listing/coordinador-de-administracion-y-finanzas-mindwork-d8edf0) | Las Condes |  | 30 Dec |
-| **Latino Legends** | [Accounting & HR Assistant](https://joinippo.com/listing/accounting-and-hr-assistant-latino-legends-b154de) | Santiago | US$1.5k–US$1.8k/mo | 30 Dec |
-| **Cabify** | [Analista Contable (Reemplazo)](https://joinippo.com/listing/analista-contable-reemplazo-cabify-73e09e) | Santiago |  | 30 Dec |
-| **SICPA** | [Accountant](https://joinippo.com/listing/accountant-sicpa-cbbd73) | Huechuraba |  | 30 Dec |
-| **RINA** | [Quality Controller](https://joinippo.com/listing/quality-controller-rina-c0b92a) | Santiago |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Mindwork** | [Encargado de Administración y Finanzas](https://joinippo.com/listing/encargado-de-administracion-y-finanzas-mindwork-94bb53) | Puerto Montt |  |  | 30 Dec |
+| **Mindwork** | [Coordinador de Administración y Finanzas](https://joinippo.com/listing/coordinador-de-administracion-y-finanzas-mindwork-d8edf0) | Las Condes |  |  | 30 Dec |
+| **Latino Legends** | [Accounting & HR Assistant](https://joinippo.com/listing/accounting-and-hr-assistant-latino-legends-b154de) | Santiago | US$1.5k–US$1.8k/mo |  | 30 Dec |
+| **Cabify** | [Analista Contable (Reemplazo)](https://joinippo.com/listing/analista-contable-reemplazo-cabify-73e09e) | Santiago |  |  | 30 Dec |
+| **SICPA** | [Accountant](https://joinippo.com/listing/accountant-sicpa-cbbd73) | Huechuraba |  |  | 30 Dec |
+| **Inchcape** | [Commercial Finance Analyst](https://joinippo.com/listing/commercial-finance-analyst-inchcape-9cab08) | Santiago |  | 3 Jan | 30 Dec |
 
 ### Creative arts & design
 
@@ -121,8 +121,8 @@ Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/cl/early
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-59eb4a) | Santiago | 30 Dec |
 | **SAMY** | [Video Editor & Motion Designer — Mid-Level](https://joinippo.com/listing/video-editor-and-motion-designer-mid-level-samy-926a65) | Santiago | 30 Dec |
-| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-7d1d10) | Santiago | 30 Dec |
 | **Power Digital** | [Media Manager, Fashion](https://joinippo.com/listing/media-manager-fashion-power-digital-56dc4c) | Across Chile | 30 Dec |
 | **Power Digital** | [Creative Quality & Compliance Specialist](https://joinippo.com/listing/creative-quality-and-compliance-specialist-power-digital-403c4b) | Across Chile | 30 Dec |
 | **Homera Health** | [Performance Ad Designer](https://joinippo.com/listing/performance-ad-designer-homera-health-a3ae63) | Across Chile | 30 Dec |

@@ -8,6 +8,7 @@
 
 - [Jobs by degree in the Philippines](https://joinippo.com/ph/degrees): 398 of the 921 first jobs and internships open in the Philippines on ippo name the degree they want. Named most often: business (191), accounting (123), information systems (109), finance (83), computer science (79).
 - [Remote entry-level jobs in the Philippines](https://joinippo.com/ph/remote-jobs): 210 remote jobs for the first years of a career are open in the Philippines on ippo, at 65 employers. 19 are for students and graduates, and 191 ask for 1 to 5 years of experience, 32 of them for up to one year. That is 23% of all first jobs and internships there, and another 18% are hybrid.
+- [Which companies in the Philippines are hiring fresh graduates?](https://joinippo.com/ph/companies-hiring-fresh-graduates): 17 employers with jobs open now in the Philippines say in the ad that fresh graduates can apply. They include Deloitte, JPMorgan Chase, Deutsche Bank, HSBC, JTI, Stolt-Nielsen, Alter Domus, Aprio, Bernhard Schulte, Financial Times, Fresh Prints, LIFULL Connect, Rebisco, Rolling Arrays. Most of these jobs are in accounting and finance, operations and supply chain and banking and investment. Of the 38 ads for first jobs that ippo has read to the end, 8 say so. 18 of the 679 ads asking for 1 to 5 years say it too.
 
 ## Graduate and entry-level jobs
 
@@ -50,7 +51,7 @@ Open now on ippo: [44 entry-level jobs](https://joinippo.com/ph/types/entry_leve
 
 ### Operations & supply chain
 
-Open now on ippo: [198 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/operations_supply_chain).
+Open now on ippo: [199 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -63,20 +64,20 @@ Open now on ippo: [198 jobs asking for 1 to 5 years](https://joinippo.com/ph/ear
 
 ### Software & IT
 
-Open now on ippo: [139 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/technology_software).
+Open now on ippo: [137 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/technology_software).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Deloitte** | [T&T Analyst - SAP BTP / ABAP Member - PH](https://joinippo.com/listing/t-and-t-analyst-sap-btp-abap-member-ph-deloitte-cd225a) | Manila | 30 Dec |
 | **Deloitte** | [T&T Consultant - Deloitte Digital (Salesforce Marketing Cloud Developer)](https://joinippo.com/listing/t-and-t-consultant-deloitte-digital-salesforce-marketing-clo-deloitte-0c4825) | Manila | 30 Dec |
-| **Unified Microsystems** | [FDAS Engineer](https://joinippo.com/listing/fdas-engineer-unified-microsystems-d511e6) | Quezon City | 30 Dec |
-| **Unified Microsystems** | [FDAS/BMS Engineer](https://joinippo.com/listing/fdas-bms-engineer-unified-microsystems-c4baf0) | Quezon City | 30 Dec |
 | **SVEN** | [Project Based Quality Assurance Specialist](https://joinippo.com/listing/project-based-quality-assurance-specialist-sven-d599f0) | Quezon City | 30 Dec |
 | **SVEN** | [Scrum Master](https://joinippo.com/listing/scrum-master-sven-478037) | Quezon City | 30 Dec |
+| **St Trinity \| Liviti** | [Zoho Developer](https://joinippo.com/listing/zoho-developer-st-trinity-liviti-ddd326) | Davao, Manila | 30 Dec |
+| **Solaire Resort** | [Product Manager, OLG](https://joinippo.com/listing/product-manager-olg-solaire-resort-0b9b4e) | Parañaque | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [134 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/accounting_finance).
+Open now on ippo: [130 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/accounting_finance).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -89,7 +90,7 @@ Open now on ippo: [134 jobs asking for 1 to 5 years](https://joinippo.com/ph/ear
 
 ### Sales
 
-Open now on ippo: [132 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/sales_business_development).
+Open now on ippo: [127 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -115,7 +116,7 @@ Open now on ippo: [65 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 
 ### Marketing & PR
 
-Open now on ippo: [60 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/marketing_advertising_pr).
+Open now on ippo: [56 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -128,7 +129,7 @@ Open now on ippo: [60 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 
 ### Consulting
 
-Open now on ippo: [51 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/consulting_strategy).
+Open now on ippo: [50 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -152,9 +153,22 @@ Open now on ippo: [36 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 | **Inspire Brands Asia** | [HR Specialist - Timekeeping and Compensation & Benefits](https://joinippo.com/listing/hr-specialist-timekeeping-and-compensation-and-benefits-inspire-brands-asia-6b0266) | Manila | 30 Dec |
 | **Full Potential Solutions** | [Talent Acquisition Associate (Project-Based) \| Volume Hiring](https://joinippo.com/listing/talent-acquisition-associate-project-based-volume-hiring-full-potential-solutions-58ff8e) | Davao | 30 Dec |
 
+### Banking & investment
+
+Open now on ippo: [32 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/banking_investment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Deloitte** | [A&A - Risk Assurance Analyst](https://joinippo.com/listing/a-and-a-risk-assurance-analyst-deloitte-433783) | Manila | 31 May | 30 Dec |
+| **Wingman Group PTY** | [Commercial Credit Analyst and Loan Processor](https://joinippo.com/listing/commercial-credit-analyst-and-loan-processor-wingman-group-pty-9df451) | Manila |  | 30 Dec |
+| **Partners Group** | [Junior Accounts Payable Specialist (Product & Investment) \| 12 months contract](https://joinippo.com/listing/junior-accounts-payable-specialist-product-and-investment-12-partners-group-22659f) | Taguig | 3 May | 30 Dec |
+| **JTI** | [Payments Specialist (Temporary)](https://joinippo.com/listing/payments-specialist-temporary-jti-34785e) | Taguig |  | 30 Dec |
+| **JTI** | [Credit & Collections Specialist](https://joinippo.com/listing/credit-and-collections-specialist-jti-5771f1) | Taguig |  | 30 Dec |
+| **B. Braun** | [Officer - Credit & Collection](https://joinippo.com/listing/officer-credit-and-collection-b-braun-97798c) | Taguig |  | 30 Dec |
+
 ### Creative arts & design
 
-Open now on ippo: [27 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/creative_arts_design).
+Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -165,44 +179,18 @@ Open now on ippo: [27 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 | **Huzzle** | [Remote Graphic Designer](https://joinippo.com/listing/remote-graphic-designer-huzzle-9a530b) | Across the Philippines | 30 Dec |
 | **Satellite Office** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-satellite-office-6dc25e) | Ortigas | 30 Dec |
 
-### Banking & investment
-
-Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/banking_investment).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Easmed Pte** | [Product Specialist (surgical portfolio)](https://joinippo.com/listing/product-specialist-surgical-portfolio-easmed-pte-a937a0) | Pasig |  | 30 Dec |
-| **Partners Group** | [Junior Accounts Payable Specialist (Product & Investment) \| 12 months contract](https://joinippo.com/listing/junior-accounts-payable-specialist-product-and-investment-12-partners-group-22659f) | Taguig | 3 May | 30 Dec |
-| **JTI** | [Payments Specialist (Temporary)](https://joinippo.com/listing/payments-specialist-temporary-jti-34785e) | Taguig |  | 30 Dec |
-| **JTI** | [Credit & Collections Specialist](https://joinippo.com/listing/credit-and-collections-specialist-jti-5771f1) | Taguig |  | 30 Dec |
-| **B. Braun** | [Officer - Credit & Collection](https://joinippo.com/listing/officer-credit-and-collection-b-braun-97798c) | Taguig |  | 30 Dec |
-| **Alter Domus** | [Depositary Manager (Mid Shift)](https://joinippo.com/listing/depositary-manager-mid-shift-alter-domus-2539de) | Taguig |  | 30 Dec |
-
 ### Engineering
 
-Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/engineering).
+Open now on ippo: [23 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/engineering).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Zella Technologies** | [Support & Systems Engineer (Level 2 / Level 3)](https://joinippo.com/listing/support-and-systems-engineer-level-2-level-3-zella-technologies-3378df) | Taguig, Manila | 30 Dec |
+| **Unified Microsystems** | [FDAS Engineer](https://joinippo.com/listing/fdas-engineer-unified-microsystems-d511e6) | Quezon City | 30 Dec |
+| **Unified Microsystems** | [FDAS/BMS Engineer](https://joinippo.com/listing/fdas-bms-engineer-unified-microsystems-c4baf0) | Quezon City | 30 Dec |
 | **Fusion Growth Partners** | [Quality Control Specialist](https://joinippo.com/listing/quality-control-specialist-fusion-growth-partners-d2e3ab) | Cebu | 30 Dec |
 | **Satellite Office** | [Solar & Battery Electrical Design Engineer](https://joinippo.com/listing/solar-and-battery-electrical-design-engineer-satellite-office-2cd8e3) | Ortigas | 30 Dec |
 | **Vertiv** | [Global Intelligent Automations Specialist](https://joinippo.com/listing/global-intelligent-automations-specialist-vertiv-513aab) | Mandaluyong | 30 Dec |
-| **Five9** | [NOC Technician](https://joinippo.com/listing/noc-technician-five9-78eebe) | Manila | 30 Dec |
-| **Enshored Inc. (External)** | [Automotive Account - Cash Clearing](https://joinippo.com/listing/automotive-account-cash-clearing-enshored-inc-external-3d9c3f) | Pasig | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **SVEN** | [Video Editor](https://joinippo.com/listing/video-editor-sven-e9ef13) | Quezon City | 30 Dec |
-| **SVEN** | [Media and Performance Strategist](https://joinippo.com/listing/media-and-performance-strategist-sven-f211c1) | Quezon City | 30 Dec |
-| **Solaire Resort** | [Media Manager, Offline](https://joinippo.com/listing/media-manager-offline-solaire-resort-680190) | Parañaque | 30 Dec |
-| **Fusion Growth Partners** | [Video Editor](https://joinippo.com/listing/video-editor-fusion-growth-partners-0ec369) | Manila, Cebu | 30 Dec |
-| **Satellite Office** | [Paid Media Manager (Meta & Google Ads) \| Fully Remote](https://joinippo.com/listing/paid-media-manager-meta-and-google-ads-fully-remote-philippi-satellite-office-ca5fae) | Ortigas | 30 Dec |
-| **WPP Media** | [Associate, Media Activation](https://joinippo.com/listing/associate-media-activation-philippines-wpp-media-65eea4) | Manila | 30 Dec |
 
 ### Cyber security
 
@@ -219,7 +207,7 @@ Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 
 ### Law
 
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/law).
+Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -230,9 +218,35 @@ Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 | **Marsh McLennan** | [Legal and Compliance Officer, GSD Manila Hub](https://joinippo.com/listing/legal-and-compliance-officer-gsd-manila-hub-marsh-mclennan-dd41c0) | Taguig | 30 Dec |
 | **Alter Domus** | [Regulatory Reporting - Officer](https://joinippo.com/listing/regulatory-reporting-officer-alter-domus-bf97ad) | Taguig | 30 Dec |
 
+### Healthcare
+
+Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Solaire Resort** | [Emergency Medical Technician](https://joinippo.com/listing/emergency-medical-technician-solaire-resort-a93263) | Quezon City | 30 Dec |
+| **Easmed Pte** | [Product Specialist (surgical portfolio)](https://joinippo.com/listing/product-specialist-surgical-portfolio-easmed-pte-a937a0) | Pasig | 30 Dec |
+| **Atticus Advisory Solutions** | [Medical Billing and Accounts Receivable Specialist](https://joinippo.com/listing/medical-billing-and-accounts-receivable-specialist-atticus-advisory-solutions-f0349b) | Pasig | 30 Dec |
+| **Aprio** | [Aprio PH - Company Nurse](https://joinippo.com/listing/aprio-ph-company-nurse-aprio-4018b4) | Clark, Makati | 30 Dec |
+| **Modena Allergy + Asthma** | [Patient Service Representative](https://joinippo.com/listing/patient-service-representative-modena-allergy-asthma-7f50de) | Laguna | 30 Dec |
+| **ClinChoice** | [Scientist, Medical Writing (MD)](https://joinippo.com/listing/scientist-medical-writing-md-clinchoice-455763) | Pasig | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **SVEN** | [Video Editor](https://joinippo.com/listing/video-editor-sven-e9ef13) | Quezon City | 30 Dec |
+| **SVEN** | [Media and Performance Strategist](https://joinippo.com/listing/media-and-performance-strategist-sven-f211c1) | Quezon City | 30 Dec |
+| **Solaire Resort** | [Media Manager, Offline](https://joinippo.com/listing/media-manager-offline-solaire-resort-680190) | Parañaque | 30 Dec |
+| **Fusion Growth Partners** | [Video Editor](https://joinippo.com/listing/video-editor-fusion-growth-partners-0ec369) | Manila, Cebu | 30 Dec |
+| **Satellite Office** | [Paid Media Manager (Meta & Google Ads) \| Fully Remote](https://joinippo.com/listing/paid-media-manager-meta-and-google-ads-fully-remote-philippi-satellite-office-ca5fae) | Ortigas | 30 Dec |
+| **WPP Media** | [Associate, Media Activation](https://joinippo.com/listing/associate-media-activation-philippines-wpp-media-65eea4) | Manila | 30 Dec |
+
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -242,19 +256,6 @@ Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 | **Holland America Line & Seabourn** | [HAL - Kitchen Asst - UPL](https://joinippo.com/listing/hal-kitchen-asst-upl-holland-america-line-and-seabourn-1f255b) | Manila |  | 30 Dec |
 | **Holland America Line & Seabourn** | [HAL - Asst Butcher - UPL](https://joinippo.com/listing/hal-asst-butcher-upl-holland-america-line-and-seabourn-92c5f2) | Manila |  | 30 Dec |
 | **OpenTable** | [Onboarding Specialist (Restaurants & Hospitality)](https://joinippo.com/listing/onboarding-specialist-restaurants-and-hospitality-opentable-5dd674) | Cebu |  | 30 Dec |
-
-### Healthcare
-
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Solaire Resort** | [Emergency Medical Technician](https://joinippo.com/listing/emergency-medical-technician-solaire-resort-a93263) | Quezon City | 30 Dec |
-| **Atticus Advisory Solutions** | [Medical Billing and Accounts Receivable Specialist](https://joinippo.com/listing/medical-billing-and-accounts-receivable-specialist-atticus-advisory-solutions-f0349b) | Pasig | 30 Dec |
-| **Aprio** | [Aprio PH - Company Nurse](https://joinippo.com/listing/aprio-ph-company-nurse-aprio-4018b4) | Clark, Makati | 30 Dec |
-| **Modena Allergy + Asthma** | [Patient Service Representative](https://joinippo.com/listing/patient-service-representative-modena-allergy-asthma-7f50de) | Laguna | 30 Dec |
-| **ClinChoice** | [Scientist, Medical Writing (MD)](https://joinippo.com/listing/scientist-medical-writing-md-clinchoice-455763) | Pasig | 30 Dec |
-| **Fortrea** | [Medical Contact Center Assistant I](https://joinippo.com/listing/medical-contact-center-assistant-i-fortrea-05c28a) | Pasig | 30 Dec |
 
 ### Construction & property
 
@@ -269,19 +270,6 @@ Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/ph/earl
 | **Rise Collective** | [Property Onboarding Specialist (PMS & OTA Integrations)](https://joinippo.com/listing/property-onboarding-specialist-pms-and-ota-integrations-rise-collective-fe97d6) | Manila | 30 Dec |
 | **Outsourced Staff** | [Contracts Administrator (Commercial Construction and Fit-out)](https://joinippo.com/listing/contracts-administrator-commercial-construction-and-fit-out-outsourced-staff-2081cd) | Across the Philippines | 30 Dec |
 
-### Teaching & education
-
-Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/education_teaching).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **goFLUENT** | [ESL Quality Analyst](https://joinippo.com/listing/esl-quality-analyst-gofluent-d2aeff) | Quezon City | 30 Dec |
-| **Full Potential Solutions** | [Trainer \| Telco](https://joinippo.com/listing/trainer-telco-full-potential-solutions-965dc6) | Davao | 30 Dec |
-| **Full Potential Solutions** | [Trainer \| Omnichannel Telco](https://joinippo.com/listing/trainer-omnichannel-telco-full-potential-solutions-0467ab) | Davao | 30 Dec |
-| **Cartrack** | [Product Trainer](https://joinippo.com/listing/product-trainer-cartrack-7e86b3) | Makati | 30 Dec |
-| **Bernhard Schulte Shipmanagement** | [Training Superintendent – Technical (On-Call) \| MARINA IGF Instructor/Assessor](https://joinippo.com/listing/training-superintendent-technical-on-call-marina-igf-instruc-bernhard-schulte-shipmanageme-09e684) | Manila | 30 Dec |
-| **Indie Campers** | [Global Support Trainer](https://joinippo.com/listing/global-support-trainer-indie-campers-6a9357) | Manila | 30 Dec |
-
 ### Science & research
 
 Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/science_research).
@@ -291,6 +279,19 @@ Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/ph/early
 | **Cargill** | [QC Analyst](https://joinippo.com/listing/qc-analyst-cargill-c6f582) | General Santos |  | 30 Dec |
 | **Johnsonville** | [R&D Specialist II (J&F)](https://joinippo.com/listing/r-and-d-specialist-ii-j-and-f-johnsonville-6ba195) | Caloocan | 17 Jan | 30 Dec |
 | **Dedale Intelligence** | [Network Research Associate](https://joinippo.com/listing/davao-network-research-associate-dedale-intelligence-050365) | Davao |  | 30 Dec |
+
+### Teaching & education
+
+Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/education_teaching).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **goFLUENT** | [ESL Quality Analyst](https://joinippo.com/listing/esl-quality-analyst-gofluent-d2aeff) | Quezon City | 30 Dec |
+| **Full Potential Solutions** | [Trainer \| Telco](https://joinippo.com/listing/trainer-telco-full-potential-solutions-965dc6) | Davao | 30 Dec |
+| **Full Potential Solutions** | [Trainer \| Omnichannel Telco](https://joinippo.com/listing/trainer-omnichannel-telco-full-potential-solutions-0467ab) | Davao | 30 Dec |
+| **Cartrack** | [Product Trainer](https://joinippo.com/listing/product-trainer-cartrack-7e86b3) | Makati | 30 Dec |
+| **Bernhard Schulte Shipmanagement** | [Training Superintendent – Technical (On-Call) \| MARINA IGF Instructor/Assessor](https://joinippo.com/listing/training-superintendent-technical-on-call-marina-igf-instruc-bernhard-schulte-shipmanageme-09e684) | Manila | 30 Dec |
+| **Indie Campers** | [Global Support Trainer](https://joinippo.com/listing/global-support-trainer-indie-campers-6a9357) | Manila | 30 Dec |
 
 ### Energy & environment
 
@@ -305,15 +306,13 @@ Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/ph/early
 
 ### Insurance & actuarial
 
-Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/insurance_actuarial).
+Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/ph/early-careers/insurance_actuarial).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Deloitte** | [A&A - Risk Assurance Analyst](https://joinippo.com/listing/a-and-a-risk-assurance-analyst-deloitte-433783) | Manila | 31 May | 30 Dec |
-| **Fresh Prints** | [Commercial Lines Insurance Specialist (Risk Team Support Member)](https://joinippo.com/listing/commercial-lines-insurance-specialist-risk-team-support-memb-fresh-prints-3f6cd7) | Manila |  | 30 Dec |
-| **Marsh McLennan** | [Catastrophe Analyst](https://joinippo.com/listing/catastrophe-analyst-marsh-mclennan-920f5d) | Taguig |  | 30 Dec |
-| **adidas** | [Inventory Control/Claims Specialist](https://joinippo.com/listing/inventory-control-claims-specialist-adidas-c1f45b) | Manila |  | 30 Dec |
-| **Citi** | [Quality Assurance Analyst - Enterprise End User Computing (EUC), Officer](https://joinippo.com/listing/quality-assurance-analyst-enterprise-end-user-computing-euc-citi-a8c2fd) | Taguig |  | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fresh Prints** | [Commercial Lines Insurance Specialist (Risk Team Support Member)](https://joinippo.com/listing/commercial-lines-insurance-specialist-risk-team-support-memb-fresh-prints-3f6cd7) | Manila | 30 Dec |
+| **Marsh McLennan** | [Catastrophe Analyst](https://joinippo.com/listing/catastrophe-analyst-marsh-mclennan-920f5d) | Taguig | 30 Dec |
+| **adidas** | [Inventory Control/Claims Specialist](https://joinippo.com/listing/inventory-control-claims-specialist-adidas-c1f45b) | Manila | 30 Dec |
 
 ### Public sector & policy
 

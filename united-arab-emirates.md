@@ -9,6 +9,7 @@
 ## Good to know
 
 - [Jobs by degree in the UAE](https://joinippo.com/ae/degrees): 627 of the 1,330 first jobs and internships open in the UAE on ippo name the degree they want. Named most often: business (232), engineering (121), finance (94), electrical engineering (85), mechanical engineering (81).
+- [Which companies in the UAE are hiring fresh graduates?](https://joinippo.com/ae/companies-hiring-fresh-graduates): 11 employers with jobs open now in the UAE say in the ad that fresh graduates can apply. They include KPMG, Wood, Third Bridge, Abu Dhabi Islamic Bank, BeWunder Turnkey Projects Contracting, EDGE Group, Emirates NBD, Honeywell, Loft Orbital Solutions, Marsh, Tamara. 13 of these 14 jobs are for Emiratis only. Of the 25 ads for first jobs that ippo has read to the end, 5 say so. 4 of the 1,013 ads asking for 1 to 5 years say it too.
 - [Could I live and work in Dubai? Visa, take-home pay after a room, and open jobs](https://joinippo.com/ae/living/dubai): Yes, comfortably in a shared apartment. You'd take home about AED 10,000 a month after tax. A typical room is AED 3,150, which leaves about AED 6,850 for travel, food and everything else.
 
 ## Graduate and entry-level jobs
@@ -25,7 +26,7 @@ Open now on ippo: [37 entry-level jobs](https://joinippo.com/ae/types/entry_leve
 | **GHD** | [Graduate Civil Engineer](https://joinippo.com/listing/graduate-civil-engineer-ghd-12bc05) | Engineering | Abu Dhabi |  | 26 Dec |
 | **GHD** | [Graduate Architect](https://joinippo.com/listing/graduate-architect-ghd-fecaca) | Construction & property | Abu Dhabi |  | 26 Dec |
 | **Emirates Global Aluminium** | [National Trainee - Operations](https://joinippo.com/listing/national-trainee-operations-emirates-global-aluminium-f28908) | Operations & supply chain | Abu Dhabi | 31 Dec | 24 Dec |
-| **ENGIE** | [Junior Desalination Engineer](https://joinippo.com/listing/junior-desalination-engineer-engie-348da5) | Software & IT | Dubai |  | 24 Dec |
+| **ENGIE** | [Junior Desalination Engineer](https://joinippo.com/listing/junior-desalination-engineer-engie-348da5) | Engineering | Dubai |  | 24 Dec |
 | **Mott MacDonald** | [Graduate Mechanical Engineer](https://joinippo.com/listing/graduate-mechanical-engineer-mott-macdonald-1cffa4) | Engineering | Abu Dhabi | 5 Feb | 24 Dec |
 | **Mott MacDonald** | [Graduate Civil Engineer](https://joinippo.com/listing/graduate-civil-engineer-mott-macdonald-627025) | Engineering | Abu Dhabi | 5 Feb | 24 Dec |
 | **Third Bridge** | [HR and Operations Associate - UAE National](https://joinippo.com/listing/hr-and-operations-associate-uae-national-third-bridge-9958cd) | HR & recruitment | Dubai |  | 23 Dec |
@@ -42,8 +43,8 @@ Open now on ippo: [37 entry-level jobs](https://joinippo.com/ae/types/entry_leve
 | **AMANA.** | [Jr. Cost Control Engineer](https://joinippo.com/listing/jr-cost-control-engineer-amana-690527) | Software & IT | Dubai |  | 20 Dec |
 | **WSP** | [Graduate Consultant – Creative AV](https://joinippo.com/listing/graduate-consultant-creative-av-wsp-874b8f) | Creative arts & design | Dubai, Sharjah |  | 20 Dec |
 | **WSP** | [Graduate Engineer- Mechanical \_Emirati National](https://joinippo.com/listing/graduate-engineer-mechanical-emirati-national-wsp-51161f) | Engineering | Sharjah, Dubai |  | 20 Dec |
-| **Wood** | [Graduate Instrumentation & Control Engineer - UAE Nationals](https://joinippo.com/listing/graduate-instrumentation-and-control-engineer-uae-nationals-wood-605868) | Software & IT | Dubai |  | 20 Dec |
-| **Wood** | [Graduate Instrument & Control Engineer (UAE National)](https://joinippo.com/listing/graduate-instrument-and-control-engineer-uae-national-wood-6ea0c0) | Software & IT | Abu Dhabi | 31 Dec | 20 Dec |
+| **Wood** | [Graduate Instrumentation & Control Engineer - UAE Nationals](https://joinippo.com/listing/graduate-instrumentation-and-control-engineer-uae-nationals-wood-605868) | Engineering | Dubai |  | 20 Dec |
+| **Wood** | [Graduate Instrument & Control Engineer (UAE National)](https://joinippo.com/listing/graduate-instrument-and-control-engineer-uae-national-wood-6ea0c0) | Engineering | Abu Dhabi | 31 Dec | 20 Dec |
 | **Standard Chartered** | [Graduate Venture](https://joinippo.com/listing/graduate-venture-standard-chartered-137c92) | Banking & investment | Dubai |  | 19 Dec |
 | **Standard Chartered** | [Finance Graduate 2026 (UAE National only)](https://joinippo.com/listing/finance-graduate-2026-uae-national-only-standard-chartered-a7dd53) | Accounting & finance | Dubai |  | 19 Dec |
 | **HSBC** | [Relationship Management - Corporate and Institutional Banking - Graduate](https://joinippo.com/listing/relationship-management-corporate-and-institutional-banking-hsbc-ec0f6b) | Banking & investment | Dubai | 31 Jan | 19 Dec |
@@ -52,7 +53,7 @@ Open now on ippo: [37 entry-level jobs](https://joinippo.com/ae/types/entry_leve
 
 ### Operations & supply chain
 
-Open now on ippo: [233 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/operations_supply_chain).
+Open now on ippo: [246 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -78,20 +79,33 @@ Open now on ippo: [171 jobs asking for 1 to 5 years](https://joinippo.com/ae/ear
 
 ### Engineering
 
-Open now on ippo: [133 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/engineering).
+Open now on ippo: [160 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/engineering).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Amazon** | [Controls Engineer, EMEA Controls, DCC Communities](https://joinippo.com/listing/controls-engineer-emea-controls-dcc-communities-amazon-a6ec2b) | Abu Dhabi |  | 30 Dec |
+| **Amazon** | [Facilities Coordinator , Reliability Maintenance Engineering RME](https://joinippo.com/listing/facilities-coordinator-reliability-maintenance-engineering-r-amazon-cba635) | Dubai |  | 30 Dec |
 | **NAFFCO** | [AC Technician](https://joinippo.com/listing/ac-technician-naffco-e9a7c2) | Dubai |  | 30 Dec |
 | **United Al Saqer Group** | [Service Advisor \| Autoplus Automotive](https://joinippo.com/listing/service-advisor-autoplus-automotive-al-ain-united-al-saqer-group-10410b) | Al Ain |  | 30 Dec |
 | **United Al Saqer Group** | [ELV Assistant Technician](https://joinippo.com/listing/elv-assistant-technician-united-al-saqer-group-604aa2) | Abu Dhabi |  | 30 Dec |
 | **IHG** | [A/C Technician - InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa](https://joinippo.com/listing/a-c-technician-intercontinental-ras-al-khaimah-mina-al-arab-ihg-e7e0d2) | Ras Al Khaimah | 29 Jan | 30 Dec |
-| **Kerzner International** | [Technician, Mason](https://joinippo.com/listing/technician-mason-kerzner-international-367172) | Dubai | 29 Jan | 30 Dec |
-| **EDGE Group** | [Test Engineer, Test Imaging (Optical Instrumentation)](https://joinippo.com/listing/test-engineer-test-imaging-optical-instrumentation-edge-group-b03c81) | Abu Dhabi | 1 Feb | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [102 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Sacoor Brothers** | [Learning & Development Specialist - Arabic Speaker](https://joinippo.com/listing/learning-and-development-specialist-arabic-speaker-sacoor-brothers-a3c37f) | Dubai |  | 30 Dec |
+| **Premier Inn Middle East** | [Arabic Receptionist - Dubai International Airport](https://joinippo.com/listing/arabic-receptionist-dubai-international-airport-premier-inn-middle-east-930eb3) | Dubai |  | 30 Dec |
+| **Premier Inn Middle East** | [Receptionist - Dubai International Airport](https://joinippo.com/listing/receptionist-dubai-international-airport-premier-inn-middle-east-f93a3c) | Dubai |  | 30 Dec |
+| **Exotic Colors By MAYSARi** | [Retail Sales Representative](https://joinippo.com/listing/retail-sales-representative-exotic-colors-by-maysari-13c220) | Abu Dhabi | AED 2.4k–AED 2.5k/mo | 30 Dec |
+| **Chalhoub Group** | [Beauty Consultant - Faces, Mall of the Emirates (Emiratisation)](https://joinippo.com/listing/beauty-consultant-faces-mall-of-the-emirates-emiratisation-chalhoub-group-eef7e1) | Dubai |  | 30 Dec |
+| **Chalhoub Group** | [Associate - Merchandise Planning](https://joinippo.com/listing/associate-merchandise-planning-chalhoub-group-44dfdd) | Dubai |  | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [113 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/technology_software).
+Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/technology_software).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -102,35 +116,9 @@ Open now on ippo: [113 jobs asking for 1 to 5 years](https://joinippo.com/ae/ear
 | **Unified Microsystems** | [Helpdesk Manager](https://joinippo.com/listing/helpdesk-manager-unified-microsystems-fd697e) | Dubai |  | 30 Dec |
 | **Tech First Gulf** | [Presales Engineer – ALE Networking & UC](https://joinippo.com/listing/presales-engineer-ale-networking-and-uc-tech-first-gulf-2bc457) | Dubai |  | 30 Dec |
 
-### Retail, FMCG & hospitality
-
-Open now on ippo: [100 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Sacoor Brothers** | [Learning & Development Specialist - Arabic Speaker](https://joinippo.com/listing/learning-and-development-specialist-arabic-speaker-sacoor-brothers-a3c37f) | Dubai |  |  | 30 Dec |
-| **Premier Inn Middle East** | [Arabic Receptionist - Dubai International Airport](https://joinippo.com/listing/arabic-receptionist-dubai-international-airport-premier-inn-middle-east-930eb3) | Dubai |  |  | 30 Dec |
-| **Premier Inn Middle East** | [Receptionist - Dubai International Airport](https://joinippo.com/listing/receptionist-dubai-international-airport-premier-inn-middle-east-f93a3c) | Dubai |  |  | 30 Dec |
-| **Exotic Colors By MAYSARi** | [Retail Sales Representative](https://joinippo.com/listing/retail-sales-representative-exotic-colors-by-maysari-13c220) | Abu Dhabi | AED 2.4k–AED 2.5k/mo |  | 30 Dec |
-| **Chalhoub Group** | [Associate - Merchandise Planning](https://joinippo.com/listing/associate-merchandise-planning-chalhoub-group-44dfdd) | Dubai |  |  | 30 Dec |
-| **Wynn Al Marjan Island** | [Analyst - Revenue Management](https://joinippo.com/listing/analyst-revenue-management-wynn-al-marjan-island-c4e326) | UAE-wide or remote |  | 17 Jan | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [78 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Amazon** | [Instock Manager, Strategic Initiatives, MENA](https://joinippo.com/listing/instock-manager-strategic-initiatives-mena-amazon-5da013) | Dubai |  | 30 Dec |
-| **Chalhoub Group** | [Beauty Consultant - Faces, Mall of the Emirates (Emiratisation)](https://joinippo.com/listing/beauty-consultant-faces-mall-of-the-emirates-emiratisation-chalhoub-group-eef7e1) | Dubai |  | 30 Dec |
-| **Chalhoub Group** | [Full-Time Beauty Consultant, Faces - Dubai Hills (Emiratisation)](https://joinippo.com/listing/full-time-beauty-consultant-faces-dubai-hills-emiratisation-chalhoub-group-1173a9) | Dubai |  | 30 Dec |
-| **Tether Operations** | [Expansion Strategy Manager (100% REMOTE)](https://joinippo.com/listing/expansion-strategy-manager-100-remote-tether-operations-5c16c1) | Dubai |  | 30 Dec |
-| **SEHA** | [Consultant Pediatric Vascular Surgery (SKMC)](https://joinippo.com/listing/consultant-pediatric-vascular-surgery-skmc-seha-78fe36) | Abu Dhabi |  | 30 Dec |
-| **SEHA** | [Consultant Paediatric Genetic Metabolic (Tawam Hospital)](https://joinippo.com/listing/consultant-paediatric-genetic-metabolic-tawam-hospital-seha-44ac47) | UAE-wide or remote | 30 Jan | 30 Dec |
-
 ### Marketing & PR
 
-Open now on ippo: [77 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/marketing_advertising_pr).
+Open now on ippo: [76 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -143,7 +131,7 @@ Open now on ippo: [77 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 
 ### Banking & investment
 
-Open now on ippo: [73 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/banking_investment).
+Open now on ippo: [72 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/banking_investment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -156,7 +144,7 @@ Open now on ippo: [73 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 
 ### Healthcare
 
-Open now on ippo: [67 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/healthcare_nursing).
+Open now on ippo: [71 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -167,22 +155,35 @@ Open now on ippo: [67 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 | **Advantage Medical Staffing** | [General Practitioner – Aesthetic Medicine](https://joinippo.com/listing/general-practitioner-aesthetic-medicine-dubai-uae-advantage-medical-staffing-2fb556) | Dubai |  |  | 30 Dec |
 | **Talabat** | [Advisor-Health and Safety](https://joinippo.com/listing/advisor-health-and-safety-talabat-61c4df) | UAE-wide or remote |  |  | 30 Dec |
 
-### Accounting & finance
+### Consulting
 
-Open now on ippo: [66 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/accounting_finance).
+Open now on ippo: [67 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **United Al Saqer Group** | [Inventory Controller](https://joinippo.com/listing/inventory-controller-united-al-saqer-group-0808a2) | Abu Dhabi |  | 30 Dec |
+| **Amazon** | [Instock Manager, Strategic Initiatives, MENA](https://joinippo.com/listing/instock-manager-strategic-initiatives-mena-amazon-5da013) | Dubai |  | 30 Dec |
+| **Tether Operations** | [Expansion Strategy Manager (100% REMOTE)](https://joinippo.com/listing/expansion-strategy-manager-100-remote-tether-operations-5c16c1) | Dubai |  | 30 Dec |
+| **SEHA** | [Consultant Pediatric Vascular Surgery (SKMC)](https://joinippo.com/listing/consultant-pediatric-vascular-surgery-skmc-seha-78fe36) | Abu Dhabi |  | 30 Dec |
+| **SEHA** | [Consultant Paediatric Genetic Metabolic (Tawam Hospital)](https://joinippo.com/listing/consultant-paediatric-genetic-metabolic-tawam-hospital-seha-44ac47) | UAE-wide or remote | 30 Jan | 30 Dec |
+| **WSP** | [Consultant - Aviation Planning](https://joinippo.com/listing/consultant-aviation-planning-wsp-b7d75b) | Dubai |  | 30 Dec |
+| **General Civil Aviation Authority** | [Specialist - Strategic Safety & Performance](https://joinippo.com/listing/specialist-strategic-safety-and-performance-general-civil-aviation-authority-138ff6) | Dubai | 14 Jan | 30 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [54 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/accounting_finance).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
 | **Danube** | [Accountant](https://joinippo.com/listing/accountant-danube-296b3b) | Dubai | 30 Jan | 30 Dec |
 | **Keolis** | [Accountant](https://joinippo.com/listing/accountant-keolis-8a8ac6) | Dubai | 4 Jan | 30 Dec |
 | **Cedar Group** | [Engagement Manager - Financial Services (Arabic Speaker)](https://joinippo.com/listing/engagement-manager-financial-services-arabic-speaker-cedar-group-31a4d2) | Dubai |  | 30 Dec |
 | **Emperor** | [Finance Manager](https://joinippo.com/listing/finance-manager-dubai-emperor-2e3984) | Dubai |  | 30 Dec |
 | **Chalhoub Group** | [Analyst - FP&A (6-month temporary contract)](https://joinippo.com/listing/analyst-fp-and-a-6-month-temporary-contract-chalhoub-group-cbce3e) | Dubai |  | 30 Dec |
+| **Chalhoub Group** | [Associate - Finance](https://joinippo.com/listing/associate-finance-chalhoub-group-49842d) | Dubai |  | 30 Dec |
 
 ### Construction & property
 
-Open now on ippo: [49 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/construction_property).
+Open now on ippo: [51 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/construction_property).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -195,7 +196,7 @@ Open now on ippo: [49 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 
 ### Teaching & education
 
-Open now on ippo: [44 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/education_teaching).
+Open now on ippo: [47 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/education_teaching).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -206,31 +207,18 @@ Open now on ippo: [44 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 | **NAFFCO** | [Fire Instructor](https://joinippo.com/listing/fire-instructor-naffco-357e44) | Dubai |  | 30 Dec |
 | **JA Resorts & Hotels** | [Shooting Instructor](https://joinippo.com/listing/shooting-instructor-ja-resorts-and-hotels-aec811) | Dubai |  | 30 Dec |
 
-### Creative arts & design
-
-Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **JA Resorts & Hotels** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-ja-resorts-and-hotels-ed9c2a) | Dubai | 30 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-8aba8e) | Abu Dhabi, Dubai | 30 Dec |
-| **Stillfront** | [Saudi- Creative Strategist \[Creative Marketing\] Contractual 6 Months](https://joinippo.com/listing/saudi-creative-strategist-creative-marketing-contractual-6-m-stillfront-0a61d4) | Abu Dhabi, Dubai | 30 Dec |
-| **NAFFCO** | [Design Engineer (Solid Works) – Ambulance & Special Vehicles Conversion](https://joinippo.com/listing/design-engineer-solid-works-ambulance-and-special-vehicles-c-naffco-ad20e7) | Dubai | 30 Dec |
-| **NAFFCO** | [Design Engineer - Data Center](https://joinippo.com/listing/design-engineer-data-center-naffco-6fc83f) | Dubai | 30 Dec |
-| **Emperor** | [Animator (Fixed-Term Contract)](https://joinippo.com/listing/animator-fixed-term-contract-emperor-203bc2) | Dubai | 30 Dec |
-
 ### HR & recruitment
 
 Open now on ippo: [34 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/hr_recruitment).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Exotic Colors By MAYSARi** | [HR Officer](https://joinippo.com/listing/hr-officer-exotic-colors-by-maysari-b8c7ce) | Abu Dhabi | AED 3.5k/mo |  | 30 Dec |
-| **Nationwide Middle East Properties** | [Talent Performance Specialist](https://joinippo.com/listing/talent-performance-specialist-nationwide-middle-east-properties-f8057b) | Abu Dhabi | AED 5k–AED 7k/mo |  | 30 Dec |
-| **ITP Media Group** | [Talent Acquisition Coordinator](https://joinippo.com/listing/talent-acquisition-coordinator-itp-media-group-9edf5b) | Dubai |  |  | 30 Dec |
-| **NEXT Ventures** | [Performance Management Manager](https://joinippo.com/listing/performance-management-manager-next-ventures-a6d8f4) | Dubai |  |  | 30 Dec |
-| **Talabat** | [Analyst-Group Human Resources](https://joinippo.com/listing/analyst-group-human-resources-talabat-7fcadc) | UAE-wide or remote |  |  | 30 Dec |
-| **Ajman University** | [Talent Acquisition Officer - Open for All Nationalities](https://joinippo.com/listing/talent-acquisition-officer-open-for-all-nationalities-ajman-university-5368aa) | UAE-wide or remote |  | 30 Jan | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Exotic Colors By MAYSARi** | [HR Officer](https://joinippo.com/listing/hr-officer-exotic-colors-by-maysari-b8c7ce) | Abu Dhabi | AED 3.5k/mo | 30 Dec |
+| **Nationwide Middle East Properties** | [Talent Performance Specialist](https://joinippo.com/listing/talent-performance-specialist-nationwide-middle-east-properties-f8057b) | Abu Dhabi | AED 5k–AED 7k/mo | 30 Dec |
+| **ITP Media Group** | [Talent Acquisition Coordinator](https://joinippo.com/listing/talent-acquisition-coordinator-itp-media-group-9edf5b) | Dubai |  | 30 Dec |
+| **Chalhoub Group** | [Beauty Consultant - Al Ain Talent Pipeline](https://joinippo.com/listing/beauty-consultant-al-ain-talent-pipeline-chalhoub-group-987ca5) | Al Ain |  | 30 Dec |
+| **NEXT Ventures** | [Performance Management Manager](https://joinippo.com/listing/performance-management-manager-next-ventures-a6d8f4) | Dubai |  | 30 Dec |
+| **Talabat** | [Analyst-Group Human Resources](https://joinippo.com/listing/analyst-group-human-resources-talabat-7fcadc) | UAE-wide or remote |  | 30 Dec |
 
 ### Data & AI
 
@@ -244,6 +232,19 @@ Open now on ippo: [31 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 | **ALBA CARS** | [Assistant Marketing Coordinator – Digital Marketing & AI](https://joinippo.com/listing/assistant-marketing-coordinator-digital-marketing-and-ai-alba-cars-ec5ffb) | Dubai | AED 6k–AED 8k/mo |  | 30 Dec |
 | **Tether Operations** | [AI Researcher (100% remote - Worldwide)](https://joinippo.com/listing/ai-researcher-100-remote-worldwide-tether-operations-c79417) | Abu Dhabi |  |  | 30 Dec |
 | **RAKBANK** | [Analyst-BI Developer](https://joinippo.com/listing/analyst-bi-developer-rakbank-ad0d28) | Dubai |  | 30 Dec | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **JA Resorts & Hotels** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-ja-resorts-and-hotels-ed9c2a) | Dubai | 30 Dec |
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-8aba8e) | Abu Dhabi, Dubai | 30 Dec |
+| **Stillfront** | [Saudi- Creative Strategist \[Creative Marketing\] Contractual 6 Months](https://joinippo.com/listing/saudi-creative-strategist-creative-marketing-contractual-6-m-stillfront-0a61d4) | Abu Dhabi, Dubai | 30 Dec |
+| **Emperor** | [Animator (Fixed-Term Contract)](https://joinippo.com/listing/animator-fixed-term-contract-emperor-203bc2) | Dubai | 30 Dec |
+| **BBI** | [UI/UX Designer](https://joinippo.com/listing/ui-ux-designer-bbi-432517) | Dubai | 30 Dec |
+| **Ninjas in Pyjamas** | [Jr. Graphic Designer](https://joinippo.com/listing/jr-graphic-designer-ninjas-in-pyjamas-5d2f79) | Abu Dhabi | 30 Dec |
 
 ### Law
 
@@ -260,7 +261,7 @@ Open now on ippo: [21 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 
 ### Science & research
 
-Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/science_research).
+Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/science_research).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -269,19 +270,7 @@ Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 | **NMC Healthcare** | [Specialist - ENT](https://joinippo.com/listing/specialist-ent-nmc-healthcare-89873d) | Abu Dhabi |  | 30 Dec |
 | **NMC Healthcare** | [Specialist - Endocrinology](https://joinippo.com/listing/specialist-endocrinology-nmc-healthcare-c62f08) | Abu Dhabi, Al Ain |  | 30 Dec |
 | **Wood** | [Site Materials Administrator](https://joinippo.com/listing/site-materials-administrator-wood-8308a3) | Abu Dhabi | 23 Jan | 30 Dec |
-| **Loft Orbital Solutions** | [Materials Planner](https://joinippo.com/listing/materials-planner-loft-orbital-solutions-1f8130) | Abu Dhabi |  | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **GEC Media Group** | [CIO Engagement & B2B Outreach Executive – META](https://joinippo.com/listing/cio-engagement-and-b2b-outreach-executive-meta-gec-media-group-341508) | Dubai |  | 30 Dec |
-| **ITP Media Group** | [Digital & Social Media Assistant Editor - Yacht Style Arabia](https://joinippo.com/listing/digital-and-social-media-assistant-editor-yacht-style-arabia-itp-media-group-15fd8c) | Dubai |  | 30 Dec |
-| **ITP Media Group** | [Deputy Editor](https://joinippo.com/listing/deputy-editor-itp-media-group-90d8c4) | Dubai |  | 30 Dec |
-| **Aldar Education** | [Receptionist - Aldar Education (UAEN -Immediate Joiner)](https://joinippo.com/listing/receptionist-aldar-education-uaen-immediate-joiner-aldar-education-5fbdaa) | Abu Dhabi | 2 Jan | 30 Dec |
-| **Aldar Education** | [Admin Assistant - UAE National - Pearl British Academy - Immediate Start](https://joinippo.com/listing/admin-assistant-uae-national-pearl-british-academy-immediate-aldar-education-58e2a8) | Abu Dhabi | 30 Jan | 24 Dec |
+| **EDGE Group** | [Materials Engineer II - Alloy Development & Computational Design](https://joinippo.com/listing/materials-engineer-ii-alloy-development-and-computational-de-edge-group-fe8a03) | Abu Dhabi | 1 Mar | 30 Dec |
 
 ### Psychology & social care
 
@@ -289,51 +278,12 @@ Open now on ippo: [17 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Intelligent Solutions** | [Clinical Psychologist](https://joinippo.com/listing/clinical-psychologist-intelligent-solutions-78de99) | Dubai |  | 30 Dec |
 | **NMC Healthcare** | [Clinical Psychologist - NMC ProVita Abu Dhabi](https://joinippo.com/listing/clinical-psychologist-nmc-provita-abu-dhabi-nmc-healthcare-fe4d02) | Abu Dhabi |  | 30 Dec |
+| **Mediclinic** | [Clinical Psychologist](https://joinippo.com/listing/clinical-psychologist-mediclinic-135468) | UAE-wide or remote | 8 Jan | 30 Dec |
 | **Mediclinic** | [Case Manager - IVF](https://joinippo.com/listing/case-manager-ivf-mediclinic-578654) | Dubai | 1 Jan | 30 Dec |
-| **Mediclinic** | [Clinical Psychologist - Women's Mental Health](https://joinippo.com/listing/clinical-psychologist-women-s-mental-health-mediclinic-08fdf4) | UAE-wide or remote | 31 Dec | 30 Dec |
 | **International Community Schools** | [Social Worker – Al Manhal](https://joinippo.com/listing/social-worker-al-manhal-international-community-schools-91ea89) | Abu Dhabi |  | 24 Dec |
 | **PureHealth** | [Applied Behavioural Analyst](https://joinippo.com/listing/applied-behavioural-analyst-fa-eutv-saasfaprod1-7a4c24) | Abu Dhabi |  | 24 Dec |
-| **SEHA** | [Clinical Social Worker - Special Need/Arabic (Al Dhafra)](https://joinippo.com/listing/clinical-social-worker-special-need-arabic-al-dhafra-seha-8a5cbf) | Abu Dhabi |  | 24 Dec |
-
-### Pharma & biotech
-
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/pharma_biotech).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Intelligent Solutions** | [Clinical Psychologist](https://joinippo.com/listing/clinical-psychologist-intelligent-solutions-78de99) | Dubai |  | 30 Dec |
-| **Ajman University** | [Clinical Pharmacy Instructor](https://joinippo.com/listing/clinical-pharmacy-instructor-ajman-university-020f9b) | Ajman | 30 Dec | 30 Dec |
-| **Aster DM Healthcare** | [Unit In Charge.Operations.Aster Pharmacies Group LLC](https://joinippo.com/listing/unit-in-charge-operations-aster-pharmacies-group-llc-aster-dm-healthcare-0f52a7) | Dubai |  | 30 Dec |
-| **SSMC** | [Clinical Coder-Coding](https://joinippo.com/listing/clinical-coder-coding-ssmc-b6141b) | Abu Dhabi | 9 Jan | 30 Dec |
-| **NMC Healthcare** | [Clinical Dietitian - NMC Royal Hospital Khalifa City](https://joinippo.com/listing/clinical-dietitian-nmc-royal-hospital-khalifa-city-abu-dhabi-nmc-healthcare-895f24) | Abu Dhabi |  | 30 Dec |
-| **Mediclinic** | [Clinical Psychologist](https://joinippo.com/listing/clinical-psychologist-mediclinic-135468) | UAE-wide or remote | 8 Jan | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/energy_environment).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Burjline Builders** | [Sales Engineer – Renewable Energy/Business Development Manager](https://joinippo.com/listing/sales-engineer-renewable-energy-business-development-manager-burjline-builders-3be292) | Dubai |  | 30 Dec |
-| **UKF Academic** | [PhD Holders in Marine Environmental Science](https://joinippo.com/listing/phd-holders-in-marine-environmental-science-ukf-academic-a56588) | UAE-wide or remote | 15 Jan | 30 Dec |
-| **DNV** | [Project Manager - Renewable Energy (UAE Nationals Only)](https://joinippo.com/listing/project-manager-renewable-energy-uae-nationals-only-dnv-f4ec50) | Dubai | 31 Dec | 30 Dec |
-| **Marsh McLennan** | [Oliver Wyman - Associate - Energy and Natural Resources - Dubai/Riyadh](https://joinippo.com/listing/oliver-wyman-associate-energy-and-natural-resources-dubai-ri-marsh-mclennan-0af378) | Dubai |  | 30 Dec |
-| **Kerzner International** | [Technician 3, Waterpark MEP - Atlantis the Palm](https://joinippo.com/listing/technician-3-waterpark-mep-atlantis-the-palm-kerzner-international-ecbfe1) | Dubai | 31 Dec | 24 Dec |
-| **Kerzner International** | [Technician 3, Water Quality - Atlantis the Palm](https://joinippo.com/listing/technician-3-water-quality-atlantis-the-palm-kerzner-international-5906af) | Dubai | 31 Dec | 24 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/insurance_actuarial).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Intelligent Solutions** | [Broker Relations Manager](https://joinippo.com/listing/broker-relations-manager-intelligent-solutions-3102c4) | Dubai |  | 30 Dec |
-| **ALBA CARS** | [Finance & Insurance (F&I) Agent – Automotive Showroom](https://joinippo.com/listing/finance-and-insurance-f-and-i-agent-automotive-showroom-alba-cars-057a2c) | Dubai | AED 3k–AED 3.5k/mo | 30 Dec |
-| **Weatherford** | [Quality Control and Assurance Specialist](https://joinippo.com/listing/quality-control-and-assurance-specialist-weatherford-025e13) | Dubai |  | 30 Dec |
-| **American Hospital** | [Quality Assurance – Call Center](https://joinippo.com/listing/quality-assurance-call-center-american-hospital-12f65c) | Dubai |  | 30 Dec |
-| **McDermott** | [Associate QHSES Assurance Specialist](https://joinippo.com/listing/associate-qhses-assurance-specialist-mcdermott-d7ead0) | Dubai |  | 30 Dec |
-| **Marsh McLennan** | [Aviation and Aerospace Insurance Broker](https://joinippo.com/listing/aviation-and-aerospace-insurance-broker-marsh-mclennan-4d90f6) | Dubai |  | 30 Dec |
 
 ### Cyber security
 
@@ -347,6 +297,42 @@ Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/ae/earl
 | **University of Aldhaid** | [Information Security Specialist](https://joinippo.com/listing/information-security-specialist-university-of-aldhaid-5403a7) | Sharjah | 29 Nov | 30 Dec |
 | **AD Ports Group** | [Analyst - Information Security](https://joinippo.com/listing/analyst-information-security-ad-ports-group-1586a1) | Abu Dhabi | 31 Dec | 30 Dec |
 | **du** | [Network and Security Engineer (UAEN only)](https://joinippo.com/listing/network-and-security-engineer-uaen-only-du-85c1d6) | Dubai |  | 30 Dec |
+
+### Energy & environment
+
+Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/energy_environment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Burjline Builders** | [Sales Engineer – Renewable Energy/Business Development Manager](https://joinippo.com/listing/sales-engineer-renewable-energy-business-development-manager-burjline-builders-3be292) | Dubai |  | 30 Dec |
+| **UKF Academic** | [PhD Holders in Marine Environmental Science](https://joinippo.com/listing/phd-holders-in-marine-environmental-science-ukf-academic-a56588) | UAE-wide or remote | 15 Jan | 30 Dec |
+| **DNV** | [Project Manager - Renewable Energy (UAE Nationals Only)](https://joinippo.com/listing/project-manager-renewable-energy-uae-nationals-only-dnv-f4ec50) | Dubai | 31 Dec | 30 Dec |
+| **Marsh McLennan** | [Oliver Wyman - Associate - Energy and Natural Resources - Dubai/Riyadh](https://joinippo.com/listing/oliver-wyman-associate-energy-and-natural-resources-dubai-ri-marsh-mclennan-0af378) | Dubai |  | 30 Dec |
+| **Kerzner International** | [Technician 3, Waterpark MEP - Atlantis the Palm](https://joinippo.com/listing/technician-3-waterpark-mep-atlantis-the-palm-kerzner-international-ecbfe1) | Dubai | 31 Dec | 24 Dec |
+| **Kerzner International** | [Technician 3, Water Quality - Atlantis the Palm](https://joinippo.com/listing/technician-3-water-quality-atlantis-the-palm-kerzner-international-5906af) | Dubai | 31 Dec | 24 Dec |
+
+### Media & journalism
+
+Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **GEC Media Group** | [CIO Engagement & B2B Outreach Executive – META](https://joinippo.com/listing/cio-engagement-and-b2b-outreach-executive-meta-gec-media-group-341508) | Dubai | 30 Dec |
+| **ITP Media Group** | [Digital & Social Media Assistant Editor - Yacht Style Arabia](https://joinippo.com/listing/digital-and-social-media-assistant-editor-yacht-style-arabia-itp-media-group-15fd8c) | Dubai | 30 Dec |
+| **ITP Media Group** | [Deputy Editor](https://joinippo.com/listing/deputy-editor-itp-media-group-90d8c4) | Dubai | 30 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/ae/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Intelligent Solutions** | [Broker Relations Manager](https://joinippo.com/listing/broker-relations-manager-intelligent-solutions-3102c4) | Dubai |  |  | 30 Dec |
+| **ALBA CARS** | [Finance & Insurance (F&I) Agent – Automotive Showroom](https://joinippo.com/listing/finance-and-insurance-f-and-i-agent-automotive-showroom-alba-cars-057a2c) | Dubai | AED 3k–AED 3.5k/mo |  | 30 Dec |
+| **Marsh McLennan** | [Aviation and Aerospace Insurance Broker](https://joinippo.com/listing/aviation-and-aerospace-insurance-broker-marsh-mclennan-4d90f6) | Dubai |  |  | 30 Dec |
+| **Marsh McLennan** | [Client Relationship Management Analyst – Trade Credit Insurance (Dubai - UAE National)](https://joinippo.com/listing/client-relationship-management-analyst-trade-credit-insuranc-marsh-mclennan-9056fb) | Dubai |  |  | 30 Dec |
+| **Mashreq** | [Insurance Specialist.RBG - Insurance Sales.41.Retail Banking Group](https://joinippo.com/listing/insurance-specialist-rbg-insurance-sales-41-retail-banking-g-mashreq-9f8632) | UAE-wide or remote |  | 10 Feb | 24 Dec |
+| **Allianz** | [Care Advisor- Emiratization](https://joinippo.com/listing/care-advisor-emiratization-allianz-3b3bd3) | Dubai |  |  | 24 Dec |
 
 ### Public sector & policy
 
@@ -365,7 +351,6 @@ Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/ae/early
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **University of Aldhaid** | [Agricultural Engineering Technician](https://joinippo.com/listing/agricultural-engineering-technician-university-of-aldhaid-5d84c7) | Sharjah | 25 Oct | 30 Dec |
-| **Secret Gardens** | [Agriculture Engineer](https://joinippo.com/listing/agriculture-engineer-secret-gardens-fc9fa0) | Dubai |  | 24 Dec |
 
 ## Internships and placements
 
@@ -381,19 +366,6 @@ Open now on ippo: [2 summer internships](https://joinippo.com/ae/fields/banking_
 | **Standard Chartered** | [Transaction Services Intern UAE 2027 (UAE National)](https://joinippo.com/listing/transaction-services-intern-uae-2027-uae-national-standard-chartered-fe7eab) | Dubai | 19 Dec |
 | **Citi** | [Services - Summer Analyst, UAE - Dubai, 2027 (UAE Nationals ONLY)](https://joinippo.com/listing/services-summer-analyst-uae-dubai-2027-uae-nationals-only-citi-dfcf62) | Dubai | 19 Dec |
 | **Qube Research & Technologies** | [2027 - Internship, Software Engineering and Quantitative Development](https://joinippo.com/listing/2027-internship-software-engineering-and-quantitative-develo-qube-research-and-technologie-1a97d7) | Dubai | 19 Dec |
-
-### Software & IT
-
-Open now on ippo: [4 summer internships](https://joinippo.com/ae/fields/technology_software/summer_internship), [5 internships](https://joinippo.com/ae/fields/technology_software/internship), [1 placement year](https://joinippo.com/ae/fields/technology_software/placement_year), [1 research internship](https://joinippo.com/ae/fields/technology_software/research_internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Salesforce** | [Tech Sales Internship-Arabic Market](https://joinippo.com/listing/tech-sales-internship-arabic-market-salesforce-805fbb) | Dubai | 20 Dec |
-| **Amazon** | [Data Center Technician - 2027 Internship](https://joinippo.com/listing/data-center-technician-2027-internship-amazon-d0f44b) | Dubai | 20 Dec |
-| **Amazon** | [Data Center Engineering Operations - 2027 Internship, DCEO](https://joinippo.com/listing/data-center-engineering-operations-2027-internship-dceo-amazon-f3f57f) | Dubai | 20 Dec |
-| **Mastercard** | [Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)](https://joinippo.com/listing/product-management-intern-summer-2027-dubai-uae-uae-national-mastercard-c1a95b) | UAE-wide or remote | 19 Dec |
-| **Tether Operations** | [Research Engineer Intern (Multimodal LLM)](https://joinippo.com/listing/research-engineer-intern-multimodal-llm-tether-operations-ef38fa) | Dubai, Abu Dhabi | 19 Dec |
-| **Bybit** | [Database Reliability Engineer Intern](https://joinippo.com/listing/database-reliability-engineer-intern-bybit-ea2920) | Abu Dhabi | 19 Dec |
 
 ### Operations & supply chain
 
@@ -418,6 +390,19 @@ Open now on ippo: [1 summer internship](https://joinippo.com/ae/fields/sales_bus
 | **Tamara** | [Merchant Acquisition Intern](https://joinippo.com/listing/merchant-acquisition-intern-tamara-871e74) | Abu Dhabi, Dubai | 22 Dec |
 | **Amazon** | [AWS Commercial Sales Internship (UAE National with a Family Book)](https://joinippo.com/listing/aws-commercial-sales-internship-uae-national-with-a-family-b-amazon-bb8039) | Dubai | 20 Dec |
 | **qlub** | [Sales Intern](https://joinippo.com/listing/sales-intern-qlub-qlub-0c5786) | Dubai | 19 Dec |
+
+### Software & IT
+
+Open now on ippo: [3 summer internships](https://joinippo.com/ae/fields/technology_software/summer_internship), [4 internships](https://joinippo.com/ae/fields/technology_software/internship), [1 placement year](https://joinippo.com/ae/fields/technology_software/placement_year), [1 research internship](https://joinippo.com/ae/fields/technology_software/research_internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Salesforce** | [Tech Sales Internship-Arabic Market](https://joinippo.com/listing/tech-sales-internship-arabic-market-salesforce-805fbb) | Dubai | 20 Dec |
+| **Amazon** | [Data Center Technician - 2027 Internship](https://joinippo.com/listing/data-center-technician-2027-internship-amazon-d0f44b) | Dubai | 20 Dec |
+| **Mastercard** | [Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)](https://joinippo.com/listing/product-management-intern-summer-2027-dubai-uae-uae-national-mastercard-c1a95b) | UAE-wide or remote | 19 Dec |
+| **Tether Operations** | [Research Engineer Intern (Multimodal LLM)](https://joinippo.com/listing/research-engineer-intern-multimodal-llm-tether-operations-ef38fa) | Dubai, Abu Dhabi | 19 Dec |
+| **Bybit** | [Database Reliability Engineer Intern](https://joinippo.com/listing/database-reliability-engineer-intern-bybit-ea2920) | Abu Dhabi | 19 Dec |
+| **Asula Labs** | [Software Engineer: Intern/New Grad](https://joinippo.com/listing/software-engineer-intern-new-grad-asula-084e7f) | Dubai | 19 Dec |
 
 ### Retail, FMCG & hospitality
 
@@ -476,6 +461,15 @@ Open now on ippo: [2 internships](https://joinippo.com/ae/fields/consulting_stra
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Standard Chartered** | [Strategic Advisory & Solutions Intern UAE 2027 (UAE National)](https://joinippo.com/listing/strategic-advisory-and-solutions-intern-uae-2027-uae-nationa-standard-chartered-2a3b0a) | Dubai | 19 Dec |
+
+### Engineering
+
+Open now on ippo: [1 summer internship](https://joinippo.com/ae/fields/engineering/summer_internship), [1 internship](https://joinippo.com/ae/fields/engineering/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Data Center Engineering Operations - 2027 Internship, DCEO](https://joinippo.com/listing/data-center-engineering-operations-2027-internship-dceo-amazon-f3f57f) | Dubai | 20 Dec |
+| **Amazon** | [Data Center Infra Engineer - 2027 Internship](https://joinippo.com/listing/data-center-infra-engineer-2027-internship-amazon-bf2f0b) | Dubai | 20 Dec |
 
 ### Construction & property
 

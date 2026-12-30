@@ -24,9 +24,9 @@ Open now on ippo: [39 entry-level jobs](https://joinippo.com/se/types/entry_leve
 | **Incluso** | [Junior Chemical Engineer](https://joinippo.com/listing/junior-chemical-engineer-incluso-739bc7) | Software & IT | Lund |  | 30 Dec |
 | **Nordic Investin Group** | [Junior Accountant Vendor Ledger](https://joinippo.com/listing/junior-accountant-vendor-ledger-nordic-investin-group-1c21b0) | Accounting & finance | Gothenburg |  | 30 Dec |
 | **Svevia** | [Trainee Laboratorie-ingenjör](https://joinippo.com/listing/trainee-laboratorie-ingenjor-svevia-a237a0) | Science & research | Across Sweden |  | 30 Dec |
-| **Svevia** | [Trainee Platschef](https://joinippo.com/listing/trainee-platschef-svevia-aa92ed) | Retail, FMCG & hospitality | Across Sweden |  | 30 Dec |
+| **Svevia** | [Trainee Platschef](https://joinippo.com/listing/trainee-platschef-svevia-aa92ed) | Construction & property | Across Sweden |  | 30 Dec |
 | **Combine** | [Junior analytisk ingenjör elektro/ data/ mekatronik/ fysik](https://joinippo.com/listing/junior-analytisk-ingenjor-elektro-data-mekatronik-fysik-combine-b57836) | Data & AI | Gothenburg |  | 30 Dec |
-| **Knightec Group Sweden** | [Junior Mekanikkonstruktör](https://joinippo.com/listing/junior-mekanikkonstruktor-knightec-group-sweden-e3e19f) | Creative arts & design | Across Sweden |  | 30 Dec |
+| **Knightec Group Sweden** | [Junior Mekanikkonstruktör](https://joinippo.com/listing/junior-mekanikkonstruktor-knightec-group-sweden-e3e19f) | Engineering | Across Sweden |  | 30 Dec |
 | **Elite Hotels** | [Junior In House Sales Agent – Elite Hotel Frost](https://joinippo.com/listing/junior-in-house-sales-agent-elite-hotel-frost-kiruna-elite-hotels-fbfe20) | Sales | Kiruna |  | 30 Dec |
 | **Zurich** | [Student Underwriting Assistant \| Property](https://joinippo.com/listing/student-underwriting-assistant-property-zurich-13987e) | Insurance & actuarial | Stockholm | 30 Jan | 30 Dec |
 | **GKN Aerospace** | [Global Graduate Program IT](https://joinippo.com/listing/global-graduate-program-it-gkn-aerospace-f7ba4c) | Software & IT | Trollhättan | 18 Feb | 30 Dec |
@@ -63,7 +63,7 @@ Open now on ippo: [176 jobs asking for 1 to 5 years](https://joinippo.com/se/ear
 
 ### Operations & supply chain
 
-Open now on ippo: [96 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/operations_supply_chain).
+Open now on ippo: [99 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Open now on ippo: [96 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 
 ### Sales
 
-Open now on ippo: [81 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/sales_business_development).
+Open now on ippo: [80 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Open now on ippo: [81 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 
 ### Engineering
 
-Open now on ippo: [62 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/engineering).
+Open now on ippo: [65 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/engineering).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -113,19 +113,6 @@ Open now on ippo: [59 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 | **Kustom** | [Data Engineer](https://joinippo.com/listing/data-engineer-kustom-e937c3) | Stockholm | 30 Dec |
 | **Knightec Group Sweden** | [Software Engineer - Cloud & AI](https://joinippo.com/listing/software-engineer-cloud-and-ai-knightec-group-sweden-a18f49) | Stockholm | 30 Dec |
 
-### Creative arts & design
-
-Open now on ippo: [42 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Peak Performance** | [Design Specialist](https://joinippo.com/listing/design-specialist-peak-performance-490dbd) | Stockholm | 30 Dec |
-| **Kurppa Hosk** | [Creative Team](https://joinippo.com/listing/creative-team-kurppa-hosk-74e411) | Stockholm | 30 Dec |
-| **Knightec Group Sweden** | [Mekanikkonstruktör inom produktionsutveckling](https://joinippo.com/listing/mekanikkonstruktor-inom-produktionsutveckling-knightec-group-sweden-819570) | Karlskrona | 30 Dec |
-| **Knightec Group Sweden** | [Projektledare inom produktion](https://joinippo.com/listing/projektledare-inom-produktion-knightec-group-sweden-c9a1ba) | Gothenburg | 30 Dec |
-| **Justera Group** | [Design Engineer](https://joinippo.com/listing/design-engineer-justera-group-b6054c) | Stockholm | 30 Dec |
-| **Justera Group** | [CMF Designer](https://joinippo.com/listing/cmf-designer-justera-group-8eb18f) | Gothenburg | 30 Dec |
-
 ### Marketing & PR
 
 Open now on ippo: [35 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/marketing_advertising_pr).
@@ -141,7 +128,7 @@ Open now on ippo: [35 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 
 ### Accounting & finance
 
-Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/accounting_finance).
+Open now on ippo: [28 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/accounting_finance).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -165,18 +152,18 @@ Open now on ippo: [27 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 | **Knightec Group Sweden** | [Konsult inom Compliance & Management](https://joinippo.com/listing/konsult-inom-compliance-and-management-knightec-group-sweden-15e2ea) | Linköping | 30 Dec |
 | **Knightec Group Sweden** | [Konsult och Projektledare - Stationer och ställverk](https://joinippo.com/listing/konsult-och-projektledare-stationer-och-stallverk-knightec-group-sweden-66165f) | Stockholm | 30 Dec |
 
-### Consulting
+### Creative arts & design
 
-Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/consulting_strategy).
+Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Medius** | [Functional Consultant](https://joinippo.com/listing/functional-consultant-medius-710c68) | Gothenburg, Linköping +1 more | 30 Dec |
-| **Leyton** | [Technical Consultant((R&D Tax Credits)](https://joinippo.com/listing/technical-consultant-r-and-d-tax-credits-leyton-9ddf2f) | Stockholm | 30 Dec |
-| **KFX HR-partner** | [Lösningsarkitekt till Brejn Consulting](https://joinippo.com/listing/losningsarkitekt-till-brejn-consulting-kfx-hr-partner-131ed1) | Sundsvall | 30 Dec |
-| **Together Tech** | [Elektronikkonstruktör, Stockholm](https://joinippo.com/listing/elektronikkonstruktor-stockholm-together-tech-a7e414) | Stockholm, Linköping | 30 Dec |
-| **Together Tech** | [Produktionstekniker till flyg- och försvarsindustrin](https://joinippo.com/listing/produktionstekniker-till-flyg-och-forsvarsindustrin-linkopin-together-tech-1f4478) | Linköping | 30 Dec |
-| **Hästens** | [Strategic Purchaser](https://joinippo.com/listing/strategic-purchaser-hastens-98e802) | Across Sweden | 30 Dec |
+| **Peak Performance** | [Design Specialist](https://joinippo.com/listing/design-specialist-peak-performance-490dbd) | Stockholm | 30 Dec |
+| **Kurppa Hosk** | [Creative Team](https://joinippo.com/listing/creative-team-kurppa-hosk-74e411) | Stockholm | 30 Dec |
+| **Justera Group** | [CMF Designer](https://joinippo.com/listing/cmf-designer-justera-group-8eb18f) | Gothenburg | 30 Dec |
+| **Hitta Jobbet** | [Företagssäljare B2B till NordDesign – Skåne eller Göteborg](https://joinippo.com/listing/foretagssaljare-b2b-till-norddesign-skane-eller-goteborg-hitta-jobbet-97ea25) | Malmö and Skåne, Gothenburg | 30 Dec |
+| **Infinity IT Consulting** | [UX Designer till globalt företag](https://joinippo.com/listing/ux-designer-till-globalt-foretag-infinity-it-consulting-61bc7d) | Örebro | 30 Dec |
+| **Framna** | [Product Designer](https://joinippo.com/listing/product-designer-framna-6cfb8f) | Gothenburg | 30 Dec |
 
 ### HR & recruitment
 
@@ -190,6 +177,19 @@ Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/se/earl
 | **Infinity IT Consulting** | [HR-konsult - Rekrytering](https://joinippo.com/listing/hr-konsult-rekrytering-infinity-it-consulting-3b1120) | Gävle | 30 Dec |
 | **FläktGroup** | [HR-Generalist](https://joinippo.com/listing/hr-generalist-flaktgroup-2d2661) | Jönköping | 30 Dec |
 | **Nordic Investin Group** | [Junior Talent Operations Coordinator](https://joinippo.com/listing/junior-talent-operations-coordinator-nordic-investin-group-0b35e0) | Stockholm | 30 Dec |
+
+### Consulting
+
+Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Medius** | [Functional Consultant](https://joinippo.com/listing/functional-consultant-medius-710c68) | Gothenburg, Linköping +1 more | 30 Dec |
+| **Leyton** | [Technical Consultant((R&D Tax Credits)](https://joinippo.com/listing/technical-consultant-r-and-d-tax-credits-leyton-9ddf2f) | Stockholm | 30 Dec |
+| **KFX HR-partner** | [Lösningsarkitekt till Brejn Consulting](https://joinippo.com/listing/losningsarkitekt-till-brejn-consulting-kfx-hr-partner-131ed1) | Sundsvall | 30 Dec |
+| **Together Tech** | [Elektronikkonstruktör, Stockholm](https://joinippo.com/listing/elektronikkonstruktor-stockholm-together-tech-a7e414) | Stockholm, Linköping | 30 Dec |
+| **Together Tech** | [Produktionstekniker till flyg- och försvarsindustrin](https://joinippo.com/listing/produktionstekniker-till-flyg-och-forsvarsindustrin-linkopin-together-tech-1f4478) | Linköping | 30 Dec |
+| **Funnel** | [Measurement Consultant](https://joinippo.com/listing/measurement-consultant-funnel-04bccd) | Stockholm | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
@@ -249,18 +249,6 @@ Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/se/early
 | **Citi** | [Banking, Commercial Banking, Full Time Analyst, Stockholm - Sweden 2027](https://joinippo.com/listing/banking-commercial-banking-full-time-analyst-stockholm-swede-citi-6effbe) | Stockholm | SEK 700k–SEK 900k/yr |  | 30 Dec |
 | **Nordea** | [Associate Credit Analyst](https://joinippo.com/listing/associate-credit-analyst-nordea-7c796d) | Malmö |  | 31 Dec | 30 Dec |
 
-### Construction & property
-
-Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/construction_property).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Grand Hotel Saltsjöbaden** | [Facility Manager](https://joinippo.com/listing/facility-manager-grand-hotel-saltsjobaden-9d1c50) | Across Sweden | 30 Dec |
-| **Four FM AB** | [Facility Coordinator \| Fokus på kontorsservice](https://joinippo.com/listing/facility-coordinator-fokus-pa-kontorsservice-four-fm-ab-031678) | Stockholm | 30 Dec |
-| **Rider Levett Bucknall** | [Associate (Construction Scheduler)](https://joinippo.com/listing/associate-construction-scheduler-rider-levett-bucknall-1722b3) | Stockholm | 30 Dec |
-| **Databricks** | [Delivery Solutions Architect](https://joinippo.com/listing/delivery-solutions-architect-databricks-00b438) | Stockholm | 30 Dec |
-| **Legora** | [Solutions Architect](https://joinippo.com/listing/solutions-architect-stockholm-legora-8bf1ea) | Stockholm | 30 Dec |
-
 ### Media & journalism
 
 Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/media_journalism_publishing).
@@ -268,16 +256,6 @@ Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/se/early
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Puig** | [Digital Media & Advocacy Manager](https://joinippo.com/listing/digital-media-and-advocacy-manager-puig-aca0fd) | Stockholm | 27 Jan | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/energy_environment).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Polestar** | [Environmental Sustainability Specialist](https://joinippo.com/listing/environmental-sustainability-specialist-sweden-polestar-27c346) | Gothenburg |  | 30 Dec |
-| **Adven Group** | [Concept Manager, Energy Production Solutions](https://joinippo.com/listing/concept-manager-energy-production-solutions-adven-group-cc0650) | Stockholm | 3 Jan | 30 Dec |
-| **Westinghouse** | [Work environment Coordinator](https://joinippo.com/listing/work-environment-coordinator-westinghouse-41c34b) | Västerås |  | 30 Dec |
 
 ### Healthcare
 
@@ -288,6 +266,16 @@ Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/se/early
 | **Haeger & Carlsson \| Executive Search & Interim AB** | [Medical Science Liaison (MSL), Sweden - Idorsia](https://joinippo.com/listing/medical-science-liaison-msl-sweden-idorsia-haeger-and-carlsson-executive-search-and-interi-fb9cda) | Stockholm | 30 Dec |
 | **Aleris Sverige** | [Patientsäkerhetssjuksköterska till Basal hemsjukvård](https://joinippo.com/listing/patientsakerhetssjukskoterska-till-basal-hemsjukvard-aleris-sverige-7046c6) | Across Sweden | 30 Dec |
 | **KUKA** | [Health & Safety Manager](https://joinippo.com/listing/health-and-safety-manager-kuka-87b4f7) | Boxholm | 30 Dec |
+
+### Construction & property
+
+Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Grand Hotel Saltsjöbaden** | [Facility Manager](https://joinippo.com/listing/facility-manager-grand-hotel-saltsjobaden-9d1c50) | Across Sweden | 30 Dec |
+| **Four FM AB** | [Facility Coordinator \| Fokus på kontorsservice](https://joinippo.com/listing/facility-coordinator-fokus-pa-kontorsservice-four-fm-ab-031678) | Stockholm | 30 Dec |
+| **Rider Levett Bucknall** | [Associate (Construction Scheduler)](https://joinippo.com/listing/associate-construction-scheduler-rider-levett-bucknall-1722b3) | Stockholm | 30 Dec |
 
 ### Teaching & education
 
@@ -305,6 +293,15 @@ Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/se/early
 |---|---|---|---|
 | **Hästens** | [Quality & Claims Specialist - Quality Management](https://joinippo.com/listing/quality-and-claims-specialist-quality-management-hastens-16be0c) | Across Sweden | 30 Dec |
 | **SiriusPoint** | [Insurance Program Manager](https://joinippo.com/listing/insurance-program-manager-siriuspoint-198930) | Stockholm | 30 Dec |
+
+### Energy & environment
+
+Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/se/early-careers/energy_environment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Polestar** | [Environmental Sustainability Specialist](https://joinippo.com/listing/environmental-sustainability-specialist-sweden-polestar-27c346) | Gothenburg |  | 30 Dec |
+| **Adven Group** | [Concept Manager, Energy Production Solutions](https://joinippo.com/listing/concept-manager-energy-production-solutions-adven-group-cc0650) | Stockholm | 3 Jan | 30 Dec |
 
 ### Agriculture & veterinary
 

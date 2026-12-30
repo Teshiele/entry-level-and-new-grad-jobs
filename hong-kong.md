@@ -9,6 +9,7 @@
 ## Good to know
 
 - [Jobs by degree in Hong Kong](https://joinippo.com/hk/degrees): 263 of the 623 first jobs and internships open in Hong Kong on ippo name the degree they want. Named most often: business (94), computer science (87), finance (60), engineering (50), maths (42).
+- [Which companies in Hong Kong are hiring fresh graduates?](https://joinippo.com/hk/companies-hiring-fresh-graduates): 14 employers with jobs open now in Hong Kong say in the ad that fresh graduates can apply. They include HSBC, ASMPT, nahc.io, HAECO, Lidl, DACHSER, EF / Hult, Hypebeast, Hysan Development Company, John Swire & Sons, Lalamove, PCCW, Samsonite, WPP Media. 13 of the 452 ads asking for 1 to 5 years say it too.
 
 ## Graduate and entry-level jobs
 
@@ -36,7 +37,7 @@ Open now on ippo: [30 entry-level jobs](https://joinippo.com/hk/types/entry_leve
 | **IHG** | [Trainee - Regent Service Centre](https://joinippo.com/listing/trainee-regent-service-centre-ihg-37b1fe) | Retail, FMCG & hospitality | Hong Kong |  |  | 21 Dec |
 | **IHG** | [Trainee - Regent Experience](https://joinippo.com/listing/trainee-regent-experience-ihg-c491eb) | Retail, FMCG & hospitality | Hong Kong |  |  | 21 Dec |
 | **Langham Hospitality Group** | [Human Resources Trainee (3 - 4 months) - Eaton](https://joinippo.com/listing/human-resources-trainee-3-4-months-eaton-hong-kong-langham-hospitality-group-b06dd8) | HR & recruitment | Hong Kong |  |  | 21 Dec |
-| **Arcadis** | [Arcadis 2027 Graduate Quantity Surveyor (Hong Kong & Macau)](https://joinippo.com/listing/arcadis-2027-graduate-quantity-surveyor-hong-kong-and-macau-arcadis-18e5ea) | Banking & investment | Hong Kong |  |  | 21 Dec |
+| **Arcadis** | [Arcadis 2027 Graduate Quantity Surveyor (Hong Kong & Macau)](https://joinippo.com/listing/arcadis-2027-graduate-quantity-surveyor-hong-kong-and-macau-arcadis-18e5ea) | Construction & property | Hong Kong |  |  | 21 Dec |
 | **Arcadis** | [Arcadis 2027 Graduate Consultant](https://joinippo.com/listing/arcadis-2027-graduate-consultant-hong-kong-arcadis-4f3bb6) | Consulting | Hong Kong |  |  | 21 Dec |
 | **Ekimetrics** | [Junior Business Scientist](https://joinippo.com/listing/junior-business-scientist-hong-kong-ekimetrics-7bcca6) | Science & research | Hong Kong |  |  | 21 Dec |
 | **Ekimetrics** | [Junior Software Engineer (6-month)](https://joinippo.com/listing/junior-software-engineer-6-month-hong-kong-ekimetrics-5816b0) | Software & IT | Hong Kong |  |  | 21 Dec |
@@ -62,22 +63,9 @@ Open now on ippo: [97 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 | **Nexus** | [Business Analyst](https://joinippo.com/listing/business-analyst-nexus-fdcec3) | Hong Kong | 30 Dec |
 | **Kuoni Tumlare** | [Operations Executive](https://joinippo.com/listing/operations-executive-kuoni-tumlare-f1c76b) | Kowloon | 30 Dec |
 
-### Software & IT
-
-Open now on ippo: [93 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/technology_software).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Tower Research Capital** | [Software Engineer](https://joinippo.com/listing/software-engineer-tower-research-capital-1699ba) | Hong Kong | 30 Dec |
-| **Qube Research & Technologies** | [Software Engineer - Data Infrastructure](https://joinippo.com/listing/software-engineer-data-infrastructure-qube-research-and-technologies-3ec7f9) | Hong Kong | 30 Dec |
-| **Qube Research & Technologies** | [AWS Cloud Network Engineer](https://joinippo.com/listing/aws-cloud-network-engineer-qube-research-and-technologies-524ca8) | Hong Kong | 30 Dec |
-| **Jane Street** | [MacOS Engineer](https://joinippo.com/listing/macos-engineer-jane-street-8461a6) | Hong Kong | 30 Dec |
-| **Jane Street** | [Data Centre Facilities Engineer](https://joinippo.com/listing/data-centre-facilities-engineer-jane-street-eb381f) | Hong Kong | 30 Dec |
-| **OMICRON** | [Sales and Application Engineer – Hong Kong, Macau & Taiwan](https://joinippo.com/listing/sales-and-application-engineer-hong-kong-macau-and-taiwan-omicron-b2ed9d) | Hong Kong | 30 Dec |
-
 ### Banking & investment
 
-Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/banking_investment).
+Open now on ippo: [92 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/banking_investment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -88,18 +76,31 @@ Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 | **Nexus** | [Business Analyst / PMO - Portfolio Performance & Reporting](https://joinippo.com/listing/business-analyst-pmo-portfolio-performance-and-reporting-nexus-6f30f1) | Hong Kong |  | 30 Dec |
 | **Mox Bank** | [Product Owner, KYC](https://joinippo.com/listing/product-owner-kyc-mox-bank-61ff1e) | Hong Kong | 31 Jan | 30 Dec |
 
+### Software & IT
+
+Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/technology_software).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Tower Research Capital** | [Software Engineer](https://joinippo.com/listing/software-engineer-tower-research-capital-1699ba) | Hong Kong | 30 Dec |
+| **Qube Research & Technologies** | [Software Engineer - Data Infrastructure](https://joinippo.com/listing/software-engineer-data-infrastructure-qube-research-and-technologies-3ec7f9) | Hong Kong | 30 Dec |
+| **Qube Research & Technologies** | [AWS Cloud Network Engineer](https://joinippo.com/listing/aws-cloud-network-engineer-qube-research-and-technologies-524ca8) | Hong Kong | 30 Dec |
+| **Jane Street** | [MacOS Engineer](https://joinippo.com/listing/macos-engineer-jane-street-8461a6) | Hong Kong | 30 Dec |
+| **OMICRON** | [Application Engineer – Partial Discharge (PD) Applications](https://joinippo.com/listing/application-engineer-partial-discharge-pd-applications-omicron-786023) | Hong Kong | 30 Dec |
+| **Jefferies** | [Technical IT Treasury Business Analyst](https://joinippo.com/listing/technical-it-treasury-business-analyst-jefferies-d0125f) | Hong Kong | 30 Dec |
+
 ### Sales
 
-Open now on ippo: [80 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/sales_business_development).
+Open now on ippo: [79 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **JPMorgan Chase** | [Commercial & Investment Bank - Corporate Access Coordinator - Analyst](https://joinippo.com/listing/commercial-and-investment-bank-corporate-access-coordinator-jpmorgan-chase-9a179d) | Hong Kong | 30 Dec |
-| **Jane Street** | [Commercial Contracts Lawyer](https://joinippo.com/listing/commercial-contracts-lawyer-jane-street-64f4a8) | Hong Kong | 30 Dec |
 | **TransPerfect** | [Account Executive\_Life Sciences](https://joinippo.com/listing/account-executive-life-sciences-transperfect-1384ff) | Hong Kong | 30 Dec |
 | **Mr. Marine** | [Sales Oﬃcer -Marine Spares & Services ( Calibration, Testing & Inspection Services)](https://joinippo.com/listing/sales-officer-marine-spares-and-services-calibration-testing-mr-marine-6527e9) | Hong Kong | 30 Dec |
 | **Kuoni Tumlare** | [Account Executive/ Account Manager](https://joinippo.com/listing/account-executive-account-manager-kuoni-tumlare-c1dd95) | Kowloon | 30 Dec |
 | **Infopro Learning** | [Sales Trainers with Sales Leadership Experience (Contract - HONG KONG)](https://joinippo.com/listing/sales-trainers-with-sales-leadership-experience-contract-hon-infopro-learning-4e27a3) | Hong Kong | 30 Dec |
+| **Finoverse** | [Business Development Manager - Sponsorship](https://joinippo.com/listing/business-development-manager-sponsorship-finoverse-d5cbdc) | Hong Kong | 30 Dec |
 
 ### Data & AI
 
@@ -129,7 +130,7 @@ Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 
 ### Accounting & finance
 
-Open now on ippo: [28 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/accounting_finance).
+Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/accounting_finance).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -146,25 +147,12 @@ Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Jane Street** | [Commercial Contracts Lawyer](https://joinippo.com/listing/commercial-contracts-lawyer-jane-street-64f4a8) | Hong Kong | 30 Dec |
 | **Jane Street** | [OTC Derivatives Reporting Specialist](https://joinippo.com/listing/otc-derivatives-reporting-specialist-jane-street-449bfa) | Hong Kong | 30 Dec |
 | **CXG** | [Corporate Legal Counsel](https://joinippo.com/listing/corporate-legal-counsel-cxg-529bed) | Hong Kong | 30 Dec |
 | **MKS PAMP** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-mks-pamp-370d5c) | Hong Kong | 30 Dec |
 | **STARTEAM Global** | [Legal Executive](https://joinippo.com/listing/legal-executive-starteam-global-c35f57) | Hong Kong | 30 Dec |
 | **CSC** | [Compliance Specialist](https://joinippo.com/listing/compliance-specialist-csc-abca25) | Hong Kong | 30 Dec |
-| **Kroll** | [Associate, Investigations Diligence and Compliance - Core](https://joinippo.com/listing/associate-investigations-diligence-and-compliance-core-kroll-85f37c) | Hong Kong | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/construction_property).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **PCCW** | [Assistant Building Services Engineer](https://joinippo.com/listing/assistant-building-services-engineer-pccw-b0e393) | Hong Kong | 30 Dec |
-| **PCCW** | [Facilities Management Hiring (設施管理團隊招聘)](https://joinippo.com/listing/facilities-management-hiring-pccw-d4cd31) | Hong Kong | 30 Dec |
-| **Link REIT** | [Officer - Property Management (HK)](https://joinippo.com/listing/officer-property-management-hk-link-reit-73c160) | Hong Kong (remote or various) | 30 Dec |
-| **Inchcape** | [Manager-Facility Management](https://joinippo.com/listing/manager-facility-management-inchcape-0dadb9) | Hong Kong | 30 Dec |
-| **Hysan Development Company** | [Property Assistant](https://joinippo.com/listing/property-assistant-hysan-development-company-5a7786) | Hong Kong (remote or various) | 30 Dec |
-| **Hysan Development Company** | [Officer, Property Management](https://joinippo.com/listing/officer-property-management-hysan-development-company-932fae) | Hong Kong (remote or various) | 30 Dec |
 
 ### HR & recruitment
 
@@ -179,6 +167,19 @@ Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 | **Scania** | [People & Culture Assistant](https://joinippo.com/listing/people-and-culture-assistant-scania-720aa9) | Hong Kong | 30 Dec |
 | **Hysan Development Company** | [Assistant Manager, Talent Development and Engagement](https://joinippo.com/listing/assistant-manager-talent-development-and-engagement-hysan-development-company-bb2811) | Hong Kong (remote or various) | 30 Dec |
 
+### Construction & property
+
+Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **PCCW** | [Assistant Building Services Engineer](https://joinippo.com/listing/assistant-building-services-engineer-pccw-b0e393) | Hong Kong | 30 Dec |
+| **PCCW** | [Facilities Management Hiring (設施管理團隊招聘)](https://joinippo.com/listing/facilities-management-hiring-pccw-d4cd31) | Hong Kong | 30 Dec |
+| **Link REIT** | [Officer - Property Management (HK)](https://joinippo.com/listing/officer-property-management-hk-link-reit-73c160) | Hong Kong (remote or various) | 30 Dec |
+| **Inchcape** | [Manager-Facility Management](https://joinippo.com/listing/manager-facility-management-inchcape-0dadb9) | Hong Kong | 30 Dec |
+| **Hysan Development Company** | [Property Assistant](https://joinippo.com/listing/property-assistant-hysan-development-company-5a7786) | Hong Kong (remote or various) | 30 Dec |
+| **Hysan Development Company** | [Officer, Property Management](https://joinippo.com/listing/officer-property-management-hysan-development-company-932fae) | Hong Kong (remote or various) | 30 Dec |
+
 ### Retail, FMCG & hospitality
 
 Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/retail_fmcg_hospitality).
@@ -192,6 +193,19 @@ Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 | **Lidl** | [(Assistant) Merchandiser - Hand Tools / Power Tools](https://joinippo.com/listing/assistant-merchandiser-hand-tools-power-tools-lidl-c9b35c) | Hong Kong (remote or various) | 28 Feb | 30 Dec |
 | **Kmart Group** | [Production Merchandiser (Beauty) (1-Year Contract)](https://joinippo.com/listing/production-merchandiser-beauty-1-year-contract-kmart-group-f581df) | Hong Kong |  | 30 Dec |
 
+### Engineering
+
+Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/engineering).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Jane Street** | [Data Centre Facilities Engineer](https://joinippo.com/listing/data-centre-facilities-engineer-jane-street-eb381f) | Hong Kong |  | 30 Dec |
+| **OMICRON** | [Sales and Application Engineer – Hong Kong, Macau & Taiwan](https://joinippo.com/listing/sales-and-application-engineer-hong-kong-macau-and-taiwan-omicron-b2ed9d) | Hong Kong |  | 30 Dec |
+| **OMICRON** | [Sales and Application Engineer – Japan](https://joinippo.com/listing/sales-and-application-engineer-japan-omicron-2b64d2) | Hong Kong |  | 30 Dec |
+| **Honeywell** | [Field Service Engr I](https://joinippo.com/listing/field-service-engr-i-honeywell-c5d775) | Kowloon |  | 30 Dec |
+| **ALO** | [Distribution Center Quality Assurance Manager](https://joinippo.com/listing/distribution-center-quality-assurance-manager-alo-d3fd69) | Hong Kong |  | 30 Dec |
+| **Lidl** | [Quality Assurance Specialist (Home & Living)](https://joinippo.com/listing/quality-assurance-specialist-home-and-living-lidl-c8997a) | Hong Kong (remote or various) | 31 Jan | 30 Dec |
+
 ### Science & research
 
 Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/science_research).
@@ -204,7 +218,7 @@ Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 
 ### Creative arts & design
 
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/creative_arts_design).
+Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -217,7 +231,7 @@ Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 
 ### Insurance & actuarial
 
-Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/insurance_actuarial).
+Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -226,32 +240,7 @@ Open now on ippo: [14 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 | **Axiom** | [Legal Consultant - Insurance](https://joinippo.com/listing/legal-consultant-insurance-axiom-cafc57) | Hong Kong |  | 30 Dec |
 | **Zurich** | [Underwriting Manager (Personal Lines & New Product / General Insurance)](https://joinippo.com/listing/underwriting-manager-personal-lines-and-new-product-general-zurich-1ae7e7) | Hong Kong |  | 30 Dec |
 | **Marsh McLennan** | [Client Manager - FINPRO](https://joinippo.com/listing/client-manager-finpro-marsh-mclennan-3129ec) | Hong Kong |  | 30 Dec |
-| **Lidl** | [Quality Assurance Specialist (Home & Living)](https://joinippo.com/listing/quality-assurance-specialist-home-and-living-lidl-c8997a) | Hong Kong (remote or various) | 31 Jan | 30 Dec |
-
-### Engineering
-
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/engineering).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Honeywell** | [Field Service Engr I](https://joinippo.com/listing/field-service-engr-i-honeywell-c5d775) | Kowloon |  | 30 Dec |
-| **ALO** | [Distribution Center Quality Assurance Manager](https://joinippo.com/listing/distribution-center-quality-assurance-manager-alo-d3fd69) | Hong Kong |  | 30 Dec |
-| **Lidl** | [Quality Assurance Specialist (Electronics)](https://joinippo.com/listing/quality-assurance-specialist-electronics-lidl-56f55f) | Hong Kong (remote or various) | 31 Jan | 30 Dec |
-| **Inchcape** | [Customer Order Technician](https://joinippo.com/listing/customer-order-technician-inchcape-732cdc) | Hong Kong |  | 30 Dec |
-| **HAECO** | [Safety & Standards Inspector](https://joinippo.com/listing/safety-and-standards-inspector-haeco-a1cdad) | Hong Kong (remote or various) |  | 30 Dec |
-| **Chinachem Group** | [Technician](https://joinippo.com/listing/technician-chinachem-group-eee683) | Hong Kong (remote or various) |  | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **WTW** | [Manager, Executive Compensation & Board Advisory (HR consulting)](https://joinippo.com/listing/manager-executive-compensation-and-board-advisory-hr-consult-wtw-c4292d) | Hong Kong | 30 Dec |
-| **Lalamove** | [Associate API Solutions Consultant/ API Solutions Consultant](https://joinippo.com/listing/associate-api-solutions-consultant-api-solutions-consultant-lalamove-c929f7) | Hong Kong | 30 Dec |
-| **Burson** | [Consultant](https://joinippo.com/listing/consultant-burson-8586ed) | Hong Kong | 30 Dec |
-| **PCCW** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-pccw-fa1d95) | Hong Kong | 30 Dec |
-| **EF / Hult** | [Education Admissions Consultant](https://joinippo.com/listing/education-admissions-consultant-ef-hult-681dd3) | Hong Kong | 24 Dec |
+| **HSBC** | [Assistant Life Product Manager - Hang Seng Insurance - Hang Seng Bank (HK)](https://joinippo.com/listing/assistant-life-product-manager-hang-seng-insurance-hang-seng-hsbc-a9fbf7) | Hong Kong (remote or various) | 31 Dec | 30 Dec |
 
 ### Teaching & education
 
@@ -261,6 +250,18 @@ Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 |---|---|---|---|---|
 | **Hong Kong Baptist University** | [Assistant Manager, Academic Registry](https://joinippo.com/listing/assistant-manager-academic-registry-hong-kong-baptist-university-8b950c) | Hong Kong | 30 Dec | 30 Dec |
 | **Hong Kong Baptist University** | [Library Assistant](https://joinippo.com/listing/library-assistant-hong-kong-baptist-university-d67a99) | Hong Kong |  | 30 Dec |
+| **EF / Hult** | [Education Admissions Consultant](https://joinippo.com/listing/education-admissions-consultant-ef-hult-681dd3) | Hong Kong |  | 24 Dec |
+
+### Consulting
+
+Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **WTW** | [Manager, Executive Compensation & Board Advisory (HR consulting)](https://joinippo.com/listing/manager-executive-compensation-and-board-advisory-hr-consult-wtw-c4292d) | Hong Kong | 30 Dec |
+| **Lalamove** | [Associate API Solutions Consultant/ API Solutions Consultant](https://joinippo.com/listing/associate-api-solutions-consultant-api-solutions-consultant-lalamove-c929f7) | Hong Kong | 30 Dec |
+| **Burson** | [Consultant](https://joinippo.com/listing/consultant-burson-8586ed) | Hong Kong | 30 Dec |
+| **PCCW** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-pccw-fa1d95) | Hong Kong | 30 Dec |
 
 ### Cyber security
 
@@ -277,7 +278,7 @@ Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/hk/earl
 
 ### Media & journalism
 
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/media_journalism_publishing).
+Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/hk/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -285,8 +286,8 @@ Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/hk/early
 | **Hypebeast** | [Editorial and Cultural Strategist](https://joinippo.com/listing/editorial-and-cultural-strategist-hypebeast-bde0c5) | Hong Kong | 30 Dec |
 | **WPP Media** | [Manager, Media Solutions](https://joinippo.com/listing/manager-media-solutions-wpp-media-e57c17) | Hong Kong | 30 Dec |
 | **Nex** | [Producer](https://joinippo.com/listing/producer-nex-1f2880) | Hong Kong | 30 Dec |
-| **Citi** | [Officer, FX Settlement Intermediate Analyst](https://joinippo.com/listing/officer-fx-settlement-intermediate-analyst-citi-f16abd) | Kowloon | 30 Dec |
 | **Oxford University Press** | [Assistant Editor / Editor (Secondary ELT Editorial)](https://joinippo.com/listing/assistant-editor-editor-secondary-elt-editorial-oxford-university-press-bc48be) | Kowloon | 30 Dec |
+| **ION Group** | [Private Credit and Special Situations Reporter – Debtwire Hong Kong](https://joinippo.com/listing/private-credit-and-special-situations-reporter-debtwire-hong-ion-group-e9a086) | Hong Kong | 24 Dec |
 
 ### Pharma & biotech
 
@@ -336,7 +337,7 @@ Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/hk/early-c
 
 ### Banking & investment
 
-Open now on ippo: [9 summer internships](https://joinippo.com/hk/fields/banking_investment/summer_internship), [11 internships](https://joinippo.com/hk/fields/banking_investment/internship), [3 research internships](https://joinippo.com/hk/fields/banking_investment/research_internship).
+Open now on ippo: [8 summer internships](https://joinippo.com/hk/fields/banking_investment/summer_internship), [11 internships](https://joinippo.com/hk/fields/banking_investment/internship), [3 research internships](https://joinippo.com/hk/fields/banking_investment/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -429,14 +430,6 @@ Open now on ippo: [2 internships](https://joinippo.com/hk/fields/cyber_security/
 |---|---|---|---|
 | **Lalamove** | [Information Security Specialist (Part time Internship)](https://joinippo.com/listing/information-security-specialist-part-time-internship-lalamove-36bec3) | Hong Kong | 30 Dec |
 
-### Construction & property
-
-Open now on ippo: [1 summer internship](https://joinippo.com/hk/fields/construction_property/summer_internship), [1 internship](https://joinippo.com/hk/fields/construction_property/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **bolttech** | [Intern, Group Secretariat & Intellectual Property](https://joinippo.com/listing/intern-group-secretariat-and-intellectual-property-bolttech-1e81f1) | Hong Kong | 23 Dec |
-
 ### Insurance & actuarial
 
 Open now on ippo: [2 internships](https://joinippo.com/hk/fields/insurance_actuarial/internship).
@@ -454,6 +447,22 @@ Open now on ippo: [1 summer internship](https://joinippo.com/hk/fields/accountin
 |---|---|---|---|---|
 | **bolttech** | [Intern, Group Internal Audit Team](https://joinippo.com/listing/intern-group-internal-audit-team-bolttech-0f6bb4) | Hong Kong |  | 23 Dec |
 | **Computershare** | [Internship, Financial Services (Competitive Paid)](https://joinippo.com/listing/internship-financial-services-competitive-paid-computershare-4e6101) | Hong Kong | 14 Feb | 21 Dec |
+
+### Construction & property
+
+Open now on ippo: [1 summer internship](https://joinippo.com/hk/fields/construction_property/summer_internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Arcadis** | [Arcadis 2027 Quantity Surveying Summer Intern](https://joinippo.com/listing/arcadis-2027-quantity-surveying-summer-intern-hong-kong-arcadis-35c676) | Hong Kong | 21 Dec |
+
+### Law
+
+Open now on ippo: [1 internship](https://joinippo.com/hk/fields/law/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **bolttech** | [Intern, Group Secretariat & Intellectual Property](https://joinippo.com/listing/intern-group-secretariat-and-intellectual-property-bolttech-1e81f1) | Hong Kong | 23 Dec |
 
 ## How this list is made
 
