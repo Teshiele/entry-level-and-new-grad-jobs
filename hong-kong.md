@@ -10,6 +10,7 @@
 
 - [Jobs by degree in Hong Kong](https://joinippo.com/hk/degrees): 278 of the 671 first jobs and internships open in Hong Kong on ippo name the degree they want. Named most often: business (99), computer science (86), finance (69), engineering (54), maths (43).
 - [Which companies in Hong Kong are hiring fresh graduates?](https://joinippo.com/hk/companies-hiring-fresh-graduates): 15 employers with jobs open now in Hong Kong say in the ad that fresh graduates can apply. They include HSBC, ASMPT, nahc.io, HAECO, Lidl, Linjer, DACHSER, EF / Hult, Hypebeast, Hysan Development Company, John Swire & Sons, Lalamove, PCCW, Samsonite. Of the 32 ads for first jobs that ippo has read to the end, 9 say so. 7 of the 484 ads for 1 to 5 years of experience say it too.
+- [Can you get a job in Hong Kong without Cantonese?](https://joinippo.com/hk/jobs-for-foreigners): Yes, but not every job. 672 jobs are open in Hong Kong now. 274 ask for Cantonese or Mandarin, and 1 is only for permanent residents. 354 say neither, and 43 ads were too long to be read to the end. For a visa you need a job offer, and normally a degree in the field. Hiring now without asking for Cantonese or Mandarin: Qube Research & Technologies, Goldman Sachs, Citi, JPMorgan Chase, Point72, Jane Street, Squarepoint Capital, Jump Trading.
 
 ## Graduate and entry-level jobs
 

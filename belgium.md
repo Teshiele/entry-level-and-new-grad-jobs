@@ -95,7 +95,7 @@ Open now on ippo: [96 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Orion** | [Business Process & Data Specialist](https://joinippo.com/listing/business-process-and-data-specialist-orion-2c7d44) | Arendonk |  | 31 Dec |
+| **Orion Pharma** | [Business Process & Data Specialist](https://joinippo.com/listing/business-process-and-data-specialist-orion-2c7d44) | Arendonk |  | 31 Dec |
 | **DP World** | [Data & AI Solutions Engineer](https://joinippo.com/listing/data-and-ai-solutions-engineer-dp-world-fe5e61) | Across Belgium | 1 Apr | 31 Dec |
 | **DP World** | [Data Engineer ad interim](https://joinippo.com/listing/data-engineer-ad-interim-dp-world-be4c88) | Across Belgium | 15 Jan | 31 Dec |
 | **CellCarta** | [Operational Data & Solutions Analyst I](https://joinippo.com/listing/operational-data-and-solutions-analyst-i-cellcarta-63f3d8) | Antwerp |  | 31 Dec |

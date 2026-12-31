@@ -97,7 +97,7 @@ Open now on ippo: [85 jobs for 1 to 5 years of experience](https://joinippo.com/
 |---|---|---|---|---|
 | **Amazon** | [Social Media Manager, Amazon Music LATAM](https://joinippo.com/listing/social-media-manager-amazon-music-latam-amazon-df20a3) | São Paulo |  | 31 Dec |
 | **Quartile** | [Advertising Solutions Engineer](https://joinippo.com/listing/advertising-solutions-engineer-quartile-58d191) | Across Brazil |  | 31 Dec |
-| **GM Financial IO** | [Analista Pleno de Remarketing](https://joinippo.com/listing/analista-pleno-de-remarketing-gm-financial-io-996d20) | São Paulo |  | 31 Dec |
+| **GM Financial** | [Analista Pleno de Remarketing](https://joinippo.com/listing/analista-pleno-de-remarketing-gm-financial-io-996d20) | São Paulo |  | 31 Dec |
 | **Aperture** | [Paid Media / Performance Marketing Manager (apps)](https://joinippo.com/listing/paid-media-performance-marketing-manager-apps-aperture-d173fc) | Across Brazil |  | 31 Dec |
 | **Harbor Compliance** | [Growth Marketing Manager (Contractor)](https://joinippo.com/listing/growth-marketing-manager-contractor-harbor-compliance-396b85) | Across Brazil | US$55k–US$75k/yr | 31 Dec |
 | **Uber** | [Client Partner, Uber Advertising](https://joinippo.com/listing/client-partner-uber-advertising-uber-14a126) | São Paulo |  | 31 Dec |
@@ -122,8 +122,8 @@ Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **WPP Media** | [Pessoa Analista de BI Júnior](https://joinippo.com/listing/pessoa-analista-de-bi-junior-wpp-media-10c8ec) | São Paulo | 31 Dec |
-| **GM Financial IO** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-gm-financial-io-488a77) | São Paulo | 31 Dec |
-| **GM Financial IO** | [Data Engineer](https://joinippo.com/listing/data-engineer-gm-financial-io-77555a) | São Paulo | 31 Dec |
+| **GM Financial** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-gm-financial-io-488a77) | São Paulo | 31 Dec |
+| **GM Financial** | [Data Engineer](https://joinippo.com/listing/data-engineer-gm-financial-io-77555a) | São Paulo | 31 Dec |
 | **Tort Experts** | [Data Analyst](https://joinippo.com/listing/data-analyst-tort-experts-e8bd2a) | Across Brazil | 31 Dec |
 | **Uber** | [Machine Learning Engineer](https://joinippo.com/listing/machine-learning-engineer-uber-7b9357) | São Paulo | 31 Dec |
 | **UL Solutions** | [Data Product Owner](https://joinippo.com/listing/data-product-owner-ul-solutions-1e9fba) | Across Brazil | 31 Dec |
@@ -161,7 +161,7 @@ Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **JPMorgan Chase** | [Legal Specialist / Assistant – Legal](https://joinippo.com/listing/legal-specialist-assistant-legal-jpmorgan-chase-56e7c2) | São Paulo | 31 Dec |
-| **GM Financial IO** | [Analista Sênior de Risco de Crédito](https://joinippo.com/listing/analista-senior-de-risco-de-credito-gm-financial-io-f9c76f) | São Paulo | 31 Dec |
+| **GM Financial** | [Analista Sênior de Risco de Crédito](https://joinippo.com/listing/analista-senior-de-risco-de-credito-gm-financial-io-f9c76f) | São Paulo | 31 Dec |
 | **VTEX** | [Commercial Contracts Specialist - Legal Ops](https://joinippo.com/listing/commercial-contracts-specialist-legal-ops-vtex-75207d) | Rio de Janeiro, São Paulo | 31 Dec |
 | **BTG Pactual** | [Analista de Compliance \| Monitoramento Transacional (PLD/FT)](https://joinippo.com/listing/analista-de-compliance-monitoramento-transacional-pld-ft-btg-pactual-9a78cd) | São Paulo | 31 Dec |
 | **BTG Pactual** | [Analista de Compliance \| Asset Services](https://joinippo.com/listing/analista-de-compliance-asset-services-btg-pactual-69d62e) | São Paulo | 31 Dec |
@@ -176,8 +176,8 @@ Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **JPMorgan Chase** | [CIB Risk Analyst](https://joinippo.com/listing/cib-risk-analyst-jpmorgan-chase-8764a6) | São Paulo | 31 Dec |
 | **Goldman Sachs** | [GBM - Public Dept -Sao Paulo - Associate - Quantitative Engineering](https://joinippo.com/listing/gbm-public-dept-sao-paulo-associate-quantitative-engineering-goldman-sachs-9521cf) | São Paulo | 31 Dec |
 | **Citi** | [Relationship Support Associate (RSA)](https://joinippo.com/listing/relationship-support-associate-rsa-citi-fce456) | São Paulo | 31 Dec |
-| **GM Financial IO** | [Analista de Crédito Júnior (Temporário)](https://joinippo.com/listing/analista-de-credito-junior-temporario-gm-financial-io-e7db77) | São Paulo | 31 Dec |
-| **GM Financial IO** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-645a3b) | São Paulo | 31 Dec |
+| **GM Financial** | [Analista de Crédito Júnior (Temporário)](https://joinippo.com/listing/analista-de-credito-junior-temporario-gm-financial-io-e7db77) | São Paulo | 31 Dec |
+| **GM Financial** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-645a3b) | São Paulo | 31 Dec |
 | **Braskem** | [US Credit and Collection Analyst (Analista PL)](https://joinippo.com/listing/us-credit-and-collection-analyst-analista-pl-braskem-4735a7) | São Paulo | 31 Dec |
 
 ### Creative arts & design
@@ -342,7 +342,7 @@ Open now on ippo: [1 degree apprenticeship](https://joinippo.com/br/types/degree
 | **Mahle** | [Banco de Talentos - Aprendizagem Industrial em Assistente Administrativo](https://joinippo.com/listing/banco-de-talentos-aprendizagem-industrial-em-assistente-admi-mahle-2e8f6c) | HR & recruitment | Itajubá | 1 Jan | 30 Dec |
 | **The Church of Jesus Christ of Latter-day Saints** | [Aprendiz em Serviços Administrativos - São Paulo (Banco de Talentos)](https://joinippo.com/listing/aprendiz-em-servicos-administrativos-sao-paulo-banco-de-tale-the-church-of-jesus-christ-of-1b1bdf) | HR & recruitment | São Paulo |  | 30 Dec |
 | **ANDRITZ** | [Jovem Aprendiz (RH)](https://joinippo.com/listing/jovem-aprendiz-rh-andritz-298cc3) | HR & recruitment | Araraquara |  | 30 Dec |
-| **GM Financial IO** | [Programa Jovem Aprendiz GM Financial](https://joinippo.com/listing/programa-jovem-aprendiz-gm-financial-gm-financial-io-afe2ea) | Accounting & finance | São Paulo |  | 30 Dec |
+| **GM Financial** | [Programa Jovem Aprendiz GM Financial](https://joinippo.com/listing/programa-jovem-aprendiz-gm-financial-gm-financial-io-afe2ea) | Accounting & finance | São Paulo |  | 30 Dec |
 | **Fortinet** | [Sales Apprentice](https://joinippo.com/listing/sales-apprentice-fortinet-4a1fc5) | Sales | São Paulo |  | 30 Dec |
 
 ## Internships and placements

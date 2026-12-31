@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Switzerland 2027, in most fields
 
-**849 jobs for the first few years of a career are open in Switzerland on [ippo](https://joinippo.com/ch)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**847 jobs for the first few years of a career are open in Switzerland on [ippo](https://joinippo.com/ch)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,8 +9,8 @@
 ## Good to know
 
 - [New graduate jobs, internships and apprenticeships in Switzerland: last 14 days](https://joinippo.com/ch/just-opened)
-- [Remote entry-level jobs in Switzerland](https://joinippo.com/ch/remote-jobs): 43 remote jobs for the first years of a career are open in Switzerland on ippo, at 27 employers. 4 are for students and graduates, and 39 are for people with 1 to 5 years of experience. 3 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 14% are hybrid.
-- [First jobs and internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers): English is enough for 313 of the 820 first jobs and internships open in Switzerland on ippo (38%), at 142 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (136), Lausanne (32) and Geneva (29).
+- [Remote entry-level jobs in Switzerland](https://joinippo.com/ch/remote-jobs): 43 remote jobs for the first years of a career are open in Switzerland on ippo, at 27 employers. 4 are for students and graduates, and 39 are for people with 1 to 5 years of experience. 3 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 15% are hybrid.
+- [First jobs and internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers): English is enough for 313 of the 819 first jobs and internships open in Switzerland on ippo (38%), at 142 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (136), Lausanne (32) and Geneva (29).
 - [Internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers/internships): English is enough for 66 of the 143 internships and student jobs open in Switzerland on ippo (46%), at 32 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (23), Lausanne (12) and Basel (10).
 - [Could I live and work in Zurich? Visa, take-home pay after a room, and open jobs](https://joinippo.com/ch/living/zurich): Yes, comfortably in a shared apartment. You'd take home about CHF 5,030 a month after tax and insurance. A typical room is CHF 1,490, which leaves about CHF 3,540 for travel, food and everything else.
 
@@ -107,7 +107,7 @@ Open now on ippo: [82 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Data & AI
 
-Open now on ippo: [62 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/data_analytics_ai).
+Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -347,13 +347,13 @@ Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/ch
 
 ## Apprenticeships
 
-Open now on ippo: [6 dual study programmes](https://joinippo.com/ch/types/degree_apprenticeship), [23 apprenticeships](https://joinippo.com/ch/types/apprenticeship).
+Open now on ippo: [6 dual study programmes](https://joinippo.com/ch/types/degree_apprenticeship), [22 apprenticeships](https://joinippo.com/ch/types/apprenticeship).
 
 | Employer | Job | Field | Where | Closes | Added |
 |---|---|---|---|---|---|
 | **ZURZACH Care** | [Lehrstelle Assistentin / Assistent Gesundheit und Soziales (AGS) EBA - Start 2027](https://joinippo.com/listing/lehrstelle-assistentin-assistent-gesundheit-und-soziales-ags-zurzach-care-47a54f) | Psychology & social care | Baden, Bad Zurzach | 1 Jul | 30 Dec |
-| **Tertianum** | [Lehrstelle als Assistentin / Assistent Gesundheit und Soziales EBA](https://joinippo.com/listing/lehrstelle-als-assistentin-assistent-gesundheit-und-soziales-tertianum-5a74cc) | Psychology & social care | Lenzburg |  | 30 Dec |
 | **Tertianum** | [Lernende/r Assistent/in Gesundheit und Soziales EBA](https://joinippo.com/listing/lernende-r-assistent-in-gesundheit-und-soziales-eba-tertianum-2a55be) | Psychology & social care | Lucerne |  | 30 Dec |
+| **Tertianum** | [Lernende/r Assistent/in Gesundheit und Soziales ab Sommer 2027](https://joinippo.com/listing/lernende-r-assistent-in-gesundheit-und-soziales-ab-sommer-20-tertianum-3a13f1) | Psychology & social care | Switzerland-wide or remote |  | 30 Dec |
 | **ALDI / HOFER** | [Apprenti logisticien CFC / AFP](https://joinippo.com/listing/apprenti-logisticien-cfc-afp-aldi-hofer-ed9d2a) | Operations & supply chain | Domdidier |  | 24 Dec |
 | **Nestlé** | [Apprentissage Logisticien-ne (CFC)](https://joinippo.com/listing/apprentissage-logisticien-ne-cfc-nestle-820360) | Operations & supply chain | Switzerland-wide or remote |  | 24 Dec |
 | **skyguide** | [Apprenti·e en Informatique (CFC Exploitation et Infrastructure - 1e année)](https://joinippo.com/listing/apprenti-e-en-informatique-cfc-exploitation-et-infrastructur-skyguide-2c3bb6) | Software & IT | Geneva |  | 24 Dec |

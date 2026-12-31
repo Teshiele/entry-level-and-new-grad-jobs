@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in the UAE 2027, in most fields
 
-**1,337 jobs for the first few years of a career are open in the UAE on [ippo](https://joinippo.com/ae)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,338 jobs for the first few years of a career are open in the UAE on [ippo](https://joinippo.com/ae)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -12,6 +12,7 @@
 - [Jobs by degree in the UAE](https://joinippo.com/ae/degrees): 610 of the 1,318 first jobs and internships open in the UAE on ippo name the degree they want. Named most often: business (212), engineering (122), electrical engineering (89), mechanical engineering (88), finance (79).
 - [Which companies in the UAE are hiring fresh graduates?](https://joinippo.com/ae/companies-hiring-fresh-graduates): 11 employers with jobs open now in the UAE say in the ad that fresh graduates can apply. They include KPMG, Wood, Third Bridge, Abu Dhabi Islamic Bank, BeWunder Turnkey Projects Contracting, EDGE Group, Emirates NBD, Honeywell, Loft Orbital Solutions, Marsh, Tamara. 13 of these 14 jobs are for Emiratis only. Of the 31 ads for first jobs that ippo has read to the end, 5 say so. 4 of the 990 ads for 1 to 5 years of experience say it too.
 - [Which companies are hiring UAE nationals?](https://joinippo.com/ae/jobs-for-uae-nationals): 45 employers have 129 jobs open now that only UAE nationals can get. They include Standard Chartered, Amazon, Citi, KPMG, Oliver Wyman, Aldar Education, Chalhoub Group, Emirates NBD, Mashreq, First Abu Dhabi Bank, Mediclinic, Wood, Abu Dhabi Islamic Bank, Allianz. 39 of them are for students and graduates. The other 90 are mostly for people with 1 to 5 years of experience. Most are in Dubai (71) and Abu Dhabi (41).
+- [Can you get a job in Dubai or Abu Dhabi without Arabic?](https://joinippo.com/ae/jobs-for-foreigners): Yes. 1,338 jobs are open in the UAE now. 108 ask for Arabic, and 129 are only for UAE nationals. 977 say neither, and 124 ads were too long to be read to the end. The employer has to get your work permit and pay for it. Hiring now without asking for Arabic: Amazon, Citi, Oliver Wyman, Anduril Industries, PwC, Qube Research & Technologies, Barclays, Deutsche Bank.
 - [Could I live and work in Dubai? Visa, take-home pay after a room, and open jobs](https://joinippo.com/ae/living/dubai): Yes, comfortably in a shared apartment. You'd take home about AED 10,000 a month after tax. A typical room is AED 3,150, which leaves about AED 6,850 for travel, food and everything else.
 
 ## Graduate and entry-level jobs
@@ -69,6 +70,17 @@ Open now on ippo: [4 entry-level jobs](https://joinippo.com/ae/fields/data_analy
 | **Tamara** | [Associate Data Scientist - Builders Program - (Emirati National)](https://joinippo.com/listing/associate-data-scientist-builders-program-emirati-national-tamara-e6b12a) | Dubai | 20 Dec |
 | **Cobblestone Energy** | [Commercial Graduate Scheme, Junior Data Scientist](https://joinippo.com/listing/commercial-graduate-scheme-junior-data-scientist-dubai-uae-cobblestone-energy-1b68d7) | Dubai | 19 Dec |
 
+### Software & IT
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/ae/fields/technology_software/entry_level), [1 graduate programme](https://joinippo.com/ae/fields/technology_software/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Ebury** | [Business Developer](https://joinippo.com/listing/business-developer-ebury-e1620f) | Dubai | 31 Dec |
+| **WJB** | [Junior C++ SWE](https://joinippo.com/listing/junior-c-swe-wjb-55d96b) | Dubai | 21 Dec |
+| **Weatherford** | [Field Engineer - NextGen Graduate Program UAE](https://joinippo.com/listing/field-engineer-nextgen-graduate-program-uae-weatherford-eb5e10) | Abu Dhabi | 20 Dec |
+| **AMANA** | [Jr. Cost Control Engineer](https://joinippo.com/listing/jr-cost-control-engineer-amana-690527) | Dubai | 20 Dec |
+
 ### Marketing & PR
 
 Open now on ippo: [3 entry-level jobs](https://joinippo.com/ae/fields/marketing_advertising_pr/entry_level), [1 graduate programme](https://joinippo.com/ae/fields/marketing_advertising_pr/graduate_scheme).
@@ -79,16 +91,6 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/ae/fields/marketing_
 | **Chalhoub Group** | [Luxury Marketing Traineeship - UAE National](https://joinippo.com/listing/luxury-marketing-traineeship-uae-national-chalhoub-group-f90eb0) | Dubai |  | 30 Dec |
 | **Chalhoub Group** | [Marketing Trainee - Emiratisation](https://joinippo.com/listing/marketing-trainee-emiratisation-chalhoub-group-a1793f) | Dubai |  | 30 Dec |
 | **FGS Global** | [2027 Graduate Programme - Middle East](https://joinippo.com/listing/2027-graduate-programme-middle-east-fgs-global-3f2f3a) | Dubai | 15 Jan | 19 Dec |
-
-### Software & IT
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/ae/fields/technology_software/entry_level), [1 graduate programme](https://joinippo.com/ae/fields/technology_software/graduate_scheme).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **WJB** | [Junior C++ SWE](https://joinippo.com/listing/junior-c-swe-wjb-55d96b) | Dubai | 21 Dec |
-| **Weatherford** | [Field Engineer - NextGen Graduate Program UAE](https://joinippo.com/listing/field-engineer-nextgen-graduate-program-uae-weatherford-eb5e10) | Abu Dhabi | 20 Dec |
-| **AMANA** | [Jr. Cost Control Engineer](https://joinippo.com/listing/jr-cost-control-engineer-amana-690527) | Dubai | 20 Dec |
 
 ### Sales
 

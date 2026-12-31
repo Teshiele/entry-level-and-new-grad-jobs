@@ -280,8 +280,8 @@ Open now on ippo: [91 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **GM Financial IO** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-gm-financial-io-41722d) | Monterrey |  | 31 Dec |
-| **GM Financial IO** | [Data Engineer Specialist](https://joinippo.com/listing/data-engineer-specialist-gm-financial-io-c1e9d0) | Monterrey |  | 31 Dec |
+| **GM Financial** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-gm-financial-io-41722d) | Monterrey |  | 31 Dec |
+| **GM Financial** | [Data Engineer Specialist](https://joinippo.com/listing/data-engineer-specialist-gm-financial-io-c1e9d0) | Monterrey |  | 31 Dec |
 | **Honeywell** | [Advanced AI Engr](https://joinippo.com/listing/advanced-ai-engr-honeywell-ccf224) | Mexico City |  | 31 Dec |
 | **Kroll** | [Data Analyst - Operations](https://joinippo.com/listing/data-analyst-operations-kroll-bf3d74) | Mexico City |  | 31 Dec |
 | **IHG** | [Business Analytics Manager AMER](https://joinippo.com/listing/business-analytics-manager-amer-ihg-40856c) | Across Mexico | 15 Jan | 31 Dec |
@@ -297,7 +297,7 @@ Open now on ippo: [70 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Amazon** | [Asistente de Recursos Humanos, PXT](https://joinippo.com/listing/asistente-de-recursos-humanos-pxt-amazon-b89021) | Tepotzotlán |  | 31 Dec |
 | **Rippling** | [HR Advisor](https://joinippo.com/listing/hr-advisor-mexico-rippling-c19494) | Across Mexico |  | 31 Dec |
 | **American Tower** | [Crd HR](https://joinippo.com/listing/crd-hr-american-tower-efd55b) | Mexico City | 19 Jan | 31 Dec |
-| **GM Financial IO** | [Talent Acquisition Advisor](https://joinippo.com/listing/talent-acquisition-advisor-gm-financial-io-529682) | Monterrey |  | 31 Dec |
+| **GM Financial** | [Talent Acquisition Advisor](https://joinippo.com/listing/talent-acquisition-advisor-gm-financial-io-529682) | Monterrey |  | 31 Dec |
 | **Cummins** | [People Support Advisor](https://joinippo.com/listing/people-support-advisor-cummins-77d75f) | Ciénega de Flores |  | 31 Dec |
 
 ### Consulting
@@ -513,7 +513,7 @@ Open now on ippo: [15 internships](https://joinippo.com/mx/fields/operations_sup
 | **Schaeffler** | [Purchasing Intern](https://joinippo.com/listing/purchasing-intern-schaeffler-99d330) | Puebla | 30 Dec |
 | **Schaeffler** | [Logistics Intern](https://joinippo.com/listing/logistics-intern-schaeffler-765afb) | Puebla | 30 Dec |
 | **neuwerk** | [Supply-Chain-Management Intern](https://joinippo.com/listing/supply-chain-management-intern-neuwerk-c0b908) | Apodaca | 30 Dec |
-| **GM Financial IO** | [Leasing Operations Intern](https://joinippo.com/listing/leasing-operations-intern-gm-financial-io-8835c0) | Monterrey | 30 Dec |
+| **GM Financial** | [Leasing Operations Intern](https://joinippo.com/listing/leasing-operations-intern-gm-financial-io-8835c0) | Monterrey | 30 Dec |
 
 ### Accounting & finance
 
@@ -574,7 +574,7 @@ Open now on ippo: [4 internships](https://joinippo.com/mx/fields/sales_business_
 |---|---|---|---|
 | **Amazon** | [Account Mgr Intern](https://joinippo.com/listing/account-mgr-intern-amazon-17bb74) | Mexico City | 31 Dec |
 | **Danfoss** | [Internal Sales Intern](https://joinippo.com/listing/internal-sales-intern-danfoss-79d153) | Mexico City | 30 Dec |
-| **GM Financial IO** | [Commercial Risk Intern](https://joinippo.com/listing/commercial-risk-intern-gm-financial-io-e4dba0) | Monterrey | 30 Dec |
+| **GM Financial** | [Commercial Risk Intern](https://joinippo.com/listing/commercial-risk-intern-gm-financial-io-e4dba0) | Monterrey | 30 Dec |
 | **Toshiba Global Commerce Solutions** | [Becario de Ingeniería de Ventas - 2027](https://joinippo.com/listing/becario-de-ingenieria-de-ventas-2027-toshiba-global-commerce-solutions-2941fb) | Mexico City | 30 Dec |
 
 ### Marketing & PR
@@ -585,7 +585,7 @@ Open now on ippo: [5 internships](https://joinippo.com/mx/fields/marketing_adver
 |---|---|---|---|---|
 | **Amazon** | [Marketing Intern, AUTA](https://joinippo.com/listing/marketing-intern-auta-amazon-a0bc1a) | Mexico City |  | 31 Dec |
 | **Sciens Logistics** | [Inside Sale & Marketing Intern](https://joinippo.com/listing/inside-sale-and-marketing-intern-sciens-logistics-9b970d) | Mexico City | MX$6k/mo | 31 Dec |
-| **GM Financial IO** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-gm-financial-io-672c74) | Monterrey |  | 30 Dec |
+| **GM Financial** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-gm-financial-io-672c74) | Monterrey |  | 30 Dec |
 | **BMW Group** | [Corporate Communication Internship](https://joinippo.com/listing/corporate-communication-internship-bmw-group-8014a2) | San Luis Potosi | MX$9.6k/mo | 30 Dec |
 | **Burson** | [Becario de Relaciones Públicas - Comunicación](https://joinippo.com/listing/becario-de-relaciones-publicas-comunicacion-burson-139187) | Mexico City |  | 30 Dec |
 
@@ -617,8 +617,8 @@ Open now on ippo: [4 internships](https://joinippo.com/mx/fields/data_analytics_
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Schaeffler** | [Master Data Intern](https://joinippo.com/listing/master-data-intern-schaeffler-635ec3) | Puebla | 30 Dec |
-| **GM Financial IO** | [LAO SC - Data Analyst Intern](https://joinippo.com/listing/lao-sc-data-analyst-intern-gm-financial-io-0ebad7) | Monterrey | 30 Dec |
-| **GM Financial IO** | [Commercial Risk Data Management Intern](https://joinippo.com/listing/commercial-risk-data-management-intern-gm-financial-io-f1d974) | Monterrey | 30 Dec |
+| **GM Financial** | [LAO SC - Data Analyst Intern](https://joinippo.com/listing/lao-sc-data-analyst-intern-gm-financial-io-0ebad7) | Monterrey | 30 Dec |
+| **GM Financial** | [Commercial Risk Data Management Intern](https://joinippo.com/listing/commercial-risk-data-management-intern-gm-financial-io-f1d974) | Monterrey | 30 Dec |
 
 ### Banking & investment
 

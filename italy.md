@@ -693,7 +693,7 @@ Open now on ippo: [29 internships](https://joinippo.com/it/fields/hr_recruitment
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Cipriani** | [HR Trainee](https://joinippo.com/listing/hr-trainee-cipriani-98056f) | Milan |  | 31 Dec |
-| **One Works S. p. A.** | [HR Intern (Curricular Internship)](https://joinippo.com/listing/hr-intern-curricular-internship-one-works-s-p-a-d13501) | Milan |  | 30 Dec |
+| **One Works** | [HR Intern (Curricular Internship)](https://joinippo.com/listing/hr-intern-curricular-internship-one-works-s-p-a-d13501) | Milan |  | 30 Dec |
 | **Leroy Merlin Italia** | [Stage Hr Generalist Rozzano](https://joinippo.com/listing/stage-hr-generalist-rozzano-leroy-merlin-italia-cc92a9) | Rozzano |  | 30 Dec |
 | **Leroy Merlin Italia** | [Stage Risorse Umane Negozio](https://joinippo.com/listing/stage-risorse-umane-negozio-leroy-merlin-italia-ef6f1b) | Genoa | €800/mo | 30 Dec |
 | **Bricocenter Italia** | [Tirocinio Curriculare/Professionalizzante Psicologia](https://joinippo.com/listing/tirocinio-curriculare-professionalizzante-psicologia-bricocenter-italia-591443) | Rozzano |  | 30 Dec |

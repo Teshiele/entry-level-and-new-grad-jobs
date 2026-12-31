@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in France 2027, in most fields
 
-**4,389 jobs for the first few years of a career are open in France on [ippo](https://joinippo.com/fr)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**4,378 jobs for the first few years of a career are open in France on [ippo](https://joinippo.com/fr)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -10,9 +10,9 @@
 
 - [New graduate jobs, internships and apprenticeships in France this week](https://joinippo.com/fr/just-opened)
 - [Remote entry-level jobs in France](https://joinippo.com/fr/remote-jobs): 142 remote jobs for the first years of a career are open in France on ippo, at 74 employers. 11 are for students and graduates, and 131 are for people with 1 to 5 years of experience. 9 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 21% are hybrid.
-- [First jobs and internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers): English is enough for 597 of the 4,163 first jobs and internships open in France on ippo (14%), at 225 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (377), Toulouse (28) and Marseille (27).
-- [Internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers/internships): English is enough for 163 of the 1,189 internships and student jobs open in France on ippo (14%), at 81 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (98), Marseille (17) and Toulouse (12).
-- [Which internships in France are paid?](https://joinippo.com/fr/paid-internships): 153 internships open in France now name their pay, at 63 employers. The middle employer pays interns €1,200 a month, and half of them pay between €850 and €1,500. They include Arm (€24,000 to €27,000 a year), Barclays (€30,000 a year), Nestlé (€325 to €1,500 a month). The highest pay is at Alpha Financial Markets Consulting (€36,000 a year), IK Partners (€3,000 a month) and Barclays (€30,000 a year). Another 224 say that they pay, without naming a sum. Of 992 internship ads that ippo has read to the end, 12% name the sum, 21% only say that they pay and one says that it pays nothing. The others don't mention pay.
+- [First jobs and internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers): English is enough for 597 of the 4,152 first jobs and internships open in France on ippo (14%), at 225 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (377), Toulouse (28) and Marseille (27).
+- [Internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers/internships): English is enough for 163 of the 1,179 internships and student jobs open in France on ippo (14%), at 81 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (98), Marseille (17) and Toulouse (12).
+- [Which internships in France are paid?](https://joinippo.com/fr/paid-internships): 152 internships open in France now name their pay, at 62 employers. The middle employer pays interns €1,200 a month, and half of them pay between €850 and €1,500. They include Arm (€24,000 to €27,000 a year), Barclays (€30,000 a year), Nestlé (€325 to €1,500 a month). The highest pay is at Alpha Financial Markets Consulting (€36,000 a year), IK Partners (€3,000 a month) and Barclays (€30,000 a year). Another 222 say that they pay, without naming a sum. Of 982 internship ads that ippo has read to the end, 12% name the sum, 21% only say that they pay and one says that it pays nothing. The others don't mention pay.
 - [Where in France would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/fr/living): On €38,000 a year, Lyon leaves the most after tax and a room, about €1,810 a month. Paris leaves the least, about €1,590.
 - [Could I live and work in Paris? Visa, take-home pay after a room, and open jobs](https://joinippo.com/fr/living/paris): Yes, comfortably in a shared apartment. You'd take home about €2,370 a month after tax and social insurance. A typical room is €776, which leaves about €1,590 for travel, food and everything else.
 - [Could I live and work in Lyon? Visa, take-home pay after a room, and open jobs](https://joinippo.com/fr/living/lyon): Yes, comfortably in a shared apartment. You'd take home about €2,370 a month after tax and social insurance. A typical room is €558, which leaves about €1,810 for travel, food and everything else.
@@ -237,7 +237,7 @@ Open now on ippo: [491 jobs for 1 to 5 years of experience](https://joinippo.com
 | **Fortinet** | [Inside Regional Account Manager](https://joinippo.com/listing/inside-regional-account-manager-fortinet-a02342) | Paris |  | 31 Dec |
 | **ThreatDown** | [Territory Channel Account Manager - France, Italy, Spain or Ireland](https://joinippo.com/listing/territory-channel-account-manager-france-italy-spain-or-irel-threatdown-741ada) | France-wide or remote | €68k–€105k/yr | 31 Dec |
 | **Rippling** | [Account Executive - Global](https://joinippo.com/listing/account-executive-global-france-rippling-d33f4d) | Paris |  | 31 Dec |
-| **Jus Mundi SAS** | [Account Executive - DACH region](https://joinippo.com/listing/account-executive-dach-region-jus-mundi-sas-66c7c1) | Paris |  | 31 Dec |
+| **Jus Mundi** | [Account Executive - DACH region](https://joinippo.com/listing/account-executive-dach-region-jus-mundi-sas-66c7c1) | Paris |  | 31 Dec |
 | **RBGlobal** | [Territory Manager AG](https://joinippo.com/listing/territory-manager-ag-rbglobal-f21980) | France-wide or remote |  | 31 Dec |
 | **ArcelorMittal** | [Deputy Key Account Manager Automotive (80050509)](https://joinippo.com/listing/deputy-key-account-manager-automotive-80050509-arcelormittal-6f8e5e) | Saint-Denis |  | 31 Dec |
 
@@ -269,7 +269,7 @@ Open now on ippo: [258 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Data & AI
 
-Open now on ippo: [196 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/data_analytics_ai).
+Open now on ippo: [195 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -679,7 +679,7 @@ Open now on ippo: [1 work-study contract](https://joinippo.com/fr/fields/creativ
 
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/marketing_advertising_pr/summer_internship), [215 internships](https://joinippo.com/fr/fields/marketing_advertising_pr/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/marketing_advertising_pr/summer_internship), [212 internships](https://joinippo.com/fr/fields/marketing_advertising_pr/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -705,7 +705,7 @@ Open now on ippo: [207 internships](https://joinippo.com/fr/fields/engineering/i
 
 ### Data & AI
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_analytics_ai/summer_internship), [146 internships](https://joinippo.com/fr/fields/data_analytics_ai/internship), [4 research internships](https://joinippo.com/fr/fields/data_analytics_ai/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_analytics_ai/summer_internship), [141 internships](https://joinippo.com/fr/fields/data_analytics_ai/internship), [4 research internships](https://joinippo.com/fr/fields/data_analytics_ai/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -718,7 +718,7 @@ Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_anal
 
 ### Software & IT
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/technology_software/summer_internship), [132 internships](https://joinippo.com/fr/fields/technology_software/internship), [2 research internships](https://joinippo.com/fr/fields/technology_software/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/technology_software/summer_internship), [131 internships](https://joinippo.com/fr/fields/technology_software/internship), [2 research internships](https://joinippo.com/fr/fields/technology_software/research_internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -757,7 +757,7 @@ Open now on ippo: [101 internships](https://joinippo.com/fr/fields/sales_busines
 
 ### Science & research
 
-Open now on ippo: [73 internships](https://joinippo.com/fr/fields/science_research/internship), [9 research internships](https://joinippo.com/fr/fields/science_research/research_internship).
+Open now on ippo: [71 internships](https://joinippo.com/fr/fields/science_research/internship), [9 research internships](https://joinippo.com/fr/fields/science_research/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -770,7 +770,7 @@ Open now on ippo: [73 internships](https://joinippo.com/fr/fields/science_resear
 
 ### Accounting & finance
 
-Open now on ippo: [63 internships](https://joinippo.com/fr/fields/accounting_finance/internship).
+Open now on ippo: [61 internships](https://joinippo.com/fr/fields/accounting_finance/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -783,7 +783,7 @@ Open now on ippo: [63 internships](https://joinippo.com/fr/fields/accounting_fin
 
 ### Consulting
 
-Open now on ippo: [61 internships](https://joinippo.com/fr/fields/consulting_strategy/internship).
+Open now on ippo: [60 internships](https://joinippo.com/fr/fields/consulting_strategy/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|

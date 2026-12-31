@@ -4,6 +4,10 @@
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
+## Good to know
+
+- [Can you get a job in Qatar without Arabic?](https://joinippo.com/qa/jobs-for-foreigners): Yes. 138 jobs are open in Qatar now. 14 ask for Arabic, and 9 are only for Qatari nationals. 102 say neither, and 13 ads were too long to be read to the end. Getting your residence permit is the employer's job. Hiring now without asking for Arabic: Oliver Wyman, PwC, Power International Holding, GHD, IHG, Burjline Builders, Malomatia, Qatar Foundation.
+
 ## Graduate and entry-level jobs
 
 Open now on ippo: [7 entry-level jobs](https://joinippo.com/qa/types/entry_level), [8 graduate programmes](https://joinippo.com/qa/types/graduate_scheme).

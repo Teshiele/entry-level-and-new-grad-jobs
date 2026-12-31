@@ -1,6 +1,6 @@
 # New grad and entry-level jobs in the US 2027, in most fields
 
-**64,400 jobs for the first few years of a career are open in the US on [ippo](https://joinippo.com/us)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**64,345 jobs for the first few years of a career are open in the US on [ippo](https://joinippo.com/us)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [New grad and entry-level jobs](#new-grad-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and co-ops](#internships-and-co-ops)
 
@@ -20,31 +20,31 @@
 - [April 2027 deadlines in the US: internships and entry-level jobs by closing date and employer](https://joinippo.com/us/deadlines/april)
 - [May 2027 deadlines in the US: internships and entry-level jobs by closing date and employer](https://joinippo.com/us/deadlines/may)
 - Closing dates by field: [Engineering](https://joinippo.com/us/deadlines/engineering), [Software & IT](https://joinippo.com/us/deadlines/technology_software), [Operations & supply chain](https://joinippo.com/us/deadlines/operations_supply_chain), [Data & AI](https://joinippo.com/us/deadlines/data_analytics_ai), [Banking & investment](https://joinippo.com/us/deadlines/banking_investment), [Science & research](https://joinippo.com/us/deadlines/science_research), [Accounting & finance](https://joinippo.com/us/deadlines/accounting_finance), [Sales](https://joinippo.com/us/deadlines/sales_business_development), [Marketing & PR](https://joinippo.com/us/deadlines/marketing_advertising_pr), [Healthcare](https://joinippo.com/us/deadlines/healthcare_nursing), [Energy & environment](https://joinippo.com/us/deadlines/energy_environment), [Law](https://joinippo.com/us/deadlines/law), [HR & recruitment](https://joinippo.com/us/deadlines/hr_recruitment), [Creative arts & design](https://joinippo.com/us/deadlines/creative_arts_design), [Cyber security](https://joinippo.com/us/deadlines/cyber_security), [Construction & property](https://joinippo.com/us/deadlines/construction_property), [Media & journalism](https://joinippo.com/us/deadlines/media_journalism_publishing), [Teaching & education](https://joinippo.com/us/deadlines/education_teaching)
-- [Entry-level jobs by major in the US](https://joinippo.com/us/degrees): 25,055 of the 64,381 first jobs and internships open in the US on ippo name the major they want. Named most often: business (6,565), engineering (6,101), computer science (4,482), electrical engineering (3,192), finance (2,687). Highest typical pay for up to 2 years of experience: veterinary science ($120,000 to $150,000), computer engineering ($105,000 to $140,000), physics ($105,000 to $140,000), aerospace engineering ($101,000 to $140,000), pharmacy ($96,000 to $143,000).
-- [Entry-level jobs that don't require a degree in the US](https://joinippo.com/us/no-degree-jobs): 9,534 open jobs for the first years of a career in the US say that a high-school diploma or GED is enough, or that no degree is needed, at 2,329 employers. The typical ad for up to 2 years of experience offers $46,000 to $53,000 a year, or $22 to $25.50 an hour. 3,372 of them ask for no more than one year of experience.
-- [Remote entry-level jobs in the US](https://joinippo.com/us/remote-jobs): 4,704 remote jobs for the first years of a career are open in the US on ippo, at 2,003 employers. 194 are for students and graduates, and 4,510 are for people with 1 to 5 years of experience. 519 of those ask for one year at most. That is 7% of all first jobs and internships there, and another 12% are hybrid.
+- [Entry-level jobs by major in the US](https://joinippo.com/us/degrees): 25,045 of the 64,319 first jobs and internships open in the US on ippo name the major they want. Named most often: business (6,562), engineering (6,101), computer science (4,482), electrical engineering (3,192), finance (2,679). Highest typical pay for up to 2 years of experience: veterinary science ($120,000 to $150,000), computer engineering ($105,000 to $140,000), physics ($105,000 to $140,000), aerospace engineering ($101,000 to $140,000), pharmacy ($96,000 to $143,000).
+- [Entry-level jobs that don't require a degree in the US](https://joinippo.com/us/no-degree-jobs): 9,532 open jobs for the first years of a career in the US say that a high-school diploma or GED is enough, or that no degree is needed, at 2,328 employers. The typical ad for up to 2 years of experience offers $46,000 to $53,000 a year, or $22 to $25.50 an hour. 3,372 of them ask for no more than one year of experience.
+- [Remote entry-level jobs in the US](https://joinippo.com/us/remote-jobs): 4,659 remote jobs for the first years of a career are open in the US on ippo, at 2,003 employers. 191 are for students and graduates, and 4,468 are for people with 1 to 5 years of experience. 519 of those ask for one year at most. That is 7% of all first jobs and internships there, and another 12% are hybrid.
 - [Remote internships in the US](https://joinippo.com/us/remote-jobs/internships): 114 internships that can be done from home are open in the US on ippo, at 77 employers. The typical ad that gives its pay offers $25 to $30 an hour. The names with the most: Cologix (7), Her Campus Media (5), Airbnb (4).
-- [US entry-level jobs with H-1B sponsorship: who says yes and who says no](https://joinippo.com/us/visa-sponsorship): Few US employers offer it in the ad. ippo has read 57,730 ads for entry-level and early-career jobs to the end: 293 say the employer sponsors a work visa or may, 4,960 say it won't, and 3,784 ask for US citizenship, a green card or a security clearance. The other 84% don't say, so ask before you apply.
-- [Which US employers take students on OPT or CPT?](https://joinippo.com/us/visa-sponsorship/opt): 26 employers with jobs or internships open on ippo say in the ad that they take students who work on OPT or CPT, and 89 say they don't or won't support it. Most ads don't mention it, so ask. Ads from 476 employers name E-Verify, which your employer has to use for the 24 extra months after a science, technology, engineering or math degree.
+- [US entry-level jobs with H-1B sponsorship: who says yes and who says no](https://joinippo.com/us/visa-sponsorship): Few US employers offer it in the ad. ippo has read 57,668 ads for entry-level and early-career jobs to the end: 293 say the employer sponsors a work visa or may, 4,959 say it won't, and 3,784 ask for US citizenship, a green card or a security clearance. The other 84% don't say, so ask before you apply.
+- [Which US employers take students on OPT or CPT?](https://joinippo.com/us/visa-sponsorship/opt): 26 employers with jobs or internships open on ippo say in the ad that they take students who work on OPT or CPT, and 89 say they don't or won't support it. Most ads don't mention it, so ask. Ads from 475 employers name E-Verify, which your employer has to use for the 24 extra months after a science, technology, engineering or math degree.
 - [Cap-exempt H-1B jobs: US universities with entry-level jobs open](https://joinippo.com/us/visa-sponsorship/cap-exempt): Universities, nonprofits linked to them and research organizations can ask for an H-1B at any time of year, because the yearly limit and its draw don't cover them. 59 US universities and colleges have 610 entry-level and early-career jobs open on ippo, 129 of them in research, labs, tech, data or engineering. That doesn't mean they sponsor for each one: 124 of the ads say no, so read the ad first.
 - [What GPA do internships and entry-level jobs ask for?](https://joinippo.com/us/gpa-requirements): Most don't name one. Of 2,142 US summer internship ads that ippo has read to the end, 24% name a GPA. So do 10% of the ads for other internships and 3% of those for entry-level jobs. Where an ad asks for one, it is 3.0 in 73% of cases. Employers that take less than 3.0: Cummins, State of North Carolina, Cemex, mthree, Riot Games, FFE, Mayo Clinic, Oceaneering.
-- [Which US jobs need no experience?](https://joinippo.com/us/no-experience-jobs): 170 US employers with jobs open now say in the ad that you need no experience, or none in that kind of work. They include Renuity, Mount Sinai Health System, Huzzle, Green Star Exteriors, Improveit Home Remodeling, Skilled Wound Care, Donor Development Strategies, Global Events Marketing, Sonova, TRV Collective, Bloomingdale's, Universal Processing, ABM US, IB Collective Co. Most of these jobs are in sales, operations and supply chain, healthcare and engineering. Of 1,694 entry-level ads that ippo has read to the end, 10% say that you need none, 10% ask for 0 to 2 years, and 9% for a year or more. The others name no number.
-- [Which jobs come with paid training?](https://joinippo.com/us/jobs-with-paid-training): 236 US employers with jobs open now promise paid training in the ad. They include Renuity, Larson Design Group, BAYADA Home Health Care, 3 Day Blinds, CSX, Conduent, Curia, Arjo, Universal Processing, Renewal by Andersen Metro & Midwest, Freedom Technology Solutions Group, NextEra Energy, DH Pace, State of Vermont. 50 employers say how long it takes. The middle one takes 6 weeks, and 26 of them take between 4 and 10 weeks. 164 of these 803 jobs say that you need no experience, and 249 ask for no degree. 11% of the 1,694 entry-level ads that ippo has read to the end promise it, and 1% of the 36,094 ads for 1 to 5 years of experience.
-- [Which internships in the US are paid?](https://joinippo.com/us/paid-internships): 2,849 internships open in the US now name their pay, at 758 employers. The middle employer pays interns $26.54 an hour, and half of them pay between $21 and $40. They include Waymo ($50 to $85 an hour), Citi ($80,000 to $180,000 a year), Robinhood ($29 to $60 an hour). The highest pay is at Roam ($150 an hour), Hudson River Trading ($5,800 a week) and IMC ($300,000 a year). Another 654 say that they pay, without naming a sum. Of 4,248 internship ads that ippo has read to the end, 50% name the sum, 14% only say that they pay and 86 say that they pay nothing. The others don't mention pay.
-- [Which companies have rotational programs for new graduates?](https://joinippo.com/us/rotational-programs): 63 employers with jobs open in the US now say in the ad that their program for early careers changes your team or department on a plan. They include Citi, Anduril Industries, Stripe, BNY, Acuity, Nestlé, Sonepar, Celestica, Honeywell, Mountaire, Arizona Public Service, Danfoss, Fortive, Phoenix Contact, Schaeffler, Westinghouse. Of the 44 employers that say how long it lasts, 52% say two years. 18 say how many rotations there are: three is the most common, then four.
-- [Which companies have internships for spring 2027?](https://joinippo.com/us/spring-internships): 398 internships for spring 2027 are open in the US now, at 206 employers. They include SpaceX, Figma, Neuralink, Astranis, SharkNinja, ENGIE, The Kroger Co., First Solar, Center for Strategic and International Studies, Create Music Group, Etched, Puig, Rag & Bone, Rocket Lab, Clinton Foundation, Her Campus Media. Most start in January. Some ads call the same term winter. 34 of the 380 that show the day they were posted went up in the last two weeks. Of the 70 employers that name the hours, 42 want fewer than 30 a week and 21 want 35 or more.
-- [Which companies have internships for fall 2027?](https://joinippo.com/us/fall-internships): 36 internships for fall 2027 are open in the US now, at 24 employers. They include Hermeus, Applewood Centers, Franklin Electric, Hearst, Heron Power, Menasha, Ralliant, Southern States, Agency Eight, Atmus, FieldAI, Foth, Greenwich Country Day School, Honeywell Aerospace, Ingersoll Rand, Legrand Group. It is early. Most fall internships are posted between July and September, a few as early as March.
-- [Which companies hire co-op students?](https://joinippo.com/us/co-ops): 181 co-op jobs are open in the US now, at 87 employers. They include SpaceX, SharkNinja, Cummins, Honeywell, Stantec, New York ISO, Nokia, Ralliant, Southern States, AMEND Consulting, Burgess & Niple, Emerson, FirstEnergy, Flagship Pioneering, Franklin Electric, Howmet Aerospace. Of the 17 employers that say how long, 11 say six months. The shortest is four months, the longest 12. 33 employers name the pay by the hour. The middle one pays $28.50, and half pay between $24 and $32.20.
+- [Which internships provide housing?](https://joinippo.com/us/internships-with-housing): 71 US employers with internships open now say in the ad that they give interns a place to live, or money towards one. A place to live: Five Rings, Hudson River Trading, Tower Research Capital, DRW, Honeywell, Cambridge Investment Research, Arizona Public Service, Dynamic Catholic, USAFacts, Aflac. Money towards housing: Waymo, Figma, ARCO Companies, Samsung Semiconductor, Etched, Fab2, General Matter, Verkada, REGENT, OneFourTwo Design Group. Of 2,142 summer internship ads that ippo has read to the end, 7% offer housing or money for it, 3% say that it depends, and 6% say that there is none. The others don't mention it.
+- [Which jobs and internships pay for relocation?](https://joinippo.com/us/relocation-assistance): 311 US employers with jobs open now say in the ad that they help with the cost of moving, 85 of them for internships or first jobs. For internships and first jobs: Palantir, Waymo, Black & Veatch, Honeywell, Freeform, NextEra Energy, Western Veterinary Partners, iCapital, Samsung Semiconductor, Doosan, Etched, L3Harris Technologies. Of 1,689 entry-level ads that ippo has read to the end, 4% offer it, and of 2,142 ads for summer internships 5%. Most ads don't mention it, so ask. 31 employers name an amount. The middle one is $5,000, and half are between $4,000 and $10,000.
+- [Which entry-level jobs pay a sign-on bonus?](https://joinippo.com/us/sign-on-bonus): 242 US employers with jobs open now offer a sign-on bonus in the ad, 31 of them for internships or first jobs. For internships and first jobs: Five Rings, Hudson River Trading, Simpson Gumpertz & Heger, Western Veterinary Partners, Sploot Veterinary Care, AAA Northeast, Modern Animal, Good Samaritan, Lakefield Veterinary Group, BAYADA Home Health Care. 180 employers name the amount. The middle one is $4,000, and half are between $2,000 and $7,500. Of 1,689 entry-level ads that ippo has read to the end, 3% offer one, and of 36,064 ads for 1 to 5 years of experience 1%. It is most common in agriculture & veterinary (26% of ads) and healthcare (5% of ads).
+- [Which companies help pay off student loans?](https://joinippo.com/us/student-loan-repayment): 90 US employers with jobs open now say in the ad that they pay something towards your student loans. They include Carvana, Inova, Veterinary Emergency Group (VEG), Vail Health Hospital, Nordex, Renewal by Andersen Metro & Midwest, Quantinuum, Atwell, Innovetive Petcare, Community Health Systems, Veterans Health Administration, RedTrace Technologies. Of 1,689 entry-level ads that ippo has read to the end, 2% offer it, and of 36,064 ads for 1 to 5 years of experience 1%. 40 more employers say that work there counts for Public Service Loan Forgiveness, where the government cancels what is left after 120 payments.
+- [Which companies pay for college?](https://joinippo.com/us/tuition-assistance): 716 US employers with jobs open now say in the ad that they help to pay for college. They include Point72, BlackRock, JPMorgan Chase, Mastercard, Oliver Wyman, Mortenson, Lifepoint Health, Marsh McLennan, ARCO Companies, Carvana, Clean Harbors, Emerson, Luminis Health, Intertek, Nucor. Of 1,689 entry-level ads that ippo has read to the end, 10% offer it, and of 36,064 ads for 1 to 5 years of experience 9%. Most don't say how much. Of 38 employers that name an amount, 14 say $5,250.
 - [Which internships take freshmen?](https://joinippo.com/us/internships-for-freshmen): 222 internships open in the US now, at 46 employers, say in the ad that they take freshmen. They include SpaceX, Palantir, CORSAIR, State of Indiana, Emerson Collective, Whitney Museum of American Art, DLR Group, Doosan, The Branch Group, Tactile Medical, Addepar, AKS Engineering & Forestry, Commonwealth Fusion Systems, Secretariat. Of 4,254 US internship ads that ippo has read to the end, 4% say that they take freshmen, 14% take sophomores and 68% name no year at all. An ad that names no year doesn't rule you out.
 - [Which internships take sophomores?](https://joinippo.com/us/internships-for-sophomores): 650 internships open in the US now, at 207 employers, say in the ad that they take sophomores. They include JPMorgan Chase, Robinhood, New York Power Authority, Westinghouse, Sourcebooks, Attain Sports, iCapital, Sherwin-Williams, BioMed Realty, B. Braun, Stantec, General Matter, Howmet Aerospace, Oceaneering. 16 employers already take applications from sophomores for summer 2028, 13 of them for jobs in banking and investment. Of 4,254 US internship ads that ippo has read to the end, 4% say that they take freshmen, 14% take sophomores and 68% name no year at all.
 - [Which US internships are for PhD students?](https://joinippo.com/us/phd-internships): 144 internships open in the US now, at 83 employers, are only for PhD students. They include Waymo, Figma, JPMorgan Chase, Salesforce, Coinbase, Databricks, Five Rings, Hudson River Trading, IMC, Oliver Wyman, Point72, Stripe, Tower Research Capital, Toyota Research Institute. 58 of them name summer 2027, the others another season or none. Another 506 take PhD students next to master's students or undergraduates.
 - [Which US internships are for MBA students?](https://joinippo.com/us/mba-internships): 67 internships open in the US now, at 43 employers, are only for MBA students. They include Citi, Barclays, Waymo, JPMorgan Chase, Epic Games, Oliver Wyman, Robinhood, Formlabs, Macy's, Aeris Partners, Chiesi, Equal Ventures, Fanatics Collectibles, GoFundMe. 18 of them are called “summer associate”, the name banks, investors and consultancies use. 42 of them name summer 2027, the others another season or none.
 - [Which US internships are for master's students?](https://joinippo.com/us/masters-internships): 237 internships open in the US now, at 132 employers, are for master's or other graduate students and not for undergraduates. They include Waymo, JPMorgan Chase, BlackRock, Citi, Robinhood, Salesforce, Databricks, Mistral AI, Point72, Qube Research & Technologies, Stripe, Samsung Research America, Samsung Semiconductor, Seagate. 101 of them name summer 2027, the others another season or none. Another 1,371, at 447 employers, take graduate students next to undergraduates.
-- [Which internships provide housing?](https://joinippo.com/us/internships-with-housing): 71 US employers with internships open now say in the ad that they give interns a place to live, or money towards one. A place to live: Five Rings, Hudson River Trading, Tower Research Capital, DRW, Honeywell, Cambridge Investment Research, Arizona Public Service, Dynamic Catholic, USAFacts, Aflac. Money towards housing: Waymo, Figma, ARCO Companies, Samsung Semiconductor, Etched, Fab2, General Matter, Verkada, REGENT, OneFourTwo Design Group. Of 2,142 summer internship ads that ippo has read to the end, 7% offer housing or money for it, 3% say that it depends, and 6% say that there is none. The others don't mention it.
-- [Which jobs and internships pay for relocation?](https://joinippo.com/us/relocation-assistance): 311 US employers with jobs open now say in the ad that they help with the cost of moving, 85 of them for internships or first jobs. For internships and first jobs: Palantir, Waymo, Black & Veatch, Honeywell, Freeform, NextEra Energy, Western Veterinary Partners, iCapital, Samsung Semiconductor, Doosan, Etched, L3Harris Technologies. Of 1,694 entry-level ads that ippo has read to the end, 4% offer it, and of 2,142 ads for summer internships 5%. Most ads don't mention it, so ask. 31 employers name an amount. The middle one is $5,000, and half are between $4,000 and $10,000.
-- [Which entry-level jobs pay a sign-on bonus?](https://joinippo.com/us/sign-on-bonus): 242 US employers with jobs open now offer a sign-on bonus in the ad, 31 of them for internships or first jobs. For internships and first jobs: Five Rings, Hudson River Trading, Simpson Gumpertz & Heger, Western Veterinary Partners, Sploot Veterinary Care, AAA Northeast, Modern Animal, Good Samaritan, Lakefield Veterinary Group, BAYADA Home Health Care. 180 employers name the amount. The middle one is $4,000, and half are between $2,000 and $7,500. Of 1,694 entry-level ads that ippo has read to the end, 3% offer one, and of 36,094 ads for 1 to 5 years of experience 1%. It is most common in agriculture & veterinary (26% of ads) and healthcare (5% of ads).
-- [Which companies help pay off student loans?](https://joinippo.com/us/student-loan-repayment): 90 US employers with jobs open now say in the ad that they pay something towards your student loans. They include Carvana, Inova, Veterinary Emergency Group (VEG), Vail Health Hospital, Nordex, Renewal by Andersen Metro & Midwest, Quantinuum, Atwell, Innovetive Petcare, Community Health Systems, Veterans Health Administration, RedTrace Technologies. Of 1,694 entry-level ads that ippo has read to the end, 2% offer it, and of 36,094 ads for 1 to 5 years of experience 1%. 40 more employers say that work there counts for Public Service Loan Forgiveness, where the government cancels what is left after 120 payments.
-- [Which companies pay for college?](https://joinippo.com/us/tuition-assistance): 716 US employers with jobs open now say in the ad that they help to pay for college. They include Point72, BlackRock, JPMorgan Chase, Mastercard, Oliver Wyman, Mortenson, Lifepoint Health, Marsh McLennan, ARCO Companies, Carvana, Clean Harbors, Emerson, Luminis Health, Intertek, Nucor. Of 1,694 entry-level ads that ippo has read to the end, 10% offer it, and of 36,094 ads for 1 to 5 years of experience 9%. Most don't say how much. Of 38 employers that name an amount, 14 say $5,250.
+- [Which internships in the US are paid?](https://joinippo.com/us/paid-internships): 2,849 internships open in the US now name their pay, at 758 employers. The middle employer pays interns $26.54 an hour, and half of them pay between $21 and $40. They include Waymo ($50 to $85 an hour), Citi ($80,000 to $180,000 a year), Robinhood ($29 to $60 an hour). The highest pay is at Roam ($150 an hour), Hudson River Trading ($5,800 a week) and IMC ($300,000 a year). Another 654 say that they pay, without naming a sum. Of 4,248 internship ads that ippo has read to the end, 50% name the sum, 14% only say that they pay and 86 say that they pay nothing. The others don't mention pay.
+- [Which companies have rotational programs for new graduates?](https://joinippo.com/us/rotational-programs): 63 employers with jobs open in the US now say in the ad that their program for early careers changes your team or department on a plan. They include Citi, Anduril Industries, Stripe, BNY, Acuity, Nestlé, Sonepar, Celestica, Honeywell, Mountaire, Arizona Public Service, Danfoss, Fortive, Phoenix Contact, Schaeffler, Westinghouse. Of the 44 employers that say how long it lasts, 52% say two years. 18 say how many rotations there are: three is the most common, then four.
+- [Which companies have internships for spring 2027?](https://joinippo.com/us/spring-internships): 398 internships for spring 2027 are open in the US now, at 206 employers. They include SpaceX, Figma, Neuralink, Astranis, SharkNinja, ENGIE, The Kroger Co., First Solar, Center for Strategic and International Studies, Create Music Group, Etched, Puig, Rag & Bone, Rocket Lab, Clinton Foundation, Her Campus Media. Most start in January. Some ads call the same term winter. 34 of the 380 that show the day they were posted went up in the last two weeks. Of the 70 employers that name the hours, 42 want fewer than 30 a week and 21 want 35 or more.
+- [Which companies have internships for fall 2027?](https://joinippo.com/us/fall-internships): 36 internships for fall 2027 are open in the US now, at 24 employers. They include Hermeus, Applewood Centers, Franklin Electric, Hearst, Heron Power, Menasha, Ralliant, Southern States, Agency Eight, Atmus, FieldAI, Foth, Greenwich Country Day School, Honeywell Aerospace, Ingersoll Rand, Legrand Group. It is early. Most fall internships are posted between July and September, a few as early as March.
+- [Which companies hire co-op students?](https://joinippo.com/us/co-ops): 181 co-op jobs are open in the US now, at 87 employers. They include SpaceX, SharkNinja, Cummins, Honeywell, Stantec, New York ISO, Nokia, Ralliant, Southern States, AMEND Consulting, Burgess & Niple, Emerson, FirstEnergy, Flagship Pioneering, Franklin Electric, Howmet Aerospace. Of the 17 employers that say how long, 11 say six months. The shortest is four months, the longest 12. 33 employers name the pay by the hour. The middle one pays $28.50, and half pay between $24 and $32.20.
+- [Which US jobs need no experience?](https://joinippo.com/us/no-experience-jobs): 170 US employers with jobs open now say in the ad that you need no experience, or none in that kind of work. They include Renuity, Mount Sinai Health System, Huzzle, Green Star Exteriors, Improveit Home Remodeling, Skilled Wound Care, Donor Development Strategies, Global Events Marketing, Sonova, TRV Collective, Bloomingdale's, Universal Processing, ABM, IB Collective Co. Most of these jobs are in sales, operations and supply chain, healthcare and engineering. Of 1,692 entry-level ads that ippo has read to the end, 10% say that you need none, 10% ask for 0 to 2 years, and 9% for a year or more. The others name no number.
+- [Which jobs come with paid training?](https://joinippo.com/us/jobs-with-paid-training): 237 US employers with jobs open now promise paid training in the ad. They include Renuity, Larson Design Group, BAYADA Home Health Care, 3 Day Blinds, CSX, Conduent, Curia, Arjo, Universal Processing, Renewal by Andersen Metro & Midwest, Freedom Technology Solutions Group, NextEra Energy, DH Pace, State of Vermont. 50 employers say how long it takes. The middle one takes 6 weeks, and 26 of them take between 4 and 10 weeks. 164 of these 804 jobs say that you need no experience, and 249 ask for no degree. 11% of the 1,692 entry-level ads that ippo has read to the end promise it, and 1% of the 36,094 ads for 1 to 5 years of experience.
 - [Where in the US would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/us/living): On $70,000 a year, Houston leaves the most after tax and a room, about $4,010 a month. New York leaves the least, about $2,840.
 - [Could I live and work in New York? Visa, take-home pay after a room, and open jobs](https://joinippo.com/us/living/new-york): Yes, in a shared apartment. You'd take home about $4,390 a month after tax, Social Security and Medicare. A typical room is $1,543, which leaves about $2,840 for travel, food, health insurance and everything else.
 - [Could I live and work in San Francisco? Visa, take-home pay after a room, and open jobs](https://joinippo.com/us/living/san-francisco): Yes, in a shared apartment. You'd take home about $4,570 a month after tax, Social Security and Medicare. A typical room is $1,380, which leaves about $3,190 for travel, food, health insurance and everything else.
@@ -72,7 +72,7 @@ Open now on ippo: [524 entry-level jobs](https://joinippo.com/us/fields/engineer
 
 ### Sales
 
-Open now on ippo: [418 entry-level jobs](https://joinippo.com/us/fields/sales_business_development/entry_level), [39 new grad programs](https://joinippo.com/us/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [416 entry-level jobs](https://joinippo.com/us/fields/sales_business_development/entry_level), [39 new grad programs](https://joinippo.com/us/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ Open now on ippo: [254 entry-level jobs](https://joinippo.com/us/fields/operatio
 
 ### Healthcare
 
-Open now on ippo: [150 entry-level jobs](https://joinippo.com/us/fields/healthcare_nursing/entry_level), [2 new grad programs](https://joinippo.com/us/fields/healthcare_nursing/graduate_scheme).
+Open now on ippo: [149 entry-level jobs](https://joinippo.com/us/fields/healthcare_nursing/entry_level), [2 new grad programs](https://joinippo.com/us/fields/healthcare_nursing/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -167,7 +167,7 @@ Open now on ippo: [123 entry-level jobs](https://joinippo.com/us/fields/science_
 
 ### Data & AI
 
-Open now on ippo: [101 entry-level jobs](https://joinippo.com/us/fields/data_analytics_ai/entry_level), [8 new grad programs](https://joinippo.com/us/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [100 entry-level jobs](https://joinippo.com/us/fields/data_analytics_ai/entry_level), [8 new grad programs](https://joinippo.com/us/fields/data_analytics_ai/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Open now on ippo: [101 entry-level jobs](https://joinippo.com/us/fields/data_ana
 
 ### Banking & investment
 
-Open now on ippo: [75 entry-level jobs](https://joinippo.com/us/fields/banking_investment/entry_level), [29 new grad programs](https://joinippo.com/us/fields/banking_investment/graduate_scheme).
+Open now on ippo: [73 entry-level jobs](https://joinippo.com/us/fields/banking_investment/entry_level), [29 new grad programs](https://joinippo.com/us/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -241,25 +241,6 @@ Open now on ippo: [91 entry-level jobs](https://joinippo.com/us/fields/energy_en
 | **Simtra BioPharma Solutions** | [Quality Technician - Environmental Monitoring (3rd shift)](https://joinippo.com/listing/quality-technician-environmental-monitoring-3rd-shift-simtra-biopharma-solutions-0508cf) | Bloomington |  | 27 Dec |
 | **ENGIE** | [Water Plant Engineer](https://joinippo.com/listing/water-plant-engineer-engie-c87d31) | Iowa City | $71k–$119k/yr | 24 Dec |
 
-### Accounting & finance
-
-Open now on ippo: [65 entry-level jobs](https://joinippo.com/us/fields/accounting_finance/entry_level), [14 new grad programs](https://joinippo.com/us/fields/accounting_finance/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Bionic Prosthetics and Orthotics** | [Finance & Accounting Associate](https://joinippo.com/listing/finance-and-accounting-associate-bionic-prosthetics-and-orthotics-a50fc9) | Merrillville |  | 31 Dec |
-| **SOPREMA** | [Accounts Payable Finance Associate](https://joinippo.com/listing/accounts-payable-finance-associate-soprema-cba497) | Wadsworth |  | 31 Dec |
-| **DARCARS Automotive Group** | [Financial Reporting Analyst](https://joinippo.com/listing/financial-reporting-analyst-darcars-automotive-group-c3a602) | Bethesda |  | 31 Dec |
-| **Robertson, Anschutz, Schneid, Crane & Partners, PLLC** | [Payroll and Benefits Assistant - Entry Level](https://joinippo.com/listing/payroll-and-benefits-assistant-entry-level-robertson-anschutz-schneid-crane-and-partners-p-5e8c9f) | Boca Raton |  | 31 Dec |
-| **Decision Technologies** | [Financial Analyst (Junior-Mid)](https://joinippo.com/listing/financial-analyst-junior-mid-decision-technologies-a09e41) | Arlington |  | 31 Dec |
-| **LTD Global** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-ltd-global-1292ab) | San Mateo |  | 31 Dec |
-| **KTA-Tator** | [Entry Level Accounting Clerk](https://joinippo.com/listing/entry-level-accounting-clerk-kta-tator-d0aa70) | Reston | $20–$25/hr | 31 Dec |
-| **LaunchPointPEO** | [Security Revenue and Financial Assurance Analyst- Junior](https://joinippo.com/listing/security-revenue-and-financial-assurance-analyst-junior-launchpointpeo-f244dc) | Alexandria | $70k–$75k/yr | 31 Dec |
-| **City of Dover** | [27-035 Junior Accountant, Full-Time](https://joinippo.com/listing/27-035-junior-accountant-full-time-city-of-dover-28d0df) | Dover | $27.07–$39.21/hr | 31 Dec |
-| **AgVantis** | [Junior Loan Accountant](https://joinippo.com/listing/junior-loan-accountant-agvantis-1c0471) | Wichita |  | 31 Dec |
-| **KMRG** | [Junior Financial Analyst](https://joinippo.com/listing/junior-financial-analyst-kmrg-a7d143) | Stennis Space Center | $22–$30/hr | 31 Dec |
-| **Lynch Consultants** | [Financial Improvement & Auditor Remediation Junior Analyst](https://joinippo.com/listing/financial-improvement-and-auditor-remediation-junior-analyst-lynch-consultants-190899) | Springfield | $59k/yr | 31 Dec |
-
 ### Agriculture & veterinary
 
 Open now on ippo: [79 entry-level jobs](https://joinippo.com/us/fields/agriculture_veterinary/entry_level).
@@ -279,9 +260,28 @@ Open now on ippo: [79 entry-level jobs](https://joinippo.com/us/fields/agricultu
 | **Cicero Animal Clinic** | [Licensed Veterinary Technician (LVT)](https://joinippo.com/listing/licensed-veterinary-technician-lvt-cicero-animal-clinic-ca97d1) | Brewerton | $25–$27/hr | 23 Dec |
 | **Cicero Animal Clinic** | [Associate Veterinarian](https://joinippo.com/listing/cicero-animal-clinic-associate-veterinarian-cicero-animal-clinic-1ada45) | Brewerton | $116k–$160k/yr | 23 Dec |
 
+### Accounting & finance
+
+Open now on ippo: [63 entry-level jobs](https://joinippo.com/us/fields/accounting_finance/entry_level), [14 new grad programs](https://joinippo.com/us/fields/accounting_finance/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Bionic Prosthetics and Orthotics** | [Finance & Accounting Associate](https://joinippo.com/listing/finance-and-accounting-associate-bionic-prosthetics-and-orthotics-a50fc9) | Merrillville |  | 31 Dec |
+| **SOPREMA** | [Accounts Payable Finance Associate](https://joinippo.com/listing/accounts-payable-finance-associate-soprema-cba497) | Wadsworth |  | 31 Dec |
+| **DARCARS Automotive Group** | [Financial Reporting Analyst](https://joinippo.com/listing/financial-reporting-analyst-darcars-automotive-group-c3a602) | Bethesda |  | 31 Dec |
+| **Robertson, Anschutz, Schneid, Crane & Partners, PLLC** | [Payroll and Benefits Assistant - Entry Level](https://joinippo.com/listing/payroll-and-benefits-assistant-entry-level-robertson-anschutz-schneid-crane-and-partners-p-5e8c9f) | Boca Raton |  | 31 Dec |
+| **Decision Technologies** | [Financial Analyst (Junior-Mid)](https://joinippo.com/listing/financial-analyst-junior-mid-decision-technologies-a09e41) | Arlington |  | 31 Dec |
+| **LTD Global** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-ltd-global-1292ab) | San Mateo |  | 31 Dec |
+| **KTA-Tator** | [Entry Level Accounting Clerk](https://joinippo.com/listing/entry-level-accounting-clerk-kta-tator-d0aa70) | Reston | $20–$25/hr | 31 Dec |
+| **LaunchPointPEO** | [Security Revenue and Financial Assurance Analyst- Junior](https://joinippo.com/listing/security-revenue-and-financial-assurance-analyst-junior-launchpointpeo-f244dc) | Alexandria | $70k–$75k/yr | 31 Dec |
+| **City of Dover** | [27-035 Junior Accountant, Full-Time](https://joinippo.com/listing/27-035-junior-accountant-full-time-city-of-dover-28d0df) | Dover | $27.07–$39.21/hr | 31 Dec |
+| **AgVantis** | [Junior Loan Accountant](https://joinippo.com/listing/junior-loan-accountant-agvantis-1c0471) | Wichita |  | 31 Dec |
+| **KMRG** | [Junior Financial Analyst](https://joinippo.com/listing/junior-financial-analyst-kmrg-a7d143) | Stennis Space Center | $22–$30/hr | 31 Dec |
+| **Lynch Consultants** | [Financial Improvement & Auditor Remediation Junior Analyst](https://joinippo.com/listing/financial-improvement-and-auditor-remediation-junior-analyst-lynch-consultants-190899) | Springfield | $59k/yr | 31 Dec |
+
 ### Consulting
 
-Open now on ippo: [55 entry-level jobs](https://joinippo.com/us/fields/consulting_strategy/entry_level), [5 new grad programs](https://joinippo.com/us/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [53 entry-level jobs](https://joinippo.com/us/fields/consulting_strategy/entry_level), [5 new grad programs](https://joinippo.com/us/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -292,11 +292,11 @@ Open now on ippo: [55 entry-level jobs](https://joinippo.com/us/fields/consultin
 | **Financial Technology Partners** | [2027 July Strategic Insights Full Time Analyst](https://joinippo.com/listing/2027-july-strategic-insights-full-time-analyst-san-francisco-financial-technology-partners-598030) | San Francisco | $100k/yr |  | 30 Dec |
 | **Oracle** | [Associate Clinical Consultant](https://joinippo.com/listing/associate-clinical-consultant-oracle-ee3baa) | Fort Atkinson | $25.82–$50.43/hr |  | 30 Dec |
 | **Avencore** | [(Junior) Consultant (f/m/d)](https://joinippo.com/listing/junior-consultant-f-m-d-avencore-6cb06e) | New York |  |  | 30 Dec |
-| **AO Garcia Agency** | [Fully Remote - Benefits Leadership Trainee](https://joinippo.com/listing/fully-remote-benefits-leadership-trainee-aogarciaagency-05ce08) | Plainfield |  |  | 29 Dec |
 | **EliseAI** | [Growth Strategy Analyst, Future Platforms \| Housing](https://joinippo.com/listing/growth-strategy-analyst-future-platforms-housing-eliseai-e180a4) | New York | $100k–$140k/yr |  | 29 Dec |
 | **American Furniture Warehouse** | [Home Furnishings Consultant Trainee](https://joinippo.com/listing/home-furnishings-consultant-trainee-american-furniture-warehouse-587e29) | Conroe | $16/hr | 7 Jan | 26 Dec |
 | **EliseAI** | [Marketing Specialist, Strategy](https://joinippo.com/listing/marketing-specialist-strategy-eliseai-b500c6) | New York | $100k–$120k/yr |  | 24 Dec |
 | **WSP** | [Early Careers Assistant Acoustic Consultant](https://joinippo.com/listing/early-careers-assistant-acoustic-consultant-wsp-396636) | Arlington | $73k–$95k/yr |  | 23 Dec |
+| **Jensen Hughes** | [Associate - Process Safety Consultant](https://joinippo.com/listing/associate-process-safety-consultant-jensen-hughes-04ad89) | Columbia | $60k–$100k/yr |  | 23 Dec |
 
 ### Construction & property
 
@@ -366,7 +366,7 @@ Open now on ippo: [45 entry-level jobs](https://joinippo.com/us/fields/insurance
 | **Rue Insurance** | [Small Business Insurance Placement Specialist](https://joinippo.com/listing/small-business-insurance-placement-specialist-rue-insurance-4e4ffe) | Hamilton | $55k–$80k/yr | 31 Dec |
 | **AIL** | [Work-From-Home Insurance Client Advisor – Entry Level](https://joinippo.com/listing/work-from-home-insurance-client-advisor-entry-level-ail-4743a4) | San Antonio |  | 31 Dec |
 | **Oklahoma Farm Bureau Insurance Company** | [Property Adjuster Trainee - OKC](https://joinippo.com/listing/property-adjuster-trainee-okc-oklahoma-farm-bureau-insurance-company-c5a763) | Oklahoma City | $50k/yr | 31 Dec |
-| **Farmers Insurance** | [Insurance Sales Trainee](https://joinippo.com/listing/insurance-sales-trainee-farmers-insurance-d4dfcd) | Laingsburg |  | 30 Dec |
+| **Farmers Insurance (Todd Jones Agency)** | [Insurance Sales Trainee](https://joinippo.com/listing/insurance-sales-trainee-farmers-insurance-d4dfcd) | Laingsburg |  | 30 Dec |
 | **Chubb** | [Chubb Associate, Claims Property Uniondale](https://joinippo.com/listing/chubb-associate-claims-property-uniondale-chubb-bccc75) | Uniondale | $60k–$75k/yr | 30 Dec |
 | **Chubb** | [Chubb Associate, Claims - Phoenix 2027](https://joinippo.com/listing/chubb-associate-claims-phoenix-2027-chubb-41a04f) | Phoenix |  | 30 Dec |
 | **AAA Northeast** | [Inside Sales Insurance Agent Trainee](https://joinippo.com/listing/inside-sales-insurance-agent-trainee-aaa-northeast-bfa878) | Rhode Island |  | 30 Dec |
@@ -494,7 +494,7 @@ Open now on ippo: [23 entry-level jobs](https://joinippo.com/us/fields/media_jou
 | **Hart** | [Programmatic & Digital Media Coordinator](https://joinippo.com/listing/programmatic-and-digital-media-coordinator-hart-30196b) | Detroit, Columbus +1 more |  | 31 Dec |
 | **Hart** | [Integrated Media Coordinator](https://joinippo.com/listing/integrated-media-coordinator-hart-3ef1bb) | Columbus, Toledo +1 more |  | 31 Dec |
 | **Chat Sports** | [Junior Video Producer - NFL Shows on YouTube](https://joinippo.com/listing/junior-video-producer-nfl-shows-on-youtube-chat-sports-66fd0a) | Dallas |  | 31 Dec |
-| **Farmers Insurance** | [Agent Trainee](https://joinippo.com/listing/agent-trainee-farmers-insurance-12ca6f) | Kalamazoo |  | 30 Dec |
+| **Farmers Insurance (Todd Jones Agency)** | [Agent Trainee](https://joinippo.com/listing/agent-trainee-farmers-insurance-12ca6f) | Kalamazoo |  | 30 Dec |
 | **CompTech Computer Technologies** | [Technical Writer/ Editor, Jr.](https://joinippo.com/listing/technical-writer-editor-jr-comptech-computer-technologies-e17225) | Warner Robins | $20.32/hr | 28 Dec |
 | **Crossmedia** | [Assistant Buyer, Integrated Media Investment](https://joinippo.com/listing/assistant-buyer-integrated-media-investment-crossmedia-e5b962) | New York | $47k–$50k/yr | 26 Dec |
 | **Sinclair Broadcast Group** | [Multimedia Journalist (MMJ)](https://joinippo.com/listing/multimedia-journalist-mmj-sinclair-broadcast-group-973e00) | Steubenville, Chattanooga +14 more |  | 24 Dec |
@@ -557,7 +557,7 @@ Open now on ippo: [10,738 jobs for 1 to 5 years of experience](https://joinippo.
 
 ### Engineering
 
-Open now on ippo: [9,176 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/engineering).
+Open now on ippo: [9,177 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/engineering).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -566,11 +566,11 @@ Open now on ippo: [9,176 jobs for 1 to 5 years of experience](https://joinippo.c
 | **Amazon** | [Mechatronics & Robotics Technician](https://joinippo.com/listing/mechatronics-and-robotics-technician-amazon-8ffa88) | Fife, Sacramento +18 more | $36.90–$38.90/hr | 31 Dec |
 | **Jane Street** | [Data Center Operations Engineer](https://joinippo.com/listing/data-center-operations-engineer-jane-street-f223bc) | Austin, Chicago |  | 31 Dec |
 | **Amazon** | [Aerospace Hardware Field Service Engineer, Prime Air](https://joinippo.com/listing/aerospace-hardware-field-service-engineer-prime-air-amazon-0d624a) | Durham | $136k–$184k/yr | 31 Dec |
-| **Carvana** | [Entry-level Auto Technician](https://joinippo.com/listing/entry-level-auto-technician-carvana-7e3726) | Akron, Delanco +13 more | $18–$20/hr | 31 Dec |
+| **New Era Technology** | [AV Installation Technician](https://joinippo.com/listing/av-installation-technician-new-era-technology-2a3fe8) | Indianapolis |  | 31 Dec |
 
 ### Sales
 
-Open now on ippo: [8,420 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/sales_business_development).
+Open now on ippo: [8,408 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/sales_business_development).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -578,12 +578,12 @@ Open now on ippo: [8,420 jobs for 1 to 5 years of experience](https://joinippo.c
 | **JPMorgan Chase** | [J.P. Morgan Advisors - Client Service Administrator](https://joinippo.com/listing/j-p-morgan-advisors-client-service-administrator-new-york-ny-jpmorgan-chase-73af86) | New York |  | 31 Dec |
 | **JPMorgan Chase** | [Client Service Associate](https://joinippo.com/listing/client-service-associate-jpmorgan-chase-ea6c96) | Charlotte |  | 31 Dec |
 | **Stripe** | [Account Executive Product, Crypto/Stablecoins - Hunter](https://joinippo.com/listing/account-executive-product-crypto-stablecoins-hunter-stripe-8c707a) | New York, San Francisco |  | 31 Dec |
-| **Third Bridge** | [Client Services Associate](https://joinippo.com/listing/client-services-associate-third-bridge-42774d) | New York | $96k–$127k/yr | 31 Dec |
-| **Brex** | [Account Executive, Mid Market](https://joinippo.com/listing/account-executive-mid-market-brex-b7c403) | San Francisco, New York +1 more |  | 31 Dec |
+| **Roku** | [Account Executive](https://joinippo.com/listing/account-executive-roku-f19f65) | Austin, Chicago +1 more | $155k–$180k/yr | 31 Dec |
+| **Clera** | [Sales Development Representative](https://joinippo.com/listing/sales-development-representative-clera-6d1c9f) | San Francisco | $70k–$80k/yr | 31 Dec |
 
 ### Software & IT
 
-Open now on ippo: [6,213 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/technology_software).
+Open now on ippo: [6,211 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/technology_software).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -596,20 +596,20 @@ Open now on ippo: [6,213 jobs for 1 to 5 years of experience](https://joinippo.c
 
 ### Healthcare
 
-Open now on ippo: [3,585 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/healthcare_nursing).
+Open now on ippo: [3,586 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **BAYADA Home Health Care** | [Registered Nurse](https://joinippo.com/listing/registered-nurse-bayada-home-health-care-26f592) | Alexandria, Manassas +18 more | $64–$70/hr | 31 Dec |
 | **Specialty1 Partners** | [Patient Care Coordinator](https://joinippo.com/listing/patient-care-coordinator-specialty1-partners-bf2d2f) | West Seneca, Colorado Springs +10 more | $21–$26/hr | 31 Dec |
 | **Regent Surgical Health** | [Akron General Surgery Center - Pre Admission Testing Nurse](https://joinippo.com/listing/akron-general-surgery-center-pre-admission-testing-nurse-regent-surgical-health-0a6e24) | Akron |  | 31 Dec |
 | **Warby Parker** | [Optometric Technician -Brook 35](https://joinippo.com/listing/optometric-technician-brook-35-warby-parker-d27d1e) | Sea Girt |  | 31 Dec |
 | **Providence** | [Respiratory Care Practitioner - Respiratory Therapy](https://joinippo.com/listing/respiratory-care-practitioner-respiratory-therapy-providence-6ec1f4) | Fullerton, Santa Monica +4 more |  | 31 Dec |
 | **TrueCare** | [NP/PA Family Medicine Clinic - TrueCare Perris](https://joinippo.com/listing/np-pa-family-medicine-clinic-truecare-perris-truecare-aa7daa) | Perris | $150k–$220k/yr | 31 Dec |
-| **Valley Eye Institute** | [Pre-Op/PACU Registered Nurse - PRN, day shift, no call!](https://joinippo.com/listing/pre-op-pacu-registered-nurse-prn-day-shift-no-call-valley-eye-institute-d28c71) | Sidney |  | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [2,826 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/accounting_finance).
+Open now on ippo: [2,819 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/accounting_finance).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -622,20 +622,20 @@ Open now on ippo: [2,826 jobs for 1 to 5 years of experience](https://joinippo.c
 
 ### Marketing & PR
 
-Open now on ippo: [2,633 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/marketing_advertising_pr).
+Open now on ippo: [2,634 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Barclays** | [IB Analyst, Communications and Media Group](https://joinippo.com/listing/ib-analyst-communications-and-media-group-barclays-b9cec4) | New York | $110k–$135k/yr | 31 Dec |
 | **JPMorgan Chase** | [Salesforce Marketing Cloud Builder-Associate](https://joinippo.com/listing/salesforce-marketing-cloud-builder-associate-jpmorgan-chase-738bba) | Wilmington, Columbus |  | 31 Dec |
 | **SpaceX** | [Legal Counsel – X (Marketing, Advertising, Creator & Commercial)](https://joinippo.com/listing/legal-counsel-x-marketing-advertising-creator-and-commercial-spacex-c87638) | New York, Austin +3 more | $215k–$243k/yr | 31 Dec |
+| **Maxinsights** | [Brand & Visual Designer](https://joinippo.com/listing/brand-and-visual-designer-maxinsights-859bbc) | Santa Clara |  | 31 Dec |
 | **Flexport** | [Social Media & Content Manager](https://joinippo.com/listing/social-media-and-content-manager-flexport-c337e6) | New York, San Francisco +1 more | $100k–$130k/yr | 31 Dec |
 | **Brex** | [Talent Brand Manager](https://joinippo.com/listing/talent-brand-manager-brex-ebc140) | New York, San Francisco | $140k–$175k/yr | 31 Dec |
-| **Oscar Health** | [Workplace Benefits Growth Manager](https://joinippo.com/listing/workplace-benefits-growth-manager-oscar-health-b476a4) | North Carolina, Ohio +1 more | $75k–$95k/yr | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [2,197 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/data_analytics_ai).
+Open now on ippo: [2,196 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -700,7 +700,7 @@ Open now on ippo: [1,760 jobs for 1 to 5 years of experience](https://joinippo.c
 
 ### Banking & investment
 
-Open now on ippo: [1,399 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/banking_investment).
+Open now on ippo: [1,389 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/banking_investment).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -726,7 +726,7 @@ Open now on ippo: [1,388 jobs for 1 to 5 years of experience](https://joinippo.c
 
 ### Teaching & education
 
-Open now on ippo: [1,246 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/education_teaching).
+Open now on ippo: [1,245 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/education_teaching).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -737,22 +737,9 @@ Open now on ippo: [1,246 jobs for 1 to 5 years of experience](https://joinippo.c
 | **Ramp Health** | [PRN Athletic Trainer - Occupational Work](https://joinippo.com/listing/prn-athletic-trainer-occupational-work-ramp-health-a991ff) | Cedar Creek |  | 31 Dec |
 | **Union County Community Action** | [NC Pre-K Teacher](https://joinippo.com/listing/nc-pre-k-teacher-union-county-community-action-50c831) | Wadesboro |  | 31 Dec |
 
-### Consulting
-
-Open now on ippo: [1,108 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Oscar Health** | [Manager, Service Transformation](https://joinippo.com/listing/manager-service-transformation-oscar-health-55d358) | Dallas, Tempe +1 more | $118k–$154k/yr | 31 Dec |
-| **R&M Welty** | [Human Resources Strategy and Engagement Specialist](https://joinippo.com/listing/human-resources-strategy-and-engagement-specialist-r-and-m-welty-449a80) | Otsego | $25/hr | 31 Dec |
-| **Bright Vision Technologies** | [SAP Ariba Consultant](https://joinippo.com/listing/sap-ariba-consultant-bright-vision-technologies-d08478) | Dallas | $115k–$165k/yr | 31 Dec |
-| **Apnimed** | [Sleep Specialty Consultant](https://joinippo.com/listing/sleep-specialty-consultant-harrisburg-pa-apnimed-944de0) | Harrisburg, Pittsburgh +4 more | $150k–$170k/yr | 31 Dec |
-| **Apnimed** | [Sleep Specialty Consultant](https://joinippo.com/listing/sleep-specialty-consultant-athens-apnimed-94f70d) | Athens | $150k–$170k/yr | 31 Dec |
-| **Spektrum** | [Requirements Manager - Interoperability](https://joinippo.com/listing/requirements-manager-interoperability-spektrum-44efd9) | Norfolk |  | 31 Dec |
-
 ### Energy & environment
 
-Open now on ippo: [1,100 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/energy_environment).
+Open now on ippo: [1,088 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/energy_environment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -763,6 +750,19 @@ Open now on ippo: [1,100 jobs for 1 to 5 years of experience](https://joinippo.c
 | **IntelliPro Group** | [Associate Utility Design Administrator](https://joinippo.com/listing/associate-utility-design-administrator-intellipro-group-642863) | Elko | $80.29/hr | 31 Dec |
 | **Green Rack Solar** | [Solar Sales Consultant](https://joinippo.com/listing/solar-sales-consultant-green-rack-solar-fa0b8f) | Pittsburgh |  | 31 Dec |
 
+### Consulting
+
+Open now on ippo: [1,081 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Oscar Health** | [Manager, Service Transformation](https://joinippo.com/listing/manager-service-transformation-oscar-health-55d358) | Dallas, Tempe +1 more | $118k–$154k/yr | 31 Dec |
+| **R&M Welty** | [Human Resources Strategy and Engagement Specialist](https://joinippo.com/listing/human-resources-strategy-and-engagement-specialist-r-and-m-welty-449a80) | Otsego | $25/hr | 31 Dec |
+| **Bright Vision Technologies** | [SAP Ariba Consultant](https://joinippo.com/listing/sap-ariba-consultant-bright-vision-technologies-d08478) | Dallas | $115k–$165k/yr | 31 Dec |
+| **Apnimed** | [Sleep Specialty Consultant](https://joinippo.com/listing/sleep-specialty-consultant-harrisburg-pa-apnimed-944de0) | Harrisburg, Pittsburgh +4 more | $150k–$170k/yr | 31 Dec |
+| **Apnimed** | [Sleep Specialty Consultant](https://joinippo.com/listing/sleep-specialty-consultant-athens-apnimed-94f70d) | Athens | $150k–$170k/yr | 31 Dec |
+| **Spektrum** | [Requirements Manager - Interoperability](https://joinippo.com/listing/requirements-manager-interoperability-spektrum-44efd9) | Norfolk |  | 31 Dec |
+
 ### Psychology & social care
 
 Open now on ippo: [924 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/psychology_social_care).
@@ -770,7 +770,7 @@ Open now on ippo: [924 jobs for 1 to 5 years of experience](https://joinippo.com
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **RCG Behavioral Health Network** | [Board Certified Behavior Analyst](https://joinippo.com/listing/board-certified-behavior-analyst-rcg-behavioral-health-network-1f7bdc) | Tuckahoe, Petersburg | $90k–$110k/yr | 31 Dec |
-| **Starbridge** | [Employment Counselor](https://joinippo.com/listing/employment-counselor-starbridge-6d524d) | Rochester | $19–$21/hr | 31 Dec |
+| **Starbridge (disability services)** | [Employment Counselor](https://joinippo.com/listing/employment-counselor-starbridge-6d524d) | Rochester | $19–$21/hr | 31 Dec |
 | **Perimeter Healthcare** | [Mental Health Technician 7a-7p](https://joinippo.com/listing/mental-health-technician-7a-7p-perimeter-healthcare-5bac66) | Springdale |  | 31 Dec |
 | **Legacy Community Health** | [Behavioral Health Rep II](https://joinippo.com/listing/behavioral-health-rep-ii-legacy-community-health-3365a0) | Houston |  | 31 Dec |
 | **Pathways Healthcare** | [Social Worker - Hospice](https://joinippo.com/listing/social-worker-hospice-pathways-healthcare-82ef56) | Fall River, Cranston +1 more | $35/hr | 31 Dec |
@@ -791,7 +791,7 @@ Open now on ippo: [898 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Creative arts & design
 
-Open now on ippo: [737 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/creative_arts_design).
+Open now on ippo: [738 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -817,7 +817,7 @@ Open now on ippo: [706 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Insurance & actuarial
 
-Open now on ippo: [672 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/insurance_actuarial).
+Open now on ippo: [671 jobs for 1 to 5 years of experience](https://joinippo.com/us/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -979,7 +979,7 @@ Open now on ippo: [1 degree apprenticeship](https://joinippo.com/us/fields/sales
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **ABM US** | [HVAC Technician, 3rd Year Apprentice - Commercial](https://joinippo.com/listing/hvac-technician-3rd-year-apprentice-commercial-abm-us-f82efa) | Newark, Jersey City +3 more | 20 Dec |
+| **ABM** | [HVAC Technician, 3rd Year Apprentice - Commercial](https://joinippo.com/listing/hvac-technician-3rd-year-apprentice-commercial-abm-us-f82efa) | Newark, Jersey City +3 more | 20 Dec |
 
 ### Science & research
 

@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in the Netherlands 2027, in most fields
 
-**4,792 jobs for the first few years of a career are open in the Netherlands on [ippo](https://joinippo.com/nl)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**4,795 jobs for the first few years of a career are open in the Netherlands on [ippo](https://joinippo.com/nl)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -10,9 +10,9 @@
 
 - [New graduate jobs and internships in the Netherlands: last 14 days](https://joinippo.com/nl/just-opened)
 - [Remote entry-level jobs in the Netherlands](https://joinippo.com/nl/remote-jobs): 138 remote jobs for the first years of a career are open in the Netherlands on ippo, at 75 employers. 17 are for students and graduates, and 121 are for people with 1 to 5 years of experience. 9 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 42% are hybrid.
-- [First jobs and internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers): English is enough for 859 of the 4,788 first jobs and internships open in the Netherlands on ippo (18%), at 380 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (462), Rotterdam (65) and Eindhoven (35).
-- [Internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers/internships): English is enough for 207 of the 801 internships and student jobs open in the Netherlands on ippo (26%), at 96 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (140), Rotterdam (19) and Venlo (9).
-- [Which internships in the Netherlands are paid?](https://joinippo.com/nl/paid-internships): 340 internships open in the Netherlands now name their pay, at 152 employers. The middle employer pays interns €509 a month, and half of them pay between €450 and €700. They include Citi (€27,000 a year), Aaff (€500 to €900 a month), Minor Hotels Europe & Americas (€750 a month). The highest pay is at Citi (€27,000 a year), UNS (€1,535 a month) and GRESB (€1,200 a month). Another 159 say that they pay, without naming a sum. Of 659 internship ads that ippo has read to the end, 51% name the sum and 23% only say that they pay. The others don't mention pay.
+- [First jobs and internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers): English is enough for 859 of the 4,791 first jobs and internships open in the Netherlands on ippo (18%), at 379 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (462), Rotterdam (65) and Eindhoven (35).
+- [Internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers/internships): English is enough for 207 of the 803 internships and student jobs open in the Netherlands on ippo (26%), at 96 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (140), Rotterdam (19) and Venlo (9).
+- [Which internships in the Netherlands are paid?](https://joinippo.com/nl/paid-internships): 342 internships open in the Netherlands now name their pay, at 152 employers. The middle employer pays interns €509 a month, and half of them pay between €450 and €700. They include Citi (€27,000 a year), Aaff (€500 to €900 a month), Minor Hotels Europe & Americas (€750 a month). The highest pay is at Citi (€27,000 a year), UNS (€1,535 a month) and GRESB (€1,200 a month). Another 159 say that they pay, without naming a sum. Of 659 internship ads that ippo has read to the end, 51% name the sum and 23% only say that they pay. The others don't mention pay.
 - [Where in the Netherlands would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/nl/living): On €42,000 a year, Eindhoven leaves the most after tax and a room, about €2,210 a month. Amsterdam leaves the least, about €1,800.
 - [Could I live and work in Amsterdam? Visa, take-home pay after a room, and open jobs](https://joinippo.com/nl/living/amsterdam): Yes, comfortably in a shared apartment. You'd take home about €2,750 a month after tax and health insurance. A typical room is €950, which leaves about €1,800 for travel, food and everything else.
 - [Could I live and work in Utrecht? Visa, take-home pay after a room, and open jobs](https://joinippo.com/nl/living/utrecht): Yes, comfortably in a shared apartment. You'd take home about €2,750 a month after tax and health insurance. A typical room is €775, which leaves about €1,980 for travel, food and everything else.
@@ -21,10 +21,11 @@
 
 ### Consulting
 
-Open now on ippo: [122 entry-level jobs](https://joinippo.com/nl/fields/consulting_strategy/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [123 entry-level jobs](https://joinippo.com/nl/fields/consulting_strategy/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Sensorfact** | [Junior Predictive Maintenance Consultant (German speaker)](https://joinippo.com/listing/junior-predictive-maintenance-consultant-german-speaker-sensorfact-4b63bc) | Utrecht |  | 31 Dec |
 | **Northwave Cyber Security** | [Jr. Business Security Consultant](https://joinippo.com/listing/jr-business-security-consultant-northwave-cyber-security-5eb85a) | Utrecht |  | 30 Dec |
 | **The Trainee Company** | [Junior Financieel Adviseur - Publieke Sector](https://joinippo.com/listing/junior-financieel-adviseur-publieke-sector-the-trainee-company-88a7d5) | Rest of the Netherlands, Utrecht +9 more | €2.6k–€2.8k/mo | 30 Dec |
 | **The Trainee Company** | [Junior Inkoopadviseur](https://joinippo.com/listing/junior-inkoopadviseur-the-trainee-company-769e41) | Amsterdam, Eindhoven +3 more | €2.6k–€2.8k/mo | 30 Dec |
@@ -36,7 +37,6 @@ Open now on ippo: [122 entry-level jobs](https://joinippo.com/nl/fields/consulti
 | **Sweco Nederland** | [(Junior) adviseur archeologie](https://joinippo.com/listing/junior-adviseur-archeologie-sweco-nederland-6e423d) | Groningen, Zwolle | €3.3k–€3.6k/mo | 30 Dec |
 | **Sweco Nederland** | [(Junior) adviseur bodem](https://joinippo.com/listing/junior-adviseur-bodem-sweco-nederland-0f4f10) | Amsterdam |  | 30 Dec |
 | **Van Mossel Automotive Group Netherlands** | [Junior Service Adviseur](https://joinippo.com/listing/junior-service-adviseur-van-mossel-automotive-group-netherlands-72f698) | Eindhoven and North Brabant |  | 30 Dec |
-| **Supply Value** | [Inkoopconsultant (TRAINEESHIP)](https://joinippo.com/listing/inkoopconsultant-traineeship-supply-value-40332e) | Utrecht | €2.8k–€3.4k/mo | 30 Dec |
 
 ### Software & IT
 
@@ -215,8 +215,8 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/nl/fields/law/entry_
 | **The Trainee Company** | [Omgevingsplanjurist (Junior)](https://joinippo.com/listing/omgevingsplanjurist-junior-the-trainee-company-aec5a1) | Rotterdam, Breda |  |  | 30 Dec |
 | **Maastricht University** | [Junior Management Assistent Juridische Zaken](https://joinippo.com/listing/junior-management-assistent-juridische-zaken-maastricht-university-6b3e25) | Maastricht | €3.2k–€3.8k/mo | 8 Jan | 24 Dec |
 | **Dentons** | [Advocaat-stagiair EU Competition & Public Procurement](https://joinippo.com/listing/advocaat-stagiair-eu-competition-and-public-procurement-dentons-d747f8) | Amsterdam |  | 30 Jun | 24 Dec |
-| **CMS Derks Star Busmann N.V.** | [Advocaat-stagiaire FinTech](https://joinippo.com/listing/advocaat-stagiaire-fintech-cms-derks-star-busmann-n-v-f2cc4f) | Amsterdam |  |  | 21 Dec |
-| **CMS Derks Star Busmann N.V.** | [Advocaat-stagiair Corporate/M&A](https://joinippo.com/listing/advocaat-stagiair-corporate-m-and-a-cms-derks-star-busmann-n-v-89b767) | Amsterdam |  |  | 21 Dec |
+| **CMS Derks Star Busmann** | [Advocaat-stagiaire FinTech](https://joinippo.com/listing/advocaat-stagiaire-fintech-cms-derks-star-busmann-n-v-f2cc4f) | Amsterdam |  |  | 21 Dec |
+| **CMS Derks Star Busmann** | [Advocaat-stagiair Corporate/M&A](https://joinippo.com/listing/advocaat-stagiair-corporate-m-and-a-cms-derks-star-busmann-n-v-89b767) | Amsterdam |  |  | 21 Dec |
 | **BarentsKrans** | [Advocaat-stagiaire Corporate / M&A](https://joinippo.com/listing/advocaat-stagiaire-corporate-m-and-a-barentskrans-863036) | The Hague | €4.3k–€5.2k/mo |  | 21 Dec |
 | **TRIP Advocaten Notarissen** | [Advocaat-stagiaires](https://joinippo.com/listing/advocaat-stagiaires-trip-advocaten-notarissen-0c7cf7) | Groningen, Leeuwarden +1 more | €3.8k/mo |  | 19 Dec |
 | **VBK** | [Advocaat-stagiaire Banking & Finance](https://joinippo.com/listing/advocaat-stagiaire-banking-and-finance-vbk-39036a) | Utrecht |  |  | 19 Dec |
@@ -677,16 +677,16 @@ Open now on ippo: [2 degree apprenticeships](https://joinippo.com/nl/types/degre
 
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/nl/fields/marketing_advertising_pr/summer_internship), [204 internships](https://joinippo.com/nl/fields/marketing_advertising_pr/internship), [7 research internships](https://joinippo.com/nl/fields/marketing_advertising_pr/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/nl/fields/marketing_advertising_pr/summer_internship), [205 internships](https://joinippo.com/nl/fields/marketing_advertising_pr/internship), [7 research internships](https://joinippo.com/nl/fields/marketing_advertising_pr/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Rijksoverheid** | [Stagiair(e) Contentspecialist](https://joinippo.com/listing/stagiair-e-contentspecialist-rijksoverheid-65ae5b) | Rotterdam, The Hague and South Holland | €800/mo | 31 Dec |
 | **Mondrio** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-amsterdam-mondrio-5d651a) | Amsterdam | €500/mo | 31 Dec |
 | **YoungOnes** | [Stage Social Media & Community Management](https://joinippo.com/listing/stage-social-media-and-community-management-youngones-9f1407) | Breda | €450/mo | 30 Dec |
 | **Wibra** | [Stagiair Social Media & Content](https://joinippo.com/listing/stagiair-social-media-and-content-wibra-437708) | Rest of the Netherlands | €500/mo | 30 Dec |
 | **Workspace 365 - New Day at Work** | [Meewerkstage Content Marketing](https://joinippo.com/listing/meewerkstage-content-marketing-workspace-365-new-day-at-work-93fae0) | Rest of the Netherlands | €500/mo | 30 Dec |
 | **West Coast Supply Group** | [Marketing Internship](https://joinippo.com/listing/marketing-internship-west-coast-supply-group-39c5de) | Leiden |  | 30 Dec |
-| **Van der Valk International** | [Stage Content Creator](https://joinippo.com/listing/stage-content-creator-van-der-valk-international-e39f83) | Amersfoort | €32.18/day | 30 Dec |
 
 ### Accounting & finance
 
@@ -774,7 +774,7 @@ Open now on ippo: [44 internships](https://joinippo.com/nl/fields/hr_recruitment
 |---|---|---|---|---|
 | **Worldline** | [HR Meewerkstage](https://joinippo.com/listing/hr-meewerkstage-worldline-376be7) | Utrecht | €540/mo | 30 Dec |
 | **Trunkrs** | [HR Stagiair](https://joinippo.com/listing/hr-stagiair-trunkrs-53a2c7) | Utrecht |  | 30 Dec |
-| **N.V. Juva** | [Meewerkstage HR](https://joinippo.com/listing/meewerkstage-hr-n-v-juva-654df1) | Rotterdam, The Hague and South Holland | €509/mo | 30 Dec |
+| **Juva** | [Meewerkstage HR](https://joinippo.com/listing/meewerkstage-hr-n-v-juva-654df1) | Rotterdam, The Hague and South Holland | €509/mo | 30 Dec |
 | **Norm** | [Stage Human Resources](https://joinippo.com/listing/stage-human-resources-norm-79381b) | Amsterdam | €700/mo | 30 Dec |
 | **Vekoma Rides** | [Stage Communicatie](https://joinippo.com/listing/stage-communicatie-vekoma-rides-1d035a) | Rest of the Netherlands |  | 30 Dec |
 | **Vekoma Rides** | [Stage Human Resources](https://joinippo.com/listing/stage-human-resources-vekoma-rides-7d1e2b) | Rest of the Netherlands |  | 30 Dec |
@@ -840,7 +840,7 @@ Open now on ippo: [5 summer internships](https://joinippo.com/nl/fields/banking_
 | **Van Lanschot Kempen** | [Quant Developer Stage](https://joinippo.com/listing/quant-developer-stage-van-lanschot-kempen-6215ed) | Amsterdam | €1.1k/mo |  | 30 Dec |
 | **Van Lanschot Kempen** | [Quant Analyst Stage](https://joinippo.com/listing/quant-analyst-stage-van-lanschot-kempen-b30204) | Amsterdam | €1.1k/mo |  | 30 Dec |
 | **Ufenau Capital Partners** | [Private Equity Stage Benelux (m/f/d) – start in mei 2027](https://joinippo.com/listing/private-equity-stage-benelux-m-f-d-start-in-mei-2027-ufenau-capital-partners-16214c) | Amsterdam |  |  | 30 Dec |
-| **CMS Derks Star Busmann N.V.** | [Student-stage Corporate/M&A](https://joinippo.com/listing/student-stage-corporate-m-and-a-cms-derks-star-busmann-n-v-28417a) | Amsterdam | €800/mo |  | 21 Dec |
+| **CMS Derks Star Busmann** | [Student-stage Corporate/M&A](https://joinippo.com/listing/student-stage-corporate-m-and-a-cms-derks-star-busmann-n-v-28417a) | Amsterdam | €800/mo |  | 21 Dec |
 | **BarentsKrans** | [Werkstudent Notariaat Corporate / M&A](https://joinippo.com/listing/werkstudent-notariaat-corporate-m-and-a-barentskrans-f0c0a8) | The Hague | €2.9k/mo |  | 21 Dec |
 | **Optiver** | [FutureFocus: Quants 2027](https://joinippo.com/listing/futurefocus-quants-2027-optiver-b9a748) | Amsterdam |  | 1 Feb | 20 Dec |
 
@@ -932,10 +932,11 @@ Open now on ippo: [5 internships](https://joinippo.com/nl/fields/healthcare_nurs
 
 ### Cyber security
 
-Open now on ippo: [4 internships](https://joinippo.com/nl/fields/cyber_security/internship).
+Open now on ippo: [5 internships](https://joinippo.com/nl/fields/cyber_security/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Rijksoverheid** | [Stage analyse security borging bij ICT vernieuwing](https://joinippo.com/listing/stage-analyse-security-borging-bij-ict-vernieuwing-rijksoverheid-6f1213) | Rotterdam, The Hague and South Holland | €800/mo | 31 Dec |
 | **Rijksoverheid** | [HBO/WO meewerk- en onderzoeksstage cybersecurity in conflict](https://joinippo.com/listing/hbo-wo-meewerk-en-onderzoeksstage-cybersecurity-in-conflict-rijksoverheid-682afc) | Netherlands-wide or remote | €800/mo | 24 Dec |
 | **Coty** | [Information Security and IT Compliance Intern](https://joinippo.com/listing/information-security-and-it-compliance-intern-coty-147d97) | Amsterdam |  | 24 Dec |
 | **NCC Group** | [SOC Intern](https://joinippo.com/listing/soc-intern-nccgroup-bedc45) | Rijswijk |  | 19 Dec |
@@ -949,7 +950,7 @@ Open now on ippo: [4 internships](https://joinippo.com/nl/fields/insurance_actua
 | **BMW Group** | [Meewerkstage Damage & Insurance](https://joinippo.com/listing/meewerkstage-damage-and-insurance-bmw-group-d1eaeb) | Rijswijk | €650/mo | 24 Dec |
 | **SBM Offshore** | [Working Student / Intern - Group Insurance Department](https://joinippo.com/listing/working-student-intern-group-insurance-department-sbm-offshore-eccfd8) | Amsterdam |  | 24 Dec |
 | **Insify** | [Product Building Intern - Insurance](https://joinippo.com/listing/product-building-intern-insurance-insify-3da0f0) | Amsterdam |  | 21 Dec |
-| **CMS Derks Star Busmann N.V.** | [Student-stage Insurance & Liability](https://joinippo.com/listing/student-stage-insurance-and-liability-cms-derks-star-busmann-n-v-cdd525) | Amsterdam | €800/mo | 19 Dec |
+| **CMS Derks Star Busmann** | [Student-stage Insurance & Liability](https://joinippo.com/listing/student-stage-insurance-and-liability-cms-derks-star-busmann-n-v-cdd525) | Amsterdam | €800/mo | 19 Dec |
 
 ### Public sector & policy
 

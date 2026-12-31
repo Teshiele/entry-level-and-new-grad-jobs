@@ -8,7 +8,8 @@
 
 - [New graduate jobs and internships in Malaysia: last 14 days](https://joinippo.com/my/just-opened)
 - [Jobs by degree in Malaysia](https://joinippo.com/my/degrees): 733 of the 1,399 first jobs and internships open in Malaysia on ippo name the degree they want. Named most often: business (304), finance (139), engineering (134), computer science (129), accounting (128).
-- [Which companies in Malaysia are hiring fresh graduates?](https://joinippo.com/my/companies-hiring-fresh-graduates): 42 employers with jobs open now in Malaysia say in the ad that fresh graduates can apply. They include Deloitte, Citi, Reolink, CIMB, Emerson, Texas Instruments, Allianz, AT&S, Ichor, onsemi, VAT Group, Always Marketing Malaysia Sdn Bhd, Mintel, UEM Edgenta. Most of these jobs are in accounting and finance, operations and supply chain, sales and software and IT. Of the 76 ads for first jobs that ippo has read to the end, 50 say so. 16 of the 838 ads for 1 to 5 years of experience say it too.
+- [Which companies in Malaysia are hiring fresh graduates?](https://joinippo.com/my/companies-hiring-fresh-graduates): 42 employers with jobs open now in Malaysia say in the ad that fresh graduates can apply. They include Deloitte, Citi, Reolink, CIMB, Emerson, Texas Instruments, Allianz, AT&S, Ichor, onsemi, VAT Group, Always Marketing Malaysia, Mintel, UEM Edgenta. Most of these jobs are in accounting and finance, operations and supply chain, sales and software and IT. Of the 76 ads for first jobs that ippo has read to the end, 50 say so. 16 of the 838 ads for 1 to 5 years of experience say it too.
+- [Can foreigners get a job in Malaysia?](https://joinippo.com/my/jobs-for-foreigners): Yes, if the job pays enough for a work pass. Since 1 June 2026 that is at least RM5,000 a month. 1,405 jobs are open in Malaysia now. 171 ask for Malay or Mandarin, and 24 are only for Malaysian citizens. 1,019 say neither, and 191 ads were too long to be read to the end. Hiring now without asking for Malay or Mandarin: Deloitte, EY, HSBC, Amazon, Standard Chartered, Siemens, Stripe, Deutsche Bank.
 
 ## Graduate and entry-level jobs
 
@@ -74,8 +75,8 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/my/fields/accountin
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Always Marketing Malaysia Sdn Bhd** | [Account Receivable Support - AR](https://joinippo.com/listing/account-receivable-support-ar-always-marketing-malaysia-sdn-bhd-aa2e51) | Kuala Lumpur |  | 31 Dec |
-| **Always Marketing Malaysia Sdn Bhd** | [Account Receivable Specialist](https://joinippo.com/listing/account-receivable-specialist-always-marketing-malaysia-sdn-bhd-bc21b1) | Kuala Lumpur |  | 31 Dec |
+| **Always Marketing Malaysia** | [Account Receivable Support - AR](https://joinippo.com/listing/account-receivable-support-ar-always-marketing-malaysia-sdn-bhd-aa2e51) | Kuala Lumpur |  | 31 Dec |
+| **Always Marketing Malaysia** | [Account Receivable Specialist](https://joinippo.com/listing/account-receivable-specialist-always-marketing-malaysia-sdn-bhd-bc21b1) | Kuala Lumpur |  | 31 Dec |
 | **Deloitte** | [T&L: Associate, Business Tax (Johor Office)](https://joinippo.com/listing/t-and-l-associate-business-tax-johor-office-deloitte-f2de88) | Johor Bahru |  | 30 Dec |
 | **Deloitte** | [MY - Tax & Legal, Associate](https://joinippo.com/listing/my-tax-and-legal-associate-deloitte-ef3a4a) | Kuala Lumpur |  | 30 Dec |
 | **ASSA ABLOY** | [Finance Management Trainee, GCSEA](https://joinippo.com/listing/finance-management-trainee-gcsea-assa-abloy-2cec54) | Subang Jaya | 31 Mar | 30 Dec |
@@ -214,7 +215,7 @@ Open now on ippo: [257 jobs for 1 to 5 years of experience](https://joinippo.com
 |---|---|---|---|---|
 | **Hapag-Lloyd** | [Coordinator Cargo Operations Planning & Execution](https://joinippo.com/listing/coordinator-cargo-operations-planning-and-execution-hapag-lloyd-cf43b9) | Malaysia-wide or remote | 31 Jan | 31 Dec |
 | **UEM Edgenta** | [Document Controller (Seberang Jaya, Penang)](https://joinippo.com/listing/document-controller-seberang-jaya-penang-uem-edgenta-d0e9d3) | Penang | 31 Jan | 31 Dec |
-| **Always Marketing Malaysia Sdn Bhd** | [Project Administrator](https://joinippo.com/listing/project-administrator-always-marketing-malaysia-sdn-bhd-c97341) | Kuala Lumpur |  | 31 Dec |
+| **Always Marketing Malaysia** | [Project Administrator](https://joinippo.com/listing/project-administrator-always-marketing-malaysia-sdn-bhd-c97341) | Kuala Lumpur |  | 31 Dec |
 | **Nokia** | [Supply Chain Program Manager](https://joinippo.com/listing/supply-chain-program-manager-nokia-df0b52) | Penang |  | 31 Dec |
 | **IHG** | [Room Service Manager (In Room Dining) - Regent Kuala Lumpur (Pre-Opening)](https://joinippo.com/listing/room-service-manager-in-room-dining-regent-kuala-lumpur-pre-ihg-b40b8f) | Kuala Lumpur | 21 Feb | 31 Dec |
 | **Watsons Malaysia** | [Regional Beauty Operations, Executive](https://joinippo.com/listing/regional-beauty-operations-executive-watsons-malaysia-168ce3) | Malaysia-wide or remote |  | 31 Dec |
@@ -561,7 +562,7 @@ Open now on ippo: [18 internships](https://joinippo.com/my/fields/hr_recruitment
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Always Marketing Malaysia Sdn Bhd** | [Human Resources Internship](https://joinippo.com/listing/human-resources-internship-always-marketing-malaysia-sdn-bhd-ad928f) | Kuala Lumpur |  |  | 31 Dec |
+| **Always Marketing Malaysia** | [Human Resources Internship](https://joinippo.com/listing/human-resources-internship-always-marketing-malaysia-sdn-bhd-ad928f) | Kuala Lumpur |  |  | 31 Dec |
 | **cbs APAC** | [Internship Program 2027 (Human Resources/ Administration/ PMO)](https://joinippo.com/listing/internship-program-2027-human-resources-administration-pmo-cbs-apac-810578) | Kuala Lumpur |  |  | 30 Dec |
 | **Reolink** | [Human Resource Internship](https://joinippo.com/listing/human-resource-internship-reolink-27be83) | Bangsar |  |  | 29 Dec |
 | **Bertelsmann** | [AIP Intern - Human Resources Track](https://joinippo.com/listing/aip-intern-human-resources-track-bertelsmann-724fc4) | Kuala Lumpur |  |  | 24 Dec |

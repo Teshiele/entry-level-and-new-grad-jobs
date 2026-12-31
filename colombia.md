@@ -254,8 +254,8 @@ Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/c
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Wesco** | [Analyst Credit and collections](https://joinippo.com/listing/analyst-credit-and-collections-wesco-691588) | Bogotá | 31 Dec |
-| **GM Financial IO** | [Analista de Credito](https://joinippo.com/listing/analista-de-credito-gm-financial-io-d7c490) | Bogotá | 31 Dec |
-| **GM Financial IO** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-ae8934) | Bogotá | 31 Dec |
+| **GM Financial** | [Analista de Credito](https://joinippo.com/listing/analista-de-credito-gm-financial-io-d7c490) | Bogotá | 31 Dec |
+| **GM Financial** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-ae8934) | Bogotá | 31 Dec |
 | **Citi** | [Construyendo un futuro inclusivo (Oportunidad para personas con discapacidad)](https://joinippo.com/listing/construyendo-un-futuro-inclusivo-oportunidad-para-personas-c-citi-9f9a30) | Bogotá | 30 Dec |
 | **Clara** | [Credit Risk Expert (Experto/a en Riesgo de Crédito) - Hybrid](https://joinippo.com/listing/credit-risk-expert-experto-a-en-riesgo-de-credito-hybrid-clara-5230ff) | Bogotá | 30 Dec |
 | **Sanofi** | [Collection & Credit Control Analyst](https://joinippo.com/listing/collection-and-credit-control-analyst-sanofi-61ecec) | Bogotá | 30 Dec |

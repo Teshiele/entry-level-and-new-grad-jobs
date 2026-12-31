@@ -250,7 +250,7 @@ Open now on ippo: [169 jobs for 1 to 5 years of experience](https://joinippo.com
 | **Arkeus** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-arkeus-3cf656) | Melbourne |  | 31 Dec |
 | **Arkeus** | [Electronics Engineer](https://joinippo.com/listing/electronics-engineer-arkeus-198b3f) | Melbourne |  | 31 Dec |
 | **Advanced Navigation** | [Assembly Technician - Optics Team](https://joinippo.com/listing/assembly-technician-optics-team-advanced-navigation-1f3910) | Botany |  | 31 Dec |
-| **Harmony** | [Medium Term Mine Planning Engineer](https://joinippo.com/listing/medium-term-mine-planning-engineer-harmony-62409a) | Cobar |  | 31 Dec |
+| **Harmony Gold** | [Medium Term Mine Planning Engineer](https://joinippo.com/listing/medium-term-mine-planning-engineer-harmony-62409a) | Cobar |  | 31 Dec |
 
 ### Accounting & finance
 

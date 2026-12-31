@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Singapore 2027, in most fields
 
-**2,008 jobs for the first few years of a career are open in Singapore on [ippo](https://joinippo.com/sg)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**2,009 jobs for the first few years of a career are open in Singapore on [ippo](https://joinippo.com/sg)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -12,6 +12,7 @@
 - [Jobs by degree in Singapore](https://joinippo.com/sg/degrees): 950 of the 1,992 first jobs and internships open in Singapore on ippo name the degree they want. Named most often: computer science (332), business (269), engineering (215), information systems (190), finance (166).
 - [Remote graduate and entry-level jobs in Singapore](https://joinippo.com/sg/remote-jobs): 68 remote jobs for the first years of a career are open in Singapore on ippo, at 35 employers. 4 are for students and graduates, and 64 are for people with 1 to 5 years of experience. 4 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 8% are hybrid.
 - [Which companies in Singapore are hiring fresh graduates?](https://joinippo.com/sg/companies-hiring-fresh-graduates): 36 employers with jobs open now in Singapore say in the ad that fresh graduates can apply. They include Deloitte, Hudson River Trading, JPMorgan Chase, Siemens, National University Health System, Dentons, Apple, Ichor, IHG, MDPI Singapore, SimplifyNext, ST Engineering, Xcellink, Acuity. Most of these jobs are in software and IT, operations and supply chain, engineering and sales. Of the 80 ads for first jobs that ippo has read to the end, 28 say so. 11 of the 1,149 ads for 1 to 5 years of experience say it too.
+- [Can foreigners get a first job in Singapore?](https://joinippo.com/sg/jobs-for-foreigners): Yes, if the job pays enough for a work pass. From 1 January 2027 that is S$3,600 a month for an S Pass and S$6,000 for an Employment Pass. 2,009 jobs are open in Singapore now. 69 ask for Mandarin, and 41 are only for citizens and permanent residents. 1,568 say neither, and 331 ads were too long to be read to the end. Hiring now without asking for Mandarin: Deloitte, Amazon, Squarepoint Capital, Citi, JPMorgan Chase, Tower Research Capital, EY, Jump Trading.
 - [Could I live and work in Singapore? Visa, take-home pay after a room, and open jobs](https://joinippo.com/sg/living/singapore): Yes, comfortably in a shared apartment. You'd take home about S$5,770 a month after tax. A typical room is S$1,300, which leaves about S$4,470 for travel, food and everything else.
 
 ## Graduate and entry-level jobs
@@ -46,7 +47,7 @@ Open now on ippo: [23 entry-level jobs](https://joinippo.com/sg/fields/technolog
 | **Lidl** | [IT Project Administrator (1 Year Contract)](https://joinippo.com/listing/it-project-administrator-1-year-contract-lidl-86cb46) | Singapore | 5 Feb | 24 Dec |
 | **SGX Group** | [Program Manager, GEMS (2 year contract)](https://joinippo.com/listing/program-manager-gems-2-year-contract-sgx-group-d09769) | Singapore | 9 Jan | 24 Dec |
 | **Synapxe** | [Jan/Feb 2027 Software Engineer (HealthTech Associate Programme)](https://joinippo.com/listing/jan-feb-2027-software-engineer-healthtech-associate-programm-synapxe-e3575f) | Singapore (remote or various) |  | 24 Dec |
-| **Dreamlab** | [Software Engineer](https://joinippo.com/listing/software-engineer-dreamlab-f925b8) | Singapore |  | 24 Dec |
+| **Screening Eagle** | [Software Engineer](https://joinippo.com/listing/software-engineer-dreamlab-f925b8) | Singapore |  | 24 Dec |
 | **Thoughtworks** | [Graduate Developer (Associate)](https://joinippo.com/listing/graduate-developer-associate-thoughtworks-ec30e1) | Singapore |  | 23 Dec |
 | **Squarepoint Capital** | [Junior SRE](https://joinippo.com/listing/junior-sre-squarepoint-capital-62c4a6) | Singapore |  | 21 Dec |
 | **Squarepoint Capital** | [Graduate Software Developer](https://joinippo.com/listing/graduate-software-developer-squarepoint-capital-14d885) | Singapore |  | 21 Dec |
@@ -341,16 +342,16 @@ Open now on ippo: [86 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Marketing & PR
 
-Open now on ippo: [82 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/marketing_advertising_pr).
+Open now on ippo: [83 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Reolink** | [Global eCommerce and Marketing Specialist (D2C)](https://joinippo.com/listing/global-ecommerce-and-marketing-specialist-d2c-reolink-1c3084) | Singapore | 31 Dec |
 | **Reolink** | [Inhouse Paid Media Specialist \| Advertising](https://joinippo.com/listing/inhouse-paid-media-specialist-advertising-reolink-8600c6) | Singapore | 31 Dec |
 | **AnyMind Group** | [Client Account Manager (Advertising)](https://joinippo.com/listing/client-account-manager-advertising-anymind-group-3e3ba3) | Singapore | 31 Dec |
 | **IHG** | [Marketing Manager](https://joinippo.com/listing/marketing-manager-ihg-1426ce) | Singapore | 31 Dec |
 | **GoGoX** | [Digital Marketing Specialist](https://joinippo.com/listing/digital-marketing-specialist-gogox-68ef46) | Singapore | 31 Dec |
 | **VaynerMedia** | [Marketing Coordinator (Events)](https://joinippo.com/listing/marketing-coordinator-events-vaynermedia-0f3259) | Singapore | 31 Dec |
-| **Cisco** | [Field Marketing Manager, South Asia](https://joinippo.com/listing/field-marketing-manager-south-asia-cisco-678cd8) | Singapore | 31 Dec |
 
 ### Law
 

@@ -7,6 +7,7 @@
 ## Good to know
 
 - [Which companies are hiring Saudi nationals?](https://joinippo.com/sa/jobs-for-saudi-nationals): 23 employers have 30 jobs open now that only Saudi nationals can get. They include Amazon, BAE Systems, Oliver Wyman, IHG, Napco, Kempinski Hotels, Oracle, Adara Real Estate Company, Alan, Aleph, AMANA, Areeb Technology, BEL, Decima International. 5 of them are for students and graduates. The other 25 are mostly for people with 1 to 5 years of experience. Most are in Riyadh (20) and Jeddah (4).
+- [Can you get a job in Saudi Arabia without Arabic?](https://joinippo.com/sa/jobs-for-foreigners): Yes. 423 jobs are open in Saudi Arabia now. 65 ask for Arabic, and 30 are only for Saudi nationals. 257 say neither, and 71 ads were too long to be read to the end. The employer pays for your residence permit (iqama) and your work permit. Hiring now without asking for Arabic: Amazon, Mastercard, Deutsche Bank, Lucid Motors, ASMO, NOV, Chalhoub Group, IHG.
 
 ## Graduate and entry-level jobs
 

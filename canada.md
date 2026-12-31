@@ -1,6 +1,6 @@
 # New grad and entry-level jobs in Canada 2027, in most fields
 
-**5,558 jobs for the first few years of a career are open in Canada on [ippo](https://joinippo.com/ca)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**5,546 jobs for the first few years of a career are open in Canada on [ippo](https://joinippo.com/ca)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [New grad and entry-level jobs](#new-grad-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and co-ops](#internships-and-co-ops)
 
@@ -9,9 +9,9 @@
 ## Good to know
 
 - [New entry-level jobs and internships in Canada this week](https://joinippo.com/ca/just-opened)
-- [Jobs by degree in Canada](https://joinippo.com/ca/degrees): 2,038 of the 5,560 first jobs and internships open in Canada on ippo name the degree they want. Named most often: business (539), engineering (494), computer science (455), electrical engineering (243), finance (195). Highest typical pay for up to 2 years of experience: economics (C$80,000 to C$110,000), computer science (C$79,500 to C$100,000), engineering (C$70,000 to C$91,000), finance (C$70,000 to C$84,000), civil engineering (C$70,000 to C$80,000).
+- [Jobs by degree in Canada](https://joinippo.com/ca/degrees): 2,037 of the 5,548 first jobs and internships open in Canada on ippo name the degree they want. Named most often: business (539), engineering (493), computer science (454), electrical engineering (243), finance (195). Highest typical pay for up to 2 years of experience: economics (C$80,000 to C$110,000), computer science (C$79,500 to C$100,000), engineering (C$70,000 to C$91,000), finance (C$70,000 to C$84,000), civil engineering (C$70,000 to C$80,000).
 - [Entry-level jobs that don't require a degree in Canada](https://joinippo.com/ca/no-degree-jobs): 272 open jobs for the first years of a career in Canada say that a high-school diploma or GED is enough, or that no degree is needed, at 132 employers. The typical ad for up to 2 years of experience offers C$50,000 to C$59,500 a year, or C$24 to C$28.50 an hour. 59 of them ask for no more than one year of experience.
-- [Remote entry-level jobs in Canada](https://joinippo.com/ca/remote-jobs): 514 remote jobs for the first years of a career are open in Canada on ippo, at 242 employers. 28 are for students and graduates, and 486 are for people with 1 to 5 years of experience. 77 of those ask for one year at most. That is 9% of all first jobs and internships there, and another 18% are hybrid.
+- [Remote entry-level jobs in Canada](https://joinippo.com/ca/remote-jobs): 506 remote jobs for the first years of a career are open in Canada on ippo, at 241 employers. 28 are for students and graduates, and 478 are for people with 1 to 5 years of experience. 77 of those ask for one year at most. That is 9% of all first jobs and internships there, and another 19% are hybrid.
 - [Which internships in Canada are paid?](https://joinippo.com/ca/paid-internships): 204 internships open in Canada now name their pay, at 75 employers. The middle employer pays interns C$26.44 an hour, and half of them pay between C$23 and C$33. They include Amazon (C$45,900 to C$160,990 a year), Barclays (C$125,000 to C$210,000 a year), Citi (C$67,210 to C$120,000 a year). The highest pay is at Barclays (C$210,000 a year), Amazon (C$160,990 a year) and Waabi (C$60 to C$65 an hour). Another 52 say that they pay, without naming a sum. Of 321 internship ads that ippo has read to the end, 46% name the sum, 14% only say that they pay and three say that they pay nothing. The others don't mention pay.
 - [Which companies hire co-op students in Canada?](https://joinippo.com/ca/co-ops): 67 co-op jobs are open in Canada now, at 28 employers. They include Elk Valley Resources, Huawei Technologies Canada, WSP, GHD, J.D. Irving, Acceldata, Stantec, TechInsights, Aecon, Blue Robotics, S&C Electric Company, Waabi, 4AG Robotics, Acturis, Agri Foods, ARC Resources. Of the 16 employers that say how long, 5 say four months. The shortest is four months, the longest 16. 14 employers name the pay by the hour. The middle one pays CA$24, and half pay between CA$22.50 and CA$29.55.
 - [Where in Canada would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/ca/living): On C$60,000 a year, Edmonton leaves the most after tax and a room, about C$3,210 a month. Toronto leaves the least, about C$2,840.
@@ -323,7 +323,7 @@ Open now on ippo: [767 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Sales
 
-Open now on ippo: [740 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/sales_business_development).
+Open now on ippo: [738 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/sales_business_development).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -336,7 +336,7 @@ Open now on ippo: [740 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Software & IT
 
-Open now on ippo: [696 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/technology_software).
+Open now on ippo: [695 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/technology_software).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -349,7 +349,7 @@ Open now on ippo: [696 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Accounting & finance
 
-Open now on ippo: [304 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/accounting_finance).
+Open now on ippo: [303 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/accounting_finance).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -362,12 +362,12 @@ Open now on ippo: [304 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Data & AI
 
-Open now on ippo: [256 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/data_analytics_ai).
+Open now on ippo: [255 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **SumerSports** | [MLOps / ML Platform Engineer](https://joinippo.com/listing/mlops-ml-platform-engineer-sumersports-859855) | Canada-wide or remote |  | 31 Dec |
-| **NERv Technology Inc. D.B.A. FluidAI Medical** | [Data and AI Engineering Associate (8+ months preferred)](https://joinippo.com/listing/data-and-ai-engineering-associate-8-months-preferred-nerv-technology-inc-d-b-a-fluidai-med-3defe2) | Kitchener | C$22–C$25/hr | 31 Dec |
+| **FluidAI Medical** | [Data and AI Engineering Associate (8+ months preferred)](https://joinippo.com/listing/data-and-ai-engineering-associate-8-months-preferred-nerv-technology-inc-d-b-a-fluidai-med-3defe2) | Kitchener | C$22–C$25/hr | 31 Dec |
 | **CoVet** | [Veterinary AI Expert](https://joinippo.com/listing/veterinary-ai-expert-covet-81c282) | Canada-wide or remote |  | 31 Dec |
 | **BanQsi** | [Business Data Analyst, Loans](https://joinippo.com/listing/business-data-analyst-loans-banqsi-job-board-2f5f37) | Canada-wide or remote |  | 31 Dec |
 | **EXL** | [International Analytics Manager](https://joinippo.com/listing/international-analytics-manager-exl-0d5b5b) | Canada-wide or remote | C$90k–C$130k/yr | 31 Dec |
@@ -386,19 +386,6 @@ Open now on ippo: [253 jobs for 1 to 5 years of experience](https://joinippo.com
 | **Cosmetic Physician Partners** | [Marketing Automation Specialist](https://joinippo.com/listing/marketing-automation-specialist-cosmetic-physician-partners-86c5d2) | Montreal |  |  | 31 Dec |
 | **Parkland County** | [Customer Relationship Management (CRM) Administrator](https://joinippo.com/listing/customer-relationship-management-crm-administrator-parkland-county-e3b1e4) | Alberta (Calgary, Edmonton) | C$58k–C$65k/yr | 21 Jan | 31 Dec |
 
-### Consulting
-
-Open now on ippo: [173 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **EY** | [Consultant, Deal Technology (Toronto, Calgary, Vancouver)](https://joinippo.com/listing/consultant-deal-technology-toronto-calgary-vancouver-ey-1f40ee) | Toronto |  | 29 Jan | 31 Dec |
-| **HR à la carte** | [Product Strategy Analyst](https://joinippo.com/listing/product-strategy-analyst-hr-a-la-carte-d915b1) | Toronto | C$100k–C$120k/yr |  | 31 Dec |
-| **Nesto Group(e)** | [Operations and Strategy Manager](https://joinippo.com/listing/operations-and-strategy-manager-nesto-group-e-b995ff) | Canada-wide or remote |  |  | 31 Dec |
-| **Nesto** | [Operations and Strategy Manager](https://joinippo.com/listing/operations-and-strategy-manager-nesto-61728e) | Canada-wide or remote |  |  | 31 Dec |
-| **Miebach** | [Analyste technique ou consultant(e) en exploration des processus](https://joinippo.com/listing/analyste-technique-ou-consultant-e-en-exploration-des-proces-miebach-a5ac35) | Montreal |  |  | 31 Dec |
-| **ServiceRocket** | [Associate Technical Consultant](https://joinippo.com/listing/associate-technical-consultant-servicerocket-1f035f) | Toronto |  |  | 31 Dec |
-
 ### Healthcare
 
 Open now on ippo: [168 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/healthcare_nursing).
@@ -411,6 +398,19 @@ Open now on ippo: [168 jobs for 1 to 5 years of experience](https://joinippo.com
 | **Hennick Bridgepoint Hospital, Sinai Health** | [Pharmacy Technician, Pharmacy](https://joinippo.com/listing/pharmacy-technician-pharmacy-hennick-bridgepoint-hospital-sinai-health-9d0b3d) | Toronto | C$34.04/hr | 31 Dec |
 | **Monarch House** | [Therapy Assistant](https://joinippo.com/listing/therapy-assistant-port-coquitlam-monarch-house-ffef10) | Port Coquitlam, Oakville |  | 31 Dec |
 | **Monarch House** | [Supervised Instructor Therapist](https://joinippo.com/listing/supervised-instructor-therapist-waterloo-monarch-house-e97e8f) | Waterloo | C$21–C$23/hr | 31 Dec |
+
+### Consulting
+
+Open now on ippo: [166 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **EY** | [Consultant, Deal Technology (Toronto, Calgary, Vancouver)](https://joinippo.com/listing/consultant-deal-technology-toronto-calgary-vancouver-ey-1f40ee) | Toronto |  | 29 Jan | 31 Dec |
+| **HR à la carte** | [Product Strategy Analyst](https://joinippo.com/listing/product-strategy-analyst-hr-a-la-carte-d915b1) | Toronto | C$100k–C$120k/yr |  | 31 Dec |
+| **Nesto Group(e)** | [Operations and Strategy Manager](https://joinippo.com/listing/operations-and-strategy-manager-nesto-group-e-b995ff) | Canada-wide or remote |  |  | 31 Dec |
+| **Nesto** | [Operations and Strategy Manager](https://joinippo.com/listing/operations-and-strategy-manager-nesto-61728e) | Canada-wide or remote |  |  | 31 Dec |
+| **Miebach** | [Analyste technique ou consultant(e) en exploration des processus](https://joinippo.com/listing/analyste-technique-ou-consultant-e-en-exploration-des-proces-miebach-a5ac35) | Montreal |  |  | 31 Dec |
+| **ServiceRocket** | [Associate Technical Consultant](https://joinippo.com/listing/associate-technical-consultant-servicerocket-1f035f) | Toronto |  |  | 31 Dec |
 
 ### Construction & property
 
@@ -479,7 +479,7 @@ Open now on ippo: [101 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### Banking & investment
 
-Open now on ippo: [93 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/banking_investment).
+Open now on ippo: [92 jobs for 1 to 5 years of experience](https://joinippo.com/ca/early-careers/banking_investment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|

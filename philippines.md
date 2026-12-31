@@ -11,7 +11,7 @@
 - [New graduate jobs and internships in the Philippines: last 14 days](https://joinippo.com/ph/just-opened)
 - [Jobs by degree in the Philippines](https://joinippo.com/ph/degrees): 657 of the 1,411 first jobs and internships open in the Philippines on ippo name the degree they want. Named most often: business (267), accounting (195), information systems (152), finance (141), computer science (131).
 - [Remote entry-level jobs in the Philippines](https://joinippo.com/ph/remote-jobs): 291 remote jobs for the first years of a career are open in the Philippines on ippo, at 109 employers. 21 are for students and graduates, and 270 are for people with 1 to 5 years of experience. 42 of those ask for one year at most. That is 21% of all first jobs and internships there, and another 21% are hybrid.
-- [Which companies in the Philippines are hiring fresh graduates?](https://joinippo.com/ph/companies-hiring-fresh-graduates): 27 employers with jobs open now in the Philippines say in the ad that fresh graduates can apply. They include Deloitte, JPMorgan Chase, Deutsche Bank, HSBC, JTI, Stolt-Nielsen, The Citco Group Limited, ABBA Personnel Services, Alter Domus, AnyMind Group, Aprio, Belo Medical Group, Bernhard Schulte, Crawford. Most of these jobs are in accounting and finance, operations and supply chain, banking and investment and data and AI. Of the 63 ads for first jobs that ippo has read to the end, 28 say so. 7 of the 1,020 ads for 1 to 5 years of experience say it too.
+- [Which companies in the Philippines are hiring fresh graduates?](https://joinippo.com/ph/companies-hiring-fresh-graduates): 27 employers with jobs open now in the Philippines say in the ad that fresh graduates can apply. They include Deloitte, JPMorgan Chase, Deutsche Bank, HSBC, JTI, Stolt-Nielsen, Citco, ABBA Personnel Services, Alter Domus, AnyMind Group, Aprio, Belo Medical Group, Bernhard Schulte, Crawford. Most of these jobs are in accounting and finance, operations and supply chain, banking and investment and data and AI. Of the 63 ads for first jobs that ippo has read to the end, 28 say so. 7 of the 1,020 ads for 1 to 5 years of experience say it too.
 
 ## Graduate and entry-level jobs
 
@@ -132,7 +132,7 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/ph/fields/creative_a
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Aperture** | [Creative Assistant](https://joinippo.com/listing/creative-assistant-aperture-2dc7c6) | Across the Philippines | 31 Dec |
-| **The Citco Group Limited** | [Junior UX Designer](https://joinippo.com/listing/junior-ux-designer-the-citco-group-limited-b1df15) | Makati | 30 Dec |
+| **Citco** | [Junior UX Designer](https://joinippo.com/listing/junior-ux-designer-the-citco-group-limited-b1df15) | Makati | 30 Dec |
 | **Travelport** | [Jr Prompt designer](https://joinippo.com/listing/jr-prompt-designer-travelport-a37499) | Manila | 30 Dec |
 
 ### Consulting
@@ -314,7 +314,7 @@ Open now on ippo: [42 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **JPMorgan Chase** | [Wealth Management - Client Service Analyst - Swedish Speaker](https://joinippo.com/listing/wealth-management-client-service-analyst-swedish-speaker-jpmorgan-chase-cee8cb) | Metro Manila |  | 31 Dec |
 | **American Express** | [Televerification Agent](https://joinippo.com/listing/televerification-agent-american-express-88cd1d) | Taguig | 19 Jan | 31 Dec |
 | **Hilton** | [Credit Assistant \| Hilton Manila Newport World Resorts](https://joinippo.com/listing/credit-assistant-hilton-manila-newport-world-resorts-hilton-988b57) | Metro Manila | 20 Jan | 31 Dec |
-| **The Citco Group Limited** | [Analyst, Loan Operations](https://joinippo.com/listing/analyst-loan-operations-the-citco-group-limited-e070df) | Muntinlupa |  | 31 Dec |
+| **Citco** | [Analyst, Loan Operations](https://joinippo.com/listing/analyst-loan-operations-the-citco-group-limited-e070df) | Muntinlupa |  | 31 Dec |
 | **WTW** | [Analyst - Investment Performance & Reporting](https://joinippo.com/listing/analyst-investment-performance-and-reporting-wtw-a3ba95) | Taguig |  | 31 Dec |
 
 ### Creative arts & design

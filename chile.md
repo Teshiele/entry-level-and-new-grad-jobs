@@ -170,8 +170,8 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/c
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **GM Financial IO** | [Analista Cuentas por Pagar](https://joinippo.com/listing/analista-cuentas-por-pagar-gm-financial-io-c4444a) | Santiago | 31 Dec |
-| **GM Financial IO** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-258e45) | Santiago | 31 Dec |
+| **GM Financial** | [Analista Cuentas por Pagar](https://joinippo.com/listing/analista-cuentas-por-pagar-gm-financial-io-c4444a) | Santiago | 31 Dec |
+| **GM Financial** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-258e45) | Santiago | 31 Dec |
 | **Cargill** | [Product & Portfolio Manager](https://joinippo.com/listing/product-and-portfolio-manager-cargill-6ff575) | Puerto Montt | 31 Dec |
 | **Inter-American Development Bank** | [Syndication and Co-Investments Consultant](https://joinippo.com/listing/syndication-and-co-investments-consultant-inter-american-development-bank-c30fe6) | Santiago | 30 Dec |
 | **Citi** | [Apps Support Intmd Analyst](https://joinippo.com/listing/apps-support-intmd-analyst-citi-649cce) | Santiago | 30 Dec |
