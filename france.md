@@ -1,16 +1,18 @@
 # Graduate and entry-level jobs in France 2027, in most fields
 
-**4,327 jobs for the first few years of a career are open in France on [ippo](https://joinippo.com/fr)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**4,389 jobs for the first few years of a career are open in France on [ippo](https://joinippo.com/fr)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
 **Well-known employers with student and graduate jobs open now:** Amazon, Lazard, Palantir, Barclays, Point72, Citi, Jump Trading, Oliver Wyman, Squarepoint, Qube Research, Mistral AI, Tower Research Capital, Arm.
 
 ## Good to know
 
-- [Remote entry-level jobs in France](https://joinippo.com/fr/remote-jobs): 136 remote jobs for the first years of a career are open in France on ippo, at 68 employers. 12 are for students and graduates, and 124 ask for 1 to 5 years of experience, 8 of them for up to one year. That is 3% of all first jobs and internships there, and another 21% are hybrid.
-- [First jobs and internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers): English is enough for 574 of the 4,103 first jobs and internships open in France on ippo (14%), at 209 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (363), Toulouse (28) and Bordeaux (27).
-- [Internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers/internships): English is enough for 162 of the 1,206 internships and student jobs open in France on ippo (13%), at 79 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (96), Marseille (17) and Toulouse (12).
+- [New graduate jobs, internships and apprenticeships in France this week](https://joinippo.com/fr/just-opened)
+- [Remote entry-level jobs in France](https://joinippo.com/fr/remote-jobs): 142 remote jobs for the first years of a career are open in France on ippo, at 74 employers. 11 are for students and graduates, and 131 are for people with 1 to 5 years of experience. 9 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 21% are hybrid.
+- [First jobs and internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers): English is enough for 597 of the 4,163 first jobs and internships open in France on ippo (14%), at 225 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (377), Toulouse (28) and Marseille (27).
+- [Internships in France where English is enough](https://joinippo.com/fr/jobs-for-english-speakers/internships): English is enough for 163 of the 1,189 internships and student jobs open in France on ippo (14%), at 81 employers. That means the ad is in English and doesn't ask for French. Most of them are in Paris (98), Marseille (17) and Toulouse (12).
+- [Which internships in France are paid?](https://joinippo.com/fr/paid-internships): 153 internships open in France now name their pay, at 63 employers. The middle employer pays interns €1,200 a month, and half of them pay between €850 and €1,500. They include Arm (€24,000 to €27,000 a year), Barclays (€30,000 a year), Nestlé (€325 to €1,500 a month). The highest pay is at Alpha Financial Markets Consulting (€36,000 a year), IK Partners (€3,000 a month) and Barclays (€30,000 a year). Another 224 say that they pay, without naming a sum. Of 992 internship ads that ippo has read to the end, 12% name the sum, 21% only say that they pay and one says that it pays nothing. The others don't mention pay.
 - [Where in France would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/fr/living): On €38,000 a year, Lyon leaves the most after tax and a room, about €1,810 a month. Paris leaves the least, about €1,590.
 - [Could I live and work in Paris? Visa, take-home pay after a room, and open jobs](https://joinippo.com/fr/living/paris): Yes, comfortably in a shared apartment. You'd take home about €2,370 a month after tax and social insurance. A typical room is €776, which leaves about €1,590 for travel, food and everything else.
 - [Could I live and work in Lyon? Visa, take-home pay after a room, and open jobs](https://joinippo.com/fr/living/lyon): Yes, comfortably in a shared apartment. You'd take home about €2,370 a month after tax and social insurance. A typical room is €558, which leaves about €1,810 for travel, food and everything else.
@@ -19,11 +21,12 @@
 
 ### Operations & supply chain
 
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/fr/fields/operations_supply_chain/entry_level).
+Open now on ippo: [20 entry-level jobs](https://joinippo.com/fr/fields/operations_supply_chain/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Amazon** | [Responsable d'équipe logistique junior](https://joinippo.com/listing/responsable-d-equipe-logistique-junior-amazon-e0ad75) | Nantes |  | 23 Dec |
+| **Amazon** | [Responsable d'équipe logistique junior](https://joinippo.com/listing/responsable-d-equipe-logistique-junior-amazon-793565) | Longvic |  | 31 Dec |
+| **LNA Santé** | [Assistant Accueil Petite Enfance H/F](https://joinippo.com/listing/assistant-accueil-petite-enfance-h-f-lna-sante-5724d5) | France-wide or remote, Vannes |  | 30 Dec |
 | **HelloFresh** | [Junior Supply Chain Planner (M/F/X)](https://joinippo.com/listing/junior-supply-chain-planner-m-f-x-hellofresh-8dc5a2) | Paris |  | 22 Dec |
 | **Alice & Bob** | [Agent logistique junior H/F](https://joinippo.com/listing/agent-logistique-junior-h-f-alice-bob-91f320) | Aubervilliers | €25k–€30k/yr | 20 Dec |
 | **Legrand Group** | [Business Analyst Junior](https://joinippo.com/listing/business-analyst-junior-legrand-group-729e02) | France-wide or remote |  | 20 Dec |
@@ -32,12 +35,13 @@ Open now on ippo: [17 entry-level jobs](https://joinippo.com/fr/fields/operation
 
 ### Consulting
 
-Open now on ippo: [15 entry-level jobs](https://joinippo.com/fr/fields/consulting_strategy/entry_level), [1 graduate programme](https://joinippo.com/fr/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [16 entry-level jobs](https://joinippo.com/fr/fields/consulting_strategy/entry_level), [1 graduate programme](https://joinippo.com/fr/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **EMERTON GROUP** | [Strategy Consultant & Data Scientist (Entry-Level)](https://joinippo.com/listing/strategy-consultant-and-data-scientist-entry-level-emerton-group-8c8588) | Paris |  | 30 Dec |
 | **EMERTON GROUP** | [Strategy Consultant (entry-level) - Paris Office](https://joinippo.com/listing/strategy-consultant-entry-level-paris-office-emerton-group-80f6a3) | Paris |  | 30 Dec |
+| **Marsh McLennan** | [Oliver Wyman - Entry-Level Consultant](https://joinippo.com/listing/oliver-wyman-entry-level-consultant-paris-marsh-mclennan-ec3089) | Paris |  | 30 Dec |
 | **Avencore** | [(Junior) Consultant (f/m/d)](https://joinippo.com/listing/junior-consultant-f-m-d-avencore-8c8b1c) | Paris |  | 30 Dec |
 | **Oliver Wyman** | [Entry-Level Consultant](https://joinippo.com/listing/oliver-wyman-entry-level-consultant-paris-oliver-wyman-de6de4) | Paris |  | 23 Dec |
 | **Marsh McLennan** | [Conseiller Spécialisé/Broker/Courtier en placement de risque Responsabilité Civile](https://joinippo.com/listing/conseiller-specialise-broker-courtier-en-placement-de-risque-marsh-mclennan-7f26ed) | Paris |  | 23 Dec |
@@ -48,9 +52,24 @@ Open now on ippo: [15 entry-level jobs](https://joinippo.com/fr/fields/consultin
 | **Picnic** | [Strategy - Future Leaders Graduate Program](https://joinippo.com/listing/strategy-future-leaders-graduate-program-picnic-6fda06) | Paris |  | 20 Dec |
 | **Appian** | [Associate Consultant (2027 Graduates)](https://joinippo.com/listing/associate-consultant-2027-graduates-appian-5be3f6) | Paris | €25k–€75k/yr | 20 Dec |
 
+### Software & IT
+
+Open now on ippo: [13 entry-level jobs](https://joinippo.com/fr/fields/technology_software/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Etandex** | [Développeur Fullstack / Ingénieur IA applicative (H/F)](https://joinippo.com/listing/developpeur-fullstack-ingenieur-ia-applicative-h-f-etandex-26895a) | Paris | €43k–€55k/yr | 30 Dec |
+| **Kerogo** | [Développeur Salesforce Junior (F/H)](https://joinippo.com/listing/developpeur-salesforce-junior-f-h-kerogo-c4d710) | Paris |  | 30 Dec |
+| **Marsh McLennan** | [Chargé de Clientèle Junior - Business Developer Bureau de Lyon HF](https://joinippo.com/listing/charge-de-clientele-junior-business-developer-bureau-de-lyon-marsh-mclennan-1eb145) | Lyon |  | 23 Dec |
+| **Horizon Trading Solutions** | [Junior Legal - IT/Software & Contracts ( M/F)](https://joinippo.com/listing/junior-legal-it-software-and-contracts-m-f-horizon-trading-solutions-5fb8ca) | Paris |  | 22 Dec |
+| **Loft Orbital Solutions** | [IT Site Support Technician](https://joinippo.com/listing/it-site-support-technician-loft-orbital-solutions-2bd9ad) | Toulouse | €32k–€35k/yr | 21 Dec |
+| **Dataiku** | [Associate GenAI Engineer](https://joinippo.com/listing/associate-genai-engineer-dataiku-c511ed) | Paris |  | 20 Dec |
+| **ScorePlay** | [Junior Forward Deployed Engineer](https://joinippo.com/listing/junior-forward-deployed-engineer-scoreplay-3f95a7) | Paris |  | 20 Dec |
+| **UL Solutions** | [Junior Software Implementation consultant](https://joinippo.com/listing/junior-software-implementation-consultant-ul-solutions-d027c3) | Saint-Aubin |  | 20 Dec |
+
 ### Sales
 
-Open now on ippo: [12 entry-level jobs](https://joinippo.com/fr/fields/sales_business_development/entry_level), [1 graduate programme](https://joinippo.com/fr/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/fr/fields/sales_business_development/entry_level).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -63,26 +82,13 @@ Open now on ippo: [12 entry-level jobs](https://joinippo.com/fr/fields/sales_bus
 | **Socomec** | [Entry-Level Field Maintenance Technician UPS F/M/X](https://joinippo.com/listing/entry-level-field-maintenance-technician-ups-f-m-x-socomec-a44efe) | Fontenay-sous-Bois |  |  | 20 Dec |
 | **Eni** | [Ingénieur Technico-Commercial Junior](https://joinippo.com/listing/ingenieur-technico-commercial-junior-eni-ab0690) | Levallois-Perret |  | 27 Feb | 20 Dec |
 
-### Software & IT
-
-Open now on ippo: [12 entry-level jobs](https://joinippo.com/fr/fields/technology_software/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Kerogo** | [Développeur Salesforce Junior (F/H)](https://joinippo.com/listing/developpeur-salesforce-junior-f-h-kerogo-c4d710) | Paris |  | 30 Dec |
-| **Marsh McLennan** | [Chargé de Clientèle Junior - Business Developer Bureau de Lyon HF](https://joinippo.com/listing/charge-de-clientele-junior-business-developer-bureau-de-lyon-marsh-mclennan-1eb145) | Lyon |  | 23 Dec |
-| **Horizon Trading Solutions** | [Junior Legal - IT/Software & Contracts ( M/F)](https://joinippo.com/listing/junior-legal-it-software-and-contracts-m-f-horizon-trading-solutions-5fb8ca) | Paris |  | 22 Dec |
-| **Loft Orbital Solutions** | [IT Site Support Technician](https://joinippo.com/listing/it-site-support-technician-loft-orbital-solutions-2bd9ad) | Toulouse | €32k–€35k/yr | 21 Dec |
-| **Dataiku** | [Associate GenAI Engineer](https://joinippo.com/listing/associate-genai-engineer-dataiku-c511ed) | Paris |  | 20 Dec |
-| **ScorePlay** | [Junior Forward Deployed Engineer](https://joinippo.com/listing/junior-forward-deployed-engineer-scoreplay-3f95a7) | Paris |  | 20 Dec |
-| **UL Solutions** | [Junior Software Implementation consultant](https://joinippo.com/listing/junior-software-implementation-consultant-ul-solutions-d027c3) | Saint-Aubin |  | 20 Dec |
-
 ### Data & AI
 
-Open now on ippo: [9 entry-level jobs](https://joinippo.com/fr/fields/data_analytics_ai/entry_level), [1 graduate programme](https://joinippo.com/fr/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/fr/fields/data_analytics_ai/entry_level), [1 graduate programme](https://joinippo.com/fr/fields/data_analytics_ai/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Mistral AI** | [Associate AI Deployment Strategist](https://joinippo.com/listing/associate-ai-deployment-strategist-mistral-ai-d5fe4c) | Paris | 24 Dec |
 | **Squarepoint Capital** | [Junior Quant Researcher - ML Alpha Research](https://joinippo.com/listing/junior-quant-researcher-ml-alpha-research-squarepoint-capital-629318) | Paris | 21 Dec |
 | **Pigment** | [Junior Data & Automation Engineer](https://joinippo.com/listing/junior-data-and-automation-engineer-pigment-1bbc03) | Paris | 20 Dec |
 | **Percona** | [PostgreSQL Database Support Engineer - EMEA (Remote)](https://joinippo.com/listing/postgresql-database-support-engineer-emea-remote-percona-57eefd) | Paris | 20 Dec |
@@ -91,7 +97,7 @@ Open now on ippo: [9 entry-level jobs](https://joinippo.com/fr/fields/data_analy
 
 ### Engineering
 
-Open now on ippo: [8 entry-level jobs](https://joinippo.com/fr/fields/engineering/entry_level).
+Open now on ippo: [9 entry-level jobs](https://joinippo.com/fr/fields/engineering/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -99,9 +105,23 @@ Open now on ippo: [8 entry-level jobs](https://joinippo.com/fr/fields/engineerin
 | **Harmattan AI** | [Junior Robotics Automation Engineer](https://joinippo.com/listing/junior-robotics-automation-engineer-harmattan-ai-5863ee) | Orly | 20 Dec |
 | **ESIEA** | [Enseignant(e)-chercheur(se) JUNIOR – Équipe Learning Data & Robotics](https://joinippo.com/listing/enseignant-e-chercheur-se-junior-equipe-learning-data-and-ro-esiea-bc95c5) | Ivry-sur-Seine | 20 Dec |
 
+### Accounting & finance
+
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/fr/fields/accounting_finance/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Bonduelle** | [Contrôleur de Gestion H/F](https://joinippo.com/listing/controleur-de-gestion-h-f-bonduelle-f44797) | Doué-la-Fontaine | €29k–€34k/yr | 30 Dec |
+| **Keyrus Group** | [Consultant Junior Digital Finance & Performance Management H/F/NB](https://joinippo.com/listing/consultant-junior-digital-finance-and-performance-management-keyrus-group-f6f827) | Levallois-Perret |  | 30 Dec |
+| **Amelkis Solutions** | [Consultant(e) FP&A junior (F/H)](https://joinippo.com/listing/consultant-e-fp-and-a-junior-f-h-amelkis-solutions-e61b6e) | Paris |  | 30 Dec |
+| **LegalPlace** | [Collaborateur(rice) Comptable Junior – Disso-liquidation](https://joinippo.com/listing/collaborateur-rice-comptable-junior-disso-liquidation-legalplace-1b6545) | Bordeaux | €30k–€35k/yr | 20 Dec |
+| **Lagardère** | [Contrôleur(se) de Gestion junior – CDD H/F](https://joinippo.com/listing/controleur-se-de-gestion-junior-cdd-h-f-lagardere-e70255) | Puteaux |  | 20 Dec |
+| **Afigec** | [Assistant comptable junior - H/F](https://joinippo.com/listing/assistant-comptable-junior-h-f-afigec-85c997) | France-wide or remote |  | 20 Dec |
+| **Gérard Bertrand** | [Contrôleur de Gestion Junior (H/F)](https://joinippo.com/listing/controleur-de-gestion-junior-h-f-gerard-bertrand-53e226) | Occitanie (Toulouse, Montpellier) |  | 20 Dec |
+
 ### Banking & investment
 
-Open now on ippo: [4 entry-level jobs](https://joinippo.com/fr/fields/banking_investment/entry_level), [3 graduate programmes](https://joinippo.com/fr/fields/banking_investment/graduate_scheme).
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/fr/fields/banking_investment/entry_level), [2 graduate programmes](https://joinippo.com/fr/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -110,19 +130,6 @@ Open now on ippo: [4 entry-level jobs](https://joinippo.com/fr/fields/banking_in
 | **Citi** | [Banking, Corporate Banking, Full Time Analyst, Paris - France, 2027 - January Start](https://joinippo.com/listing/banking-corporate-banking-full-time-analyst-paris-france-202-citi-ef789b) | Paris | €90k–€115k/yr | 21 Dec |
 | **Citi** | [Banking, Commercial Banking, Full Time Analyst, Paris - France 2027](https://joinippo.com/listing/banking-commercial-banking-full-time-analyst-paris-france-20-citi-b4a9c9) | Paris | €70k–€82k/yr | 21 Dec |
 | **Indefi** | [Junior Strategy Consultant - Private Equity - Lyon F/H](https://joinippo.com/listing/junior-strategy-consultant-private-equity-lyon-f-h-indefi-4f914b) | Lyon |  | 20 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [6 entry-level jobs](https://joinippo.com/fr/fields/accounting_finance/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Keyrus Group** | [Consultant Junior Digital Finance & Performance Management H/F/NB](https://joinippo.com/listing/consultant-junior-digital-finance-and-performance-management-keyrus-group-f6f827) | Levallois-Perret |  | 30 Dec |
-| **Amelkis Solutions** | [Consultant(e) FP&A junior (F/H)](https://joinippo.com/listing/consultant-e-fp-and-a-junior-f-h-amelkis-solutions-e61b6e) | Paris |  | 30 Dec |
-| **LegalPlace** | [Collaborateur(rice) Comptable Junior – Disso-liquidation](https://joinippo.com/listing/collaborateur-rice-comptable-junior-disso-liquidation-legalplace-1b6545) | Bordeaux | €30k–€35k/yr | 20 Dec |
-| **Lagardère** | [Contrôleur(se) de Gestion junior – CDD H/F](https://joinippo.com/listing/controleur-se-de-gestion-junior-cdd-h-f-lagardere-e70255) | Puteaux |  | 20 Dec |
-| **Afigec** | [Assistant comptable junior - H/F](https://joinippo.com/listing/assistant-comptable-junior-h-f-afigec-85c997) | France-wide or remote |  | 20 Dec |
-| **Gérard Bertrand** | [Contrôleur de Gestion Junior (H/F)](https://joinippo.com/listing/controleur-de-gestion-junior-h-f-gerard-bertrand-53e226) | Occitanie (Toulouse, Montpellier) |  | 20 Dec |
 
 ### Law
 
@@ -185,141 +192,162 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/fr/fields/cyber_secur
 |---|---|---|---|---|
 | **Alan** | [Security Engineer Junior - GRC](https://joinippo.com/listing/security-engineer-junior-grc-alan-a2d4c4) | France-wide or remote | €61k–€70k/yr | 20 Dec |
 
-## Jobs asking for 1 to 5 years of experience
+### Energy & environment
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/fr/fields/energy_environment/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Westinghouse** | [Nuclear Design Engineer I](https://joinippo.com/listing/nuclear-design-engineer-i-westinghouse-fba10b) | Orsay | 30 Dec |
+
+## Jobs for 1 to 5 years of experience
 
 ### Engineering
 
-Open now on ippo: [659 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/engineering).
+Open now on ippo: [652 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/engineering).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [DCEO Engineer, Data Center Engineering Operations](https://joinippo.com/listing/dceo-engineer-data-center-engineering-operations-amazon-11418f) | Paris | 30 Dec |
-| **Mistral AI** | [Data Center Infrastructure Engineer](https://joinippo.com/listing/data-center-infrastructure-engineer-mistral-ai-7ca8b8) | Paris | 30 Dec |
-| **Ads Group** | [Technicien sécurité électronique - installation et maintenance H/F](https://joinippo.com/listing/technicien-securite-electronique-installation-et-maintenance-ads-group-442141) | Bordeaux, France-wide or remote | 30 Dec |
-| **Roxel** | [Ingénieur Conception Mécanique Expérimenté (F/H)](https://joinippo.com/listing/ingenieur-conception-mecanique-experimente-f-h-roxel-a11920) | France-wide or remote | 30 Dec |
-| **Roxel** | [Ingénieur Matériaux (F/H)](https://joinippo.com/listing/ingenieur-materiaux-f-h-roxel-cba062) | France-wide or remote | 30 Dec |
-| **Photosol** | [Ingénieur(e) CVC Plomberie](https://joinippo.com/listing/ingenieur-e-cvc-plomberie-photosol-8756be) | France-wide or remote | 30 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [471 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Pay | Added |
+| Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Amazon** | [Data Center Manager](https://joinippo.com/listing/data-center-manager-amazon-6b7abd) | Paris |  | 30 Dec |
-| **Amazon** | [Assistant Logistique de stock externalisé - Saint-Martin-de-Crau (13310)](https://joinippo.com/listing/assistant-logistique-de-stock-externalise-saint-martin-de-cr-amazon-d40ddd) | Rest of France |  | 30 Dec |
-| **Mistral AI** | [Solution Operations Manager, Strategic Accounts](https://joinippo.com/listing/solution-operations-manager-strategic-accounts-mistral-ai-d3dcff) | Paris |  | 30 Dec |
-| **Mistral AI** | [Product Operations Manager](https://joinippo.com/listing/product-operations-manager-mistral-ai-bd41b8) | Paris |  | 30 Dec |
-| **Joya** | [Assistante de vie week-end H/F](https://joinippo.com/listing/assistante-de-vie-week-end-h-f-joya-a49d1e) | Douvaine | €12.31/hr | 30 Dec |
-| **Joya** | [Assistante de vie H/F](https://joinippo.com/listing/assistante-de-vie-h-f-joya-482b7a) | Douvaine, La Ciotat +3 more | €12.31/hr | 30 Dec |
-
-### Sales
-
-Open now on ippo: [464 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/sales_business_development).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [GenAI Sales Specialist, AWS Specialist Team France](https://joinippo.com/listing/genai-sales-specialist-aws-specialist-team-france-amazon-8af6b8) | Courbevoie | 30 Dec |
-| **Mistral AI** | [Account Executive, Digital Natives](https://joinippo.com/listing/account-executive-digital-natives-mistral-ai-21bbbd) | Paris | 30 Dec |
-| **Mistral AI** | [Partner Success Manager, GSI](https://joinippo.com/listing/partner-success-manager-gsi-mistral-ai-aab850) | Paris | 30 Dec |
-| **CXG** | [Account Manager - Luxury Retail](https://joinippo.com/listing/account-manager-luxury-retail-cxg-d735b5) | Paris | 30 Dec |
-| **CXG** | [Customer Success Manager (6 months - CDD)](https://joinippo.com/listing/customer-success-manager-6-months-cdd-cxg-efbfda) | Paris | 30 Dec |
-| **Youtrust** | [Account Executive Dach (Barcelona Based 📍)](https://joinippo.com/listing/account-executive-dach-barcelona-based-youtrust-82fada) | Paris | 30 Dec |
+| **VB Spine** | [Ingénieur(e) réseau](https://joinippo.com/listing/ingenieur-e-reseau-vb-spine-7847a8) | Cestas |  | 31 Dec |
+| **VB Spine** | [Ingénieur Sénior, Assurance Qualité](https://joinippo.com/listing/ingenieur-senior-assurance-qualite-vb-spine-bb16b5) | Cestas |  | 31 Dec |
+| **ArcelorMittal** | [Manager de Maintenance F/H en régime posté 5x8](https://joinippo.com/listing/manager-de-maintenance-f-h-en-regime-poste-5x8-arcelormittal-e5ce6e) | Dunkerque |  | 31 Dec |
+| **Sherwin-Williams** | [Technicien de maintenance H/F](https://joinippo.com/listing/technicien-de-maintenance-h-f-sherwin-williams-c00ffe) | Tournus | 31 Dec | 31 Dec |
+| **INFINIT** | [Responsable grands comptes - Automobile](https://joinippo.com/listing/responsable-grands-comptes-automobile-infinit-dcb607) | Lille, Rennes +4 more |  | 31 Dec |
+| **Altitude Aerospace** | [Ingénieur.e Design installations & modifications H/F](https://joinippo.com/listing/ingenieur-e-design-installations-and-modifications-h-f-altitude-aerospace-5e5479) | Toulouse |  | 31 Dec |
 
 ### Software & IT
 
-Open now on ippo: [447 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/technology_software).
+Open now on ippo: [495 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/technology_software).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Nerdio** | [Internal Support Engineer](https://joinippo.com/listing/internal-support-engineer-nerdio-1d8d68) | France-wide or remote | 31 Dec |
+| **Arcadis** | [Software Platform Partner II CDE: Forma/Project Wise](https://joinippo.com/listing/software-platform-partner-ii-cde-forma-project-wise-arcadis-be841b) | France-wide or remote | 31 Dec |
+| **Odaseva** | [Front-end Developer Junior](https://joinippo.com/listing/front-end-developer-junior-odaseva-a04d1b) | Paris | 31 Dec |
+| **VISEO** | [Solution Architect Anaplan F/H](https://joinippo.com/listing/solution-architect-anaplan-f-h-viseo-fe60b0) | Boulogne-Billancourt | 31 Dec |
+| **VISEO** | [DevOps F/H](https://joinippo.com/listing/devops-f-h-viseo-993efc) | Grenoble | 31 Dec |
+| **EarthDaily Agro** | [IT Systems Administrator EUROPE](https://joinippo.com/listing/it-systems-administrator-europe-earthdaily-agro-6b7d1c) | Balma | 31 Dec |
+
+### Sales
+
+Open now on ippo: [491 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/sales_business_development).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Lazard** | [Chargé(e) de Contrôle Permanent Informatique - H/F](https://joinippo.com/listing/charge-e-de-controle-permanent-informatique-h-f-lazard-36d19e) | Paris |  | 30 Dec |
-| **Citi** | [Fixed Income eTrading Rates Distribution Java Developer](https://joinippo.com/listing/fixed-income-etrading-rates-distribution-java-developer-citi-3afe39) | Paris | €68k–€105k/yr | 30 Dec |
-| **Amazon** | [Software Development Engineer, AWS Security, AWS Secinformatics](https://joinippo.com/listing/software-development-engineer-aws-security-aws-secinformatic-amazon-122b4a) | Courbevoie |  | 30 Dec |
-| **Amazon** | [Ingénieur(e) DCEO , Data Center Engineering Operations](https://joinippo.com/listing/ingenieur-e-dceo-data-center-engineering-operations-amazon-d34c0c) | Paris |  | 30 Dec |
-| **Mistral AI** | [Research Engineer - Eval Platform](https://joinippo.com/listing/research-engineer-eval-platform-mistral-ai-13e46d) | Paris |  | 30 Dec |
-| **Mistral AI** | [Software Engineer (Golang), Sandbox](https://joinippo.com/listing/software-engineer-golang-sandbox-mistral-ai-ec313f) | Paris |  | 30 Dec |
+| **Fortinet** | [Inside Regional Account Manager](https://joinippo.com/listing/inside-regional-account-manager-fortinet-a02342) | Paris |  | 31 Dec |
+| **ThreatDown** | [Territory Channel Account Manager - France, Italy, Spain or Ireland](https://joinippo.com/listing/territory-channel-account-manager-france-italy-spain-or-irel-threatdown-741ada) | France-wide or remote | €68k–€105k/yr | 31 Dec |
+| **Rippling** | [Account Executive - Global](https://joinippo.com/listing/account-executive-global-france-rippling-d33f4d) | Paris |  | 31 Dec |
+| **Jus Mundi SAS** | [Account Executive - DACH region](https://joinippo.com/listing/account-executive-dach-region-jus-mundi-sas-66c7c1) | Paris |  | 31 Dec |
+| **RBGlobal** | [Territory Manager AG](https://joinippo.com/listing/territory-manager-ag-rbglobal-f21980) | France-wide or remote |  | 31 Dec |
+| **ArcelorMittal** | [Deputy Key Account Manager Automotive (80050509)](https://joinippo.com/listing/deputy-key-account-manager-automotive-80050509-arcelormittal-6f8e5e) | Saint-Denis |  | 31 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [481 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/operations_supply_chain).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Axya** | [Customer Care Specialist](https://joinippo.com/listing/customer-care-specialist-axya-f5511c) | France-wide or remote |  |  | 31 Dec |
+| **Cargill** | [Acheteur(euse) Ingrédients (H/F/X) - CDD 6 mois](https://joinippo.com/listing/acheteur-euse-ingredients-h-f-x-cdd-6-mois-cargill-b4ef51) | Crevin |  | 14 Jan | 31 Dec |
+| **Cargill** | [Ingredients Buyer (M/F/X) - 6 month contract](https://joinippo.com/listing/ingredients-buyer-m-f-x-6-month-contract-cargill-5d3e13) | Crevin |  | 14 Jan | 31 Dec |
+| **Martin Brûlé Studio** | [Executive Assistant](https://joinippo.com/listing/executive-assistant-martin-brule-studio-0bdc4a) | Paris |  |  | 31 Dec |
+| **Volta Medical** | [Innovation Project Manager H/F](https://joinippo.com/listing/innovation-project-manager-h-f-volta-medical-b17f17) | Marseille | €52k–€60k/yr |  | 31 Dec |
+| **Yassir** | [HRIS Implementation Project Manager](https://joinippo.com/listing/hris-implementation-project-manager-yassir-b41780) | Paris, Marseille |  |  | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [254 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/accounting_finance).
+Open now on ippo: [258 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/accounting_finance).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Lazard** | [Finance Project Manager - H/F](https://joinippo.com/listing/finance-project-manager-h-f-lazard-092e8e) | Paris | 30 Dec |
-| **Mistral AI** | [Payroll Specialist](https://joinippo.com/listing/payroll-specialist-mistral-ai-975ec2) | Paris | 30 Dec |
-| **Pennylane** | [Spécialiste Support Pilotage et Comptabilité (Télétravail complet - PACA)](https://joinippo.com/listing/specialiste-support-pilotage-et-comptabilite-teletravail-com-pennylane-262261) | Marseille, Nîmes +5 more | 30 Dec |
-| **Pennylane** | [Spécialiste Support Pilotage et Comptabilité (Télétravail complet possible - Les Sables-d’Olonne)](https://joinippo.com/listing/specialiste-support-pilotage-et-comptabilite-teletravail-com-pennylane-69685f) | Les Sables-d'Olonne | 30 Dec |
-| **TGS France** | [Expert-comptable (F/H)](https://joinippo.com/listing/expert-comptable-f-h-tgs-france-581a17) | France-wide or remote | 30 Dec |
-| **TGS France** | [Collaborateur comptable PME confirmé (F/H)](https://joinippo.com/listing/collaborateur-comptable-pme-confirme-f-h-tgs-france-837789) | France-wide or remote | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [Consultant(e) Expérimenté(e) - Projets de Transformation Finance - Secteur Assurance F/H](https://joinippo.com/listing/consultant-e-experimente-e-projets-de-transformation-finance-ey-e3a1ec) | Paris | 30 Jun | 31 Dec |
+| **Contentsquare** | [Workday Finance Specialist](https://joinippo.com/listing/workday-finance-specialist-contentsquare-f60969) | France-wide or remote |  | 31 Dec |
+| **Original Composites and Fibers** | [Finance Operations & Expense Coordinator (Part Time)](https://joinippo.com/listing/finance-operations-and-expense-coordinator-part-time-original-composites-and-fibers-ec5d88) | Chambery |  | 31 Dec |
+| **Xometry Europe** | [General Ledger Accountant France](https://joinippo.com/listing/general-ledger-accountant-france-xometry-europe-971012) | France-wide or remote |  | 31 Dec |
+| **EY** | [Consultant(e) Expérimenté(e) - Corporate Treasury - Financial Services - Paris F/H](https://joinippo.com/listing/consultant-e-experimente-e-corporate-treasury-financial-serv-ey-5d6454) | Paris | 30 Jun | 31 Dec |
+| **Lazard** | [Finance Project Manager - H/F](https://joinippo.com/listing/finance-project-manager-h-f-lazard-092e8e) | Paris |  | 30 Dec |
 
 ### Data & AI
 
-Open now on ippo: [191 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/data_analytics_ai).
+Open now on ippo: [196 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/data_analytics_ai).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Mistral AI** | [Fundamental Sciences Data Quality Analyst](https://joinippo.com/listing/fundamental-sciences-data-quality-analyst-mistral-ai-a5188f) | Paris | 30 Dec |
-| **Mistral AI** | [AI Scientist - Domain Expert Crashworthiness](https://joinippo.com/listing/ai-scientist-domain-expert-crashworthiness-mistral-ai-f598f6) | Paris | 30 Dec |
-| **Lydia Solutions** | [Machine Learning Engineer F/H](https://joinippo.com/listing/machine-learning-engineer-f-h-lydia-solutions-1be901) | Paris | 30 Dec |
-| **Lagardère** | [Responsable Data Analytics - CDI (H/F)](https://joinippo.com/listing/responsable-data-analytics-cdi-h-f-lagardere-0c9a95) | Puteaux | 30 Dec |
-| **Keyrus Group** | [Data analyst H/F/NB](https://joinippo.com/listing/data-analyst-h-f-nb-keyrus-group-4ab536) | Bordeaux, Nantes | 30 Dec |
-| **Keyrus Group** | [Expert Dataiku H/F/NB](https://joinippo.com/listing/expert-dataiku-h-f-nb-keyrus-group-8297e8) | Lyon | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Teads** | [BI Engineer - Branding & CTV Team](https://joinippo.com/listing/bi-engineer-branding-and-ctv-team-teads-b866e7) | Montpellier, Paris |  | 31 Dec |
+| **VISEO** | [Forward Deployed Engineer / Software Engineer AI-Native (H/F)](https://joinippo.com/listing/forward-deployed-engineer-software-engineer-ai-native-h-f-viseo-391389) | Lyon |  | 31 Dec |
+| **Arango** | [Customer Solution Architect — Arango AI Product Suite](https://joinippo.com/listing/customer-solution-architect-arango-ai-product-suite-arango-9e0199) | Paris |  | 31 Dec |
+| **EY** | [Consultant(e) Data Gouvernance / Data Management (H/F)](https://joinippo.com/listing/consultant-e-data-gouvernance-data-management-h-f-ey-9d4600) | Lyon | 30 Jun | 31 Dec |
+| **EY** | [AI Engineer Expérimenté H/F](https://joinippo.com/listing/ai-engineer-experimente-h-f-ey-d8a61e) | Paris | 30 Jun | 31 Dec |
+| **OpenAI** | [Applied AI Architect, Cyber](https://joinippo.com/listing/applied-ai-architect-cyber-openai-3ec220) | Paris |  | 31 Dec |
 
 ### Consulting
 
-Open now on ippo: [157 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/consulting_strategy).
+Open now on ippo: [175 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/consulting_strategy).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Visiativ** | [Consultant Technique PLM Confirmé H/F](https://joinippo.com/listing/consultant-technique-plm-confirme-h-f-visiativ-edc753) | Massy, France-wide or remote | 30 Dec |
-| **Visiativ** | [Consultant ERP Open-Prod F/H](https://joinippo.com/listing/consultant-erp-open-prod-f-h-visiativ-d67a04) | France-wide or remote | 30 Dec |
-| **Metaline** | [Consultant.e EDI Confirmé – Generix TradeXpress & RTE (F/H/X)](https://joinippo.com/listing/consultant-e-edi-confirme-generix-tradexpress-and-rte-f-h-x-metaline-342cf6) | France-wide or remote | 30 Dec |
-| **Klee Group** | [Consultant EPM H/F](https://joinippo.com/listing/consultant-epm-h-f-klee-group-8dab60) | Boulogne-Billancourt, Nantes +2 more | 30 Dec |
-| **Klee Group** | [Consultant Fonctionnel H/F](https://joinippo.com/listing/consultant-fonctionnel-h-f-klee-group-c6c5c3) | Lyon | 30 Dec |
-| **Ividata Life Sciences** | [Consultant - Coordinateur de Recherche Clinique H/F](https://joinippo.com/listing/consultant-coordinateur-de-recherche-clinique-h-f-ividata-life-sciences-f22ee9) | Paris | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [Consultant(e) Expérimenté(e) en Transformation Digitale et Innovation en Santé F/H](https://joinippo.com/listing/consultant-e-experimente-e-en-transformation-digitale-et-inn-ey-7ec2c1) | Paris | 30 Jun | 31 Dec |
+| **EY** | [Consultant Expérimenté Conseil et Transformation Finance - EY Bordeaux F/H](https://joinippo.com/listing/consultant-experimente-conseil-et-transformation-finance-ey-ey-13d1e0) | Bordeaux | 30 Jun | 31 Dec |
+| **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-f0188f) | France-wide or remote |  | 31 Dec |
+| **VISEO** | [Consultant Murex S4C F/H](https://joinippo.com/listing/consultant-murex-s4c-f-h-viseo-4ad408) | Boulogne-Billancourt |  | 31 Dec |
+| **VISEO** | [Consultant SAP CPM / EPPM / PS – Gestion d’Affaires H/F](https://joinippo.com/listing/consultant-sap-cpm-eppm-ps-gestion-d-affaires-h-f-viseo-935079) | Boulogne-Billancourt |  | 31 Dec |
+| **Navan** | [Enterprise, Solutions Consultant](https://joinippo.com/listing/enterprise-solutions-consultant-navan-cf8b9f) | Paris |  | 31 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [127 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/hr_recruitment).
+Open now on ippo: [128 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Comand AI** | [Talent Partner](https://joinippo.com/listing/talent-partner-comand-ai-257a66) | Paris | 31 Dec |
 | **Squarepoint Capital** | [Campus Recruitment Specialist](https://joinippo.com/listing/campus-recruitment-specialist-squarepoint-capital-ee3b27) | Paris | 30 Dec |
-| **Amazon** | [Généraliste RH Junior - CDD 9 mois, PXT ORY1](https://joinippo.com/listing/generaliste-rh-junior-cdd-9-mois-pxt-ory1-amazon-806955) | Rest of France | 30 Dec |
+| **Amazon** | [Généraliste RH Junior - CDD 9 mois, PXT ORY1](https://joinippo.com/listing/generaliste-rh-junior-cdd-9-mois-pxt-ory1-amazon-806955) | Saran | 30 Dec |
 | **Mistral AI** | [HR People Ops France](https://joinippo.com/listing/hr-people-ops-france-mistral-ai-fd731a) | Paris | 30 Dec |
 | **Mistral AI** | [Talent Acquisition Specialist, Tech - EMEA](https://joinippo.com/listing/talent-acquisition-specialist-tech-emea-mistral-ai-87a4df) | Paris | 30 Dec |
 | **Gojob** | [Responsable Recrutement/RH en implant (H/F) - CDI - Chelles (77)](https://joinippo.com/listing/responsable-recrutement-rh-en-implant-h-f-cdi-chelles-77-gojob-5dfedb) | Chelles | 30 Dec |
-| **TGS France** | [Gestionnaire de paie en cabinet (F/H)](https://joinippo.com/listing/gestionnaire-de-paie-en-cabinet-f-h-tgs-france-1b0b1c) | France-wide or remote | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [115 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Mistral AI** | [Executive Engagement Manager](https://joinippo.com/listing/executive-engagement-manager-mistral-ai-30b53e) | Paris |  | 30 Dec |
-| **Roxel** | [Responsable Communication France (F/H)](https://joinippo.com/listing/responsable-communication-france-f-h-roxel-3cb13f) | France-wide or remote |  | 30 Dec |
-| **Maison Options** | [Traffic et Acquisition Manager H/F](https://joinippo.com/listing/traffic-et-acquisition-manager-h-f-maison-options-4cf792) | France-wide or remote |  | 30 Dec |
-| **Maison Lutétia** | [Social Media Manager H/F](https://joinippo.com/listing/social-media-manager-h-f-maison-lutetia-1cf73f) | Paris | €36k–€39k/yr | 30 Dec |
-| **Lydia Solutions** | [Performance Marketing Engineer F/H](https://joinippo.com/listing/performance-marketing-engineer-f-h-lydia-solutions-77e676) | Paris, Bordeaux +1 more |  | 30 Dec |
-| **Lydia Solutions** | [CRM Manager F/H](https://joinippo.com/listing/crm-manager-f-h-lydia-solutions-859d3d) | Paris |  | 30 Dec |
-
-### Law
-
-Open now on ippo: [90 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/law).
+Open now on ippo: [123 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Mistral AI** | [Anti-Corruption & Trade Compliance Legal Counsel](https://joinippo.com/listing/anti-corruption-and-trade-compliance-legal-counsel-mistral-ai-33c877) | Paris | 30 Dec |
-| **Mistral AI** | [Labour Legal Counsel](https://joinippo.com/listing/labour-legal-counsel-mistral-ai-e86a5a) | Paris | 30 Dec |
-| **MarketPay** | [CDD - Juriste confirmé(e) en droit des affaires et droit international](https://joinippo.com/listing/cdd-juriste-confirme-e-en-droit-des-affaires-et-droit-intern-marketpay-b0142c) | Paris | 30 Dec |
-| **Kepler Cheuvreux** | [LEGAL COUNSEL ASSET MANAGEMENT - PARIS or NYON](https://joinippo.com/listing/legal-counsel-asset-management-paris-or-nyon-kepler-cheuvreux-0a21f4) | Paris | 30 Dec |
-| **Koesio** | [Juriste en Droit des Affaires - H/F](https://joinippo.com/listing/juriste-en-droit-des-affaires-h-f-koesio-940b8c) | Valence | 30 Dec |
-| **KEDGE BS** | [Juriste - F/H - CDD](https://joinippo.com/listing/juriste-f-h-cdd-kedge-bs-49c189) | Bordeaux | 30 Dec |
+| **ICP** | [Digital Twin Manager](https://joinippo.com/listing/digital-twin-manager-icp-2738a1) | France-wide or remote | 31 Dec |
+| **Upfluence** | [Content Creator & Social Growth Manager](https://joinippo.com/listing/content-creator-and-social-growth-manager-upfluence-2a2de8) | Lyon | 31 Dec |
+| **Upfluence** | [Product Manager, Creators, Content & Payments](https://joinippo.com/listing/product-manager-creators-content-and-payments-upfluence-4de0f9) | Lyon | 31 Dec |
+| **Navan** | [Field Marketing Manager](https://joinippo.com/listing/field-marketing-manager-navan-6f361e) | Paris | 31 Dec |
+| **Mozilla** | [Field Marketing Manager, Firefox Enterprise](https://joinippo.com/listing/field-marketing-manager-firefox-enterprise-mozilla-7e78e4) | France-wide or remote | 31 Dec |
+| **Zefir** | [Performance Marketer, Acquisition](https://joinippo.com/listing/performance-marketer-acquisition-zefir-89f8f4) | Paris | 31 Dec |
+
+### Law
+
+Open now on ippo: [88 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/law).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [Avocat ou consultant expérimenté en Prix de Transfert - F/H](https://joinippo.com/listing/avocat-ou-consultant-experimente-en-prix-de-transfert-paris-ey-d60a71) | Paris | 30 Jun | 31 Dec |
+| **Mistral AI** | [Anti-Corruption & Trade Compliance Legal Counsel](https://joinippo.com/listing/anti-corruption-and-trade-compliance-legal-counsel-mistral-ai-33c877) | Paris |  | 30 Dec |
+| **Mistral AI** | [Labour Legal Counsel](https://joinippo.com/listing/labour-legal-counsel-mistral-ai-e86a5a) | Paris |  | 30 Dec |
+| **MarketPay** | [CDD - Juriste confirmé(e) en droit des affaires et droit international](https://joinippo.com/listing/cdd-juriste-confirme-e-en-droit-des-affaires-et-droit-intern-marketpay-b0142c) | Paris |  | 30 Dec |
+| **Kepler Cheuvreux** | [LEGAL COUNSEL ASSET MANAGEMENT - PARIS or NYON](https://joinippo.com/listing/legal-counsel-asset-management-paris-or-nyon-kepler-cheuvreux-0a21f4) | Paris |  | 30 Dec |
+| **Koesio** | [Juriste en Droit des Affaires - H/F](https://joinippo.com/listing/juriste-en-droit-des-affaires-h-f-koesio-940b8c) | Valence |  | 30 Dec |
+
+### Cyber security
+
+Open now on ippo: [57 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Mistral AI** | [CyberSecurity Engineer, SOC Analyst](https://joinippo.com/listing/cybersecurity-engineer-soc-analyst-mistral-ai-82cbd1) | Paris | 31 Dec |
+| **Cisco** | [Security Technical Account Manager - Splunk](https://joinippo.com/listing/security-technical-account-manager-splunk-cisco-0e1638) | Paris | 31 Dec |
+| **Mistral AI** | [CyberSecurity, Product Security Engineer](https://joinippo.com/listing/cybersecurity-product-security-engineer-mistral-ai-b4533a) | Paris | 30 Dec |
+| **Metanext** | [DevSecOps (H/F)](https://joinippo.com/listing/devsecops-h-f-metanext-0f36a5) | Courbevoie | 30 Dec |
+| **Metaline** | [Expert cybersécurité SecOps (L4) (F/H/X)](https://joinippo.com/listing/expert-cybersecurite-secops-l4-f-h-x-metaline-9397f5) | France-wide or remote | 30 Dec |
+| **I-TRACING** | [Analyste SOC Confirmé(e)- CDI - F/H/X](https://joinippo.com/listing/analyste-soc-confirme-e-cdi-f-h-x-i-tracing-308c53) | Courbevoie | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [54 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [53 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -330,22 +358,9 @@ Open now on ippo: [54 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 | **Horace** | [Responsable Boutique Toulouse Blagnac (h/f) - CDI 35h](https://joinippo.com/listing/responsable-boutique-toulouse-blagnac-h-f-cdi-35h-horace-950ba5) | Toulouse | 30 Dec |
 | **Gruppo Peppe** | [Manager de restaurant H/F/NB - PIZZERIA PEPPE PARIS](https://joinippo.com/listing/manager-de-restaurant-h-f-nb-pizzeria-peppe-paris-gruppo-peppe-9a958e) | Boulogne-Billancourt, Paris +1 more | 30 Dec |
 
-### Cyber security
-
-Open now on ippo: [53 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/cyber_security).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Mistral AI** | [CyberSecurity, Product Security Engineer](https://joinippo.com/listing/cybersecurity-product-security-engineer-mistral-ai-b4533a) | Paris | 30 Dec |
-| **Mistral AI** | [Security Compliance Specialist](https://joinippo.com/listing/security-compliance-specialist-mistral-ai-fa0f5e) | Paris | 30 Dec |
-| **Metanext** | [DevSecOps (H/F)](https://joinippo.com/listing/devsecops-h-f-metanext-0f36a5) | Courbevoie | 30 Dec |
-| **Metaline** | [Expert cybersécurité SecOps (L4) (F/H/X)](https://joinippo.com/listing/expert-cybersecurite-secops-l4-f-h-x-metaline-9397f5) | France-wide or remote | 30 Dec |
-| **I-TRACING** | [Analyste SOC Confirmé(e)- CDI - F/H/X](https://joinippo.com/listing/analyste-soc-confirme-e-cdi-f-h-x-i-tracing-308c53) | Courbevoie | 30 Dec |
-| **I-TRACING** | [Ingénieur Cybersécurité Endpoint Management (Tanium) H/F/X](https://joinippo.com/listing/ingenieur-cybersecurite-endpoint-management-tanium-h-f-x-i-tracing-ca6725) | Courbevoie | 30 Dec |
-
 ### Science & research
 
-Open now on ippo: [45 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/science_research).
+Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -356,35 +371,48 @@ Open now on ippo: [45 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 | **GALENIC COSMETICS LABORATORY** | [Coordinateur(trice) Affaires Réglementaires Cosmétiques – International](https://joinippo.com/listing/coordinateur-trice-affaires-reglementaires-cosmetiques-inter-galenic-cosmetics-laboratory-3b4109) | Toulouse | 30 Dec |
 | **FLEURY MICHON** | [CDD - Laborantin F/H](https://joinippo.com/listing/cdd-laborantin-f-h-fleury-michon-287615) | Brittany and Pays de la Loire (Nantes, Rennes) | 30 Dec |
 
-### Construction & property
-
-Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/construction_property).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Minnovation International AB** | [Facility Engineer](https://joinippo.com/listing/facility-engineer-minnovation-international-ab-0ee6f6) | Paris |  | 30 Dec |
-| **Liane RH** | [Responsable d'Affaires - Traitement de l'Eau (F/H)](https://joinippo.com/listing/responsable-d-affaires-traitement-de-l-eau-f-h-liane-rh-5b8191) | Rennes, Brittany and Pays de la Loire (Nantes, Rennes) | €50k–€54k/yr | 30 Dec |
-| **Keyrus Group** | [Service Delivery Manager (H/F/NB)](https://joinippo.com/listing/service-delivery-manager-h-f-nb-keyrus-group-2d56cb) | Aix-en-Provence, Sophia Antipolis +1 more |  | 30 Dec |
-| **Groupe LR Technologies** | [Architecte électronique embarquée – RF / SDR (H/F)](https://joinippo.com/listing/architecte-electronique-embarquee-rf-sdr-h-f-groupe-lr-technologies-6ad23a) | France-wide or remote |  | 30 Dec |
-| **Doxallia** | [Architecte Technique H/F](https://joinippo.com/listing/architecte-technique-h-f-doxallia-042c53) | Nantes, Saint-Etienne |  | 30 Dec |
-| **COGEP** | [Architecte Fonctionnel Applicatif F/H](https://joinippo.com/listing/architecte-fonctionnel-applicatif-f-h-cogep-8cb5ff) | France-wide or remote |  | 30 Dec |
-
 ### Banking & investment
 
-Open now on ippo: [33 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/banking_investment).
+Open now on ippo: [34 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/banking_investment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Goldman Sachs** | [Global Banking & Markets, FICCs Exotic Credit Desk Strats – Analyst, Associate](https://joinippo.com/listing/global-banking-and-markets-ficcs-exotic-credit-desk-strats-a-goldman-sachs-e1b5a5) | Paris | 31 Dec |
 | **Lazard** | [Rate risk specialist - H/F](https://joinippo.com/listing/rate-risk-specialist-h-f-lazard-cc2c66) | France-wide or remote | 30 Dec |
 | **Koesio** | [Chargé.e du support logiciel F/H](https://joinippo.com/listing/charge-e-du-support-logiciel-f-h-koesio-f72054) | Valence | 30 Dec |
 | **EIGHT ADVISORY SAS** | [Avocat(e) collaborateur(trice) expérimenté(e) Corporate M&A](https://joinippo.com/listing/avocat-e-collaborateur-trice-experimente-e-corporate-m-and-a-eight-advisory-sas-e1e932) | Paris | 30 Dec |
 | **Goldman Sachs** | [Private Wealth Management, Financial Analyst, Analyst](https://joinippo.com/listing/private-wealth-management-financial-analyst-analyst-paris-goldman-sachs-f59b02) | Paris | 30 Dec |
-| **Goldman Sachs** | [Liquidity Metrics Strats, Associate](https://joinippo.com/listing/liquidity-metrics-strats-associate-paris-goldman-sachs-b522b2) | Paris | 30 Dec |
 | **Klépierre** | [CDI - Group Asset Management Analyst (H/F)](https://joinippo.com/listing/cdi-group-asset-management-analyst-h-f-klepierre-8a6062) | Paris | 30 Dec |
+
+### Construction & property
+
+Open now on ippo: [29 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/construction_property).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Minnovation International AB** | [Facility Engineer](https://joinippo.com/listing/facility-engineer-minnovation-international-ab-0ee6f6) | Paris |  | 30 Dec |
+| **Liane RH** | [Responsable d'Affaires - Traitement de l'Eau (F/H)](https://joinippo.com/listing/responsable-d-affaires-traitement-de-l-eau-f-h-liane-rh-5b8191) | Rennes, Brittany and Pays de la Loire | €50k–€54k/yr | 30 Dec |
+| **Keyrus Group** | [Service Delivery Manager (H/F/NB)](https://joinippo.com/listing/service-delivery-manager-h-f-nb-keyrus-group-2d56cb) | Aix-en-Provence, Sophia Antipolis +1 more |  | 30 Dec |
+| **BTP Consultants** | [Ingénieur Contrôle Technique Construction (H/F) - Calvados](https://joinippo.com/listing/ingenieur-controle-technique-construction-h-f-calvados-btp-consultants-8633f6) | Caen |  | 30 Dec |
+| **BTP Consultants** | [Ingénieur Contrôle Technique Construction (H/F) - Loiret](https://joinippo.com/listing/ingenieur-controle-technique-construction-h-f-loiret-btp-consultants-33fca4) | Orleans |  | 30 Dec |
+| **MDC RECRUTEMENT** | [Facility Manager H/F](https://joinippo.com/listing/facility-manager-h-f-mdc-recrutement-d2eaa2) | Rennes | €40k–€50k/yr | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **AKQA** | [Designer](https://joinippo.com/listing/designer-akqa-377167) | Paris | 31 Dec |
+| **Prelude** | [Brand and Motion Designer](https://joinippo.com/listing/brand-and-motion-designer-prelude-66dc77) | Paris | 31 Dec |
+| **Lagardère** | [Merchandise Planner Fashion - CDI - H/F](https://joinippo.com/listing/merchandise-planner-fashion-cdi-h-f-lagardere-e821f4) | Levallois-Perret | 30 Dec |
+| **CA Business Digital** | [Responsable Animation e-business PRO H/F](https://joinippo.com/listing/responsable-animation-e-business-pro-h-f-ca-business-digital-da87fe) | Paris | 30 Dec |
+| **BETC** | [BETC Fullsix - Motion Designer – Production digitale (H/F/X) - CDI](https://joinippo.com/listing/betc-fullsix-motion-designer-production-digitale-h-f-x-cdi-betc-d6f96e) | France-wide or remote | 30 Dec |
+| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-8ebd34) | Bordeaux, Grenoble | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/insurance_actuarial).
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -395,22 +423,9 @@ Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 | **WTW** | [Chargé de clientèle Assurance de personnes - CDI H/F](https://joinippo.com/listing/charge-de-clientele-assurance-de-personnes-cdi-h-f-wtw-fe7546) | Puteaux | 30 Dec |
 | **Zurich** | [Souscripteur Lignes Financières](https://joinippo.com/listing/souscripteur-lignes-financieres-zurich-fdd560) | Paris | 30 Dec |
 
-### Creative arts & design
-
-Open now on ippo: [21 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Lagardère** | [Merchandise Planner Fashion - CDI - H/F](https://joinippo.com/listing/merchandise-planner-fashion-cdi-h-f-lagardere-e821f4) | Levallois-Perret | 30 Dec |
-| **CA Business Digital** | [Responsable Animation e-business PRO H/F](https://joinippo.com/listing/responsable-animation-e-business-pro-h-f-ca-business-digital-da87fe) | Paris | 30 Dec |
-| **BETC** | [BETC Fullsix - Motion Designer – Production digitale (H/F/X) - CDI](https://joinippo.com/listing/betc-fullsix-motion-designer-production-digitale-h-f-x-cdi-betc-d6f96e) | France-wide or remote | 30 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-8ebd34) | Bordeaux, Grenoble | 30 Dec |
-| **Hermès** | [Assistant Designer Special Projects](https://joinippo.com/listing/assistant-designer-special-projects-hermes-91caa5) | Pantin | 30 Dec |
-| **Vestiaire Collective** | [Product Designer](https://joinippo.com/listing/product-designer-vestiaire-collective-ef3bd8) | Paris | 30 Dec |
-
 ### Healthcare
 
-Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/healthcare_nursing).
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -423,20 +438,33 @@ Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 
 ### Teaching & education
 
-Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/education_teaching).
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/education_teaching).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-73fd71) | Paris | 31 Dec |
 | **Holistique Training** | [Trainers/Instructors for Digitalisation in Oil & Gas industry](https://joinippo.com/listing/trainers-instructors-for-digitalisation-in-oil-and-gas-indus-holistique-training-fafbca) | Paris | 30 Dec |
 | **ESTREEM** | [Product Content & Education Specialist (H/F)](https://joinippo.com/listing/product-content-and-education-specialist-h-f-estreem-1bc836) | Paris | 30 Dec |
 | **ESSEC Business School** | [Assistant de Chaire CDD F/H/X+](https://joinippo.com/listing/assistant-de-chaire-cdd-f-h-x-essec-business-school-eac4fb) | Cergy | 30 Dec |
 | **ESSEC Business School** | [CDD Assistant(e) administrative/pédagogique F/H/X+](https://joinippo.com/listing/cdd-assistant-e-administrative-pedagogique-f-h-x-essec-business-school-3044c5) | Cergy | 30 Dec |
 | **Groupe Clinipole** | [Animateur F/H](https://joinippo.com/listing/animateur-f-h-groupe-clinipole-cea086) | France-wide or remote | 30 Dec |
-| **TransPerfect** | [Japanese Language Trainer](https://joinippo.com/listing/japanese-language-trainer-transperfect-060c3c) | Paris | 30 Dec |
+
+### Agriculture & veterinary
+
+Open now on ippo: [16 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/agriculture_veterinary).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **RBGlobal** | [Territory Manager Agriculture (South West France)](https://joinippo.com/listing/territory-manager-agriculture-south-west-france-rbglobal-0ceb03) | France-wide or remote | 31 Dec |
+| **EMIL FREY PRO** | [Responsable Atelier H/F](https://joinippo.com/listing/responsable-atelier-h-f-emil-frey-pro-60bf48) | France-wide or remote | 30 Dec |
+| **EMIL FREY PRO** | [Responsable Pièces H/F](https://joinippo.com/listing/responsable-pieces-h-f-emil-frey-pro-590e79) | France-wide or remote | 30 Dec |
+| **Dupuy** | [Spécialiste support technique des matériels agricoles connectés H/F](https://joinippo.com/listing/specialiste-support-technique-des-materiels-agricoles-connec-dupuy-21af06) | France-wide or remote | 30 Dec |
+| **Sodiaal** | [Assistant chargé de mission Agricole et Data H/F](https://joinippo.com/listing/assistant-charge-de-mission-agricole-et-data-h-f-sodiaal-340132) | Lyon | 30 Dec |
+| **Pennylane** | [Product Domain Specialist - secteur agricole](https://joinippo.com/listing/product-domain-specialist-secteur-agricole-pennylane-fbc770) | Paris | 30 Dec |
 
 ### Pharma & biotech
 
-Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/pharma_biotech).
+Open now on ippo: [16 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -447,22 +475,22 @@ Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 | **Welo Global** | [English to French Linguist for Life Sciences](https://joinippo.com/listing/english-to-french-france-linguist-for-life-sciences-welo-global-fa4543) | France-wide or remote | 30 Dec |
 | **Veeva** | [Product Expert - Clinical Operations](https://joinippo.com/listing/product-expert-clinical-operations-veeva-111324) | Paris | 30 Dec |
 
-### Agriculture & veterinary
+### Energy & environment
 
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/agriculture_veterinary).
+Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/energy_environment).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **EMIL FREY PRO** | [Responsable Atelier H/F](https://joinippo.com/listing/responsable-atelier-h-f-emil-frey-pro-60bf48) | France-wide or remote | 30 Dec |
-| **EMIL FREY PRO** | [Responsable Pièces H/F](https://joinippo.com/listing/responsable-pieces-h-f-emil-frey-pro-590e79) | France-wide or remote | 30 Dec |
-| **Dupuy** | [Spécialiste support technique des matériels agricoles connectés H/F](https://joinippo.com/listing/specialiste-support-technique-des-materiels-agricoles-connec-dupuy-21af06) | France-wide or remote | 30 Dec |
-| **Sodiaal** | [Assistant chargé de mission Agricole et Data H/F](https://joinippo.com/listing/assistant-charge-de-mission-agricole-et-data-h-f-sodiaal-340132) | Lyon | 30 Dec |
-| **Pennylane** | [Product Domain Specialist - secteur agricole](https://joinippo.com/listing/product-domain-specialist-secteur-agricole-pennylane-fbc770) | Paris | 30 Dec |
-| **AC/DGPE** | [Chargé de mission accompagnement entreprises agri/agro H/F – sous conditions d'éligibilité spécifiques \*](https://joinippo.com/listing/charge-de-mission-accompagnement-entreprises-agri-agro-h-f-s-ac-dgpe-6c0b69) | Paris | 24 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Vertiv** | [Environmental Health & Safety Specialist](https://joinippo.com/listing/environmental-health-and-safety-specialist-vertiv-e19cfa) | Rungis, Roissy |  | 31 Dec |
+| **CO2 AI** | [Forward Deployed Engineer – Supply Chain & Sustainability](https://joinippo.com/listing/forward-deployed-engineer-supply-chain-and-sustainability-co2-ai-0e2a96) | Paris | €60k–€100k/yr | 30 Dec |
+| **ADVIZEO** | [CDI - Energy Manager](https://joinippo.com/listing/cdi-energy-manager-advizeo-542330) | Paris, Lyon |  | 30 Dec |
+| **ADVIZEO** | [Responsable d'équipes Energy Manager](https://joinippo.com/listing/responsable-d-equipes-energy-manager-advizeo-ab2b05) | Paris |  | 30 Dec |
+| **ArcelorMittal** | [Coordinateur Plan de Prévention Décarbonation H/F](https://joinippo.com/listing/coordinateur-plan-de-prevention-decarbonation-h-f-arcelormittal-2d3894) | Dunkerque |  | 30 Dec |
+| **ArcelorMittal** | [Buyer Energy](https://joinippo.com/listing/buyer-energy-arcelormittal-48f4da) | Paris |  | 30 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/media_journalism_publishing).
+Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -471,24 +499,10 @@ Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/fr/earl
 | **AMI PARIS** | [CDI - Paid Media E-Commerce Manager F/H](https://joinippo.com/listing/cdi-paid-media-e-commerce-manager-f-h-ami-paris-6f0ce3) | Paris | 30 Dec |
 | **Doctrine** | [Paid Media Manager (B2B SaaS) · FR / IT / DE](https://joinippo.com/listing/paid-media-manager-b2b-saas-fr-it-de-doctrine-ba9c83) | Paris | 30 Dec |
 | **WPP Media** | [Associate Commerce Media - F/H - CDI](https://joinippo.com/listing/associate-commerce-media-f-h-cdi-wpp-media-607c03) | Paris | 30 Dec |
-| **CMA CGM Group** | [Media Pluralism Assistant - RMC BFM](https://joinippo.com/listing/media-pluralism-assistant-rmc-bfm-cma-cgm-group-a77e98) | Paris | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/energy_environment).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **CO2 AI** | [Forward Deployed Engineer – Supply Chain & Sustainability](https://joinippo.com/listing/forward-deployed-engineer-supply-chain-and-sustainability-co2-ai-0e2a96) | Paris | €60k–€100k/yr | 30 Dec |
-| **ADVIZEO** | [CDI - Energy Manager](https://joinippo.com/listing/cdi-energy-manager-advizeo-542330) | Paris, Lyon |  | 30 Dec |
-| **ADVIZEO** | [Responsable d'équipes Energy Manager](https://joinippo.com/listing/responsable-d-equipes-energy-manager-advizeo-ab2b05) | Paris |  | 30 Dec |
-| **ArcelorMittal** | [Coordinateur Plan de Prévention Décarbonation H/F](https://joinippo.com/listing/coordinateur-plan-de-prevention-decarbonation-h-f-arcelormittal-2d3894) | Dunkerque |  | 30 Dec |
-| **ArcelorMittal** | [Buyer Energy](https://joinippo.com/listing/buyer-energy-arcelormittal-48f4da) | Paris |  | 30 Dec |
-| **MSCI** | [Sustainability & Climate Sales Specialist - Associate](https://joinippo.com/listing/sustainability-and-climate-sales-specialist-associate-msci-33ad32) | Paris |  | 30 Dec |
 
 ### Public sector & policy
 
-Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/fr/early-careers/public_sector_policy).
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/public_sector_policy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -496,7 +510,7 @@ Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/fr/early
 
 ### Psychology & social care
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/fr/early-careers/psychology_social_care).
+Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/fr/early-careers/psychology_social_care).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -536,7 +550,7 @@ Open now on ippo: [38 work-study contracts](https://joinippo.com/fr/fields/accou
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Cocerto** | [Assistant comptable F/H en alternance - Biganos](https://joinippo.com/listing/assistant-comptable-f-h-en-alternance-biganos-cocerto-10490e) | France-wide or remote | 30 Dec |
+| **Cocerto** | [Assistant comptable F/H en alternance](https://joinippo.com/listing/assistant-comptable-f-h-en-alternance-biganos-cocerto-10490e) | Biganos | 30 Dec |
 | **COGEP** | [Alternant comptable F/H](https://joinippo.com/listing/alternant-comptable-f-h-cogep-60212b) | France-wide or remote | 30 Dec |
 | **Luca Finance & Management School** | [Assistant Comptable en Alternance (DSCG) - Paris 1er](https://joinippo.com/listing/assistant-comptable-en-alternance-dscg-paris-1er-luca-finance-and-management-school-c1ed88) | Paris | 30 Dec |
 | **Luca Finance & Management School** | [Assistant Comptable en Alternance (DCG) - Saint-Denis (113)](https://joinippo.com/listing/assistant-comptable-en-alternance-dcg-saint-denis-113-luca-finance-and-management-school-ce2cc2) | Saint-Denis | 30 Dec |
@@ -558,12 +572,12 @@ Open now on ippo: [14 work-study contracts](https://joinippo.com/fr/fields/marke
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [27 work-study contracts](https://joinippo.com/fr/fields/retail_fmcg_hospitality/degree_apprenticeship), [1 apprenticeship](https://joinippo.com/fr/fields/retail_fmcg_hospitality/apprenticeship).
+Open now on ippo: [29 work-study contracts](https://joinippo.com/fr/fields/retail_fmcg_hospitality/degree_apprenticeship), [1 apprenticeship](https://joinippo.com/fr/fields/retail_fmcg_hospitality/apprenticeship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **JD Sports** | [Alternant Superviseur de rayon H/F - Toulouse Gramont](https://joinippo.com/listing/alternant-superviseur-de-rayon-h-f-toulouse-gramont-jd-sports-france-44f914) | Toulouse | 21 Dec |
-| **JD Sports** | [Alternant Superviseur de rayon H/F](https://joinippo.com/listing/alternant-superviseur-de-rayon-h-f-jd-sports-france-f49e2f) | Marseille | 21 Dec |
+| **JD Sports** | [Alternant Superviseur de rayon H/F - Toulouse Fenouillet](https://joinippo.com/listing/alternant-superviseur-de-rayon-h-f-toulouse-fenouillet-jd-sports-dda687) | Fenouillet | 31 Dec |
+| **JD Sports** | [Alternant Superviseur de rayon H/F](https://joinippo.com/listing/alternant-superviseur-de-rayon-h-f-jd-sports-b373e8) | La Milesse | 31 Dec |
 
 ### Software & IT
 
@@ -665,20 +679,20 @@ Open now on ippo: [1 work-study contract](https://joinippo.com/fr/fields/creativ
 
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/marketing_advertising_pr/summer_internship), [214 internships](https://joinippo.com/fr/fields/marketing_advertising_pr/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/marketing_advertising_pr/summer_internship), [215 internships](https://joinippo.com/fr/fields/marketing_advertising_pr/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **BlaBlaCar** | [Content Associate (6-Month Internship)](https://joinippo.com/listing/content-associate-6-month-internship-blablacar-57df35) | Paris |  | 30 Dec |
+| **Upfluence** | [Growth Marketing Intern (SEO & GEO)](https://joinippo.com/listing/growth-marketing-intern-seo-and-geo-upfluence-cd8af0) | Lyon | €800/mo | 31 Dec |
+| **VISEO** | [Stage - Marketing Opérationnel & Digital B2B F/H](https://joinippo.com/listing/stage-marketing-operationnel-and-digital-b2b-f-h-viseo-102c48) | Boulogne-Billancourt |  | 31 Dec |
+| **BlaBlaCar** | [Content Associate (6-Month Internship)](https://joinippo.com/listing/content-associate-6-month-internship-blablacar-57df35) | Paris | €1k–€1.2k/mo | 30 Dec |
 | **RIVES & EAUX DU SUD OUEST (ex CACG)** | [Stage en Communication & Community Management F/H](https://joinippo.com/listing/stage-en-communication-and-community-management-f-h-rives-and-eaux-du-sud-ouest-ex-cacg-060bf9) | Occitanie (Toulouse, Montpellier) |  | 30 Dec |
 | **RIVES & EAUX DU SUD OUEST (ex CACG)** | [Stage création et communication scientifique](https://joinippo.com/listing/stage-creation-et-communication-scientifique-rives-and-eaux-du-sud-ouest-ex-cacg-00cadb) | Toulouse | €6.52/hr | 30 Dec |
 | **Pileje** | [Stagiaire Assistant.e Cheffe de projet trade marketing](https://joinippo.com/listing/stagiaire-assistant-e-cheffe-de-projet-trade-marketing-pileje-79b770) | Paris |  | 30 Dec |
-| **Outsight** | [Marketing Events Intern](https://joinippo.com/listing/marketing-events-intern-outsight-a253e1) | Paris |  | 30 Dec |
-| **Emerson** | [Stagiaire communication & digitalisation](https://joinippo.com/listing/stagiaire-communication-and-digitalisation-emerson-15fbde) | Cernay |  | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [214 internships](https://joinippo.com/fr/fields/engineering/internship).
+Open now on ippo: [207 internships](https://joinippo.com/fr/fields/engineering/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -691,7 +705,7 @@ Open now on ippo: [214 internships](https://joinippo.com/fr/fields/engineering/i
 
 ### Data & AI
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_analytics_ai/summer_internship), [144 internships](https://joinippo.com/fr/fields/data_analytics_ai/internship), [4 research internships](https://joinippo.com/fr/fields/data_analytics_ai/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_analytics_ai/summer_internship), [146 internships](https://joinippo.com/fr/fields/data_analytics_ai/internship), [4 research internships](https://joinippo.com/fr/fields/data_analytics_ai/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -704,7 +718,7 @@ Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/data_anal
 
 ### Software & IT
 
-Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/technology_software/summer_internship), [129 internships](https://joinippo.com/fr/fields/technology_software/internship), [2 research internships](https://joinippo.com/fr/fields/technology_software/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/technology_software/summer_internship), [132 internships](https://joinippo.com/fr/fields/technology_software/internship), [2 research internships](https://joinippo.com/fr/fields/technology_software/research_internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -717,33 +731,33 @@ Open now on ippo: [1 summer internship](https://joinippo.com/fr/fields/technolog
 
 ### Operations & supply chain
 
-Open now on ippo: [128 internships](https://joinippo.com/fr/fields/operations_supply_chain/internship).
+Open now on ippo: [131 internships](https://joinippo.com/fr/fields/operations_supply_chain/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **VISEO** | [Stage PFE Business Analyst Salesforce F/H](https://joinippo.com/listing/stage-pfe-business-analyst-salesforce-f-h-viseo-84fecb) | Lyon |  | 31 Dec |
+| **VISEO** | [Stage Proxy Product Owner e-commerce / Business Analyst F/H](https://joinippo.com/listing/stage-proxy-product-owner-e-commerce-business-analyst-f-h-viseo-679e1f) | Boulogne-Billancourt |  | 31 Dec |
+| **Lucis** | [HYROX Operations Associate (stage)](https://joinippo.com/listing/hyrox-operations-associate-stage-lucis-b41d95) | Paris |  | 31 Dec |
 | **LABEYRIE FINE FOODS** | [Stage - ACHATS SERVICES ET EMBALLAGES H/F](https://joinippo.com/listing/stage-achats-services-et-emballages-h-f-paris-labeyrie-fine-foods-a5d680) | Paris | €1.2k–€1.3k/mo | 30 Dec |
 | **FLEURY MICHON** | [STAGE - Chef de projet PMO F/H - Février 2027](https://joinippo.com/listing/stage-chef-de-projet-pmo-f-h-fevrier-2027-fleury-michon-c20adf) | Brittany and Pays de la Loire (Nantes, Rennes) |  | 30 Dec |
 | **Almond** | [Stage - Chef de projet H/F](https://joinippo.com/listing/stage-chef-de-projet-h-f-almond-725c87) | France-wide or remote |  | 30 Dec |
-| **Almond** | [Stage - Industrialisation des activités du centre d’expertise TPCRM (gestion du risque tiers) H/F](https://joinippo.com/listing/stage-industrialisation-des-activites-du-centre-d-expertise-almond-7d668f) | Strasbourg |  | 30 Dec |
-| **Delair** | [Stage Chargé(e) d'opérations logistiques internationales et conformité douanière - 6 mois H/F](https://joinippo.com/listing/stage-charge-e-d-operations-logistiques-internationales-et-c-delair-7f5e29) | Toulouse |  | 30 Dec |
-| **Atlantique Automatismes Incendie** | [Stage Animateur(trice) HSE - F/H](https://joinippo.com/listing/stage-animateur-trice-hse-f-h-saint-nazaire-atlantique-automatismes-incendie-eb421f) | Saint-Nazaire |  | 30 Dec |
 
 ### Sales
 
-Open now on ippo: [119 internships](https://joinippo.com/fr/fields/sales_business_development/internship).
+Open now on ippo: [101 internships](https://joinippo.com/fr/fields/sales_business_development/internship).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Sodiaal** | [Stage - Assistant Commercial (F/H)](https://joinippo.com/listing/stage-assistant-commercial-f-h-sodiaal-84420b) | Paris |  | 30 Dec |
-| **SAS ESALLIA** | [Commercial.e - Stage de un à deux mois rémunéré](https://joinippo.com/listing/commercial-e-stage-de-un-a-deux-mois-remunere-lyon-sas-esallia-eabebf) | Lyon | €400–€600/mo | 30 Dec |
-| **SAS ESALLIA** | [Commercial.e - Stage de un à deux mois rémunéré - Saint-Etienne](https://joinippo.com/listing/commercial-e-stage-de-un-a-deux-mois-remunere-saint-etienne-sas-esallia-bf3699) | Auvergne-Rhône-Alpes (Lyon, Grenoble) | €400–€600/mo | 30 Dec |
-| **la fée maraboutée** | [Stage - assistant/e commercial/e ADV](https://joinippo.com/listing/stage-assistant-e-commercial-e-adv-la-fee-maraboutee-54f4c7) | France-wide or remote |  | 30 Dec |
-| **HORIBA ABX SAS** | [Stage ADV Export (H/F)](https://joinippo.com/listing/stage-adv-export-h-f-horiba-abx-sas-ad5261) | Montpellier |  | 30 Dec |
-| **LNA Santé** | [Stagiaire commercial H/F](https://joinippo.com/listing/stagiaire-commercial-h-f-lna-sante-a400ed) | France-wide or remote |  | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Zefir** | [Stage SDR - Sales Development Representative](https://joinippo.com/listing/stage-sdr-sales-development-representative-zefir-722b80) | Paris | 31 Dec |
+| **Sodiaal** | [Stage - Assistant Commercial (F/H)](https://joinippo.com/listing/stage-assistant-commercial-f-h-sodiaal-84420b) | Paris | 30 Dec |
+| **la fée maraboutée** | [Stage - assistant/e commercial/e ADV](https://joinippo.com/listing/stage-assistant-e-commercial-e-adv-la-fee-maraboutee-54f4c7) | France-wide or remote | 30 Dec |
+| **HORIBA ABX SAS** | [Stage ADV Export (H/F)](https://joinippo.com/listing/stage-adv-export-h-f-horiba-abx-sas-ad5261) | Montpellier | 30 Dec |
+| **LNA Santé** | [Stagiaire commercial H/F](https://joinippo.com/listing/stagiaire-commercial-h-f-lna-sante-a400ed) | France-wide or remote | 30 Dec |
+| **Cotral Lab** | [Stage Etude de Marché et Développement Nouveaux Pays - H/F](https://joinippo.com/listing/stage-etude-de-marche-et-developpement-nouveaux-pays-h-f-cotral-lab-afc402) | Caen | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [74 internships](https://joinippo.com/fr/fields/science_research/internship), [9 research internships](https://joinippo.com/fr/fields/science_research/research_internship).
+Open now on ippo: [73 internships](https://joinippo.com/fr/fields/science_research/internship), [9 research internships](https://joinippo.com/fr/fields/science_research/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -769,29 +783,29 @@ Open now on ippo: [63 internships](https://joinippo.com/fr/fields/accounting_fin
 
 ### Consulting
 
-Open now on ippo: [60 internships](https://joinippo.com/fr/fields/consulting_strategy/internship).
+Open now on ippo: [61 internships](https://joinippo.com/fr/fields/consulting_strategy/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **VISEO** | [Stage - Consultant IA Générative & Automatisation F/H](https://joinippo.com/listing/stage-consultant-ia-generative-and-automatisation-f-h-viseo-19e2bb) | Boulogne-Billancourt |  | 31 Dec |
 | **EMERTON GROUP** | [Strategy Consultant & Data Scientist (Internship)](https://joinippo.com/listing/strategy-consultant-and-data-scientist-internship-emerton-group-726e45) | Paris |  | 30 Dec |
 | **EMERTON GROUP** | [Strategy Consultant Intern - Paris Office](https://joinippo.com/listing/strategy-consultant-intern-paris-office-emerton-group-f03e85) | Paris |  | 30 Dec |
 | **Avencore** | [\[Stage fin d'études\] Junior Consultant (f/m/d)](https://joinippo.com/listing/stage-fin-d-etudes-junior-consultant-f-m-d-avencore-ad1d83) | Paris |  | 30 Dec |
 | **Avencore** | [\[Stage césure\] Junior Consultant (f/m/d)](https://joinippo.com/listing/stage-cesure-junior-consultant-f-m-d-avencore-7f394e) | Paris |  | 30 Dec |
 | **ABGi** | [Stage : Consultant Scientifique en Innovation- Spécialisation IT H/F](https://joinippo.com/listing/stage-consultant-scientifique-en-innovation-specialisation-i-abgi-36ec6c) | Lyon | €1.1k/mo | 30 Dec |
-| **ABGi** | [Stage : Consultant Scientifique en Innovation - Spé Industrie H/F](https://joinippo.com/listing/stage-consultant-scientifique-en-innovation-spe-industrie-h-abgi-370624) | Angers | €1.1k/mo | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [57 internships](https://joinippo.com/fr/fields/hr_recruitment/internship).
+Open now on ippo: [60 internships](https://joinippo.com/fr/fields/hr_recruitment/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Amazon** | [Stagiaire Partenaire Ressources Humaines Opérations (6 Mois) - 2027](https://joinippo.com/listing/stagiaire-partenaire-ressources-humaines-operations-6-mois-2-amazon-e7be5e) | Beauchamp | 31 Dec |
 | **HORIBA ABX SAS** | [Stage Développement RH (H/F)](https://joinippo.com/listing/stage-developpement-rh-h-f-horiba-abx-sas-3fb00b) | Montpellier | 30 Dec |
 | **Gruppo Peppe** | [Stage Assistant Ressources Humaines & Recrutement H/F/NB](https://joinippo.com/listing/stage-assistant-ressources-humaines-and-recrutement-h-f-nb-gruppo-peppe-862127) | Paris | 30 Dec |
 | **CHAUVIN ARNOUX Group** | [Chargé de recrutement H/F STAGE](https://joinippo.com/listing/charge-de-recrutement-h-f-stage-chauvin-arnoux-group-c943a1) | France-wide or remote | 30 Dec |
 | **ALTRAD ENDEL** | [Stage - Chargé de recrutement (H/F)](https://joinippo.com/listing/stage-charge-de-recrutement-h-f-altrad-endel-174d5c) | France-wide or remote | 30 Dec |
 | **ALTRAD ENDEL** | [Stage - Chargé(e) des Ressources Humaines (H/F)](https://joinippo.com/listing/stage-charge-e-des-ressources-humaines-h-f-altrad-endel-77084e) | France-wide or remote | 30 Dec |
-| **École navale** | [STAGE en ressources humaines F/H](https://joinippo.com/listing/stage-en-ressources-humaines-f-h-ecole-navale-0973b5) | France-wide or remote | 30 Dec |
 
 ### Banking & investment
 
@@ -860,20 +874,33 @@ Open now on ippo: [21 internships](https://joinippo.com/fr/fields/cyber_security
 
 ### Media & journalism
 
-Open now on ippo: [20 internships](https://joinippo.com/fr/fields/media_journalism_publishing/internship).
+Open now on ippo: [21 internships](https://joinippo.com/fr/fields/media_journalism_publishing/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Hermès** | [STAGE – Assistant Chef de Projet Editorial et Evènementiel (H/F) – Hermès Parfum et Beauté](https://joinippo.com/listing/stage-assistant-chef-de-projet-editorial-et-evenementiel-h-f-hermes-ee6032) | Paris | 30 Dec |
 | **FEDERATION FRANCAISE D'ATHLETISME** | [Offre de stage - Assistant(e) Journaliste Rédacteur(trice) F/H](https://joinippo.com/listing/offre-de-stage-assistant-e-journaliste-redacteur-trice-f-h-federation-francaise-d-athletis-c7b3da) | Paris | 30 Dec |
+| **CMA CGM Group** | [Media Pluralism Assistant - RMC BFM](https://joinippo.com/listing/media-pluralism-assistant-rmc-bfm-cma-cgm-group-a77e98) | Paris | 30 Dec |
 | **Groupe TF1** | [Stage - chef(fe) de projet Broadcast H/F](https://joinippo.com/listing/stage-chef-fe-de-projet-broadcast-h-f-groupe-tf1-14ab2e) | Boulogne-Billancourt | 24 Dec |
 | **Clarins** | [Stage - Assistant Digital Media Europe H/F/X](https://joinippo.com/listing/stage-assistant-digital-media-europe-h-f-x-clarins-c776aa) | Paris | 24 Dec |
 | **WPP Media** | [Stage Trader Media Presse F/H](https://joinippo.com/listing/stage-trader-media-presse-f-h-wpp-media-cc1e89) | Paris | 20 Dec |
-| **WPP Media** | [Stage Trader Media Broadcast F/H](https://joinippo.com/listing/stage-trader-media-broadcast-f-h-wpp-media-cfc6c5) | Paris | 20 Dec |
+
+### Energy & environment
+
+Open now on ippo: [17 internships](https://joinippo.com/fr/fields/energy_environment/internship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **BSR** | [Corporate Sustainability Engagement intern](https://joinippo.com/listing/corporate-sustainability-engagement-intern-bsr-bd1459) | Paris | €1.2k/mo | 31 Dec | 31 Dec |
+| **CMA CGM Group** | [Internship - Group Decarbonization & Project Coordination](https://joinippo.com/listing/internship-group-decarbonization-and-project-coordination-cma-cgm-group-96df9e) | Marseille |  |  | 24 Dec |
+| **CMA CGM Group** | [Stage - Coordination Decarbonation & Projets groupe](https://joinippo.com/listing/stage-coordination-decarbonation-and-projets-groupe-cma-cgm-group-4fca0f) | Marseille |  |  | 24 Dec |
+| **Eramet** | [Stage ingénieur Prévention de l'auto-inflammation des biocarbones - F/H](https://joinippo.com/listing/stage-ingenieur-prevention-de-l-auto-inflammation-des-biocar-eramet-1340da) | Trappes |  |  | 24 Dec |
+| **Natixis** | [Internship - 6 months - Transport & Environment Industry Group F/H](https://joinippo.com/listing/internship-6-months-transport-and-environment-industry-group-natixis-ba3b73) | Paris |  |  | 23 Dec |
+| **Natixis** | [Internship - 6 months - Sustainable Investments M/F](https://joinippo.com/listing/internship-6-months-sustainable-investments-m-f-natixis-86b1aa) | Paris |  |  | 23 Dec |
 
 ### Construction & property
 
-Open now on ippo: [16 internships](https://joinippo.com/fr/fields/construction_property/internship).
+Open now on ippo: [14 internships](https://joinippo.com/fr/fields/construction_property/internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -883,19 +910,6 @@ Open now on ippo: [16 internships](https://joinippo.com/fr/fields/construction_p
 | **Bouygues Construction** | [Stage Achats et Etudes de Prix- Construction Bois](https://joinippo.com/listing/stage-achats-et-etudes-de-prix-construction-bois-bouygues-construction-392049) | Paris |  | 24 Dec |
 | **Natixis** | [Internship - 6 months - Credit Risk Real Estate F/M](https://joinippo.com/listing/internship-6-months-credit-risk-real-estate-f-m-natixis-130ea9) | Paris |  | 23 Dec |
 | **Natixis** | [Internship – 6 months – Real Estate Financing Syndication F/M](https://joinippo.com/listing/internship-6-months-real-estate-financing-syndication-f-m-natixis-89793d) | Paris |  | 23 Dec |
-
-### Energy & environment
-
-Open now on ippo: [16 internships](https://joinippo.com/fr/fields/energy_environment/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **CMA CGM Group** | [Internship - Group Decarbonization & Project Coordination](https://joinippo.com/listing/internship-group-decarbonization-and-project-coordination-cma-cgm-group-96df9e) | Marseille | 24 Dec |
-| **CMA CGM Group** | [Stage - Coordination Decarbonation & Projets groupe](https://joinippo.com/listing/stage-coordination-decarbonation-and-projets-groupe-cma-cgm-group-4fca0f) | Marseille | 24 Dec |
-| **Eramet** | [Stage ingénieur Prévention de l'auto-inflammation des biocarbones - F/H](https://joinippo.com/listing/stage-ingenieur-prevention-de-l-auto-inflammation-des-biocar-eramet-1340da) | Trappes | 24 Dec |
-| **Natixis** | [Internship - 6 months - Transport & Environment Industry Group F/H](https://joinippo.com/listing/internship-6-months-transport-and-environment-industry-group-natixis-ba3b73) | Paris | 23 Dec |
-| **Natixis** | [Internship - 6 months - Sustainable Investments M/F](https://joinippo.com/listing/internship-6-months-sustainable-investments-m-f-natixis-86b1aa) | Paris | 23 Dec |
-| **Indefi** | [Strategy Consultant Internship - Sustainability Advisory - Paris F/H (Juillet 2027)](https://joinippo.com/listing/strategy-consultant-internship-sustainability-advisory-paris-indefi-28ce42) | Paris | 21 Dec |
 
 ### Insurance & actuarial
 

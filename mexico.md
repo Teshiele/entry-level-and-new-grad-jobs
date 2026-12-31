@@ -1,273 +1,462 @@
 # Graduate and entry-level jobs in Mexico 2027, in most fields
 
-**1,212 jobs for the first few years of a career are open in Mexico on [ippo](https://joinippo.com/mx)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,748 jobs for the first few years of a career are open in Mexico on [ippo](https://joinippo.com/mx)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
+
+**Well-known employers with student and graduate jobs open now:** Amazon, Stripe, Citi, Oliver Wyman, HSBC, EY.
 
 ## Good to know
 
-- [Remote entry-level jobs in Mexico](https://joinippo.com/mx/remote-jobs): 158 remote jobs for the first years of a career are open in Mexico on ippo, at 51 employers. 7 are for students and graduates, and 151 ask for 1 to 5 years of experience, 11 of them for up to one year. That is 13% of all first jobs and internships there, and another 14% are hybrid.
+- [New graduate jobs and internships in Mexico: last 14 days](https://joinippo.com/mx/just-opened)
+- [Remote entry-level jobs in Mexico](https://joinippo.com/mx/remote-jobs): 210 remote jobs for the first years of a career are open in Mexico on ippo, at 89 employers. 7 are for students and graduates, and 203 are for people with 1 to 5 years of experience. 14 of those ask for one year at most. That is 12% of all first jobs and internships there, and another 14% are hybrid.
 
 ## Graduate and entry-level jobs
 
-Open now on ippo: [56 entry-level jobs](https://joinippo.com/mx/types/entry_level), [2 graduate programs](https://joinippo.com/mx/types/graduate_scheme).
+### Sales
 
-| Employer | Job | Field | Where | Closes | Added |
-|---|---|---|---|---|---|
-| **Stripe** | [Tech Operations Associate, New Grad](https://joinippo.com/listing/tech-operations-associate-new-grad-mexico-stripe-73d9d9) | Software & IT | Mexico City |  | 30 Dec |
-| **Stripe** | [Operations Associate, New Grad](https://joinippo.com/listing/operations-associate-new-grad-mexico-stripe-43bfd0) | Operations & supply chain | Mexico City |  | 30 Dec |
-| **Vertiv** | [Jr NPDI Buyer](https://joinippo.com/listing/jr-npdi-buyer-vertiv-754f1b) | Operations & supply chain | Santa Catarina |  | 30 Dec |
-| **VML** | [Junior Strategyst](https://joinippo.com/listing/junior-strategyst-vml-70a334) | Consulting | Mexico City |  | 30 Dec |
-| **VML** | [Junior Planner](https://joinippo.com/listing/junior-planner-vml-8b3c84) | Consulting | Mexico City |  | 30 Dec |
-| **Newell Brands** | [Ingeniero Jr. de Manufactura](https://joinippo.com/listing/ingeniero-jr-de-manufactura-newell-brands-0bf456) | Engineering | Ciudad Acuña |  | 30 Dec |
-| **Grupo Promax** | [AUDITOR JR](https://joinippo.com/listing/auditor-jr-grupo-promax-f2985d) | Accounting & finance | Monterrey |  | 30 Dec |
-| **Landis+Gyr** | [IMS Jr Engineer](https://joinippo.com/listing/ims-jr-engineer-landis-gyr-e146d0) | Engineering | Reynosa |  | 30 Dec |
-| **Seguros Monterrey New York Life** | [DESIGNER JR](https://joinippo.com/listing/designer-jr-seguros-monterrey-new-york-life-f7b779) | Creative arts & design | Across Mexico |  | 30 Dec |
-| **EF / Hult** | [Junior Commercial Analyst](https://joinippo.com/listing/junior-commercial-analyst-ef-hult-aa5943) | Sales | Miguel Hidalgo |  | 30 Dec |
-| **Oracle** | [Associate Consultant - Fresh Grad](https://joinippo.com/listing/associate-consultant-fresh-grad-oracle-92a4ad) | Consulting | Zapopan |  | 30 Dec |
-| **Quala Internacional** | [Analista Jr de Logistica](https://joinippo.com/listing/analista-jr-de-logistica-quala-internacional-c2ffd7) | Operations & supply chain | Toluca |  | 30 Dec |
-| **OCA Global** | [Coordinador Jr de laboratorios](https://joinippo.com/listing/coordinador-jr-de-laboratorios-oca-global-3c5357) | Science & research | Mexico City |  | 30 Dec |
-| **SAMY** | [Junior Video Editor](https://joinippo.com/listing/junior-video-editor-samy-39fbba) | Media & journalism | Mexico City |  | 30 Dec |
-| **Princess Cruises** | [Jr Waiter - IHR](https://joinippo.com/listing/jr-waiter-ihr-princess-cruises-879827) | Retail, FMCG & hospitality | Mexico City |  | 30 Dec |
-| **Dana** | [FDP-Finance Development Program](https://joinippo.com/listing/fdp-finance-development-program-dana-228f89) | Accounting & finance | Escobedo, Tlalnepantla +1 more | 1 Jan | 30 Dec |
-| **Bourns** | [Jr Accountant](https://joinippo.com/listing/jr-accountant-bourns-fab980) | Accounting & finance | Tijuana |  | 30 Dec |
-| **BMW Group** | [Commercial Finance Trainee](https://joinippo.com/listing/commercial-finance-trainee-bmw-group-b5a5a7) | Accounting & finance | Mexico City |  | 30 Dec |
-| **Mahle** | [Global Career Rotational Program- Project Buyer](https://joinippo.com/listing/global-career-rotational-program-project-buyer-mahle-27e7c3) | Operations & supply chain | Monterrey | 16 Feb | 30 Dec |
-| **Arthrex** | [Ingeniero de Servicio y Reparación Jr / Service and Repair Engineer Jr](https://joinippo.com/listing/ingeniero-de-servicio-y-reparacion-jr-service-and-repair-eng-arthrex-33ae99) | Engineering | Mexico City | 1 Mar | 30 Dec |
-| **Arthrex** | [Analista de Soporte de TI Jr / IT Support Analyst Jr](https://joinippo.com/listing/analista-de-soporte-de-ti-jr-it-support-analyst-jr-arthrex-686f62) | Software & IT | Mexico City | 24 Feb | 30 Dec |
-| **Avient** | [Contador Junior](https://joinippo.com/listing/contador-junior-avient-a6044e) | Accounting & finance | Toluca |  | 30 Dec |
-| **ArcelorMittal** | [Junior Finance Controller (V.I.E.)](https://joinippo.com/listing/junior-finance-controller-v-i-e-arcelormittal-bd64bf) | Accounting & finance | Queretaro |  | 30 Dec |
-| **Sherwin-Williams** | [Trainee Centro](https://joinippo.com/listing/trainee-centro-sherwin-williams-48a0c0) | Sales | Across Mexico |  | 30 Dec |
-| **Sherwin-Williams** | [Trainee Comercial Hospital Universitario](https://joinippo.com/listing/trainee-comercial-hospital-universitario-sherwin-williams-c09f82) | Sales | Across Mexico |  | 30 Dec |
-| **Mirai Advisory MX** | [Informatica Power Center Developer - Junior](https://joinippo.com/listing/informatica-power-center-developer-junior-mirai-advisory-mx-f293b7) | Software & IT | Across Mexico |  | 30 Dec |
-| **Huzzle** | [Sales Development Representative - Staffing/Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-staffing-direct-placement-i-huzzle-9f8943) | Sales | Across Mexico |  | 30 Dec |
-| **Huzzle** | [Sales Development Representative - Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-direct-placement-industry-huzzle-11a870) | Sales | Across Mexico |  | 30 Dec |
-| **Artefact** | [Junior Marketing Analyst Spanish LATAM](https://joinippo.com/listing/junior-marketing-analyst-spanish-latam-artefact-216de0) | Marketing & PR | Across Mexico |  | 30 Dec |
-| **Clara** | [AI-Native Engineer, New Grad (Ingeniero/a de Software AI-Native — Inicio de Carrera) - Mexico City (Hybrid)](https://joinippo.com/listing/ai-native-engineer-new-grad-ingeniero-a-de-software-ai-nativ-clara-08631c) | Data & AI | Mexico City |  | 30 Dec |
+Open now on ippo: [18 entry-level jobs](https://joinippo.com/mx/fields/sales_business_development/entry_level), [1 graduate program](https://joinippo.com/mx/fields/sales_business_development/graduate_scheme).
 
-## Jobs asking for 1 to 5 years of experience
-
-### Operations & supply chain
-
-Open now on ippo: [208 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Stripe** | [HR Operations Specialist (Centralized Operations)](https://joinippo.com/listing/hr-operations-specialist-centralized-operations-stripe-91672c) | Mexico City | 30 Dec |
-| **Stripe** | [Support Process Program Manager](https://joinippo.com/listing/support-process-program-manager-stripe-4ec1b4) | Mexico City | 30 Dec |
-| **Unilever** | [Execute Planner](https://joinippo.com/listing/execute-planner-unilever-5f07a4) | Mexico City | 30 Dec |
-| **Yazaki** | [Project Manager, Gen Proj/Prog Mgmt](https://joinippo.com/listing/project-manager-gen-proj-prog-mgmt-yazaki-8609ef) | San Nicolás de los Garza | 30 Dec |
-| **Swiss Re** | [Procurement Operations Associate](https://joinippo.com/listing/procurement-operations-associate-swiss-re-94b73b) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [Procurement Help Desk Analyst- Trilingual](https://joinippo.com/listing/procurement-help-desk-analyst-trilingual-marsh-mclennan-c05bdf) | Mexico City | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Cisco** | [Associate Sales Representative (Full Time)](https://joinippo.com/listing/associate-sales-representative-full-time-mexico-cisco-67658c) | Mexico City, Guadalajara |  | 31 Dec |
+| **Ruhrpumpen** | [Jr. Inside Sales Engineer](https://joinippo.com/listing/jr-inside-sales-engineer-ruhrpumpen-59309a) | Monterrey |  | 31 Dec |
+| **Lear Corporation** | [Sales Account Representative](https://joinippo.com/listing/sales-account-representative-lear-corporation-0a1567) | Ciudad Juárez | 8 Jan | 30 Dec |
+| **EF / Hult** | [Junior Commercial Analyst](https://joinippo.com/listing/junior-commercial-analyst-ef-hult-aa5943) | Miguel Hidalgo |  | 30 Dec |
+| **Sherwin-Williams** | [Trainee Centro](https://joinippo.com/listing/trainee-centro-sherwin-williams-48a0c0) | Across Mexico |  | 30 Dec |
+| **Sherwin-Williams** | [Trainee Comercial Hospital Universitario](https://joinippo.com/listing/trainee-comercial-hospital-universitario-sherwin-williams-c09f82) | Across Mexico |  | 30 Dec |
+| **Huzzle** | [Sales Development Representative - Staffing/Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-staffing-direct-placement-i-huzzle-9f8943) | Across Mexico |  | 30 Dec |
+| **Huzzle** | [Sales Development Representative - Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-direct-placement-industry-huzzle-11a870) | Across Mexico |  | 30 Dec |
+| **Nextiva** | [Junior Expansion Account Executive](https://joinippo.com/listing/junior-expansion-account-executive-nextiva-89dfaf) | Across Mexico |  | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [164 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/technology_software).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Stripe** | [Integration Engineer](https://joinippo.com/listing/integration-engineer-stripe-1f50ab) | Mexico City | 30 Dec |
-| **Telefónica** | [Tech\_Threat Exposure and vulnerability Engineer](https://joinippo.com/listing/tech-threat-exposure-and-vulnerability-engineer-mexico-telefonica-752e41) | Across Mexico | 30 Dec |
-| **Teleflex** | [Product Manager \| Vascular - Latam](https://joinippo.com/listing/product-manager-vascular-latam-teleflex-73181f) | Mexico City | 30 Dec |
-| **Teleflex** | [Product Manager Interventional LATAM](https://joinippo.com/listing/product-manager-interventional-latam-teleflex-f2bddc) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [IT Quality Assurance Analyst](https://joinippo.com/listing/it-quality-assurance-analyst-marsh-mclennan-fa1ffa) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [Analyst - IT Product Support](https://joinippo.com/listing/analyst-it-product-support-marsh-mclennan-d73d98) | Mexico City | 30 Dec |
-
-### Sales
-
-Open now on ippo: [160 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/sales_business_development).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Sonepar** | [Encargado intersucursales](https://joinippo.com/listing/encargado-intersucursales-sonepar-4ad9a4) | Tlalnepantla | MX$11k/mo | 30 Dec |
-| **Mahle** | [Customer Service Representative](https://joinippo.com/listing/customer-service-representative-mahle-8bf65e) | Lerma |  | 30 Dec |
-| **Kennametal** | [Key Account Specialist-Mexico](https://joinippo.com/listing/key-account-specialist-mexico-kennametal-3bceea) | Monterrey |  | 30 Dec |
-| **DSV** | [Customer Service Specialist](https://joinippo.com/listing/customer-service-specialist-dsv-7a4e6d) | Queretaro | MX$730/day | 30 Dec |
-| **Danfoss** | [Customer Service Analyst- México](https://joinippo.com/listing/customer-service-analyst-mexico-danfoss-c69843) | Apodaca |  | 30 Dec |
-| **BIC** | [Analista de Commercial Excellence \| Analista de Desarrollo de Negocios](https://joinippo.com/listing/analista-de-commercial-excellence-analista-de-desarrollo-de-bic-1b4048) | Mexico City |  | 30 Dec |
-
-### Banking & investment
-
-Open now on ippo: [94 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/banking_investment).
+Open now on ippo: [11 entry-level jobs](https://joinippo.com/mx/fields/technology_software/entry_level), [1 graduate program](https://joinippo.com/mx/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **MSCI** | [Real Time Index Production Analyst](https://joinippo.com/listing/real-time-index-production-analyst-msci-6df836) | Monterrey |  | 30 Dec |
-| **MSCI** | [Risk Management Analyst](https://joinippo.com/listing/risk-management-analyst-msci-aa4bfa) | Monterrey |  | 30 Dec |
-| **EnerSys** | [Credit & Collection Analyst](https://joinippo.com/listing/credit-and-collection-analyst-enersys-dd3113) | San Nicolás de los Garza | 15 Jan | 30 Dec |
-| **The Hershey Company** | [Portfolio & Pricing Specialist](https://joinippo.com/listing/portfolio-and-pricing-specialist-the-hershey-company-8928b3) | Guadalajara | 19 Jun | 30 Dec |
-| **HSBC** | [Banquero Patrimonial Cancún](https://joinippo.com/listing/banquero-patrimonial-cancun-hsbc-0acbe6) | Cancún | 1 Jan | 30 Dec |
-| **HSBC** | [Semillero Ejecutivo One](https://joinippo.com/listing/semillero-ejecutivo-one-hsbc-012df0) | Tijuana | 16 Feb | 30 Dec |
+| **Cisco** | [Associate Solutions Engineer (Full Time)](https://joinippo.com/listing/associate-solutions-engineer-full-time-mexico-cisco-cc5289) | Mexico City, Guadalajara |  | 31 Dec |
+| **VISEO - Spain** | [DevOps Junior - Murex Trainee](https://joinippo.com/listing/devops-junior-murex-trainee-viseo-spain-055bbd) | Mexico City |  | 31 Dec |
+| **Stripe** | [Tech Operations Associate, New Grad](https://joinippo.com/listing/tech-operations-associate-new-grad-mexico-stripe-73d9d9) | Mexico City |  | 30 Dec |
+| **Toshiba Global Commerce Solutions** | [IT Operations Administrative Assistant I](https://joinippo.com/listing/it-operations-administrative-assistant-i-toshiba-global-commerce-solutions-6a3112) | Mexico City |  | 30 Dec |
+| **Arthrex** | [Analista de Soporte de TI Jr / IT Support Analyst Jr](https://joinippo.com/listing/analista-de-soporte-de-ti-jr-it-support-analyst-jr-arthrex-686f62) | Mexico City | 24 Feb | 30 Dec |
+| **Mirai Advisory MX** | [Informatica Power Center Developer - Junior](https://joinippo.com/listing/informatica-power-center-developer-junior-mirai-advisory-mx-f293b7) | Across Mexico |  | 30 Dec |
+| **VML** | [Template Developer Jr](https://joinippo.com/listing/template-developer-jr-vml-a94e13) | Mexico City |  | 30 Dec |
+| **Outset Medical** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-outset-medical-73c4d1) | Tijuana |  | 30 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/mx/fields/operations_supply_chain/entry_level), [1 graduate program](https://joinippo.com/mx/fields/operations_supply_chain/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Stripe** | [Operations Associate, New Grad](https://joinippo.com/listing/operations-associate-new-grad-mexico-stripe-43bfd0) | Mexico City |  | 30 Dec |
+| **Vertiv** | [Jr NPDI Buyer](https://joinippo.com/listing/jr-npdi-buyer-vertiv-754f1b) | Santa Catarina |  | 30 Dec |
+| **Quala Internacional** | [Analista Jr de Logistica](https://joinippo.com/listing/analista-jr-de-logistica-quala-internacional-c2ffd7) | Toluca |  | 30 Dec |
+| **Flexport** | [Global Operations Specialist](https://joinippo.com/listing/global-operations-specialist-flexport-923828) | Guadalajara |  | 30 Dec |
+| **Mahle** | [Global Career Rotational Program- Project Buyer](https://joinippo.com/listing/global-career-rotational-program-project-buyer-mahle-27e7c3) | Monterrey | 16 Feb | 30 Dec |
+| **Arthrex** | [Analista de Compras Jr / Buyer Analyst Jr](https://joinippo.com/listing/analista-de-compras-jr-buyer-analyst-jr-arthrex-a5d614) | Mexico City | 2 Feb | 30 Dec |
+| **Sherwin-Williams** | [Trainee de Tienda](https://joinippo.com/listing/trainee-de-tienda-sherwin-williams-df307a) | Guadalajara |  | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [86 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/accounting_finance).
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/mx/fields/accounting_finance/entry_level), [1 graduate program](https://joinippo.com/mx/fields/accounting_finance/graduate_scheme).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Stripe** | [Operations Associate, Tax Jar](https://joinippo.com/listing/operations-associate-tax-jar-stripe-ff8db1) | Across Mexico | 30 Dec |
-| **Yazaki** | [Auditor, General Audit](https://joinippo.com/listing/auditor-general-audit-yazaki-249f33) | San Nicolás de los Garza | 30 Dec |
-| **BIC** | [Accounts Receivable Representative](https://joinippo.com/listing/accounts-receivable-representative-bic-bc9a6e) | Mexico City | 30 Dec |
-| **MSCI** | [Accounts Receivable Associate](https://joinippo.com/listing/accounts-receivable-associate-msci-5ed87a) | Monterrey | 30 Dec |
-| **Marsh McLennan** | [Oliver Wyman - FP&A Analyst](https://joinippo.com/listing/oliver-wyman-fp-and-a-analyst-mexico-city-marsh-mclennan-5dc16f) | Mexico City | 30 Dec |
-| **Mahle** | [Accounts Receivable Analyst L2](https://joinippo.com/listing/accounts-receivable-analyst-l2-mahle-7efe23) | Monterrey | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Grupo Promax** | [AUDITOR JR](https://joinippo.com/listing/auditor-jr-grupo-promax-f2985d) | Monterrey |  | 30 Dec |
+| **DSV** | [Operational Finance Assistant, Vendor Query Handling](https://joinippo.com/listing/operational-finance-assistant-vendor-query-handling-dsv-a2d38c) | Mexico City | 2 Jan | 30 Dec |
+| **Dana** | [FDP-Finance Development Program](https://joinippo.com/listing/fdp-finance-development-program-dana-228f89) | Escobedo, Tlalnepantla +1 more | 1 Jan | 30 Dec |
+| **Bourns** | [Jr Accountant](https://joinippo.com/listing/jr-accountant-bourns-fab980) | Tijuana |  | 30 Dec |
+| **BMW Group** | [Commercial Finance Trainee](https://joinippo.com/listing/commercial-finance-trainee-bmw-group-b5a5a7) | Mexico City |  | 30 Dec |
+| **Avient** | [Contador Junior](https://joinippo.com/listing/contador-junior-avient-a6044e) | Toluca |  | 30 Dec |
+| **ArcelorMittal** | [Junior Finance Controller (V.I.E.)](https://joinippo.com/listing/junior-finance-controller-v-i-e-arcelormittal-bd64bf) | Queretaro |  | 30 Dec |
+| **Hire Hangar** | [Junior Tax Analyst](https://joinippo.com/listing/junior-tax-analyst-hire-hangar-f59734) | Mexico City |  | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [84 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/engineering).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Vestas** | [Technician, Maintenance](https://joinippo.com/listing/technician-maintenance-vestas-3be894) | Matamoros | 30 Dec |
-| **Teleflex** | [Quality System Specialist](https://joinippo.com/listing/quality-system-specialist-teleflex-344037) | Mexico City | 30 Dec |
-| **Mahle** | [Robotics Engineer](https://joinippo.com/listing/robotics-engineer-mahle-2cec34) | Ramos Arizpe | 30 Dec |
-| **Mahle** | [Manufacturing Engineer (Connecting Rods)](https://joinippo.com/listing/manufacturing-engineer-connecting-rods-mahle-e3d3a7) | Ramos Arizpe | 30 Dec |
-| **KWS Saat** | [Breeding Technician](https://joinippo.com/listing/breeding-technician-kws-saat-14d67a) | Across Mexico | 30 Dec |
-| **KWS Saat** | [Técnico(a) de Mejoramiento Genético (Breeding Technician)](https://joinippo.com/listing/tecnico-a-de-mejoramiento-genetico-breeding-technician-kws-saat-f77791) | Across Mexico | 30 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [78 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Suntory Global Spirits** | [Assistant Brand Manager](https://joinippo.com/listing/assistant-brand-manager-suntory-global-spirits-9d04d5) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [Oliver Wyman - Marketing Associate](https://joinippo.com/listing/oliver-wyman-marketing-associate-mexico-city-marsh-mclennan-bb981f) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [B2B Social Media Specialist (Organic Content)](https://joinippo.com/listing/b2b-social-media-specialist-organic-content-marsh-mclennan-f39b99) | Mexico City | 30 Dec |
-| **Puig** | [Niche Brand Ambassador](https://joinippo.com/listing/niche-brand-ambassador-puig-8eb3fe) | León | 30 Dec |
-| **Hire Hangar** | [Growth Engineer (AEO/SEO & Agentic Tools)](https://joinippo.com/listing/growth-engineer-aeo-seo-and-agentic-tools-hire-hangar-8d2198) | Mexico City | 30 Dec |
-| **BIC** | [Ejecutivo de Ventas - eCommerce](https://joinippo.com/listing/ejecutivo-de-ventas-ecommerce-bic-6017bb) | Mexico City | 30 Dec |
-
-### Data & AI
-
-Open now on ippo: [62 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/data_analytics_ai).
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/mx/fields/engineering/entry_level).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Farmers Insurance** | [FBS Business System Analyst (SQL & Power BI) (Remote)](https://joinippo.com/listing/fbs-mexico-business-system-analyst-sql-and-power-bi-remote-farmers-insurance-623873) | Across Mexico |  | 30 Dec |
-| **Chobani** | [Analytics Engineer](https://joinippo.com/listing/analytics-engineer-chobani-1048ed) | Mexico City | 12 Jan | 30 Dec |
-| **Softgic** | [AI Engineer - Artificial Intelligence Engineer 1975](https://joinippo.com/listing/ai-engineer-artificial-intelligence-engineer-1975-softgic-677a3b) | Cuautitlán |  | 30 Dec |
-| **Softgic** | [Data Analyst – Reporting & Visualization 1861](https://joinippo.com/listing/data-analyst-reporting-and-visualization-1861-softgic-03e8ed) | Chihuahua |  | 30 Dec |
-| **Huzzle** | [Business development representative - AI SaaS](https://joinippo.com/listing/business-development-representative-ai-saas-huzzle-c7298d) | Across Mexico |  | 30 Dec |
-| **Huzzle** | [Data Analyst](https://joinippo.com/listing/data-analyst-huzzle-17f17e) | Across Mexico |  | 30 Dec |
+| **Wipro** | [Jr Electronic Engineer (Recent Graduate)](https://joinippo.com/listing/jr-electronic-engineer-recent-graduate-wipro-b82198) | Guadalajara |  | 31 Dec |
+| **EDAG** | [CAD Designer Junior/Drivetrain](https://joinippo.com/listing/cad-designer-junior-drivetrain-edag-986b48) | Puebla |  | 31 Dec |
+| **Newell Brands** | [Ingeniero Jr. de Manufactura](https://joinippo.com/listing/ingeniero-jr-de-manufactura-newell-brands-0bf456) | Ciudad Acuña |  | 30 Dec |
+| **Landis+Gyr** | [IMS Jr Engineer](https://joinippo.com/listing/ims-jr-engineer-landis-gyr-e146d0) | Reynosa |  | 30 Dec |
+| **Arthrex** | [Ingeniero de Servicio y Reparación Jr / Service and Repair Engineer Jr](https://joinippo.com/listing/ingeniero-de-servicio-y-reparacion-jr-service-and-repair-eng-arthrex-33ae99) | Mexico City | 1 Mar | 30 Dec |
 
-### HR & recruitment
+### Banking & investment
 
-Open now on ippo: [54 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Suntory Global Spirits** | [Talent Acquisition Specialist](https://joinippo.com/listing/talent-acquisition-specialist-suntory-global-spirits-c0ac14) | Mexico City |  | 30 Dec |
-| **MSCI** | [HR Operations Analyst](https://joinippo.com/listing/hr-operations-analyst-msci-1a0d79) | Monterrey |  | 30 Dec |
-| **Hubbell** | [Especialista de HR Ops](https://joinippo.com/listing/especialista-de-hr-ops-hubbell-2648c1) | Ciudad Juárez |  | 30 Dec |
-| **Hire Hangar** | [Internal Recruiter (Tech & High-Volume Staffing)](https://joinippo.com/listing/internal-recruiter-tech-and-high-volume-staffing-hire-hangar-e54346) | Mexico City |  | 30 Dec |
-| **Farmers Insurance** | [FBS Recruitment Event - Customer Experience Representative](https://joinippo.com/listing/fbs-mexico-recruitment-event-customer-experience-representat-farmers-insurance-7bccc3) | Mexico City | MX$20k/mo | 30 Dec |
-| **Element Solutions** | [HR Coordinator](https://joinippo.com/listing/hr-coordinator-element-solutions-4fc82b) | Monterrey |  | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [39 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Marsh McLennan** | [Workday Consultant](https://joinippo.com/listing/workday-consultant-marsh-mclennan-3ee74b) | Mexico City | 30 Dec |
-| **Marsh McLennan** | [Consultor en Beneficios](https://joinippo.com/listing/consultor-en-beneficios-marsh-mclennan-90d135) | Mexico City | 30 Dec |
-| **Softgic** | [Digital Transformation Consultant 2001](https://joinippo.com/listing/digital-transformation-consultant-2001-softgic-e6c532) | Mérida | 30 Dec |
-| **Join ready** | [Specialized Technical Consultant](https://joinippo.com/listing/specialized-technical-consultant-mexico-join-ready-689b0c) | Mexico City | 30 Dec |
-| **Soben part of Accenture** | [Contracts Manager](https://joinippo.com/listing/contracts-manager-soben-part-of-accenture-650b6a) | Queretaro | 30 Dec |
-| **Mirai Advisory MX** | [Analyst -Consultant Tech Python](https://joinippo.com/listing/analyst-consultant-tech-python-mirai-advisory-mx-b944a3) | Across Mexico | 30 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [33 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/insurance_actuarial).
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/mx/fields/banking_investment/entry_level).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Swiss Re** | [Claims Examiner](https://joinippo.com/listing/claims-examiner-swiss-re-9ffbff) | Mexico City |  | 30 Dec |
-| **Swiss Re** | [Parametric Underwriter Mexico City](https://joinippo.com/listing/parametric-underwriter-mexico-city-swiss-re-be24fc) | Mexico City |  | 30 Dec |
-| **Marsh McLennan** | [Especialista de Operacion y Servicio](https://joinippo.com/listing/especialista-de-operacion-y-servicio-marsh-mclennan-dd01b6) | Mexicali, Mexico City |  | 30 Dec |
-| **Marsh McLennan** | [Especialista de Operaciones y Servicio (SGMM)](https://joinippo.com/listing/especialista-de-operaciones-y-servicio-sgmm-marsh-mclennan-11a070) | San Pedro Garza García |  | 30 Dec |
-| **Farmers Insurance** | [FBS - MarTech Quality Assurance Specialist](https://joinippo.com/listing/fbs-mexico-martech-quality-assurance-specialist-farmers-insurance-325325) | Across Mexico |  | 30 Dec |
-| **Farmers Insurance** | [FBS-PL Contract Spc](https://joinippo.com/listing/fbs-mexico-pl-contract-spc-farmers-insurance-cf79b0) | Across Mexico | 1 Jan | 30 Dec |
+| **Citi** | [Banamex Servicio a Clientes Afore](https://joinippo.com/listing/banamex-servicio-a-clientes-afore-citi-394e39) | Chihuahua |  | 31 Dec |
+| **Citi** | [Banamex \| Trainee Banca Empresarial](https://joinippo.com/listing/banamex-trainee-banca-empresarial-citi-e4edf0) | Zapopan |  | 31 Dec |
+| **HSBC** | [Analista de Información de Cartera de Crédito](https://joinippo.com/listing/analista-de-informacion-de-cartera-de-credito-hsbc-013552) | Azcapotzalco | 5 Jan | 30 Dec |
 
 ### Creative arts & design
 
-Open now on ippo: [29 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/creative_arts_design).
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/mx/fields/creative_arts_design/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Puig** | [Makeup Artist (CDMX)](https://joinippo.com/listing/makeup-artist-cdmx-puig-92048b) | Mexico City | 30 Dec |
-| **MYA Consulting** | [Diseñador Gráfico Junior](https://joinippo.com/listing/disenador-grafico-junior-mya-consulting-4bcc41) | Across Mexico | 30 Dec |
-| **Fusion Growth Partners** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-fusion-growth-partners-8d0fb3) | Northern border cities | 30 Dec |
-| **Huzzle** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-huzzle-812092) | Across Mexico | 30 Dec |
-| **Huzzle** | [Remote UI/UX Designer](https://joinippo.com/listing/remote-ui-ux-designer-huzzle-963288) | Across Mexico | 30 Dec |
-| **SAMY** | [Video Editor & Motion Designer — Mid-Level](https://joinippo.com/listing/video-editor-and-motion-designer-mid-level-samy-2eddd4) | Mexico City | 30 Dec |
+| **Oliver Wyman** | [Jr Presentation Designer Afternoon Shift](https://joinippo.com/listing/oliver-wyman-jr-presentation-designer-afternoon-shift-mexico-oliver-wyman-6ee444) | Mexico City | 31 Dec |
+| **Oliver Wyman** | [Jr Presentation Designer Morning Shift](https://joinippo.com/listing/oliver-wyman-jr-presentation-designer-morning-shift-mexico-c-oliver-wyman-5984cf) | Mexico City | 31 Dec |
+| **Seguros Monterrey New York Life** | [DESIGNER JR](https://joinippo.com/listing/designer-jr-seguros-monterrey-new-york-life-f7b779) | Across Mexico | 30 Dec |
+| **VML** | [Web Designer Jr](https://joinippo.com/listing/web-designer-jr-vml-e20445) | Mexico City | 30 Dec |
+| **VML** | [Arte Jr.](https://joinippo.com/listing/arte-jr-vml-8f20fe) | Mexico City | 30 Dec |
+
+### Consulting
+
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/mx/fields/consulting_strategy/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **VML** | [Junior Strategyst](https://joinippo.com/listing/junior-strategyst-vml-70a334) | Mexico City | 30 Dec |
+| **VML** | [Junior Planner](https://joinippo.com/listing/junior-planner-vml-8b3c84) | Mexico City | 30 Dec |
+| **Oracle** | [Associate Consultant - Fresh Grad](https://joinippo.com/listing/associate-consultant-fresh-grad-oracle-92a4ad) | Zapopan | 30 Dec |
+| **Mirai Advisory MX** | [Analyst Functional Python](https://joinippo.com/listing/analyst-functional-python-mirai-advisory-mx-2c3d35) | Across Mexico | 30 Dec |
+| **Burson** | [Consultor Junior de Relaciones Públicas](https://joinippo.com/listing/consultor-junior-de-relaciones-publicas-burson-627171) | Mexico City | 30 Dec |
+
+### Data & AI
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/mx/fields/data_analytics_ai/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Clara** | [AI-Native Engineer, New Grad (Ingeniero/a de Software AI-Native — Inicio de Carrera) - Mexico City (Hybrid)](https://joinippo.com/listing/ai-native-engineer-new-grad-ingeniero-a-de-software-ai-nativ-clara-08631c) | Mexico City | 30 Dec |
+| **VML** | [Junior Data Analyst](https://joinippo.com/listing/junior-data-analyst-vml-a8b293) | Mexico City | 30 Dec |
+| **Percona** | [PostgreSQL Database Support Engineer - AMERICAS (Remote)](https://joinippo.com/listing/postgresql-database-support-engineer-americas-remote-percona-86262e) | Mexico City | 30 Dec |
+| **Hire Hangar** | [Junior Data Analyst](https://joinippo.com/listing/junior-data-analyst-hire-hangar-f6bdd9) | Mexico City | 30 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/mx/fields/marketing_advertising_pr/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Artefact** | [Junior Marketing Analyst Spanish LATAM](https://joinippo.com/listing/junior-marketing-analyst-spanish-latam-artefact-216de0) | Across Mexico | 30 Dec |
+| **VML** | [Copywrite Jr](https://joinippo.com/listing/copywrite-jr-vml-c28c46) | Mexico City | 30 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Fusion Growth Partners** | [Video Editor](https://joinippo.com/listing/video-editor-fusion-growth-partners-8f7b05) | Mexico City | 30 Dec |
-| **Confie TA Admin** | [Multimedia Editor](https://joinippo.com/listing/multimedia-editor-confie-ta-admin-afaf98) | Tijuana | 30 Dec |
-| **Huzzle** | [Media Buying Specialist](https://joinippo.com/listing/media-buying-specialist-huzzle-f2ee66) | Across Mexico | 30 Dec |
-| **inDrive** | [Media Manager](https://joinippo.com/listing/media-manager-indrive-bfde6c) | Mexico City | 30 Dec |
-| **WPP Media** | [Associate, Wrike Administrator, GOC](https://joinippo.com/listing/associate-wrike-administrator-goc-wpp-media-552b69) | Mexico City | 30 Dec |
-| **WPP Media** | [Manager, Commerce Activation, GOC](https://joinippo.com/listing/manager-commerce-activation-goc-wpp-media-bd6cb9) | Mexico City | 30 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Minor Hotels Europe & Americas** | [Ejecutivo de Banquetes - Hotel NH Monterrey La Fe](https://joinippo.com/listing/ejecutivo-de-banquetes-hotel-nh-monterrey-la-fe-minor-hotels-europe-and-americas-cd3572) | San Nicolás de los Garza |  | 30 Dec |
-| **Kerzner International** | [Agent, Reservations](https://joinippo.com/listing/agent-reservations-kerzner-international-cd8d3b) | Across Mexico | 1 Feb | 30 Dec |
-| **Kerzner International** | [Agent, Guest Experience](https://joinippo.com/listing/agent-guest-experience-kerzner-international-fb901e) | Across Mexico | 24 Jan | 30 Dec |
-| **Belmond** | [Supervisor de Reservaciones](https://joinippo.com/listing/supervisor-de-reservaciones-belmond-6d8954) | Playa del Carmen |  | 30 Dec |
-| **Belmond** | [Líder de Reservaciones](https://joinippo.com/listing/lider-de-reservaciones-belmond-d37ecf) | Playa del Carmen |  | 30 Dec |
-| **Princess Cruises** | [Jnr Bar Steward - IHR](https://joinippo.com/listing/jnr-bar-steward-ihr-princess-cruises-b4d8f3) | Mexico City |  | 30 Dec |
-
-### Law
-
-Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/law).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/mx/fields/media_journalism_publishing/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Sonova** | [Regulatory Affairs Specialist](https://joinippo.com/listing/regulatory-affairs-specialist-sonova-01dbbe) | Mexico City | MX$400k–MX$500k/yr | 30 Dec |
-| **Citi** | [BANAMEX Abogado Corporativo Jr.](https://joinippo.com/listing/banamex-abogado-corporativo-jr-citi-1d7f20) | Mexico City |  | 30 Dec |
-| **Orbia** | [Compliance Specialist](https://joinippo.com/listing/compliance-specialist-orbia-e3d337) | Across Mexico |  | 30 Dec |
-| **Banco Covalto** | [Abogado de Dictaminación](https://joinippo.com/listing/abogado-de-dictaminacion-banco-covalto-02eea0) | Elsewhere in Mexico |  | 30 Dec |
-| **NOVACARD** | [Legal Contracts & Corporate Affairs Analyst](https://joinippo.com/listing/legal-contracts-and-corporate-affairs-analyst-novacard-32eaa6) | Mexico City |  | 30 Dec |
-| **Welo Global** | [Customs & Trade Compliance Subject Matter Expert](https://joinippo.com/listing/customs-and-trade-compliance-subject-matter-expert-mexico-welo-global-5260c5) | Across Mexico | US$12/hr | 30 Dec |
+| **SAMY** | [Junior Video Editor](https://joinippo.com/listing/junior-video-editor-samy-39fbba) | Mexico City |  | 30 Dec |
+| **WITHIN** | [Digital Media Buyer Trainee - MX](https://joinippo.com/listing/digital-media-buyer-trainee-mx-within-cdbf9d) | Mexico City | MX$20k/mo | 30 Dec |
 
-### Public sector & policy
+### Law
 
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/public_sector_policy).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/mx/fields/law/entry_level).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **B. Braun** | [Sales Executive DM/ Government](https://joinippo.com/listing/sales-executive-dm-government-b-braun-a15fea) | Mexico City |  | 30 Dec |
-| **EY** | [Policy, Risk, and Control (PRC) Methodology Analyst - EY GDS](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-analyst-ey-gds-ey-b2ae96) | Miguel Hidalgo | 5 Nov | 30 Dec |
-| **Lilly** | [High Specialty Government Business Coordinator](https://joinippo.com/listing/high-specialty-government-business-coordinator-lilly-10748f) | Mexico City |  | 30 Dec |
-| **CMA CGM Group** | [Security and Intelligence Specialist Mexico](https://joinippo.com/listing/security-and-intelligence-specialist-mexico-cma-cgm-group-8ececd) | Cuautitlán |  | 30 Dec |
-| **EY** | [Policy, Risk, and Control (PRC) Methodology Specialist - EY GDS](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-specialist-ey-gds-ey-a3bc50) | Miguel Hidalgo | 26 Oct | 30 Dec |
-| **LILT** | [Subject Matter Expert – Government (English/Spanish) – Remote](https://joinippo.com/listing/subject-matter-expert-government-english-spanish-remote-lilt-7b4182) | Across Mexico |  | 30 Dec |
+| **EY** | [Abogado Jr de Derecho Laboral](https://joinippo.com/listing/abogado-jr-de-derecho-laboral-ey-a20b54) | Mexico City | 31 Jan | 31 Dec |
+| **ClinChoice** | [Regulatory Affairs Jr. Specialist Consultant](https://joinippo.com/listing/regulatory-affairs-jr-specialist-consultant-clinchoice-9b6d87) | Mexico City |  | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/mx/fields/retail_fmcg_hospitality/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Princess Cruises** | [Jr Waiter - IHR](https://joinippo.com/listing/jr-waiter-ihr-princess-cruises-879827) | Mexico City | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/science_research).
+Open now on ippo: [1 entry-level job](https://joinippo.com/mx/fields/science_research/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **OCA Global** | [Coordinador Jr de laboratorios](https://joinippo.com/listing/coordinador-jr-de-laboratorios-oca-global-3c5357) | Mexico City | 30 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/mx/fields/insurance_actuarial/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Marsh McLennan** | [Ejecutivo Comercial New Graduate](https://joinippo.com/listing/ejecutivo-comercial-new-graduate-marsh-mclennan-cb9e3c) | Nogales, Mexicali | 31 Dec |
+
+## Jobs for 1 to 5 years of experience
+
+### Operations & supply chain
+
+Open now on ippo: [337 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/operations_supply_chain).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Amazon** | [Shift Assistant, DMX2](https://joinippo.com/listing/shift-assistant-dmx2-amazon-5fe37d) | Mexico City |  | 31 Dec |
+| **Amazon** | [Supply Chain Manager II, Amazon Global Logistics, North America Destination Operations](https://joinippo.com/listing/supply-chain-manager-ii-amazon-global-logistics-north-americ-amazon-c8b542) | Mexico City |  | 31 Dec |
+| **UL Solutions** | [Project Coordinator I](https://joinippo.com/listing/project-coordinator-i-ul-solutions-f29447) | Across Mexico |  | 31 Dec |
+| **The Church of Jesus Christ of Latter-day Saints** | [Asociado (a) de transportación - CCM, CDMX](https://joinippo.com/listing/asociado-a-de-transportacion-ccm-cdmx-the-church-of-jesus-christ-of-latter-day-saints-c2a73e) | Across Mexico | MX$7.8k/mo | 31 Dec |
+| **Vertiv** | [Continuous Improvement Coordinator](https://joinippo.com/listing/continuous-improvement-coordinator-vertiv-8b6d34) | Reynosa |  | 31 Dec |
+| **Wonderful** | [Regional Deal Desk Manager, LATAM](https://joinippo.com/listing/regional-deal-desk-manager-latam-wonderful-d6049d) | Mexico City |  | 31 Dec |
+
+### Software & IT
+
+Open now on ippo: [243 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/technology_software).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Quality Assurance Engineer, Amazon Music, App Foundry](https://joinippo.com/listing/quality-assurance-engineer-amazon-music-app-foundry-amazon-b1afd6) | Mexico City | 31 Dec |
+| **Amazon** | [Program Manager, Community Engagement & Social Impact](https://joinippo.com/listing/program-manager-community-engagement-and-social-impact-amazon-879ff4) | Mexico City | 31 Dec |
+| **UL Solutions** | [IT Technical Specialist](https://joinippo.com/listing/it-technical-specialist-ul-solutions-50a022) | Across Mexico | 31 Dec |
+| **Qualtrics** | [Technology Specialist II](https://joinippo.com/listing/technology-specialist-ii-qualtrics-3ff628) | Mexico City | 31 Dec |
+| **Honeywell** | [HVAC Engineer I](https://joinippo.com/listing/hvac-engineer-i-honeywell-2d7515) | Mexico City | 31 Dec |
+| **Honeywell** | [Application engineer I (HVAC)](https://joinippo.com/listing/application-engineer-i-hvac-honeywell-2e973d) | Mexico City | 31 Dec |
+
+### Sales
+
+Open now on ippo: [224 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/sales_business_development).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Sales Account Manager Ads, Ads Sales IX LCS, Ads Sales IX LCS](https://joinippo.com/listing/sales-account-manager-ads-ads-sales-ix-lcs-ads-sales-ix-lcs-amazon-267368) | Mexico City | 31 Dec |
+| **Amazon** | [Technical Account Manager, Enterprise Support LATAM](https://joinippo.com/listing/technical-account-manager-enterprise-support-latam-amazon-aa57f4) | Mexico City | 31 Dec |
+| **Uber** | [Account Representative, Eats SMB INT (Sales Plan)](https://joinippo.com/listing/account-representative-eats-smb-int-sales-plan-uber-5f89a7) | Across Mexico, Juarez | 31 Dec |
+| **Uber** | [Sales Account Coordinator, Global (Annual Plan)](https://joinippo.com/listing/sales-account-coordinator-global-annual-plan-uber-7bc304) | Across Mexico | 31 Dec |
+| **UL Solutions** | [Associate Administrative Sales process](https://joinippo.com/listing/associate-administrative-sales-process-ul-solutions-96d3c5) | Across Mexico | 31 Dec |
+| **WorldStrides** | [Customer Service Representative](https://joinippo.com/listing/customer-service-representative-worldstrides-6b2c97) | Merida | 31 Dec |
+
+### Engineering
+
+Open now on ippo: [169 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/engineering).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Amazon** | [Automation Engineer, Amazon Reliability Maintenance Engineering - IntlRME](https://joinippo.com/listing/automation-engineer-amazon-reliability-maintenance-engineeri-amazon-2d9fc3) | Apodaca, Cuautitlán +2 more |  | 31 Dec |
+| **Amazon** | [Técnico de Mantenimiento, Amazon Reliability Maintenance Engineering - IntlRME](https://joinippo.com/listing/tecnico-de-mantenimiento-amazon-reliability-maintenance-engi-amazon-7b6f65) | Merida, Cuautitlán +5 more |  | 31 Dec |
+| **TPI Composites** | [Technician, Facility](https://joinippo.com/listing/technician-facility-tpi-composites-c547a2) | Juarez |  | 31 Dec |
+| **The Church of Jesus Christ of Latter-day Saints** | [Técnico de mantenimiento (temporal) – Mexicali, BC](https://joinippo.com/listing/tecnico-de-mantenimiento-temporal-mexicali-bc-the-church-of-jesus-christ-of-latter-day-sai-c8342e) | Across Mexico | MX$17k/mo | 31 Dec |
+| **Vertiv** | [Process Quality Engineer](https://joinippo.com/listing/process-quality-engineer-vertiv-2ebcb5) | Reynosa, Santa Catarina +2 more |  | 31 Dec |
+| **Honeywell** | [Field Service Engr I](https://joinippo.com/listing/field-service-engr-i-honeywell-d6784e) | Mexico City |  | 31 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [126 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/accounting_finance).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Jugos Del Valle - Santa Clara** | [Analista microbiología](https://joinippo.com/listing/analista-microbiologia-jugos-del-valle-santa-clara-ce0bc1) | Across Mexico |  | 30 Dec |
-| **Inter-American Development Bank** | [IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division)](https://joinippo.com/listing/idb-lab-private-finance-operations-specialist-ecosystem-buil-inter-american-development-ba-a038e8) | Mexico City |  | 30 Dec |
-| **Nestlé** | [Asistente Limpieza Laboratorio](https://joinippo.com/listing/asistente-limpieza-laboratorio-nestle-7c2457) | Toluca | 30 Dec | 30 Dec |
+| **EY** | [Analista Jr de Impuestos](https://joinippo.com/listing/analista-jr-de-impuestos-ey-dc4234) | Mexico City | 2 Feb | 31 Dec |
+| **EY** | [Analista de impuestos](https://joinippo.com/listing/analista-de-impuestos-ey-7bab21) | Mexico City | 30 Jan | 31 Dec |
+| **Amazon** | [Financial Analyst II, MX PLX Finance](https://joinippo.com/listing/financial-analyst-ii-mx-plx-finance-amazon-fabde8) | Mexico City |  | 31 Dec |
+| **Amazon** | [Financial Analyst II, LATAM Stores Accounting Team](https://joinippo.com/listing/financial-analyst-ii-latam-stores-accounting-team-amazon-a02d92) | Mexico City |  | 31 Dec |
+| **The Auctus Group** | [Billing Coordinator (Surgical)](https://joinippo.com/listing/billing-coordinator-surgical-the-auctus-group-9976d2) | Across Mexico |  | 31 Dec |
+| **Hilton Grand Vacations** | [Staff Accountant](https://joinippo.com/listing/staff-accountant-hilton-grand-vacations-6240f1) | Across Mexico |  | 31 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [105 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Citi** | [Banamex: Copywriter Creativo Publicidad y Marketing Jr](https://joinippo.com/listing/banamex-copywriter-creativo-publicidad-y-marketing-jr-citi-46608a) | Mexico City |  | 31 Dec |
+| **Citi** | [Especialista de Marketing Digital y Paid Media](https://joinippo.com/listing/especialista-de-marketing-digital-y-paid-media-citi-7809f7) | Mexico City |  | 31 Dec |
+| **Amazon** | [Strategic Account Manager, SAS Growth – Amazon Mexico, SAS Growth TCEE](https://joinippo.com/listing/strategic-account-manager-sas-growth-amazon-mexico-sas-growt-amazon-e87b4e) | Mexico City |  | 31 Dec |
+| **Podean** | [Content & Creative Associate, eCommerce](https://joinippo.com/listing/content-and-creative-associate-ecommerce-podean-e4e063) | Across Mexico |  | 31 Dec |
+| **ICP** | [Content Coordinator](https://joinippo.com/listing/content-coordinator-icp-ac9a05) | Mexico City |  | 31 Dec |
+| **Harbor Compliance** | [Growth Marketing Manager (Contractor)](https://joinippo.com/listing/growth-marketing-manager-contractor-harbor-compliance-f2b1e1) | Across Mexico | US$55k–US$75k/yr | 31 Dec |
+
+### Banking & investment
+
+Open now on ippo: [95 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/banking_investment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **HSBC** | [Banquero patrimonial Zona Toluca](https://joinippo.com/listing/banquero-patrimonial-zona-toluca-hsbc-e32f6a) | Cuauhtémoc | 8 Jan | 31 Dec |
+| **Citi** | [Analista de Diseño Gráfico y Creatividad](https://joinippo.com/listing/analista-de-diseno-grafico-y-creatividad-citi-8c422c) | Mexico City |  | 31 Dec |
+| **Citi** | [Baname Analista de Análisis y Planeación - PyME](https://joinippo.com/listing/baname-analista-de-analisis-y-planeacion-pyme-citi-c01e33) | Mexico City |  | 31 Dec |
+| **HSBC** | [Equities Analyst](https://joinippo.com/listing/equities-analyst-hsbc-52f4a5) | Azcapotzalco | 15 Jan | 31 Dec |
+| **WTW** | [Investment Solutions Analyst\#](https://joinippo.com/listing/investment-solutions-analyst-wtw-113e5f) | Mexico City |  | 31 Dec |
+| **WTW** | [Investment Analyst\#](https://joinippo.com/listing/investment-analyst-wtw-444963) | Mexico City |  | 31 Dec |
+
+### Data & AI
+
+Open now on ippo: [91 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **GM Financial IO** | [Data Governance Specialist](https://joinippo.com/listing/data-governance-specialist-gm-financial-io-41722d) | Monterrey |  | 31 Dec |
+| **GM Financial IO** | [Data Engineer Specialist](https://joinippo.com/listing/data-engineer-specialist-gm-financial-io-c1e9d0) | Monterrey |  | 31 Dec |
+| **Honeywell** | [Advanced AI Engr](https://joinippo.com/listing/advanced-ai-engr-honeywell-ccf224) | Mexico City |  | 31 Dec |
+| **Kroll** | [Data Analyst - Operations](https://joinippo.com/listing/data-analyst-operations-kroll-bf3d74) | Mexico City |  | 31 Dec |
+| **IHG** | [Business Analytics Manager AMER](https://joinippo.com/listing/business-analytics-manager-amer-ihg-40856c) | Across Mexico | 15 Jan | 31 Dec |
+| **UL Solutions** | [Data Product Owner](https://joinippo.com/listing/data-product-owner-ul-solutions-d87b2c) | Across Mexico |  | 31 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [70 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Amazon** | [Asistente de Recursos Humanos, PXT, PXT](https://joinippo.com/listing/asistente-de-recursos-humanos-pxt-pxt-amazon-86fd0f) | Cuautitlán, Across Mexico |  | 31 Dec |
+| **Amazon** | [Asistente de Recursos Humanos, PXT](https://joinippo.com/listing/asistente-de-recursos-humanos-pxt-amazon-b89021) | Tepotzotlán |  | 31 Dec |
+| **Rippling** | [HR Advisor](https://joinippo.com/listing/hr-advisor-mexico-rippling-c19494) | Across Mexico |  | 31 Dec |
+| **American Tower** | [Crd HR](https://joinippo.com/listing/crd-hr-american-tower-efd55b) | Mexico City | 19 Jan | 31 Dec |
+| **GM Financial IO** | [Talent Acquisition Advisor](https://joinippo.com/listing/talent-acquisition-advisor-gm-financial-io-529682) | Monterrey |  | 31 Dec |
+| **Cummins** | [People Support Advisor](https://joinippo.com/listing/people-support-advisor-cummins-77d75f) | Ciénega de Flores |  | 31 Dec |
+
+### Consulting
+
+Open now on ippo: [52 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Oracle** | [Restaurants Consultant (Simphony)](https://joinippo.com/listing/restaurants-consultant-simphony-oracle-442365) | Across Mexico | 31 Dec |
+| **Miebach** | [Consultant](https://joinippo.com/listing/consultant-miebach-b671a0) | Across Mexico | 31 Dec |
+| **Avicado Construction Technology Services** | [PMIS Analyst - Nearshore](https://joinippo.com/listing/pmis-analyst-nearshore-avicado-construction-technology-services-164832) | Across Mexico | 31 Dec |
+| **Uber** | [Partner Manager, Strategic Verticals, Ads](https://joinippo.com/listing/partner-manager-strategic-verticals-ads-uber-89c12a) | Across Mexico | 31 Dec |
+| **Uber** | [Client Partner, Strategic Verticals, Ads](https://joinippo.com/listing/client-partner-strategic-verticals-ads-uber-5cb089) | Across Mexico | 31 Dec |
+| **Emerson** | [Strategic Planner](https://joinippo.com/listing/strategic-planner-emerson-3e99a8) | Mexico City | 31 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [39 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Amazon** | [Retail Acount Manager](https://joinippo.com/listing/retail-acount-manager-amazon-aed663) | Mexico City |  | 31 Dec |
+| **Amazon** | [SLP Specialist, INTL, Security & Loss Prevention](https://joinippo.com/listing/slp-specialist-intl-security-and-loss-prevention-amazon-3f2381) | Lerma |  | 31 Dec |
+| **The Church of Jesus Christ of Latter-day Saints** | [Asociada de tienda, medio tiempo (temporal) - Templo Guadalajara](https://joinippo.com/listing/asociada-de-tienda-medio-tiempo-temporal-templo-guadalajara-the-church-of-jesus-christ-of-3fcab0) | Across Mexico | MX$7.1k/mo | 31 Dec |
+| **Oracle** | [Tech Support Engineer (L2) - Oracle Hospitality POS](https://joinippo.com/listing/tech-support-engineer-l2-oracle-hospitality-pos-oracle-3b4bec) | Across Mexico |  | 31 Dec |
+| **Argano** | [Event Coordinator - Oracle Business Unit](https://joinippo.com/listing/event-coordinator-oracle-business-unit-argano-95a232) | Across Mexico |  | 31 Dec |
+| **Uber** | [Retail Product Champion](https://joinippo.com/listing/retail-product-champion-uber-d9973b) | Across Mexico |  | 31 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Quality Assurance Engineer - Japanese, Amazon Music](https://joinippo.com/listing/quality-assurance-engineer-japanese-amazon-music-amazon-6a5456) | Mexico City | 31 Dec |
+| **Amazon** | [Product Designer, Design Systems, Amazon Music](https://joinippo.com/listing/product-designer-design-systems-amazon-music-amazon-141c0f) | Mexico City | 31 Dec |
+| **Youtooz** | [Character Modeler (1-year contract)](https://joinippo.com/listing/character-modeler-1-year-contract-youtooz-57c800) | Mexico City, Guadalajara +1 more | 31 Dec |
+| **Puig** | [Makeup Artist (CDMX)](https://joinippo.com/listing/makeup-artist-cdmx-puig-92048b) | Mexico City | 30 Dec |
+| **MYA Consulting** | [Diseñador Gráfico Junior](https://joinippo.com/listing/disenador-grafico-junior-mya-consulting-4bcc41) | Across Mexico | 30 Dec |
+| **Fusion Growth Partners** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-fusion-growth-partners-8d0fb3) | Northern border cities | 30 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **HSBC** | [Especialista en Seguros MIS](https://joinippo.com/listing/especialista-en-seguros-mis-hsbc-869c97) | Cuauhtémoc |  | 14 Jan | 31 Dec |
+| **Whip** | [Outbound Subrogation Specialist](https://joinippo.com/listing/outbound-subrogation-specialist-whip-d12e0b) | Mexico City | US$6–US$12/hr |  | 31 Dec |
+| **Chubb** | [Claims Dispatcher](https://joinippo.com/listing/claims-dispatcher-chubb-777f0d) | Guadalajara |  |  | 31 Dec |
+| **Chubb** | [Asset Recovery Associate](https://joinippo.com/listing/asset-recovery-associate-chubb-499ba3) | Mexico City |  |  | 31 Dec |
+| **WTW** | [Manager - Health & Benefits](https://joinippo.com/listing/manager-health-and-benefits-wtw-595da4) | Mexico City |  |  | 31 Dec |
+| **HSBC** | [Especialista de Seguros Premier Valle](https://joinippo.com/listing/especialista-de-seguros-premier-valle-hsbc-f9ce26) | Cuauhtémoc |  | 9 Jan | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **CEO Lawyer** | [Remote Paid Media Buyer (Bilingual English - Spanish)](https://joinippo.com/listing/remote-paid-media-buyer-bilingual-english-spanish-ceo-lawyer-7f3b4f) | Across Mexico | US$12/hr | 31 Dec |
+| **CEO Lawyer** | [Remote Paid Search Media Buyer (Bilingual English-Spanish)](https://joinippo.com/listing/remote-paid-search-media-buyer-bilingual-english-spanish-ceo-lawyer-1fe993) | Across Mexico |  | 31 Dec |
+| **Podean** | [Media Manager](https://joinippo.com/listing/media-manager-podean-6a6b30) | Across Mexico |  | 31 Dec |
+| **Clipbook** | [Media Intelligence Associate – US/LATAM](https://joinippo.com/listing/media-intelligence-associate-us-latam-clipbook-f81efc) | Across Mexico |  | 31 Dec |
+| **Fusion Growth Partners** | [Video Editor](https://joinippo.com/listing/video-editor-fusion-growth-partners-8f7b05) | Mexico City |  | 30 Dec |
+| **Confie TA Admin** | [Multimedia Editor](https://joinippo.com/listing/multimedia-editor-confie-ta-admin-afaf98) | Tijuana |  | 30 Dec |
+
+### Law
+
+Open now on ippo: [29 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/law).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Citi** | [Regulatory Reporting Analyst 2](https://joinippo.com/listing/regulatory-reporting-analyst-2-citi-2ad219) | Mexico City |  |  | 31 Dec |
+| **Radian Generation** | [Engineer II, Compliance & Risk](https://joinippo.com/listing/engineer-ii-compliance-and-risk-radian-generation-86d9fb) | Guadalajara |  |  | 31 Dec |
+| **CEO Lawyer** | [Legal Intake & Client Acquisition Specialist](https://joinippo.com/listing/legal-intake-and-client-acquisition-specialist-ceo-lawyer-ef6da7) | Across Mexico | US$8/hr |  | 31 Dec |
+| **CEO Lawyer** | [Bilingual Legal Assistant (English - Spanish)](https://joinippo.com/listing/bilingual-legal-assistant-english-spanish-ceo-lawyer-32a248) | Across Mexico | US$8/hr |  | 31 Dec |
+| **JPMorgan Chase** | [Regulatory Governance - Technical Analyst](https://joinippo.com/listing/regulatory-governance-technical-analyst-jpmorgan-chase-2952f5) | Mexico City |  |  | 31 Dec |
+| **American Tower** | [Spl Permits](https://joinippo.com/listing/spl-permits-american-tower-5cdcc4) | Mexico City |  | 18 Jan | 31 Dec |
+
+### Cyber security
+
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Radian Generation** | [SOC Associate I](https://joinippo.com/listing/soc-associate-i-radian-generation-ebed2c) | Guadalajara | 31 Dec |
+| **Kroll** | [Manager, Incident Response](https://joinippo.com/listing/manager-incident-response-kroll-7876f3) | Mexico City | 31 Dec |
+| **Kroll** | [Sales Operations Associate, Cyber & Data Resilience](https://joinippo.com/listing/sales-operations-associate-cyber-and-data-resilience-kroll-a720f3) | Mexico City, Across Mexico | 31 Dec |
+| **UL Solutions** | [Cybersecurity Defense Analyst](https://joinippo.com/listing/cybersecurity-defense-analyst-ul-solutions-40dcfc) | Across Mexico | 31 Dec |
+| **TPI Composites** | [Specialist, Information Technology Infrastructure](https://joinippo.com/listing/specialist-information-technology-infrastructure-tpi-composites-a02aab) | Across Mexico | 31 Dec |
+| **NOV** | [Security Compliance Administrator](https://joinippo.com/listing/security-compliance-administrator-nov-2b7bbd) | Monterrey | 31 Dec |
+
+### Construction & property
+
+Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/construction_property).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Amazon** | [Real Estate Manager, Global Realty](https://joinippo.com/listing/real-estate-manager-global-realty-mexico-amazon-8bd5cd) | Mexico City |  | 31 Dec |
+| **Hilton** | [Coordinador de Servicios de Mantenimiento](https://joinippo.com/listing/coordinador-de-servicios-de-mantenimiento-hilton-4b5757) | Across Mexico | 31 Jan | 31 Dec |
+| **Hilton** | [Jr Analyst PMO](https://joinippo.com/listing/jr-analyst-pmo-hilton-fc5940) | Across Mexico | 31 Jan | 31 Dec |
+| **Honeywell** | [Application Engr I (HVAC & Building Automation)](https://joinippo.com/listing/application-engr-i-hvac-and-building-automation-honeywell-7cae47) | Mexico City |  | 31 Dec |
+| **Kroll** | [Executive Assistant/Facilities Administrator](https://joinippo.com/listing/executive-assistant-facilities-administrator-kroll-9c1c5e) | Mexico City |  | 31 Dec |
+| **Cummins** | [Tec Electromecanico](https://joinippo.com/listing/tec-electromecanico-cummins-bde13d) | Ciénega de Flores |  | 31 Dec |
+
+### Teaching & education
+
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/education_teaching).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Amazon** | [Learning Coordinator, Aces Learning](https://joinippo.com/listing/learning-coordinator-aces-learning-amazon-9ec48b) | Apodaca |  | 31 Dec |
+| **Amazon** | [Learning Coordinator, Learning and Development](https://joinippo.com/listing/learning-coordinator-learning-and-development-amazon-1f1dcd) | Merida |  | 31 Dec |
+| **GP Strategies** | [Learning Administrator 3](https://joinippo.com/listing/learning-administrator-3-gp-strategies-8396d6) | Mexico City |  | 31 Dec |
+| **GP Strategies** | [Learning Administrator 2](https://joinippo.com/listing/learning-administrator-2-gp-strategies-11ce27) | Mexico City |  | 31 Dec |
+| **Global LT** | [English Language Teacher in Zibatá](https://joinippo.com/listing/english-language-teacher-in-zibata-queretaro-global-lt-fc9946) | Queretaro |  | 31 Dec |
+| **ESM Prep** | [SAT Tutor – Verbal and Math](https://joinippo.com/listing/sat-tutor-verbal-and-math-esm-prep-0358bf) | Monterrey | MX$350–MX$400/hr | 31 Dec |
+
+### Energy & environment
+
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/energy_environment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **UL Solutions** | [Knowledge, Associate GMA – EEE Chemical & Sustainability](https://joinippo.com/listing/knowledge-associate-gma-eee-chemical-and-sustainability-ul-solutions-199e14) | Across Mexico | 31 Dec |
+| **Emerson** | [Environmental Health and Safety Engineer](https://joinippo.com/listing/environmental-health-and-safety-engineer-emerson-61c539) | Mexicali | 31 Dec |
+| **Cummins** | [Health, Safety and Environment Systems Manager](https://joinippo.com/listing/health-safety-and-environment-systems-manager-cummins-5f159c) | Across Mexico | 31 Dec |
+| **Watershed** | [Operations specialist, decarbonization solutions](https://joinippo.com/listing/operations-specialist-decarbonization-solutions-watershed-da2aaf) | Mexico City | 31 Dec |
+| **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-4968ab) | Across Mexico | 30 Dec |
+| **Orbia** | [Coordinador de Seguridad Contratistas](https://joinippo.com/listing/coordinador-de-seguridad-contratistas-orbia-35c893) | Across Mexico | 30 Dec |
+
+### Science & research
+
+Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/science_research).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Vertiv** | [Lab Technician](https://joinippo.com/listing/lab-technician-vertiv-251feb) | Across Mexico | 31 Dec |
+| **Qualtrics** | [Research Analyst](https://joinippo.com/listing/research-analyst-qualtrics-e138bc) | Mexico City | 31 Dec |
+| **Jugos Del Valle - Santa Clara** | [Analista microbiología](https://joinippo.com/listing/analista-microbiologia-jugos-del-valle-santa-clara-ce0bc1) | Across Mexico | 30 Dec |
+| **Inter-American Development Bank** | [IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division)](https://joinippo.com/listing/idb-lab-private-finance-operations-specialist-ecosystem-buil-inter-american-development-ba-a038e8) | Mexico City | 30 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [Policy, Risk, and Control (PRC) Methodology Analyst - EY GDS](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-analyst-ey-gds-ey-b2ae96) | Miguel Hidalgo | 5 Nov | 30 Dec |
+| **EY** | [Policy, Risk, and Control (PRC) Methodology Specialist - EY GDS](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-specialist-ey-gds-ey-a3bc50) | Miguel Hidalgo | 26 Oct | 30 Dec |
+| **B. Braun** | [Sales Executive DM/ Government](https://joinippo.com/listing/sales-executive-dm-government-b-braun-a15fea) | Mexico City |  | 30 Dec |
+| **Lilly** | [High Specialty Government Business Coordinator](https://joinippo.com/listing/high-specialty-government-business-coordinator-lilly-10748f) | Mexico City |  | 30 Dec |
+| **CMA CGM Group** | [Security and Intelligence Specialist Mexico](https://joinippo.com/listing/security-and-intelligence-specialist-mexico-cma-cgm-group-8ececd) | Cuautitlán |  | 30 Dec |
+| **LILT** | [Subject Matter Expert – Government (English/Spanish) – Remote](https://joinippo.com/listing/subject-matter-expert-government-english-spanish-remote-lilt-7b4182) | Across Mexico |  | 30 Dec |
 
 ### Pharma & biotech
 
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/pharma_biotech).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -276,125 +465,93 @@ Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/mx/early
 | **Precision Medicine Group** | [Project Support Specialist II (LATAM)](https://joinippo.com/listing/project-support-specialist-ii-latam-precision-medicine-group-767e85) | Across Mexico | 30 Dec |
 | **Fortrea** | [CRA II](https://joinippo.com/listing/cra-ii-fortrea-d4f0c0) | Mexico City | 30 Dec |
 
-### Cyber security
-
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/cyber_security).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Telefónica** | [Tech\_Técnico/a de ciberseguridad N1](https://joinippo.com/listing/tech-tecnico-a-de-ciberseguridad-n1-telefonica-061b4e) | Across Mexico |  | 30 Dec |
-| **Zurich** | [Network Security Operations Engineer](https://joinippo.com/listing/network-security-operations-engineer-zurich-ccc1f8) | Mexico City | 1 Feb | 30 Dec |
-| **Dropbox** | [Security Engineer, Offensive Security](https://joinippo.com/listing/security-engineer-offensive-security-dropbox-0d39d2) | Across Mexico |  | 30 Dec |
-| **Dropbox** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-dropbox-bd88c7) | Across Mexico |  | 30 Dec |
-| **Zurich** | [Information Security Technical Analyst](https://joinippo.com/listing/information-security-technical-analyst-zurich-646214) | Mexico City | 1 Apr | 30 Dec |
-| **Danfoss** | [Analyst, IAM Services](https://joinippo.com/listing/analyst-iam-services-danfoss-0ee631) | Apodaca |  | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/energy_environment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-4968ab) | Across Mexico | 30 Dec |
-| **Orbia** | [Coordinador de Seguridad Contratistas](https://joinippo.com/listing/coordinador-de-seguridad-contratistas-orbia-35c893) | Across Mexico | 30 Dec |
-| **Autoliv Group** | [Health Safety and Sustainability Engineer](https://joinippo.com/listing/health-safety-and-sustainability-engineer-autoliv-group-322aed) | Queretaro | 30 Dec |
-| **Soben part of Accenture** | [Energy Marshall (New)](https://joinippo.com/listing/energy-marshall-new-soben-part-of-accenture-d08bf9) | Queretaro | 30 Dec |
-| **Princess Cruises** | [Utility Beverage Attendant - IHR](https://joinippo.com/listing/utility-beverage-attendant-ihr-princess-cruises-0e2e48) | Mexico City | 30 Dec |
-| **Princess Cruises** | [Utility Dining Attendant - IHR](https://joinippo.com/listing/utility-dining-attendant-ihr-princess-cruises-8ddd12) | Mexico City | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [7 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/construction_property).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Mahle** | [Técnico Mantenimiento de Instalaciones (Facilities)](https://joinippo.com/listing/tecnico-mantenimiento-de-instalaciones-facilities-mahle-393674) | Monterrey |  |  | 30 Dec |
-| **Soben part of Accenture** | [QA/QC - Construction Project](https://joinippo.com/listing/qa-qc-construction-project-soben-part-of-accenture-bbe540) | Queretaro |  |  | 30 Dec |
-| **Figure** | [Facilities Coordinator (CDMX)](https://joinippo.com/listing/facilities-coordinator-cdmx-figure-fd52b0) | Mexico City | MX$33k–MX$43k/mo |  | 30 Dec |
-| **Marsh McLennan** | [Junior Systems Architecture Specialist](https://joinippo.com/listing/junior-systems-architecture-specialist-marsh-mclennan-295bb3) | Mexico City |  |  | 30 Dec |
-| **Lear Corporation** | [Facilities Coordinator](https://joinippo.com/listing/facilities-coordinator-lear-corporation-2b5850) | Apodaca |  |  | 30 Dec |
-| **Reckitt** | [Workplace and Facilities Administrator Mexico](https://joinippo.com/listing/workplace-and-facilities-administrator-mexico-reckitt-3e020e) | Mexico City |  | 5 Jan | 30 Dec |
-
 ### Healthcare
 
-Open now on ippo: [5 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/healthcare_nursing).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **IHG** | [Revenue Management - (System Health Coach)](https://joinippo.com/listing/revenue-management-system-health-coach-ihg-4617c5) | Across Mexico |  | 31 Dec |
 | **Doosan** | [Occupational Health Specialist / Especialista en Salud Ocupacional](https://joinippo.com/listing/occupational-health-specialist-especialista-en-salud-ocupaci-doosan-c36810) | Salinas Victoria |  | 30 Dec |
 | **Unity Communications** | [BPO - Call Center Patient Advocate (Onsite)](https://joinippo.com/listing/bpo-call-center-patient-advocate-onsite-unity-communications-d932be) | Guadalajara | MX$17k/mo | 30 Dec |
 | **Novo Nordisk** | [Medical Education and Multichannel Coordinator](https://joinippo.com/listing/medical-education-and-multichannel-coordinator-novo-nordisk-ea1604) | Mexico City |  | 30 Dec |
 | **Amgen** | [Medical Science Liaison - Obesity and Related Conditions](https://joinippo.com/listing/medical-science-liaison-obesity-and-related-conditions-amgen-8b702f) | Mexico City |  | 30 Dec |
 | **Hire Hangar** | [Patient Coordinator](https://joinippo.com/listing/patient-coordinator-hire-hangar-7bce89) | Mexico City |  | 30 Dec |
 
-### Teaching & education
-
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/education_teaching).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Veeam Software** | [Territory Manager – Public Sector (State, Local & Education)](https://joinippo.com/listing/territory-manager-public-sector-state-local-and-education-veeam-software-2af8a0) | Mexico City | 30 Dec |
-| **Farmers Insurance** | [FBS - Learning Experience Designer](https://joinippo.com/listing/fbs-mexico-learning-experience-designer-farmers-insurance-198654) | Across Mexico | 30 Dec |
-
 ### Psychology & social care
 
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/mx/early-careers/psychology_social_care).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/psychology_social_care).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Princess Cruises** | [Youth Staff - IHR](https://joinippo.com/listing/youth-staff-ihr-princess-cruises-17cb49) | Mexico City | 30 Dec |
-| **Compass Health Network** | [Community Support Specialist - Youth](https://joinippo.com/listing/community-support-specialist-youth-compass-health-network-451376) | Across Mexico | 30 Dec |
-| **Compass Health Network** | [Crisis Clinician - Youth (As Needed)](https://joinippo.com/listing/crisis-clinician-youth-as-needed-compass-health-network-fea79e) | Across Mexico | 30 Dec |
-| **Coherent Solutions** | [Product Manager (Mental Health Care)](https://joinippo.com/listing/product-manager-mental-health-care-coherent-solutions-42dde5) | Across Mexico | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Ruhrpumpen** | [Corporate Counselor](https://joinippo.com/listing/corporate-counselor-ruhrpumpen-6153d1) | Monterrey |  | 31 Dec |
+| **CEO Lawyer** | [New York Case Manager](https://joinippo.com/listing/new-york-case-manager-ceo-lawyer-c13579) | Across Mexico | US$18/hr | 31 Dec |
+| **Princess Cruises** | [Youth Staff - IHR](https://joinippo.com/listing/youth-staff-ihr-princess-cruises-17cb49) | Mexico City |  | 30 Dec |
+| **Compass Health Network** | [Community Support Specialist - Youth](https://joinippo.com/listing/community-support-specialist-youth-compass-health-network-451376) | Across Mexico |  | 30 Dec |
+| **Compass Health Network** | [Crisis Clinician - Youth (As Needed)](https://joinippo.com/listing/crisis-clinician-youth-as-needed-compass-health-network-fea79e) | Across Mexico |  | 30 Dec |
+| **Coherent Solutions** | [Product Manager (Mental Health Care)](https://joinippo.com/listing/product-manager-mental-health-care-coherent-solutions-42dde5) | Across Mexico |  | 30 Dec |
 
 ### Agriculture & veterinary
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/mx/early-careers/agriculture_veterinary).
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/mx/early-careers/agriculture_veterinary).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Catholic Relief Services** | [Técnico en Agricultura de Conservación ASAII MX](https://joinippo.com/listing/tecnico-en-agricultura-de-conservacion-asaii-mx-catholic-relief-services-b1dba0) | Across Mexico | 4 Jan | 31 Dec |
 | **Nestlé** | [Asesor Veterinario Especialista](https://joinippo.com/listing/asesor-veterinario-especialista-nestle-e6df0a) | Apodaca | 16 Jan | 30 Dec |
 
 ## Internships and placements
 
 ### Operations & supply chain
 
-Open now on ippo: [15 internships](https://joinippo.com/mx/fields/operations_supply_chain/internship), [3 placement years](https://joinippo.com/mx/fields/operations_supply_chain/placement_year).
+Open now on ippo: [15 internships](https://joinippo.com/mx/fields/operations_supply_chain/internship), [4 placement years](https://joinippo.com/mx/fields/operations_supply_chain/placement_year).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Amazon** | [Operations Intern - León, AUTA](https://joinippo.com/listing/operations-intern-leon-auta-amazon-9f5b30) | León | 31 Dec |
 | **Vistaprint** | [Logistics Operations Intern](https://joinippo.com/listing/logistics-operations-intern-vistaprint-b1ebb7) | Tijuana | 30 Dec |
 | **Schaeffler** | [Purchasing Intern](https://joinippo.com/listing/purchasing-intern-schaeffler-99d330) | Puebla | 30 Dec |
 | **Schaeffler** | [Logistics Intern](https://joinippo.com/listing/logistics-intern-schaeffler-765afb) | Puebla | 30 Dec |
 | **neuwerk** | [Supply-Chain-Management Intern](https://joinippo.com/listing/supply-chain-management-intern-neuwerk-c0b908) | Apodaca | 30 Dec |
 | **GM Financial IO** | [Leasing Operations Intern](https://joinippo.com/listing/leasing-operations-intern-gm-financial-io-8835c0) | Monterrey | 30 Dec |
-| **Cummins** | [Direct Procurement Assistant (12 months placement)](https://joinippo.com/listing/direct-procurement-assistant-12-months-placement-cummins-8c94b3) | San Luis Potosi | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [11 internships](https://joinippo.com/mx/fields/accounting_finance/internship).
+Open now on ippo: [12 internships](https://joinippo.com/mx/fields/accounting_finance/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Amazon** | [Financial Analyst Intern](https://joinippo.com/listing/financial-analyst-intern-amazon-8a2dc4) | Mexico City | 31 Dec |
 | **Schaeffler** | [Intern Controlling](https://joinippo.com/listing/intern-controlling-schaeffler-9123c7) | Irapuato | 30 Dec |
 | **Danfoss** | [Payroll Intern](https://joinippo.com/listing/payroll-intern-danfoss-b9356b) | Apodaca | 30 Dec |
 | **Mahle** | [Tax Intern](https://joinippo.com/listing/tax-intern-mahle-69f8d9) | Monterrey | 30 Dec |
 | **Mahle** | [Accounting Intern (Students)](https://joinippo.com/listing/accounting-intern-students-mahle-23589d) | Monterrey | 30 Dec |
 | **neuwerk** | [Accounts Receivable Intern](https://joinippo.com/listing/accounts-receivable-intern-neuwerk-cf69b9) | San Luis Potosi | 30 Dec |
-| **GM Financial IO** | [Treasury Intern](https://joinippo.com/listing/treasury-intern-gm-financial-io-61979c) | Monterrey | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [1 summer internship](https://joinippo.com/mx/fields/technology_software/summer_internship), [4 internships](https://joinippo.com/mx/fields/technology_software/internship), [1 research internship](https://joinippo.com/mx/fields/technology_software/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/mx/fields/technology_software/summer_internship), [6 internships](https://joinippo.com/mx/fields/technology_software/internship), [1 placement year](https://joinippo.com/mx/fields/technology_software/placement_year), [1 research internship](https://joinippo.com/mx/fields/technology_software/research_internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisition](https://joinippo.com/listing/software-development-engineer-intern-amazon-university-talen-amazon-e9dc68) | Mexico City |  | 31 Dec |
 | **Franklin Electric** | [Product Engineering Technician Intern](https://joinippo.com/listing/product-engineering-technician-intern-franklin-electric-f7a1bf) | Across Mexico |  | 30 Dec |
 | **Franklin Electric** | [Engineering Intern](https://joinippo.com/listing/engineering-intern-franklin-electric-aa155f) | Monterrey |  | 30 Dec |
 | **Yazaki** | [Intern, IT Administration](https://joinippo.com/listing/intern-it-administration-yazaki-7b02dc) | San Nicolás de los Garza | 6 Feb | 30 Dec |
 | **AutoZone** | [IT Student Trainee-RO](https://joinippo.com/listing/it-student-trainee-ro-autozone-8ce9ff) | Chihuahua |  | 30 Dec |
 | **Tether Operations** | [Research Engineer Intern (Multimodal LLM)](https://joinippo.com/listing/research-engineer-intern-multimodal-llm-tether-operations-f4ebf5) | Mexico City |  | 30 Dec |
-| **Lyft** | [Software Engineer Intern, Frontend (Summer 2027)](https://joinippo.com/listing/software-engineer-intern-frontend-summer-2027-lyft-541205) | Mexico City |  | 30 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [7 internships](https://joinippo.com/mx/fields/hr_recruitment/internship), [1 placement year](https://joinippo.com/mx/fields/hr_recruitment/placement_year).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Amazon** | [HR Assistant Intern 2027, AUTA](https://joinippo.com/listing/hr-assistant-intern-2027-auta-amazon-2566e7) | Mexico City |  | 31 Dec |
+| **Schaeffler** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-schaeffler-0553f4) | Irapuato |  | 30 Dec |
+| **Danfoss** | [HR Intern](https://joinippo.com/listing/hr-intern-danfoss-7aa08e) | Santiago de Querétaro |  | 30 Dec |
+| **neuwerk** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-neuwerk-d5f45a) | Across Mexico |  | 30 Dec |
+| **Mahle** | [Talent Management Intern](https://joinippo.com/listing/talent-management-intern-mahle-dc6d49) | Monterrey | 1 Jan | 30 Dec |
 
 ### Engineering
 
@@ -409,6 +566,29 @@ Open now on ippo: [1 summer internship](https://joinippo.com/mx/fields/engineeri
 | **Honeywell Aerospace** | [Intern Bachelors – Manufacturing Technologies](https://joinippo.com/listing/intern-bachelors-manufacturing-technologies-honeywell-aerospace-0c1704) | Mexicali |  | 30 Dec |
 | **Texas Instruments** | [Process Engineering Intern (Student)](https://joinippo.com/listing/process-engineering-intern-student-texas-instruments-ad1d62) | Aguascalientes |  | 30 Dec |
 
+### Sales
+
+Open now on ippo: [4 internships](https://joinippo.com/mx/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/mx/fields/sales_business_development/placement_year).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Account Mgr Intern](https://joinippo.com/listing/account-mgr-intern-amazon-17bb74) | Mexico City | 31 Dec |
+| **Danfoss** | [Internal Sales Intern](https://joinippo.com/listing/internal-sales-intern-danfoss-79d153) | Mexico City | 30 Dec |
+| **GM Financial IO** | [Commercial Risk Intern](https://joinippo.com/listing/commercial-risk-intern-gm-financial-io-e4dba0) | Monterrey | 30 Dec |
+| **Toshiba Global Commerce Solutions** | [Becario de Ingeniería de Ventas - 2027](https://joinippo.com/listing/becario-de-ingenieria-de-ventas-2027-toshiba-global-commerce-solutions-2941fb) | Mexico City | 30 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [5 internships](https://joinippo.com/mx/fields/marketing_advertising_pr/internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Amazon** | [Marketing Intern, AUTA](https://joinippo.com/listing/marketing-intern-auta-amazon-a0bc1a) | Mexico City |  | 31 Dec |
+| **Sciens Logistics** | [Inside Sale & Marketing Intern](https://joinippo.com/listing/inside-sale-and-marketing-intern-sciens-logistics-9b970d) | Mexico City | MX$6k/mo | 31 Dec |
+| **GM Financial IO** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-gm-financial-io-672c74) | Monterrey |  | 30 Dec |
+| **BMW Group** | [Corporate Communication Internship](https://joinippo.com/listing/corporate-communication-internship-bmw-group-8014a2) | San Luis Potosi | MX$9.6k/mo | 30 Dec |
+| **Burson** | [Becario de Relaciones Públicas - Comunicación](https://joinippo.com/listing/becario-de-relaciones-publicas-comunicacion-burson-139187) | Mexico City |  | 30 Dec |
+
 ### Science & research
 
 Open now on ippo: [4 internships](https://joinippo.com/mx/fields/science_research/internship), [1 research internship](https://joinippo.com/mx/fields/science_research/research_internship).
@@ -418,27 +598,6 @@ Open now on ippo: [4 internships](https://joinippo.com/mx/fields/science_researc
 | **Schaeffler** | [R&D - Design TC Intern](https://joinippo.com/listing/r-and-d-design-tc-intern-schaeffler-106353) | Puebla | 30 Dec |
 | **Schaeffler** | [Advanced Materials Engineering Intern](https://joinippo.com/listing/advanced-materials-engineering-intern-schaeffler-b2380e) | Puebla | 30 Dec |
 | **Nokia** | [Lab Admin Intern](https://joinippo.com/listing/lab-admin-intern-nokia-7b750e) | Naucalpan, Naucalpan de Juárez | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [4 internships](https://joinippo.com/mx/fields/hr_recruitment/internship), [1 placement year](https://joinippo.com/mx/fields/hr_recruitment/placement_year).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Schaeffler** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-schaeffler-0553f4) | Irapuato |  | 30 Dec |
-| **Danfoss** | [HR Intern](https://joinippo.com/listing/hr-intern-danfoss-7aa08e) | Santiago de Querétaro |  | 30 Dec |
-| **neuwerk** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-neuwerk-d5f45a) | Across Mexico |  | 30 Dec |
-| **Mahle** | [Talent Management Intern](https://joinippo.com/listing/talent-management-intern-mahle-dc6d49) | Monterrey | 1 Jan | 30 Dec |
-
-### Sales
-
-Open now on ippo: [4 internships](https://joinippo.com/mx/fields/sales_business_development/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Danfoss** | [Internal Sales Intern](https://joinippo.com/listing/internal-sales-intern-danfoss-79d153) | Mexico City | 30 Dec |
-| **GM Financial IO** | [Commercial Risk Intern](https://joinippo.com/listing/commercial-risk-intern-gm-financial-io-e4dba0) | Monterrey | 30 Dec |
-| **Toshiba Global Commerce Solutions** | [Becario de Ingeniería de Ventas - 2027](https://joinippo.com/listing/becario-de-ingenieria-de-ventas-2027-toshiba-global-commerce-solutions-2941fb) | Mexico City | 30 Dec |
 
 ### Law
 
@@ -469,16 +628,6 @@ Open now on ippo: [3 summer internships](https://joinippo.com/mx/fields/banking_
 |---|---|---|---|
 | **MACA** | [Investment Banking Summer Associate](https://joinippo.com/listing/investment-banking-summer-associate-maca-54b40b) | Mexico City | 30 Dec |
 | **MACA** | [Investment Banking Off-Cycle Intern](https://joinippo.com/listing/investment-banking-off-cycle-intern-maca-9635c7) | Mexico City | 30 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [3 internships](https://joinippo.com/mx/fields/marketing_advertising_pr/internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **GM Financial IO** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-gm-financial-io-672c74) | Monterrey |  | 30 Dec |
-| **BMW Group** | [Corporate Communication Internship](https://joinippo.com/listing/corporate-communication-internship-bmw-group-8014a2) | San Luis Potosi | MX$9.6k/mo | 30 Dec |
-| **Burson** | [Becario de Relaciones Públicas - Comunicación](https://joinippo.com/listing/becario-de-relaciones-publicas-comunicacion-burson-139187) | Mexico City |  | 30 Dec |
 
 ### Creative arts & design
 

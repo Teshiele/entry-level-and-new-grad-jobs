@@ -1,233 +1,243 @@
 # Graduate and entry-level jobs in Colombia 2027, in most fields
 
-**551 jobs for the first few years of a career are open in Colombia on [ippo](https://joinippo.com/co)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**707 jobs for the first few years of a career are open in Colombia on [ippo](https://joinippo.com/co)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
 ## Good to know
 
-- [Remote entry-level jobs in Colombia](https://joinippo.com/co/remote-jobs): 159 remote jobs for the first years of a career are open in Colombia on ippo, at 46 employers. 9 are for students and graduates, and 150 ask for 1 to 5 years of experience, 12 of them for up to one year. That is 29% of all first jobs and internships there, and another 14% are hybrid.
+- [Remote entry-level jobs in Colombia](https://joinippo.com/co/remote-jobs): 206 remote jobs for the first years of a career are open in Colombia on ippo, at 76 employers. 13 are for students and graduates, and 193 are for people with 1 to 5 years of experience. 17 of those ask for one year at most. That is 29% of all first jobs and internships there, and another 15% are hybrid.
 
 ## Graduate and entry-level jobs
 
-Open now on ippo: [19 entry-level jobs](https://joinippo.com/co/types/entry_level).
+Open now on ippo: [31 entry-level jobs](https://joinippo.com/co/types/entry_level).
 
-| Employer | Job | Field | Where | Pay | Added |
-|---|---|---|---|---|---|
-| **Hispasat** | [Retail Customer Support Trainee](https://joinippo.com/listing/retail-customer-support-trainee-hispasat-7ccd75) | Retail, FMCG & hospitality | Bogotá |  | 30 Dec |
-| **Hispasat** | [IT Local LATAM Trainee](https://joinippo.com/listing/it-local-latam-trainee-hispasat-3240e4) | Software & IT | Bogotá |  | 30 Dec |
-| **Kent** | [Junior Engineer - Structural/Civil](https://joinippo.com/listing/junior-engineer-structural-civil-kent-d4fd12) | Engineering | Bogotá |  | 30 Dec |
-| **SAMY** | [Junior Video Editor](https://joinippo.com/listing/junior-video-editor-samy-0663bb) | Media & journalism | Bogotá |  | 30 Dec |
-| **Princess Cruises** | [Jr Waiter - The Seven Seas Group](https://joinippo.com/listing/jr-waiter-the-seven-seas-group-princess-cruises-042218) | Retail, FMCG & hospitality | Across Colombia |  | 30 Dec |
-| **inDrive** | [Junior Payments Operations Analyst](https://joinippo.com/listing/junior-payments-operations-analyst-indrive-3bcd24) | Operations & supply chain | Bogotá |  | 30 Dec |
-| **BCD Travel** | [Junior Financial Analyst](https://joinippo.com/listing/junior-financial-analyst-bcd-travel-a56322) | Accounting & finance | Bogotá |  | 30 Dec |
-| **B. Braun** | [Jr Regional Process Coordination Controller](https://joinippo.com/listing/jr-regional-process-coordination-controller-b-braun-c28125) | Accounting & finance | Bogotá |  | 30 Dec |
-| **Huzzle** | [Sales Development Representative - Staffing/Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-staffing-direct-placement-i-huzzle-930baf) | Sales | Across Colombia |  | 30 Dec |
-| **Huzzle** | [Sales Development Representative - Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-direct-placement-industry-huzzle-9a0df0) | Sales | Across Colombia |  | 30 Dec |
-| **Atoms** | [City Operations Associate](https://joinippo.com/listing/city-operations-associate-atoms-204338) | Operations & supply chain | Bogotá |  | 30 Dec |
-| **WITHIN** | [Digital Media Buyer Trainee - CO](https://joinippo.com/listing/digital-media-buyer-trainee-co-within-457c27) | Media & journalism | Bogotá | COP 3M/mo | 30 Dec |
-| **Picnic Delivery** | [City Operations Associate](https://joinippo.com/listing/city-operations-associate-picnic-delivery-96b522) | Operations & supply chain | Bogotá |  | 30 Dec |
-| **Hire Hangar** | [Junior Tax Analyst](https://joinippo.com/listing/junior-tax-analyst-hire-hangar-f9a8df) | Accounting & finance | Bogotá |  | 30 Dec |
-| **Hire Hangar** | [Junior Data Analyst](https://joinippo.com/listing/junior-data-analyst-hire-hangar-119f1e) | Data & AI | Bogotá |  | 30 Dec |
+| Employer | Job | Field | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **EY** | [HUB - Auditor interno Junior Bilingüe 1](https://joinippo.com/listing/hub-auditor-interno-junior-bilingue-1-ey-501c77) | Accounting & finance | Bogotá |  | 1 Jul | 31 Dec |
+| **EY** | [HUB - Analista de Capacitación Junior](https://joinippo.com/listing/hub-analista-de-capacitacion-junior-ey-bf6f31) | Accounting & finance | Bogotá |  | 1 Jul | 31 Dec |
+| **Citi** | [Securities& Derivatives Analyst ( Entry level program)](https://joinippo.com/listing/securities-and-derivatives-analyst-entry-level-program-citi-789fcf) | Banking & investment | Bogotá |  |  | 31 Dec |
+| **NRC NORCAP** | [Asistente Técnico de Educación (Guapi, Cauca, Colombia) Solo Nacionales](https://joinippo.com/listing/asistente-tecnico-de-educacion-guapi-cauca-colombia-solo-nac-nrc-norcap-5a1ca6) | Teaching & education | Guapí |  | 7 Jan | 31 Dec |
+| **VISEO - Spain** | [DevOps Junior - Murex Trainee](https://joinippo.com/listing/devops-junior-murex-trainee-viseo-spain-5b770b) | Software & IT | Bogotá |  |  | 31 Dec |
+| **PALO IT** | [SENA HR Trainee](https://joinippo.com/listing/sena-hr-trainee-palo-it-653e2e) | HR & recruitment | Bogotá |  |  | 31 Dec |
+| **Aprio** | [Aprio Colombia - Finance and Accounting Associate](https://joinippo.com/listing/aprio-colombia-finance-and-accounting-associate-aprio-8644d3) | Accounting & finance | Medellín |  |  | 30 Dec |
+| **Hispasat** | [Retail Customer Support Trainee](https://joinippo.com/listing/retail-customer-support-trainee-hispasat-7ccd75) | Retail, FMCG & hospitality | Bogotá |  |  | 30 Dec |
+| **Hispasat** | [IT Local LATAM Trainee](https://joinippo.com/listing/it-local-latam-trainee-hispasat-3240e4) | Software & IT | Bogotá |  |  | 30 Dec |
+| **Kent** | [Junior Engineer - Structural/Civil](https://joinippo.com/listing/junior-engineer-structural-civil-kent-d4fd12) | Engineering | Bogotá |  |  | 30 Dec |
+| **SAMY** | [Junior Video Editor](https://joinippo.com/listing/junior-video-editor-samy-0663bb) | Media & journalism | Bogotá |  |  | 30 Dec |
+| **Princess Cruises** | [Jr Waiter - The Seven Seas Group](https://joinippo.com/listing/jr-waiter-the-seven-seas-group-princess-cruises-042218) | Retail, FMCG & hospitality | Across Colombia |  |  | 30 Dec |
+| **inDrive** | [Junior Payments Operations Analyst](https://joinippo.com/listing/junior-payments-operations-analyst-indrive-3bcd24) | Operations & supply chain | Bogotá |  |  | 30 Dec |
+| **Quala Internacional** | [Egresados con experiencia en cartera, contable o financiera](https://joinippo.com/listing/egresados-con-experiencia-en-cartera-contable-o-financiera-quala-internacional-bcba3f) | Accounting & finance | Bogotá |  |  | 30 Dec |
+| **BCD Travel** | [Junior Financial Analyst](https://joinippo.com/listing/junior-financial-analyst-bcd-travel-a56322) | Accounting & finance | Bogotá |  |  | 30 Dec |
+| **B. Braun** | [Jr Regional Process Coordination Controller](https://joinippo.com/listing/jr-regional-process-coordination-controller-b-braun-c28125) | Accounting & finance | Bogotá |  |  | 30 Dec |
+| **Huzzle** | [Sales Development Representative - Staffing/Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-staffing-direct-placement-i-huzzle-930baf) | Sales | Across Colombia |  |  | 30 Dec |
+| **Huzzle** | [Sales Development Representative - Direct Placement Industry](https://joinippo.com/listing/sales-development-representative-direct-placement-industry-huzzle-9a0df0) | Sales | Across Colombia |  |  | 30 Dec |
+| **Atoms** | [City Operations Associate](https://joinippo.com/listing/city-operations-associate-atoms-204338) | Operations & supply chain | Bogotá |  |  | 30 Dec |
+| **WITHIN** | [Digital Media Buyer Trainee - CO](https://joinippo.com/listing/digital-media-buyer-trainee-co-within-457c27) | Media & journalism | Bogotá | COP 3M/mo |  | 30 Dec |
+| **Picnic Delivery** | [City Operations Associate](https://joinippo.com/listing/city-operations-associate-picnic-delivery-96b522) | Operations & supply chain | Bogotá |  |  | 30 Dec |
+| **Hire Hangar** | [Junior Tax Analyst](https://joinippo.com/listing/junior-tax-analyst-hire-hangar-f9a8df) | Accounting & finance | Bogotá |  |  | 30 Dec |
+| **Hire Hangar** | [Junior Data Analyst](https://joinippo.com/listing/junior-data-analyst-hire-hangar-119f1e) | Data & AI | Bogotá |  |  | 30 Dec |
 
-## Jobs asking for 1 to 5 years of experience
+## Jobs for 1 to 5 years of experience
 
 ### Software & IT
 
-Open now on ippo: [101 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/technology_software).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Softgic** | [Desarrollador Full Stack – IA / GenAI (Node.js, React, LLM 2005](https://joinippo.com/listing/desarrollador-full-stack-ia-genai-node-js-react-llm-2005-softgic-381083) | Medellín |  | 30 Dec |
-| **Softgic** | [IT Service Management Specialist 1974 Colombia - Guatemala](https://joinippo.com/listing/it-service-management-specialist-1974-colombia-guatemala-softgic-4d2eef) | Medellín |  | 30 Dec |
-| **SAMY** | [DevOps Engineer](https://joinippo.com/listing/devops-engineer-samy-61b258) | Bogotá |  | 30 Dec |
-| **Kruger NearShore LLC - Rekluti** | [IA COMMUNITY](https://joinippo.com/listing/ia-community-kruger-nearshore-llc-rekluti-172917) | Bogotá, Medellín |  | 30 Dec |
-| **Allied Steel Buildings** | [IT Support Technician I](https://joinippo.com/listing/it-support-technician-i-allied-steel-buildings-a1db38) | Bucaramanga |  | 30 Dec |
-| **EY** | [Desarrollador de Software Junior \| Power Automate](https://joinippo.com/listing/desarrollador-de-software-junior-power-automate-ey-c35bbf) | Bogotá | 1 Jul | 30 Dec |
-
-### Sales
-
-Open now on ippo: [92 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/sales_business_development).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Venture Global Solutions** | [Enrollment Service Representative](https://joinippo.com/listing/enrollment-service-representative-venture-global-solutions-886ff9) | Barranquilla | 30 Dec |
-| **TransPerfect** | [Account Executive - Life Sciences](https://joinippo.com/listing/account-executive-life-sciences-medellin-transperfect-808366) | Medellín | 30 Dec |
-| **Talent Sam** | [Customer Service Manager](https://joinippo.com/listing/customer-service-manager-talent-sam-401f6e) | Across Colombia | 30 Dec |
-| **Talent Sam** | [Customer Success Manager](https://joinippo.com/listing/customer-success-manager-talent-sam-855480) | Across Colombia | 30 Dec |
-| **ScholarshipOwl** | [Sales Development Representative - Remote](https://joinippo.com/listing/sales-development-representative-remote-scholarshipowl-d7ba79) | Bogotá | 30 Dec |
-| **PrimeWorks** | [Sales Development Representative - Digital Products](https://joinippo.com/listing/sales-development-representative-digital-products-primeworks-e0fd78) | Bogotá | 30 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [76 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **PrimeWorks** | [LMS Administrator](https://joinippo.com/listing/lms-administrator-primeworks-bf52cd) | Bogotá | 30 Dec |
-| **Marsh McLennan** | [Project Manager](https://joinippo.com/listing/project-manager-marsh-mclennan-b36b8f) | Bogotá | 30 Dec |
-| **Marsh McLennan** | [Ajustador Marine/Transporte](https://joinippo.com/listing/ajustador-marine-transporte-marsh-mclennan-a1e579) | Bogotá | 30 Dec |
-| **Full Potential Solutions** | [Team Manager \| Retention](https://joinippo.com/listing/team-manager-retention-full-potential-solutions-6957ba) | Bogotá | 30 Dec |
-| **GoodRec** | [Operations Associate](https://joinippo.com/listing/operations-associate-goodrec-15e762) | Bogotá | 30 Dec |
-| **Genius Sports** | [Office Manager](https://joinippo.com/listing/office-manager-genius-sports-45b4e9) | Medellín | 30 Dec |
-
-### Data & AI
-
-Open now on ippo: [52 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Softgic** | [Data Analyst Junior 2013](https://joinippo.com/listing/data-analyst-junior-2013-softgic-384814) | Across Colombia | 30 Dec |
-| **VML** | [Data Analyst](https://joinippo.com/listing/data-analyst-vml-956da9) | Bogotá | 30 Dec |
-| **Fortrea** | [Associate Clinical Data Manager (Sponsor-Dedicated)](https://joinippo.com/listing/associate-clinical-data-manager-sponsor-dedicated-fortrea-208361) | Bogotá | 30 Dec |
-| **Burson** | [Intelligence & Insights Analyst](https://joinippo.com/listing/intelligence-and-insights-analyst-burson-burson-6e699f) | Bogotá | 30 Dec |
-| **Softgic** | [Líder técnico – Node.js / TypeScript / AI](https://joinippo.com/listing/lider-tecnico-node-js-typescript-ai-softgic-7cb8ab) | Medellín | 30 Dec |
-| **InterScripts** | [BI Analytical Analyst](https://joinippo.com/listing/bi-analytical-analyst-interscripts-8ad13d) | Medellín | 30 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [52 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **SAMY** | [Campaign Manager (Influencer Facing)](https://joinippo.com/listing/campaign-manager-influencer-facing-samy-99f417) | Bogotá | 30 Dec |
-| **VML** | [Content Manager](https://joinippo.com/listing/content-manager-vml-323e7f) | Bogotá | 30 Dec |
-| **Power Digital** | [Paid Advertising Strategist - Ecommerce](https://joinippo.com/listing/paid-advertising-strategist-ecommerce-power-digital-3b6661) | Across Colombia | 30 Dec |
-| **Monks** | [Content Creator](https://joinippo.com/listing/content-creator-monks-448530) | Bogotá | 30 Dec |
-| **GSB Solutions** | [Ingeniero de Soporte Técnico (Valle del Cauca-Colombia)](https://joinippo.com/listing/ingeniero-de-soporte-tecnico-valle-del-cauca-colombia-gsb-solutions-a1036d) | Cali | 30 Dec |
-| **Hire Hangar** | [Growth Engineer (AEO/SEO & Agentic Tools)](https://joinippo.com/listing/growth-engineer-aeo-seo-and-agentic-tools-hire-hangar-7b70fb) | Bogotá | 30 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [46 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/accounting_finance).
+Open now on ippo: [134 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/technology_software).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Minor Hotels Europe & Americas** | [Global Accounts Payable](https://joinippo.com/listing/global-accounts-payable-minor-hotels-europe-and-americas-77b20f) | Bogotá |  |  | 30 Dec |
-| **Latino Legends** | [Accounting & HR Assistant](https://joinippo.com/listing/accounting-and-hr-assistant-latino-legends-a80033) | Bogotá | US$1.5k–US$1.8k/mo |  | 30 Dec |
-| **CarbonBetter** | [Accounting Analyst \| Medellín, Colombia (On-site)](https://joinippo.com/listing/accounting-analyst-medellin-colombia-on-site-carbonbetter-22c4fd) | Medellín |  |  | 30 Dec |
-| **Bold** | [Reconciliation Analyst (termino fijo)](https://joinippo.com/listing/reconciliation-analyst-termino-fijo-bold-702162) | Bogotá |  |  | 30 Dec |
-| **Aprio** | [Aprio Colombia - Finance and Accounting Associate](https://joinippo.com/listing/aprio-colombia-finance-and-accounting-associate-aprio-8644d3) | Medellín, Bogotá |  |  | 30 Dec |
-| **EY** | [HUB - Resource Management Analyst](https://joinippo.com/listing/hub-resource-management-analyst-ey-e44398) | Bogotá |  | 1 Jul | 30 Dec |
+| **CommandLink** | [Service Desk Incident Coordinator](https://joinippo.com/listing/service-desk-incident-coordinator-commandlink-512dbc) | Across Colombia |  |  | 31 Dec |
+| **Celerity Fiber** | [\[Full Stack Developer 100% On-site -English B2\] Cali Valle del Cauca - Termino Indefinido](https://joinippo.com/listing/full-stack-developer-100-on-site-english-b2-cali-valle-del-c-celerity-fiber-311780) | Cali |  |  | 31 Dec |
+| **VIMACHEM - IIOT PHARMA 4.0 AI PLATFORM** | [MES Support Engineer](https://joinippo.com/listing/mes-support-engineer-vimachem-iiot-pharma-4-0-ai-platform-baacc4) | Across Colombia |  |  | 31 Dec |
+| **OneClick Data** | [Platform Product Owner](https://joinippo.com/listing/platform-product-owner-oneclick-data-292d9b) | Across Colombia | US$3.5k–US$4.1k/mo |  | 31 Dec |
+| **InAir** | [Implementation Engineer](https://joinippo.com/listing/implementation-engineer-inair-3eaee8) | Across Colombia |  |  | 31 Dec |
+| **Technip Energies** | [Analista de Despliegue de Software](https://joinippo.com/listing/analista-de-despliegue-de-software-technip-energies-7485ea) | Bogotá |  | 28 Feb | 31 Dec |
+
+### Sales
+
+Open now on ippo: [124 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/sales_business_development).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Amazon** | [Technical Account Manager Colombia, Enterprise Support - Public Sector](https://joinippo.com/listing/technical-account-manager-colombia-enterprise-support-public-amazon-31c9f0) | Bogotá | 31 Dec |
+| **Amazon** | [Account Manager, State and Local Government, Colombia, AWS WWPS Latin America](https://joinippo.com/listing/account-manager-state-and-local-government-colombia-aws-wwps-amazon-68051c) | Bogotá | 31 Dec |
+| **UL Solutions** | [Sales Process Specialist](https://joinippo.com/listing/sales-process-specialist-ul-solutions-e20071) | Across Colombia | 31 Dec |
+| **Vertiv** | [Customer Service Agent](https://joinippo.com/listing/customer-service-agent-vertiv-2e63d4) | Bogotá | 31 Dec |
+| **MM Coaching** | [Inbound Appointment Setter \| Full-Time \| Remote](https://joinippo.com/listing/inbound-appointment-setter-full-time-remote-mm-coaching-b9ba3e) | Across Colombia | 31 Dec |
+| **Noto** | [Customer Support Specialist](https://joinippo.com/listing/customer-support-specialist-noto-ed41d9) | Bogotá | 31 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [97 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/operations_supply_chain).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **CommandLink** | [Circuit Delivery Coordinator](https://joinippo.com/listing/circuit-delivery-coordinator-commandlink-013e3d) | Across Colombia |  |  | 31 Dec |
+| **Falck** | [Líder de Enfermería AP](https://joinippo.com/listing/lider-de-enfermeria-ap-falck-c24185) | Medellín | COP 2.89M/mo | 31 Jan | 31 Dec |
+| **ONErpm** | [OFFstep – Operations Assistant (Approval)](https://joinippo.com/listing/offstep-operations-assistant-approval-onerpm-de887a) | Bogotá |  |  | 31 Dec |
+| **Alarm Masters** | [Project Administrator (Remote – LatAm)](https://joinippo.com/listing/project-administrator-remote-latam-alarm-masters-f2fd35) | Across Colombia |  |  | 31 Dec |
+| **Save the Children International** | [Profesional de Salud Primaria en Salud](https://joinippo.com/listing/profesional-de-salud-primaria-en-salud-tumaco-save-the-children-international-7c1ef6) | Tumaco | COP 3.39M/mo | 31 Dec | 31 Dec |
+| **Falck** | [Analista de movilidad](https://joinippo.com/listing/analista-de-movilidad-falck-8b96e9) | Medellín | COP 3.15M/mo | 15 Jan | 31 Dec |
+
+### Data & AI
+
+Open now on ippo: [63 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fortrea** | [Clinical Data Specialist- Colombia (Home Based)](https://joinippo.com/listing/clinical-data-specialist-colombia-home-based-fortrea-06a461) | Bogotá | 31 Dec |
+| **Antenna** | [Data Scientist](https://joinippo.com/listing/data-scientist-antenna-1c1532) | Bogotá | 31 Dec |
+| **Tort Experts** | [Data Analyst](https://joinippo.com/listing/data-analyst-tort-experts-6982b7) | Across Colombia | 31 Dec |
+| **Tilda Research** | [Full-Stack Engineer — AI Clinical Research Platform](https://joinippo.com/listing/full-stack-engineer-ai-clinical-research-platform-tilda-research-fb523e) | Across Colombia | 31 Dec |
+| **Nokia** | [Data and Analytics Manager](https://joinippo.com/listing/data-and-analytics-manager-nokia-e8c093) | Bogotá | 31 Dec |
+| **Oracle** | [Programa Inclusión Laboral Oracle Colombia Vacantes Discapacidad / Perfil Operaciones - Analytics Analyst](https://joinippo.com/listing/programa-inclusion-laboral-oracle-colombia-vacantes-discapac-oracle-8a0d68) | Bogotá | 31 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [62 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Universidad Europea** | [Project Management & Brand Experience LATAM](https://joinippo.com/listing/project-management-and-brand-experience-latam-universidad-europea-b0aa79) | Across Colombia |  | 29 Jan | 31 Dec |
+| **LighthouseAI** | [Marketing Associate](https://joinippo.com/listing/marketing-associate-colombia-lighthouseai-6503c9) | Across Colombia |  |  | 31 Dec |
+| **Harbor Compliance** | [Growth Marketing Manager (Contractor)](https://joinippo.com/listing/growth-marketing-manager-contractor-harbor-compliance-4ffc20) | Across Colombia | US$55k–US$75k/yr |  | 31 Dec |
+| **Vertiv** | [Global Marketing Projects Specialist (Demand Programs Specialist)](https://joinippo.com/listing/global-marketing-projects-specialist-demand-programs-special-vertiv-615adf) | Bogotá |  |  | 31 Dec |
+| **TTEC Digital** | [Marketing Operations Manager](https://joinippo.com/listing/marketing-operations-manager-ttec-digital-d397f0) | Across Colombia |  |  | 31 Dec |
+| **INFUSE** | [B2B Content Writer (Remote, Contract)](https://joinippo.com/listing/b2b-content-writer-remote-contract-infuse-6f0bfb) | Across Colombia |  |  | 31 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [48 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/accounting_finance).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **EY** | [Associate de Estrategia Comercial y PMO](https://joinippo.com/listing/associate-de-estrategia-comercial-y-pmo-ey-0bf328) | Bogotá | 31 Dec |
+| **EY** | [Analista de Auditoría Interna - Sector financiero](https://joinippo.com/listing/analista-de-auditoria-interna-sector-financiero-ey-0e7ae8) | Bogotá | 31 Dec |
+| **The Auctus Group** | [Billing Coordinator (Surgical)](https://joinippo.com/listing/billing-coordinator-surgical-the-auctus-group-6ec9e5) | Across Colombia | 31 Dec |
+| **Wesco** | [Accountant](https://joinippo.com/listing/accountant-wesco-e18181) | Cota | 31 Dec |
+| **HubSpot** | [Quote to Cash Coordinator - English Speaking](https://joinippo.com/listing/quote-to-cash-coordinator-english-speaking-hubspot-d51e49) | Bogotá | 31 Dec |
+| **Cytel** | [Project Finance Analyst -Remote (Candidates must reside in Colombia)](https://joinippo.com/listing/project-finance-analyst-remote-candidates-must-reside-in-col-cytel-73f955) | Across Colombia | 31 Dec |
 
 ### Creative arts & design
 
-Open now on ippo: [27 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/creative_arts_design).
+Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **TAPTAP Digital** | [Creative Dev & Design Manager](https://joinippo.com/listing/creative-dev-and-design-manager-taptap-digital-489e74) | Bogotá | 31 Dec |
+| **Youtooz** | [Character Modeler (1-year contract)](https://joinippo.com/listing/character-modeler-1-year-contract-youtooz-884948) | Bogotá | 31 Dec |
+| **Wood** | [Diseñador de Tubería](https://joinippo.com/listing/disenador-de-tuberia-wood-b99d0a) | Bogotá, Barrancabermeja | 31 Dec |
+| **TTEC Digital** | [Presentation Designer](https://joinippo.com/listing/presentation-designer-ttec-digital-8b4998) | Across Colombia | 31 Dec |
+| **Panoptyc** | [UX Designer](https://joinippo.com/listing/ux-designer-panoptyc-625e93) | Across Colombia | 31 Dec |
 | **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-4d8814) | Bogotá | 30 Dec |
-| **VML** | [Designer](https://joinippo.com/listing/designer-vml-cf390e) | Bogotá | 30 Dec |
-| **VML** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-vml-efdb0b) | Bogotá | 30 Dec |
-| **Monks** | [Creative Designer](https://joinippo.com/listing/creative-designer-monks-fb818f) | Across Colombia, Bogotá | 30 Dec |
-| **Pebl** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-pebl-6d7269) | Medellín | 30 Dec |
-| **Huzzle** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-huzzle-78c01a) | Across Colombia | 30 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [20 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Talent Sam** | [Digital Media Analyst](https://joinippo.com/listing/digital-media-analyst-talent-sam-dc8cbd) | Across Colombia | 30 Dec |
-| **WPP Media** | [Media advertising Operations Associate](https://joinippo.com/listing/media-advertising-operations-associate-wpp-media-cf817c) | Bogotá | 30 Dec |
-| **AI Digital** | [Media Optimization Manager / Global](https://joinippo.com/listing/media-optimization-manager-global-ai-digital-e9fdcb) | Bogotá | 30 Dec |
-| **TransPerfect** | [Paid Media Manager](https://joinippo.com/listing/paid-media-manager-medellin-transperfect-3f57e8) | Medellín | 30 Dec |
-| **WPP Media** | [Associate, Wrike Administrator, GOC](https://joinippo.com/listing/associate-wrike-administrator-goc-wpp-media-013d11) | Barranquilla, Bogotá +2 more | 30 Dec |
-| **Power Digital** | [Paid Media Strategist, Fashion](https://joinippo.com/listing/paid-media-strategist-fashion-power-digital-fed8d7) | Across Colombia | 30 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [18 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/insurance_actuarial).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Venture Global Solutions** | [Out-of-Network Medical Claims Specialist](https://joinippo.com/listing/out-of-network-medical-claims-specialist-venture-global-solutions-764b81) | Barranquilla | 30 Dec |
-| **Zurich** | [Especialista de Suscripcion - Lineas Financieras](https://joinippo.com/listing/especialista-de-suscripcion-lineas-financieras-zurich-cfa859) | Bogotá | 30 Dec |
-| **Zurich** | [Ejecutivo Comercial](https://joinippo.com/listing/ejecutivo-comercial-zurich-3ec57e) | Bogotá | 30 Dec |
-| **Marsh McLennan** | [Analista de Operaciones](https://joinippo.com/listing/analista-de-operaciones-marsh-mclennan-2a711a) | Bogotá, Cali | 30 Dec |
-| **Marsh McLennan** | [Analista de Negocios](https://joinippo.com/listing/analista-de-negocios-marsh-mclennan-1323ff) | Bogotá | 30 Dec |
-| **InterScripts** | [Epic HB/PB Resolute Claims Analyst](https://joinippo.com/listing/epic-hb-pb-resolute-claims-analyst-interscripts-34ab9b) | Medellín | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/hr_recruitment).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **WPP Media** | [Talent Acquisition Associate (Temp 4 mos)](https://joinippo.com/listing/talent-acquisition-associate-temp-4-mos-wpp-media-8432ed) | Bogotá |  | 30 Dec |
-| **Pariveda** | [Junior Recruitment Analyst](https://joinippo.com/listing/junior-recruitment-analyst-pariveda-75739d) | Bogotá |  | 30 Dec |
-| **Full Potential Solutions** | [Talent Acquisition Specialist](https://joinippo.com/listing/talent-acquisition-specialist-full-potential-solutions-1f2aec) | Bogotá |  | 30 Dec |
-| **Latino Legends** | [Talent Sourcer](https://joinippo.com/listing/talent-sourcer-latino-legends-d54fbb) | Bogotá | US$1.8k–US$2k/mo | 30 Dec |
-| **Banco Covalto** | [Analista de Atracción de Talento](https://joinippo.com/listing/analista-de-atraccion-de-talento-banco-covalto-fa0a64) | Bogotá |  | 30 Dec |
-| **TransPerfect** | [Human Resources Generalist](https://joinippo.com/listing/human-resources-generalist-transperfect-fb34c8) | Medellín |  | 30 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Princess Cruises** | [Asst Purser - The Seven Seas Group](https://joinippo.com/listing/asst-purser-the-seven-seas-group-princess-cruises-ea36b8) | Across Colombia |  | 30 Dec |
-| **Princess Cruises** | [Buffet Steward - The Seven Seas Group](https://joinippo.com/listing/buffet-steward-the-seven-seas-group-princess-cruises-d043f7) | Across Colombia |  | 30 Dec |
-| **Minor Hotels Europe & Americas** | [Cocinero - Hotel NHC](https://joinippo.com/listing/cocinero-hotel-nhc-minor-hotels-europe-and-americas-8fed29) | Bogotá |  | 30 Dec |
-| **CarbonBetter** | [Customer Support Specialist (Bilingual)](https://joinippo.com/listing/customer-support-specialist-bilingual-carbonbetter-127a55) | Medellín |  | 30 Dec |
-| **BCD Travel** | [Operations & Account Events Manager](https://joinippo.com/listing/operations-and-account-events-manager-bcd-travel-9ec475) | Bogotá | 26 Jan | 30 Dec |
+| **CEO Lawyer** | [Remote Paid Media Buyer (Bilingual English - Spanish)](https://joinippo.com/listing/remote-paid-media-buyer-bilingual-english-spanish-ceo-lawyer-05504a) | Across Colombia | US$12/hr | 31 Dec |
+| **CEO Lawyer** | [Remote Paid Search Media Buyer (Bilingual English-Spanish)](https://joinippo.com/listing/remote-paid-search-media-buyer-bilingual-english-spanish-ceo-lawyer-2c1d79) | Across Colombia |  | 31 Dec |
+| **Clipbook** | [Media Intelligence Associate – US/LATAM](https://joinippo.com/listing/media-intelligence-associate-us-latam-clipbook-4eac23) | Across Colombia |  | 31 Dec |
+| **Talent Sam** | [Digital Media Analyst](https://joinippo.com/listing/digital-media-analyst-talent-sam-dc8cbd) | Across Colombia |  | 30 Dec |
+| **WPP Media** | [Media advertising Operations Associate](https://joinippo.com/listing/media-advertising-operations-associate-wpp-media-cf817c) | Bogotá |  | 30 Dec |
+| **AI Digital** | [Media Optimization Manager / Global](https://joinippo.com/listing/media-optimization-manager-global-ai-digital-e9fdcb) | Bogotá |  | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [13 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/engineering).
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/engineering).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **OnTarget Communications** | [Aircraft Plumbing & Sanitary Systems Technician](https://joinippo.com/listing/aircraft-plumbing-and-sanitary-systems-technician-ontarget-communications-104dae) | Bogotá |  | 30 Dec |
-| **OnTarget Communications** | [Aerospace Technical Designer](https://joinippo.com/listing/aerospace-technical-designer-ontarget-communications-7d19bd) | Bogotá |  | 30 Dec |
-| **OfferUp** | [Quality Assurance Analyst/Engineer (Remote @Colombia or @Mexico)](https://joinippo.com/listing/quality-assurance-analyst-engineer-remote-colombia-or-mexico-offerup-b368bd) | Across Colombia |  | 30 Dec |
-| **Aspenview Technology Partners** | [Agentic Delivery Systems Engineer](https://joinippo.com/listing/agentic-delivery-systems-engineer-aspenview-technology-partners-5c0ccc) | Bogotá |  | 30 Dec |
-| **Alvys** | [QA Automation Engineer](https://joinippo.com/listing/qa-automation-engineer-alvys-f25bf6) | Across Colombia |  | 30 Dec |
-| **Novo Nordisk** | [Quality Coordinator](https://joinippo.com/listing/quality-coordinator-novo-nordisk-4eea50) | Bogotá | 13 Jan | 30 Dec |
+| **Halker Consulting** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-halker-consulting-8bea17) | Across Colombia |  | 31 Dec |
+| **Halker Consulting** | [Electrical Engineer (Oil & Gas)](https://joinippo.com/listing/electrical-engineer-oil-and-gas-halker-consulting-1bbcbc) | Across Colombia |  | 31 Dec |
+| **Diebold Nixdorf** | [Field Service Technician](https://joinippo.com/listing/field-service-technician-diebold-nixdorf-272a92) | Fusagasugá | 31 Jan | 31 Dec |
+| **Emerson** | [Proposal Engineer II](https://joinippo.com/listing/proposal-engineer-ii-emerson-05d2c3) | Bogotá |  | 31 Dec |
+| **Kent** | [Junior Designer II - Structural/Civil](https://joinippo.com/listing/junior-designer-ii-structural-civil-kent-cafee8) | Bogotá |  | 31 Dec |
+| **Wood** | [Piping Engineering Designer](https://joinippo.com/listing/piping-engineering-designer-wood-11924c) | Cartagena |  | 31 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **WTW** | [Actuarial Analyst](https://joinippo.com/listing/actuarial-analyst-wtw-d5e223) | Bogotá | 31 Dec |
+| **Chubb** | [Fac Desk Associate](https://joinippo.com/listing/fac-desk-associate-chubb-f4b034) | Bogotá | 31 Dec |
+| **Crawford** | [Especialista de Siniestros. Loss Prevention](https://joinippo.com/listing/especialista-de-siniestros-loss-prevention-crawford-ecf5cf) | Bogotá | 31 Dec |
+| **Crawford** | [Analista de Siniestros. TPA](https://joinippo.com/listing/analista-de-siniestros-tpa-crawford-d212bd) | Bogotá | 31 Dec |
+| **Marsh McLennan** | [Subgerente Comercial](https://joinippo.com/listing/subgerente-comercial-marsh-mclennan-d2faaa) | Barranquilla | 31 Dec |
+| **Venture Global Solutions** | [Out-of-Network Medical Claims Specialist](https://joinippo.com/listing/out-of-network-medical-claims-specialist-venture-global-solutions-764b81) | Barranquilla | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/consulting_strategy).
+Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Quala Internacional** | [Consultor(a) de Selección](https://joinippo.com/listing/consultor-a-de-seleccion-quala-internacional-28170e) | Bogotá |  | 30 Dec |
-| **goFLUENT** | [Customer Support (Latam Market)](https://joinippo.com/listing/customer-support-latam-market-gofluent-ad04a3) | Bogotá |  | 30 Dec |
-| **BCD Travel** | [Asesor aereo corporativo / Air Consultant](https://joinippo.com/listing/asesor-aereo-corporativo-air-consultant-bcd-travel-9d9222) | Bogotá | 2 Jan | 30 Dec |
-| **Quala Internacional** | [Consultor(a) de Investigación de Mercados \| Voz del Consumidor](https://joinippo.com/listing/consultor-a-de-investigacion-de-mercados-voz-del-consumidor-quala-internacional-01b4ea) | Bogotá |  | 30 Dec |
-| **Immiland Canada** | [Oracle Cash Management Consultant](https://joinippo.com/listing/oracle-cash-management-consultant-immiland-canada-673c0d) | Bogotá |  | 30 Dec |
-| **EY** | [HUB - Consultor SAP ABAP 1 1](https://joinippo.com/listing/hub-consultor-sap-abap-1-1-ey-2bece1) | Bogotá | 1 Jul | 30 Dec |
+| **Amazon** | [Business Analyst, Network Strategy & Performance, Network Strategy and Performance](https://joinippo.com/listing/business-analyst-network-strategy-and-performance-network-st-amazon-dfd2c6) | Bogotá |  | 31 Dec |
+| **Stolt-Nielsen** | [Business Application Consultant](https://joinippo.com/listing/business-application-consultant-stolt-nielsen-bd459e) | Bogotá | 9 Jan | 31 Dec |
+| **Falck** | [Conductor Consulta](https://joinippo.com/listing/conductor-consulta-falck-90fc22) | Pereira |  | 31 Dec |
+| **ToolsGroup** | [Technical Solutions Consultant](https://joinippo.com/listing/technical-solutions-consultant-toolsgroup-7cdadb) | Bogotá |  | 31 Dec |
+| **ToolsGroup** | [Supply Chain Consultant](https://joinippo.com/listing/supply-chain-consultant-toolsgroup-a5f4fd) | Bogotá |  | 31 Dec |
+| **Kaseya** | [Services Consultant](https://joinippo.com/listing/services-consultant-kaseya-f54f7e) | Medellín |  | 31 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **IGT Solutions** | [Assistant Manager H&S - HR](https://joinippo.com/listing/assistant-manager-h-and-s-hr-igt-solutions-b2f58f) | Across Colombia | 6 Jan | 31 Dec |
+| **Wood** | [Global Talent Acquisition Coordinator](https://joinippo.com/listing/global-talent-acquisition-coordinator-wood-1025ff) | Bogotá |  | 31 Dec |
+| **Diebold Nixdorf** | [Talent Acquisition Specialist - Sourcer](https://joinippo.com/listing/talent-acquisition-specialist-sourcer-diebold-nixdorf-f4e6d2) | Bogotá |  | 31 Dec |
+| **G-P** | [Human Resources Specialist](https://joinippo.com/listing/human-resources-specialist-g-p-460c6c) | Across Colombia |  | 31 Dec |
+| **The Global Talent Co.** | [Talent Acquisition Partner](https://joinippo.com/listing/talent-acquisition-partner-the-global-talent-co-40c80d) | Bogotá |  | 31 Dec |
+| **WPP Media** | [Talent Acquisition Associate (Temp 4 mos)](https://joinippo.com/listing/talent-acquisition-associate-temp-4-mos-wpp-media-8432ed) | Bogotá |  | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **IGT Solutions** | [Travel Associate - AC EN 25](https://joinippo.com/listing/travel-associate-ac-en-25-igt-solutions-6ea3c9) | Across Colombia | 19 Jan | 31 Dec |
+| **IGT Solutions** | [Travel Associate - HTS EN 13](https://joinippo.com/listing/travel-associate-hts-en-13-igt-solutions-756c89) | Across Colombia | 19 Jan | 31 Dec |
+| **Save the Children International** | [Risk Insights & Prevention Analyst](https://joinippo.com/listing/risk-insights-and-prevention-analyst-save-the-children-international-1ba9bc) | Across Colombia | 11 Jan | 31 Dec |
+| **Princess Cruises** | [Asst Purser - The Seven Seas Group](https://joinippo.com/listing/asst-purser-the-seven-seas-group-princess-cruises-ea36b8) | Across Colombia |  | 30 Dec |
+| **Princess Cruises** | [Buffet Steward - The Seven Seas Group](https://joinippo.com/listing/buffet-steward-the-seven-seas-group-princess-cruises-d043f7) | Across Colombia |  | 30 Dec |
+| **Minor Hotels Europe & Americas** | [Cocinero - Hotel NHC](https://joinippo.com/listing/cocinero-hotel-nhc-minor-hotels-europe-and-americas-8fed29) | Bogotá |  | 30 Dec |
+
+### Cyber security
+
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Third Way Health** | [Information Security Analyst (Security Operations & Platforms)](https://joinippo.com/listing/information-security-analyst-security-operations-and-platfor-third-way-health-825025) | Medellín | 31 Dec |
+| **Kroll** | [Manager, Incident Response](https://joinippo.com/listing/manager-incident-response-kroll-abe205) | Bogotá | 31 Dec |
+| **ARQ** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-arq-5ffeda) | Bogotá | 31 Dec |
+| **ARQ** | [Security Engineer \| Generalist](https://joinippo.com/listing/security-engineer-generalist-arq-79472d) | Bogotá | 31 Dec |
+| **Global66** | [Cybersecurity Engineer – Blue Team](https://joinippo.com/listing/cybersecurity-engineer-blue-team-global66-9b336f) | Bogotá | 30 Dec |
+| **Join ready** | [Cybersecurity Specialist- Hibrido- Bogotá](https://joinippo.com/listing/cybersecurity-specialist-hibrido-bogota-join-ready-60b4c4) | Bogotá | 30 Dec |
 
 ### Law
 
-Open now on ippo: [12 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/law).
+Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/law).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **CEO Lawyer** | [Legal Intake & Client Acquisition Specialist](https://joinippo.com/listing/legal-intake-and-client-acquisition-specialist-ceo-lawyer-d3f7f7) | Across Colombia | US$8/hr | 31 Dec |
+| **CEO Lawyer** | [Bilingual Legal Assistant (English - Spanish)](https://joinippo.com/listing/bilingual-legal-assistant-english-spanish-ceo-lawyer-b5da97) | Across Colombia | US$8/hr | 31 Dec |
 | **Nubank** | [Regulatory Solutions Analyst I (Special Cases)](https://joinippo.com/listing/regulatory-solutions-analyst-i-special-cases-nubank-ce09d7) | Bogotá |  | 30 Dec |
 | **Viamericas** | [Compliance Training Assistant](https://joinippo.com/listing/compliance-training-assistant-viamericas-3c8875) | Medellín |  | 30 Dec |
 | **Job&Talent** | [CO - Remote Legalization Coordinator](https://joinippo.com/listing/co-remote-legalization-coordinator-job-and-talent-3bee8d) | Bogotá |  | 30 Dec |
 | **Cabify** | [IQA Coordinator](https://joinippo.com/listing/iqa-coordinator-cabify-00c214) | Bogotá |  | 30 Dec |
-| **Marsh McLennan** | [Abogado de Indemnizaciones Junior- Casualty/Responsabilidad Civil](https://joinippo.com/listing/abogado-de-indemnizaciones-junior-casualty-responsabilidad-c-marsh-mclennan-f3abca) | Bogotá, Medellín |  | 30 Dec |
-| **Inchcape** | [Legal Assistant](https://joinippo.com/listing/legal-assistant-inchcape-8c950f) | Bogotá | 1 Jan | 30 Dec |
-
-### Cyber security
-
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/cyber_security).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Global66** | [Cybersecurity Engineer – Blue Team](https://joinippo.com/listing/cybersecurity-engineer-blue-team-global66-9b336f) | Bogotá |  | 30 Dec |
-| **Join ready** | [Cybersecurity Specialist- Hibrido- Bogotá](https://joinippo.com/listing/cybersecurity-specialist-hibrido-bogota-join-ready-60b4c4) | Bogotá |  | 30 Dec |
-| **BCD Travel** | [Manager - Information Security](https://joinippo.com/listing/manager-information-security-bcd-travel-88fd93) | Bogotá |  | 30 Dec |
-| **International Committee of the Red Cross** | [Field Cybersecurity Analyst (800345)](https://joinippo.com/listing/field-cybersecurity-analyst-800345-international-committee-of-the-red-cross-5bf0b7) | Bogotá | 30 Dec | 30 Dec |
-| **Masabi** | [Security Compliance Analyst](https://joinippo.com/listing/security-compliance-analyst-masabi-4f476f) | Bogotá |  | 30 Dec |
 
 ### Healthcare
 
-Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/healthcare_nursing).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -239,18 +249,20 @@ Open now on ippo: [8 jobs asking for 1 to 5 years](https://joinippo.com/co/early
 
 ### Banking & investment
 
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/banking_investment).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/banking_investment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Wesco** | [Analyst Credit and collections](https://joinippo.com/listing/analyst-credit-and-collections-wesco-691588) | Bogotá | 31 Dec |
+| **GM Financial IO** | [Analista de Credito](https://joinippo.com/listing/analista-de-credito-gm-financial-io-d7c490) | Bogotá | 31 Dec |
+| **GM Financial IO** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-ae8934) | Bogotá | 31 Dec |
+| **Citi** | [Construyendo un futuro inclusivo (Oportunidad para personas con discapacidad)](https://joinippo.com/listing/construyendo-un-futuro-inclusivo-oportunidad-para-personas-c-citi-9f9a30) | Bogotá | 30 Dec |
 | **Clara** | [Credit Risk Expert (Experto/a en Riesgo de Crédito) - Hybrid](https://joinippo.com/listing/credit-risk-expert-experto-a-en-riesgo-de-credito-hybrid-clara-5230ff) | Bogotá | 30 Dec |
 | **Sanofi** | [Collection & Credit Control Analyst](https://joinippo.com/listing/collection-and-credit-control-analyst-sanofi-61ecec) | Bogotá | 30 Dec |
-| **Citi** | [Construyendo un futuro inclusivo (Oportunidad para personas con discapacidad)](https://joinippo.com/listing/construyendo-un-futuro-inclusivo-oportunidad-para-personas-c-citi-9f9a30) | Bogotá | 30 Dec |
-| **BlackRock** | [Associate, Private Markets Business Development & Strategy for Latin America](https://joinippo.com/listing/associate-private-markets-business-development-and-strategy-blackrock-41268c) | Bogotá | 30 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/energy_environment).
+Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/energy_environment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -261,17 +273,26 @@ Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/co/early
 
 ### Psychology & social care
 
-Open now on ippo: [3 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/psychology_social_care).
+Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/psychology_social_care).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Princess Cruises** | [Youth Staff - The Seven Seas Group](https://joinippo.com/listing/youth-staff-the-seven-seas-group-princess-cruises-1370d0) | Across Colombia |  | 30 Dec |
-| **Inchcape** | [Wellbeing Analyst andean north](https://joinippo.com/listing/wellbeing-analyst-andean-north-inchcape-307fdf) | Bogotá | 6 Jan | 30 Dec |
-| **The United Firm \| La Liga Defensora, APC** | [Personal Injury Case Manager](https://joinippo.com/listing/personal-injury-case-manager-the-united-firm-la-liga-defensora-apc-1cb3d7) | Bogotá |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **CEO Lawyer** | [New York Case Manager](https://joinippo.com/listing/new-york-case-manager-ceo-lawyer-5b1d9e) | Across Colombia | US$18/hr |  | 31 Dec |
+| **Princess Cruises** | [Youth Staff - The Seven Seas Group](https://joinippo.com/listing/youth-staff-the-seven-seas-group-princess-cruises-1370d0) | Across Colombia |  |  | 30 Dec |
+| **Inchcape** | [Wellbeing Analyst andean north](https://joinippo.com/listing/wellbeing-analyst-andean-north-inchcape-307fdf) | Bogotá |  | 6 Jan | 30 Dec |
+| **The United Firm \| La Liga Defensora, APC** | [Personal Injury Case Manager](https://joinippo.com/listing/personal-injury-case-manager-the-united-firm-la-liga-defensora-apc-1cb3d7) | Bogotá |  |  | 30 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Imagemaker** | [Oracle Policy Modeling (OPM) Developer - CO](https://joinippo.com/listing/oracle-policy-modeling-opm-developer-co-imagemaker-5de2b9) | Bogotá | 30 Dec |
 
 ### Teaching & education
 
-Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/co/early-careers/education_teaching).
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/co/early-careers/education_teaching).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -279,23 +300,15 @@ Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/co/early
 
 ### Charity & NGO
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/co/early-careers/charity_ngo).
+Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/co/early-careers/charity_ngo).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Goodstack** | [Grant Writer](https://joinippo.com/listing/grant-writer-goodstack-8cde7b) | Bogotá | 30 Dec |
 
-### Public sector & policy
-
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/co/early-careers/public_sector_policy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Imagemaker** | [Oracle Policy Modeling (OPM) Developer - CO](https://joinippo.com/listing/oracle-policy-modeling-opm-developer-co-imagemaker-5de2b9) | Bogotá | 30 Dec |
-
 ### Construction & property
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/co/early-careers/construction_property).
+Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/co/early-careers/construction_property).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -303,7 +316,7 @@ Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/co/early-c
 
 ### Agriculture & veterinary
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/co/early-careers/agriculture_veterinary).
+Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/co/early-careers/agriculture_veterinary).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -322,26 +335,31 @@ Open now on ippo: [4 apprenticeships](https://joinippo.com/co/types/apprenticesh
 
 ## Internships and placements
 
-Open now on ippo: [4 summer internships](https://joinippo.com/co/types/summer_internship), [16 internships](https://joinippo.com/co/types/internship), [1 placement year](https://joinippo.com/co/types/placement_year), [1 research internship](https://joinippo.com/co/types/research_internship).
+Open now on ippo: [4 summer internships](https://joinippo.com/co/types/summer_internship), [22 internships](https://joinippo.com/co/types/internship), [2 placement years](https://joinippo.com/co/types/placement_year), [1 research internship](https://joinippo.com/co/types/research_internship).
 
-| Employer | Job | Field | Where | Closes | Added |
-|---|---|---|---|---|---|
-| **Viamericas** | [Compliance Transaction Intern (Cuota SENA)](https://joinippo.com/listing/compliance-transaction-intern-cuota-sena-viamericas-f0f689) | Law | Medellín |  | 30 Dec |
-| **Viamericas** | [Accounts Receivable Intern (Contrato SENA)](https://joinippo.com/listing/accounts-receivable-intern-contrato-sena-viamericas-333219) | Operations & supply chain | Medellín |  | 30 Dec |
-| **Inchcape** | [Internship Programme](https://joinippo.com/listing/internship-programme-inchcape-a27a68) | Operations & supply chain | Across Colombia | 15 Jan | 30 Dec |
-| **Uber** | [2027 Operations & Logistics Intern Colombia](https://joinippo.com/listing/2027-operations-and-logistics-intern-colombia-uber-04d3ae) | Operations & supply chain | Bogotá | 31 Dec | 30 Dec |
-| **EXL** | [Intern Payroll - 3 / 7-Dec](https://joinippo.com/listing/intern-payroll-3-7-dec-exl-94e1cb) | Accounting & finance | Bogotá |  | 30 Dec |
-| **EXL** | [Intern IT- 11 DEC](https://joinippo.com/listing/intern-it-11-dec-exl-1ae97d) | Software & IT | Bogotá |  | 30 Dec |
-| **Cummins** | [Student - Fin](https://joinippo.com/listing/student-fin-cummins-4f8a47) | Accounting & finance | Barranquilla |  | 30 Dec |
-| **ACI Worldwide** | [Intern Technical Consultant](https://joinippo.com/listing/intern-technical-consultant-aci-worldwide-3801c7) | Consulting | Across Colombia |  | 30 Dec |
-| **Matrix Consulting** | [Summer Internship MBA 2027](https://joinippo.com/listing/summer-internship-mba-2027-matrix-consulting-ba67e2) | Consulting | Bogotá |  | 30 Dec |
-| **Keyrus Colombia** | [AI & Customer Experience Consulting Intern](https://joinippo.com/listing/ai-and-customer-experience-consulting-intern-keyrus-colombia-79b037) | Data & AI | Medellín |  | 30 Dec |
-| **Tether Operations** | [Research Engineer Intern (Multimodal LLM)](https://joinippo.com/listing/research-engineer-intern-multimodal-llm-tether-operations-b714e1) | Software & IT | Bogotá, Medellín |  | 30 Dec |
-| **Aprio** | [Aprio Colombia - Tax Intern](https://joinippo.com/listing/aprio-colombia-tax-intern-aprio-7018b8) | Accounting & finance | Medellín, Bogotá |  | 30 Dec |
-| **Power Digital** | [Digital Marketing Intern (Paid Media, Social Media, SEO, Creative, Retail & R&D)](https://joinippo.com/listing/digital-marketing-intern-paid-media-social-media-seo-creativ-power-digital-8ec1b0) | Marketing & PR | Across Colombia |  | 30 Dec |
-| **Power Digital** | [Digital Marketing Intern / 2027-1](https://joinippo.com/listing/digital-marketing-intern-2027-1-power-digital-a18420) | Marketing & PR | Across Colombia |  | 30 Dec |
-| **MACA** | [Investment Banking Summer Associate](https://joinippo.com/listing/investment-banking-summer-associate-maca-db2c74) | Banking & investment | Across Colombia |  | 30 Dec |
-| **MACA** | [Investment Banking Off-Cycle Intern](https://joinippo.com/listing/investment-banking-off-cycle-intern-maca-43d136) | Banking & investment | Across Colombia |  | 30 Dec |
+| Employer | Job | Field | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Amazon** | [AWS Demand Generation Intern](https://joinippo.com/listing/aws-demand-generation-intern-amazon-433d02) | Software & IT | Bogotá |  |  | 31 Dec |
+| **Roche** | [Environmental Intern 2026](https://joinippo.com/listing/environmental-intern-2026-roche-a40070) | Energy & environment | Bogotá |  |  | 31 Dec |
+| **International Emissions Trading Association** | [Latin America and the Caribbean Policy Internship](https://joinippo.com/listing/latin-america-and-the-caribbean-policy-internship-international-emissions-trading-associat-9266ae) | Public sector & policy | Bogotá | US$1k/mo |  | 31 Dec |
+| **Sezzle** | [Software Engineer Intern](https://joinippo.com/listing/software-engineer-intern-sezzle-internships-f4aa2c) | Software & IT | Bogotá | US$700/mo |  | 31 Dec |
+| **Sezzle** | [Product Data Intern](https://joinippo.com/listing/product-data-intern-sezzle-internships-ec9f44) | Data & AI | Bogotá | COP 2.8M/mo |  | 31 Dec |
+| **Viamericas** | [Compliance Transaction Intern (Cuota SENA)](https://joinippo.com/listing/compliance-transaction-intern-cuota-sena-viamericas-f0f689) | Law | Medellín |  |  | 30 Dec |
+| **Viamericas** | [Accounts Receivable Intern (Contrato SENA)](https://joinippo.com/listing/accounts-receivable-intern-contrato-sena-viamericas-333219) | Operations & supply chain | Medellín |  |  | 30 Dec |
+| **Inchcape** | [Internship Programme](https://joinippo.com/listing/internship-programme-inchcape-a27a68) | Operations & supply chain | Across Colombia |  | 15 Jan | 30 Dec |
+| **Uber** | [2027 Operations & Logistics Intern Colombia](https://joinippo.com/listing/2027-operations-and-logistics-intern-colombia-uber-04d3ae) | Operations & supply chain | Bogotá |  | 31 Dec | 30 Dec |
+| **EXL** | [Intern Payroll - 3 / 7-Dec](https://joinippo.com/listing/intern-payroll-3-7-dec-exl-94e1cb) | Accounting & finance | Bogotá |  |  | 30 Dec |
+| **EXL** | [Intern IT- 11 DEC](https://joinippo.com/listing/intern-it-11-dec-exl-1ae97d) | Software & IT | Bogotá |  |  | 30 Dec |
+| **Cummins** | [Student - Fin](https://joinippo.com/listing/student-fin-cummins-4f8a47) | Accounting & finance | Barranquilla |  |  | 30 Dec |
+| **ACI Worldwide** | [Intern Technical Consultant](https://joinippo.com/listing/intern-technical-consultant-aci-worldwide-3801c7) | Consulting | Across Colombia |  |  | 30 Dec |
+| **Matrix Consulting** | [Summer Internship MBA 2027](https://joinippo.com/listing/summer-internship-mba-2027-matrix-consulting-ba67e2) | Consulting | Bogotá |  |  | 30 Dec |
+| **Keyrus Colombia** | [AI & Customer Experience Consulting Intern](https://joinippo.com/listing/ai-and-customer-experience-consulting-intern-keyrus-colombia-79b037) | Data & AI | Medellín |  |  | 30 Dec |
+| **Tether Operations** | [Research Engineer Intern (Multimodal LLM)](https://joinippo.com/listing/research-engineer-intern-multimodal-llm-tether-operations-b714e1) | Software & IT | Bogotá, Medellín |  |  | 30 Dec |
+| **Aprio** | [Aprio Colombia - Tax Intern](https://joinippo.com/listing/aprio-colombia-tax-intern-aprio-7018b8) | Accounting & finance | Medellín, Bogotá |  |  | 30 Dec |
+| **Power Digital** | [Digital Marketing Intern (Paid Media, Social Media, SEO, Creative, Retail & R&D)](https://joinippo.com/listing/digital-marketing-intern-paid-media-social-media-seo-creativ-power-digital-8ec1b0) | Marketing & PR | Across Colombia |  |  | 30 Dec |
+| **Power Digital** | [Digital Marketing Intern / 2027-1](https://joinippo.com/listing/digital-marketing-intern-2027-1-power-digital-a18420) | Marketing & PR | Across Colombia |  |  | 30 Dec |
+| **MACA** | [Investment Banking Summer Associate](https://joinippo.com/listing/investment-banking-summer-associate-maca-db2c74) | Banking & investment | Across Colombia |  |  | 30 Dec |
+| **MACA** | [Investment Banking Off-Cycle Intern](https://joinippo.com/listing/investment-banking-off-cycle-intern-maca-43d136) | Banking & investment | Across Colombia |  |  | 30 Dec |
 
 ## How this list is made
 

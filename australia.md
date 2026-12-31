@@ -1,15 +1,16 @@
 # Graduate and entry-level jobs in Australia 2027, in most fields
 
-**1,510 jobs for the first few years of a career are open in Australia on [ippo](https://joinippo.com/au)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,650 jobs for the first few years of a career are open in Australia on [ippo](https://joinippo.com/au)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
 **Well-known employers with student and graduate jobs open now:** Amazon, Optiver, Bloomberg, IMC, Qube Research, Tower Research Capital, Deloitte, EY.
 
 ## Good to know
 
-- [Jobs by degree in Australia](https://joinippo.com/au/degrees): 358 of the 1,508 first jobs and internships open in Australia on ippo name the degree they want. Named most often: engineering (109), business (102), computer science (73), finance (45), electrical engineering (44).
-- [Remote graduate and entry-level jobs in Australia](https://joinippo.com/au/remote-jobs): 85 remote jobs for the first years of a career are open in Australia on ippo, at 57 employers. 5 are for students and graduates, and 80 ask for 1 to 5 years of experience, 10 of them for up to one year. That is 6% of all first jobs and internships there, and another 17% are hybrid.
+- [New graduate jobs, internships and apprenticeships in Australia: last 14 days](https://joinippo.com/au/just-opened)
+- [Jobs by degree in Australia](https://joinippo.com/au/degrees): 387 of the 1,650 first jobs and internships open in Australia on ippo name the degree they want. Named most often: engineering (120), business (117), computer science (77), electrical engineering (49), finance (45).
+- [Remote graduate and entry-level jobs in Australia](https://joinippo.com/au/remote-jobs): 95 remote jobs for the first years of a career are open in Australia on ippo, at 67 employers. 5 are for students and graduates, and 90 are for people with 1 to 5 years of experience. 10 of those ask for one year at most. That is 6% of all first jobs and internships there, and another 17% are hybrid.
 - [Where in Australia would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/au/living): On A$75,000 a year, Melbourne and Brisbane leave the most after tax and a room, about A$3,740 a month. Sydney leaves the least, about A$3,520.
 - [Could I live and work in Sydney? Visa, take-home pay after a room, and open jobs](https://joinippo.com/au/living/sydney): Yes, comfortably in a shared apartment. You'd take home about A$5,040 a month after tax. A typical room is A$1,517, which leaves about A$3,520 for travel, food and everything else.
 - [Could I live and work in Melbourne? Visa, take-home pay after a room, and open jobs](https://joinippo.com/au/living/melbourne): Yes, comfortably in a shared apartment. You'd take home about A$5,040 a month after tax. A typical room is A$1,300, which leaves about A$3,740 for travel, food and everything else.
@@ -18,10 +19,11 @@
 
 ### Engineering
 
-Open now on ippo: [13 entry-level jobs](https://joinippo.com/au/fields/engineering/entry_level), [14 graduate programs](https://joinippo.com/au/fields/engineering/graduate_scheme).
+Open now on ippo: [14 entry-level jobs](https://joinippo.com/au/fields/engineering/entry_level), [14 graduate programs](https://joinippo.com/au/fields/engineering/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Foxleigh Management** | [Graduate Mining Engineer](https://joinippo.com/listing/graduate-mining-engineer-foxleigh-management-pty-887461) | Middlemount |  |  | 31 Dec |
 | **Energy Power Systems Australia** | [Graduate Electrical Engineer](https://joinippo.com/listing/graduate-electrical-engineer-energy-power-systems-australia-ceb1b7) | Melbourne |  |  | 30 Dec |
 | **Carma** | [Junior Paint Prepper (Automotive)](https://joinippo.com/listing/junior-paint-prepper-automotive-carma-f29e43) | Sydney |  |  | 30 Dec |
 | **Audinate** | [Junior Test Engineer](https://joinippo.com/listing/junior-test-engineer-audinate-72e79c) | Sydney |  |  | 29 Dec |
@@ -33,11 +35,10 @@ Open now on ippo: [13 entry-level jobs](https://joinippo.com/au/fields/engineeri
 | **Amazon** | [Data Center Engineering Operation Trainee, Data Center Engineering Operations](https://joinippo.com/listing/data-center-engineering-operation-trainee-data-center-engine-amazon-661e3a) | Melbourne |  |  | 20 Dec |
 | **Downer** | [Graduate Electrical Engineering Program 2027](https://joinippo.com/listing/graduate-electrical-engineering-program-2027-adelaide-downer-4448f4) | Adelaide |  | 29 Jan | 20 Dec |
 | **Vertiv** | [Graduate Electrical Engineer](https://joinippo.com/listing/graduate-electrical-engineer-vertiv-f22c2e) | Sydney, Melbourne |  |  | 20 Dec |
-| **Aurelia Metals** | [Junior Electrical Engineer](https://joinippo.com/listing/junior-electrical-engineer-aurelia-metals-1b83b2) | Australia-wide or remote |  |  | 19 Dec |
 
 ### Sales
 
-Open now on ippo: [23 entry-level jobs](https://joinippo.com/au/fields/sales_business_development/entry_level), [1 graduate program](https://joinippo.com/au/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [24 entry-level jobs](https://joinippo.com/au/fields/sales_business_development/entry_level), [1 graduate program](https://joinippo.com/au/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -52,10 +53,12 @@ Open now on ippo: [23 entry-level jobs](https://joinippo.com/au/fields/sales_bus
 
 ### Software & IT
 
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/au/fields/technology_software/entry_level), [3 graduate programs](https://joinippo.com/au/fields/technology_software/graduate_scheme).
+Open now on ippo: [16 entry-level jobs](https://joinippo.com/au/fields/technology_software/entry_level), [3 graduate programs](https://joinippo.com/au/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Objective** | [Junior IT Support Technician](https://joinippo.com/listing/junior-it-support-technician-objective-a94889) | Wollongong |  | 31 Dec |
+| **Tripledot Studios** | [Product Analyst](https://joinippo.com/listing/product-analyst-tripledot-studios-b430b5) | Melbourne |  | 31 Dec |
 | **Gallagher Group** | [Junior Software Engineer - Fullstack](https://joinippo.com/listing/junior-software-engineer-fullstack-gallagher-group-382b9e) | Melbourne |  | 30 Dec |
 | **Jamf** | [Cloud Operations Engineer I (Weekend Shift)](https://joinippo.com/listing/cloud-operations-engineer-i-weekend-shift-jamf-2216a2) | Australia-wide or remote |  | 30 Dec |
 | **Bouygues Construction** | [Cadet - IT Support](https://joinippo.com/listing/cadet-it-support-bouygues-construction-f4e1c3) | Sydney |  | 24 Dec |
@@ -66,15 +69,15 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/au/fields/technolog
 | **Oracle** | [Data Centre Technician - Trainee Program](https://joinippo.com/listing/data-centre-technician-trainee-program-australia-oracle-b17aee) | Australia-wide or remote |  | 20 Dec |
 | **Optiver** | [Expressions of Interest - Graduate Software Developer 2027](https://joinippo.com/listing/expressions-of-interest-graduate-software-developer-2027-optiver-9760f3) | Sydney |  | 19 Dec |
 | **Axon** | [Graduate Site Reliability Engineer](https://joinippo.com/listing/graduate-site-reliability-engineer-australia-axon-513353) | Melbourne, Sydney |  | 19 Dec |
-| **Maincode** | [Graduate Software Engineer](https://joinippo.com/listing/graduate-software-engineer-sydney-maincode-03c2b7) | Sydney |  | 19 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/au/fields/operations_supply_chain/entry_level), [1 graduate program](https://joinippo.com/au/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/au/fields/operations_supply_chain/entry_level), [1 graduate program](https://joinippo.com/au/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Babcock** | [Expressions of Interest - Early Careers Australia](https://joinippo.com/listing/expressions-of-interest-early-careers-australia-babcock-6110fc) | Victoria (Melbourne), Adelaide |  |  | 24 Dec |
+| **TransPerfect** | [eDiscovery Project Coordinator](https://joinippo.com/listing/ediscovery-project-coordinator-transperfect-0d6749) | Melbourne, Sydney |  |  | 30 Dec |
+| **Babcock** | [Expressions of Interest - Early Careers Australia](https://joinippo.com/listing/expressions-of-interest-early-careers-australia-babcock-6110fc) | Adelaide + Victoria |  |  | 24 Dec |
 | **Bureau Veritas** | [Junior PMO Support I NV1 Cleared or Above](https://joinippo.com/listing/junior-pmo-support-i-nv1-cleared-or-above-bureau-veritas-79b53c) | Canberra |  |  | 24 Dec |
 | **John Holland Group** | [Junior Document Controller](https://joinippo.com/listing/junior-document-controller-john-holland-group-3707ae) | Perth |  | 10 Jan | 24 Dec |
 | **Novo Nordisk** | [Business Graduate - International Operations](https://joinippo.com/listing/business-graduate-international-operations-novo-nordisk-5f1130) | North Sydney |  |  | 24 Dec |
@@ -98,6 +101,18 @@ Open now on ippo: [9 entry-level jobs](https://joinippo.com/au/fields/accounting
 | **Findex** | [Trainee or Accountant Opportunity](https://joinippo.com/listing/trainee-or-accountant-opportunity-findex-b38475) | Dubbo | 20 Dec |
 | **Dodgshun Medlin** | [Graduate Accountant in Agriculture](https://joinippo.com/listing/graduate-accountant-in-agriculture-dodgshun-medlin-b86b33) | Swan Hill | 19 Dec |
 
+### Banking & investment
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/au/fields/banking_investment/entry_level), [1 graduate program](https://joinippo.com/au/fields/banking_investment/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Ebury** | [Business Developer - Private Markets FX Sales APAC](https://joinippo.com/listing/business-developer-private-markets-fx-sales-apac-ebury-e8e5b0) | Melbourne | 31 Dec |
+| **Qube Research & Technologies** | [Junior Quantitative Trader - APAC Delta One](https://joinippo.com/listing/junior-quantitative-trader-apac-delta-one-qube-research-and-technologies-cd7472) | Sydney | 20 Dec |
+| **Bloomberg** | [2027 Analytics & Sales Graduate Programme, Sydney - Asian Language Speakers](https://joinippo.com/listing/2027-analytics-and-sales-graduate-programme-sydney-asian-lan-bloomberg-e0dd8c) | Sydney | 19 Dec |
+| **Optiver** | [Expressions of Interest - Graduate Quantitative Trader 2027](https://joinippo.com/listing/expressions-of-interest-graduate-quantitative-trader-2027-optiver-ae3824) | Sydney | 19 Dec |
+| **Optiver** | [Expressions of Interest - Graduate Quantitative Researcher 2027](https://joinippo.com/listing/expressions-of-interest-graduate-quantitative-researcher-202-optiver-256b2e) | Sydney | 19 Dec |
+
 ### Consulting
 
 Open now on ippo: [4 entry-level jobs](https://joinippo.com/au/fields/consulting_strategy/entry_level), [1 graduate program](https://joinippo.com/au/fields/consulting_strategy/graduate_scheme).
@@ -120,16 +135,26 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/au/fields/data_analy
 | **Marsh** | [Workers Compensation Placement Broker](https://joinippo.com/listing/workers-compensation-placement-broker-marsh-056241) | Sydney, Melbourne | 19 Dec |
 | **Superloop** | [Graduate Data Scientist](https://joinippo.com/listing/graduate-data-scientist-superloop-610fb5) | Sydney | 19 Dec |
 
-### Banking & investment
+### Marketing & PR
 
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/au/fields/banking_investment/entry_level), [1 graduate program](https://joinippo.com/au/fields/banking_investment/graduate_scheme).
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/au/fields/marketing_advertising_pr/entry_level), [1 graduate program](https://joinippo.com/au/fields/marketing_advertising_pr/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **JCDecaux Australia** | [Campaign Delivery Executive - Expressions of Interest](https://joinippo.com/listing/campaign-delivery-executive-expressions-of-interest-jcdecaux-australia-76948e) | Sydney, Melbourne +1 more |  | 31 Dec |
+| **Analytic Partners** | [Marketing Science Analyst](https://joinippo.com/listing/marketing-science-analyst-analytic-partners-01ef9e) | Sydney |  | 21 Dec |
+| **GHD** | [GHD Graduate Program 2026/27 - Engagement & Communication](https://joinippo.com/listing/ghd-graduate-program-2026-27-engagement-and-communication-pe-ghd-dff768) | Perth | 11 Jan | 20 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/au/fields/hr_recruitment/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Qube Research & Technologies** | [Junior Quantitative Trader - APAC Delta One](https://joinippo.com/listing/junior-quantitative-trader-apac-delta-one-qube-research-and-technologies-cd7472) | Sydney | 20 Dec |
-| **Bloomberg** | [2027 Analytics & Sales Graduate Programme, Sydney - Asian Language Speakers](https://joinippo.com/listing/2027-analytics-and-sales-graduate-programme-sydney-asian-lan-bloomberg-e0dd8c) | Sydney | 19 Dec |
-| **Optiver** | [Expressions of Interest - Graduate Quantitative Trader 2027](https://joinippo.com/listing/expressions-of-interest-graduate-quantitative-trader-2027-optiver-ae3824) | Sydney | 19 Dec |
-| **Optiver** | [Expressions of Interest - Graduate Quantitative Researcher 2027](https://joinippo.com/listing/expressions-of-interest-graduate-quantitative-researcher-202-optiver-256b2e) | Sydney | 19 Dec |
+| **Crawford** | [HR Administrator](https://joinippo.com/listing/hr-administrator-crawford-f6ffa7) | New South Wales (Sydney) | 30 Dec |
+| **Veolia** | [HR Administrator](https://joinippo.com/listing/hr-administrator-veolia-8cbdd0) | Sydney | 30 Dec |
+| **Veolia** | [HR Coordinator](https://joinippo.com/listing/hr-coordinator-veolia-29255b) | Pyrmont | 30 Dec |
+| **Beaver Process Equipment** | [Talent & People Operations Administrator](https://joinippo.com/listing/talent-and-people-operations-administrator-beaver-process-equipment-1ab6d1) | Australia-wide or remote | 21 Dec |
 
 ### Agriculture & veterinary
 
@@ -138,15 +163,6 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/au/fields/agricultur
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Dodgshun Medlin** | [Graduate Agronomist](https://joinippo.com/listing/graduate-agronomist-dodgshun-medlin-4d29f6) | Swan Hill | 19 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/au/fields/marketing_advertising_pr/entry_level), [1 graduate program](https://joinippo.com/au/fields/marketing_advertising_pr/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Analytic Partners** | [Marketing Science Analyst](https://joinippo.com/listing/marketing-science-analyst-analytic-partners-01ef9e) | Sydney |  | 21 Dec |
-| **GHD** | [GHD Graduate Program 2026/27 - Engagement & Communication](https://joinippo.com/listing/ghd-graduate-program-2026-27-engagement-and-communication-pe-ghd-dff768) | Perth | 11 Jan | 20 Dec |
 
 ### Construction & property
 
@@ -165,13 +181,14 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/au/fields/energy_envi
 | **Veolia** | [Trainee Water Operator](https://joinippo.com/listing/trainee-water-operator-veolia-7ec04b) | Bendgio |  | 24 Dec |
 | **GHD** | [GHD Graduate Program 2026/27 - WA - Graduate Hydrology and Water Resources](https://joinippo.com/listing/ghd-graduate-program-2026-27-wa-graduate-hydrology-and-water-ghd-598bc4) | Perth | 10 Jan | 23 Dec |
 
-### HR & recruitment
+### Law
 
-Open now on ippo: [1 entry-level job](https://joinippo.com/au/fields/hr_recruitment/entry_level).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/au/fields/law/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Beaver Process Equipment** | [Talent & People Operations Administrator](https://joinippo.com/listing/talent-and-people-operations-administrator-beaver-process-equipment-1ab6d1) | Australia-wide or remote | 21 Dec |
+| **Chubb** | [Compliance Analyst](https://joinippo.com/listing/compliance-analyst-chubb-e5f8e4) | North Sydney | 30 Dec |
+| **BMW Group** | [Legal Graduate](https://joinippo.com/listing/legal-graduate-bmw-group-b1a412) | Melbourne | 24 Dec |
 
 ### Teaching & education
 
@@ -181,227 +198,245 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/au/fields/education_t
 |---|---|---|---|---|---|
 | **Brisbane Catholic Education** | [Secondary Teacher (Junior Science) - St Mary's College](https://joinippo.com/listing/secondary-teacher-junior-science-st-mary-s-college-maryborou-brisbane-catholic-education-2b2505) | Maryborough | A$87k–A$125k/yr | 3 Jan | 24 Dec |
 
-### Law
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/au/fields/law/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **BMW Group** | [Legal Graduate](https://joinippo.com/listing/legal-graduate-bmw-group-b1a412) | Melbourne | 24 Dec |
-
-## Jobs asking for 1 to 5 years of experience
+## Jobs for 1 to 5 years of experience
 
 ### Operations & supply chain
 
-Open now on ippo: [334 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/operations_supply_chain).
+Open now on ippo: [356 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Amazon** | [Data Center Operations Field Engineer, Global Field Operations](https://joinippo.com/listing/data-center-operations-field-engineer-global-field-operation-amazon-e4d0b6) | Sydney |  | 30 Dec |
-| **Amazon** | [Step Up Process Assistant Pool, Operations](https://joinippo.com/listing/step-up-process-assistant-pool-operations-amazon-a67b68) | Perth |  | 30 Dec |
-| **Ebury** | [Payments Operations Analyst](https://joinippo.com/listing/payments-operations-analyst-ebury-3eaca6) | Sydney |  | 30 Dec |
-| **TransPerfect** | [eDiscovery Project Manager](https://joinippo.com/listing/ediscovery-project-manager-transperfect-95c373) | Sydney, Melbourne |  | 30 Dec |
-| **Serve Robotics** | [Operations Associate - Part Time (Goldcoast)](https://joinippo.com/listing/operations-associate-part-time-goldcoast-serve-robotics-c32861) | Gold Coast | A$30–A$34/hr | 30 Dec |
-| **Gamuda** | [Document Controller](https://joinippo.com/listing/document-controller-gamuda-a45a26) | Mortlake |  | 30 Dec |
+| **Wipro** | [Production Specialist (Contract)](https://joinippo.com/listing/production-specialist-contract-wipro-9d82b2) | Melbourne, Brisbane |  | 31 Dec |
+| **Hunter Douglas** | [MRP Planner](https://joinippo.com/listing/mrp-planner-hunter-douglas-eb11ad) | Rydalmere |  | 31 Dec |
+| **Contour Education** | [GTM Operations Analyst](https://joinippo.com/listing/gtm-operations-analyst-contour-education-208dfc) | Glen Waverley, Melbourne | A$80k–A$100k/yr | 31 Dec |
+| **SELECT HARVESTS** | [Planning Assistant](https://joinippo.com/listing/planning-assistant-select-harvests-35e536) | Australia-wide or remote |  | 31 Dec |
+| **Korvest** | [Procurement Coordinator](https://joinippo.com/listing/procurement-coordinator-korvest-9d2ada) | Kilburn, Adelaide | A$75k–A$85k/yr | 31 Dec |
+| **Juice Exchange** | [Control Center Analyst](https://joinippo.com/listing/control-center-analyst-juice-exchange-8b66bd) | Australia-wide or remote |  | 31 Dec |
 
 ### Sales
 
-Open now on ippo: [279 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/sales_business_development).
+Open now on ippo: [316 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/sales_business_development).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Amazon** | [Account Manager](https://joinippo.com/listing/account-manager-amazon-a1e684) | Sydney |  | 30 Dec |
-| **Amazon** | [Account Executive - ANZ Public Sector, ANZ Public Sector Education Team](https://joinippo.com/listing/account-executive-anz-public-sector-anz-public-sector-educat-amazon-fc564c) | Sydney |  | 30 Dec |
-| **Knauf Group** | [Business Development Manager](https://joinippo.com/listing/business-development-manager-knauf-group-36d8b2) | Australia-wide or remote, Ballarat | A$100k–A$110k/yr | 30 Dec |
-| **Marcus Evans** | [Business Development Associate](https://joinippo.com/listing/business-development-associate-marcus-evans-524364) | Sydney |  | 30 Dec |
-| **FlexTrade** | [Technical Analyst](https://joinippo.com/listing/technical-analyst-flextrade-7533af) | Sydney |  | 30 Dec |
-| **Carma** | [Wholesale Account Manager](https://joinippo.com/listing/wholesale-account-manager-carma-d297fc) | Sydney |  | 30 Dec |
+| **Vasion** | [Account Executive - APAC](https://joinippo.com/listing/account-executive-apac-vasion-3fe55c) | Melbourne, Sydney |  | 31 Dec |
+| **SuiteOp** | [Customer Success Manager, APAC (Australia / New Zealand)](https://joinippo.com/listing/customer-success-manager-apac-australia-new-zealand-suiteop-a106d2) | Australia-wide or remote | A$95k–A$120k/yr | 31 Dec |
+| **ThoughtSpot** | [Enterprise Account Executive](https://joinippo.com/listing/enterprise-account-executive-thoughtspot-c27ec5) | Sydney |  | 31 Dec |
+| **ThoughtSpot** | [Commercial Account Executive](https://joinippo.com/listing/commercial-account-executive-thoughtspot-37ea61) | Melbourne |  | 31 Dec |
+| **Rippling** | [Technical Account Manager](https://joinippo.com/listing/technical-account-manager-rippling-e734b7) | Sydney |  | 31 Dec |
+| **Rippling** | [Account Executive, Mid-Market ANZ](https://joinippo.com/listing/account-executive-mid-market-anz-rippling-3d5769) | Sydney |  | 31 Dec |
 
 ### Software & IT
 
-Open now on ippo: [180 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/technology_software).
+Open now on ippo: [205 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/technology_software).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Qube Research & Technologies** | [Trading Systems Software Engineer](https://joinippo.com/listing/trading-systems-software-engineer-qube-research-and-technologies-c2c0d9) | Sydney | 30 Dec |
-| **Amazon** | [Program Manager, Region Services](https://joinippo.com/listing/program-manager-region-services-amazon-219213) | Melbourne | 30 Dec |
-| **Amazon** | [Network Development Engineer, Corporate Network Automation Engineering](https://joinippo.com/listing/network-development-engineer-corporate-network-automation-en-amazon-62d6df) | Sydney | 30 Dec |
-| **Jamf** | [Technical Support Engineer, APAC](https://joinippo.com/listing/technical-support-engineer-apac-jamf-c44d08) | Australia-wide or remote | 30 Dec |
-| **XPT Software Australia Pty** | [Active directory Engineer](https://joinippo.com/listing/active-directory-engineer-xpt-software-australia-pty-62c828) | Perth | 30 Dec |
-| **XPT Software Australia Pty** | [FileNet Solution Designer / ECM Technical Architect/Solution Designer](https://joinippo.com/listing/filenet-solution-designer-ecm-technical-architect-solution-d-xpt-software-australia-pty-efdd73) | Sydney | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Wellspring** | [Junior Solutions Architect](https://joinippo.com/listing/junior-solutions-architect-wellspring-08b382) | Australia-wide or remote | A$80k–A$85k/yr | 31 Dec |
+| **Rippling** | [Implementation Specialist, IT (APAC)](https://joinippo.com/listing/implementation-specialist-it-apac-rippling-06e0a9) | Sydney |  | 31 Dec |
+| **Rippling** | [Implementation Specialist, Platform IM](https://joinippo.com/listing/implementation-specialist-platform-im-rippling-32e22a) | Sydney |  | 31 Dec |
+| **Gridsight** | [Forward Deployed Power Engineer](https://joinippo.com/listing/forward-deployed-power-engineer-gridsight-eb25cb) | Melbourne, Sydney |  | 31 Dec |
+| **Epic IT** | [Security & Internal Infrastructure Engineer](https://joinippo.com/listing/security-and-internal-infrastructure-engineer-epic-it-70b53f) | Brisbane, Perth |  | 31 Dec |
+| **Contour Education** | [Software Engineer](https://joinippo.com/listing/software-engineer-contour-education-5b4531) | Melbourne, Glen Waverley | A$120k–A$140k/yr | 31 Dec |
 
 ### Engineering
 
-Open now on ippo: [153 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/engineering).
+Open now on ippo: [169 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/engineering).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **IMC** | [Hardware Engineer](https://joinippo.com/listing/hardware-engineer-imc-efc025) | Sydney | 30 Dec |
-| **Amazon** | [Data Center Technical Operations Engineer, AWS Data Center Engineering Operations](https://joinippo.com/listing/data-center-technical-operations-engineer-aws-data-center-en-amazon-f2897a) | Sydney | 30 Dec |
-| **Northern Star Resources** | [Tradesperson - Fixed Plant Electrical (Shift)](https://joinippo.com/listing/tradesperson-fixed-plant-electrical-shift-northern-star-resources-3ab110) | Kalgoorlie | 30 Dec |
-| **CV2ME Pty** | [Timber Pest Control Technician](https://joinippo.com/listing/timber-pest-control-technician-cv2me-pty-c7b860) | Gold Coast | 30 Dec |
-| **Energy Power Systems Australia** | [Product Engineer - Electrical](https://joinippo.com/listing/product-engineer-electrical-energy-power-systems-australia-1b433f) | Melbourne | 30 Dec |
-| **Bureau Veritas** | [Lubrication Technician I FIFO 8 Days on / 6 Days off](https://joinippo.com/listing/lubrication-technician-i-fifo-8-days-on-6-days-off-bureau-veritas-cc9306) | Perth | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Korvest** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-korvest-34672d) | Adelaide, Kilburn | A$110k–A$123k/yr | 31 Dec |
+| **Bonsai Robotics** | [Robotics Field Technician (Australia-based)](https://joinippo.com/listing/robotics-field-technician-australia-based-bonsai-robotics-78dd72) | Mildura |  | 31 Dec |
+| **Arkeus** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-arkeus-3cf656) | Melbourne |  | 31 Dec |
+| **Arkeus** | [Electronics Engineer](https://joinippo.com/listing/electronics-engineer-arkeus-198b3f) | Melbourne |  | 31 Dec |
+| **Advanced Navigation** | [Assembly Technician - Optics Team](https://joinippo.com/listing/assembly-technician-optics-team-advanced-navigation-1f3910) | Botany |  | 31 Dec |
+| **Harmony** | [Medium Term Mine Planning Engineer](https://joinippo.com/listing/medium-term-mine-planning-engineer-harmony-62409a) | Cobar |  | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [79 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/accounting_finance).
+Open now on ippo: [86 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/accounting_finance).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Optiver** | [Payroll Officer](https://joinippo.com/listing/payroll-officer-optiver-9c2fe6) | Sydney | 30 Dec |
-| **Deloitte** | [Manager \| Corporate & International Tax](https://joinippo.com/listing/manager-corporate-and-international-tax-brisbane-deloitte-6ae16a) | Brisbane | 30 Dec |
-| **Deloitte** | [SAP Payroll Manager](https://joinippo.com/listing/sap-payroll-manager-deloitte-37df04) | Brisbane | 30 Dec |
-| **IHG** | [Night Auditor (Part Time) - InterContinental Perth](https://joinippo.com/listing/night-auditor-part-time-intercontinental-perth-ihg-11ceaf) | Perth | 30 Dec |
-| **XPT Software Australia Pty** | [SAP Success Factor Employee Central Payroll](https://joinippo.com/listing/sap-success-factor-employee-central-payroll-xpt-software-australia-pty-5c9606) | Melbourne | 30 Dec |
-| **United Exports** | [Bookkeeper](https://joinippo.com/listing/bookkeeper-united-exports-4a7e02) | Perth | 30 Dec |
+| **EY** | [Employee Relations Advisor](https://joinippo.com/listing/employee-relations-advisor-ey-600fbf) | Brisbane, Perth +4 more | 31 Dec |
+| **EY** | [Associate - Compliance - Financial Services Assurance](https://joinippo.com/listing/associate-compliance-financial-services-assurance-ey-8877a1) | Sydney | 31 Dec |
+| **Finn Partners** | [Account Administrator – Team Support](https://joinippo.com/listing/account-administrator-team-support-finn-partners-9152c4) | Sydney | 31 Dec |
+| **Rippling** | [Payroll Implementation Specialist (Time Interpretation)](https://joinippo.com/listing/payroll-implementation-specialist-time-interpretation-rippling-b6d241) | Sydney | 31 Dec |
+| **Quantaco** | [Accountant Bookkeeper](https://joinippo.com/listing/accountant-bookkeeper-quantaco-84bde9) | Sydney | 31 Dec |
+| **Monoova Services** | [Financial Accountant/Analyst - 6 Mth FTC](https://joinippo.com/listing/financial-accountant-analyst-6-mth-ftc-monoova-services-pty-fdaec0) | Sydney | 31 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [78 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/marketing_advertising_pr).
+Open now on ippo: [85 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Ecommerce Growth Manager, AU Global Store](https://joinippo.com/listing/ecommerce-growth-manager-au-global-store-amazon-f030ae) | Sydney | 30 Dec |
-| **Amazon** | [Marketing Manager, Marketing & Prime](https://joinippo.com/listing/marketing-manager-marketing-and-prime-amazon-932f81) | Sydney | 30 Dec |
-| **Huzzle** | [Meta Ads Manager](https://joinippo.com/listing/meta-ads-manager-huzzle-68a645) | Australia-wide or remote | 30 Dec |
-| **TEAM LEWIS** | [Campaign Manager (PR)](https://joinippo.com/listing/campaign-manager-pr-team-lewis-3bca62) | Sydney | 30 Dec |
-| **Koala** | [Paid Social Specialist](https://joinippo.com/listing/paid-social-specialist-koala-0705eb) | Sydney | 30 Dec |
-| **Dijitally** | [SEO Manager](https://joinippo.com/listing/seo-manager-dijitally-edbaa8) | Sydney, Melbourne | 30 Dec |
+| **SELECT HARVESTS** | [Marketing and Communications Coordinator](https://joinippo.com/listing/marketing-and-communications-coordinator-select-harvests-fb4f69) | Richmond | 31 Dec |
+| **Entropico** | [Global Marketing Manager](https://joinippo.com/listing/global-marketing-manager-entropico-e9c537) | Alexandria | 31 Dec |
+| **Australian Ethical** | [Marketing Manager](https://joinippo.com/listing/marketing-manager-australian-ethical-a58d03) | Sydney | 31 Dec |
+| **HungryPanda** | [Marketing Executive (Mandarin Speaking)](https://joinippo.com/listing/marketing-executive-mandarin-speaking-hungrypanda-b00104) | Canberra | 31 Dec |
+| **HungryPanda** | [Social Media Coordinator - Mandarin Speaking](https://joinippo.com/listing/social-media-coordinator-mandarin-speaking-hungrypanda-233e9b) | Melbourne | 31 Dec |
+| **Fivecast** | [Marketing Operations Manager](https://joinippo.com/listing/marketing-operations-manager-fivecast-db3622) | Adelaide | 31 Dec |
 
 ### Consulting
 
-Open now on ippo: [62 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/consulting_strategy).
+Open now on ippo: [70 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/consulting_strategy).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **EY** | [EY-Parthenon - Consultant - Strategy and Execution Deal Technology](https://joinippo.com/listing/ey-parthenon-consultant-strategy-and-execution-deal-technolo-ey-eab127) | Melbourne |  | 30 Dec |
-| **Deloitte** | [Manager \| Strategy \| Monitor Deloitte](https://joinippo.com/listing/manager-strategy-monitor-deloitte-deloitte-cba001) | Sydney |  | 30 Dec |
-| **Deloitte** | [Manager \| Public Sector Advisory - Strategy & Transformation](https://joinippo.com/listing/manager-public-sector-advisory-strategy-and-transformation-deloitte-afde2b) | Sydney |  | 30 Dec |
-| **HKA** | [Consultant - Quantum Analysis](https://joinippo.com/listing/consultant-quantum-analysis-hka-60f47a) | Perth | 10 Jan | 30 Dec |
-| **A2Y Erp League** | [SAP BW Consultant](https://joinippo.com/listing/sap-bw-consultant-a2y-erp-league-d9d6b8) | Sydney |  | 30 Dec |
-| **Carma** | [Strategy & Business Operations Manager](https://joinippo.com/listing/strategy-and-business-operations-manager-carma-fc4cbf) | Sydney |  | 30 Dec |
+| **Amber Electric** | [Strategy & Operations Associate (Automation Optimisation)](https://joinippo.com/listing/strategy-and-operations-associate-automation-optimisation-amber-electric-43c491) | Australia-wide or remote | A$105k–A$130k/yr | 31 Dec |
+| **Rippling** | [Technical Account Consultant](https://joinippo.com/listing/technical-account-consultant-rippling-e7674d) | Sydney |  | 31 Dec |
+| **Cullen Jewellery** | [Product Owner](https://joinippo.com/listing/product-owner-cullen-jewellery-401217) | Kew |  | 31 Dec |
+| **Pine Services Group** | [Acumatica Solutions Consultant](https://joinippo.com/listing/acumatica-solutions-consultant-pine-services-group-59ab0f) | Australia-wide or remote |  | 31 Dec |
+| **Teneo** | [Consultant, Strategy & Communications](https://joinippo.com/listing/consultant-strategy-and-communications-teneo-c7c752) | Sydney |  | 31 Dec |
+| **Indie Campers** | [Regional Fleet Expert - APAC](https://joinippo.com/listing/regional-fleet-expert-apac-indie-campers-linkedin-42fce4) | Sydney |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [61 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/data_analytics_ai).
+Open now on ippo: [68 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/data_analytics_ai).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **IMC** | [Business Intelligence Analyst](https://joinippo.com/listing/business-intelligence-analyst-imc-e77b3e) | Sydney |  | 30 Dec |
-| **EY** | [Talent Metadata Analyst (12 Month FTC)](https://joinippo.com/listing/talent-metadata-analyst-12-month-ftc-ey-103452) | Melbourne, Sydney |  | 30 Dec |
-| **Deloitte** | [Manager \| AI Assurance \| Multiple Locations](https://joinippo.com/listing/manager-ai-assurance-multiple-locations-deloitte-b814b6) | Perth, Melbourne +2 more | 7 Jan | 30 Dec |
-| **Amazon** | [Software Development Engineer II, Ads AI Core Infra](https://joinippo.com/listing/software-development-engineer-ii-ads-ai-core-infra-amazon-c8f1f5) | Melbourne |  | 30 Dec |
-| **OnebyZero Pte** | [Applied AI Engineer](https://joinippo.com/listing/applied-ai-engineer-onebyzero-pte-d3de2a) | Sydney |  | 30 Dec |
-| **Tether Operations** | [AI Researcher (100% remote - Worldwide)](https://joinippo.com/listing/ai-researcher-100-remote-worldwide-tether-operations-372cd8) | Brisbane, Melbourne +1 more |  | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **h2o.ai** | [AI Engineer](https://joinippo.com/listing/ai-engineer-h2o-ai-e4b37c) | Sydney | 31 Dec |
+| **Rippling** | [Account Executive, Data Cloud & AI (Mid Market)](https://joinippo.com/listing/account-executive-data-cloud-and-ai-mid-market-rippling-41ab3d) | Sydney | 31 Dec |
+| **Cullen Jewellery** | [Data Analyst](https://joinippo.com/listing/data-analyst-cullen-jewellery-6bc578) | Kew | 31 Dec |
+| **NICE** | [AI Interaction Engineer, CX](https://joinippo.com/listing/ai-interaction-engineer-cx-nice-276808) | Sydney | 31 Dec |
+| **Neara** | [Product Data Scientist](https://joinippo.com/listing/product-data-scientist-neara-1b98ba) | Australia-wide or remote | 31 Dec |
+| **Neara** | [AI Product Engineer](https://joinippo.com/listing/ai-product-engineer-neara-7123d0) | Sydney | 31 Dec |
 
 ### Law
 
-Open now on ippo: [54 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/law).
+Open now on ippo: [56 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Plexus** | [Lawyer - Part Time](https://joinippo.com/listing/lawyer-part-time-plexus-77c483) | Melbourne | 31 Dec |
+| **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-af92d6) | Sydney | 31 Dec |
+| **Harvey** | [Legal Engineer](https://joinippo.com/listing/legal-engineer-sydney-harvey-b26f36) | Sydney | 31 Dec |
 | **Deloitte** | [Manager - Conflicts - Quality Risk and Regulatory](https://joinippo.com/listing/manager-conflicts-quality-risk-and-regulatory-deloitte-ae815e) | Sydney | 30 Dec |
 | **Deloitte** | [Manager - Privacy - Quality Risk and Regulatory - 12 mnths FTC](https://joinippo.com/listing/manager-privacy-quality-risk-and-regulatory-12-mnths-ftc-deloitte-ffa90e) | Perth | 30 Dec |
 | **Amazon** | [Corporate Counsel, Global Trade](https://joinippo.com/listing/corporate-counsel-global-trade-amazon-bc34b5) | Sydney | 30 Dec |
-| **Amazon** | [Governance, Risk, and Compliance Specialist, AWS Security](https://joinippo.com/listing/governance-risk-and-compliance-specialist-aws-security-amazon-5faf1c) | Melbourne | 30 Dec |
-| **TransPerfect** | [Litigation Support Analyst](https://joinippo.com/listing/litigation-support-analyst-transperfect-f66684) | Sydney | 30 Dec |
-| **Biztech Lawyers** | [Expressions of Interest: Tech and Transactional Lawyers (AU, US or UK)](https://joinippo.com/listing/expressions-of-interest-tech-and-transactional-lawyers-au-us-biztech-lawyers-060f60) | Sydney, Melbourne | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [44 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [53 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/retail_fmcg_hospitality).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Honey Birdette** | [Boutique Manager \|Tea Tree](https://joinippo.com/listing/boutique-manager-tea-tree-honey-birdette-ed6d45) | Australia-wide or remote |  |  | 30 Dec |
-| **Honey Birdette** | [Boutique Manager \| Chermside](https://joinippo.com/listing/boutique-manager-chermside-honey-birdette-98c6c6) | Australia-wide or remote |  |  | 30 Dec |
-| **wedded.wonderland** | [Weddings & Celebrations Sales Consultant, Destination Events](https://joinippo.com/listing/weddings-and-celebrations-sales-consultant-destination-event-wedded-wonderland-65b9c3) | Australia-wide or remote |  |  | 30 Dec |
-| **wedded.wonderland** | [Luxury Travel Consultant, Weddings and Honeymoons](https://joinippo.com/listing/luxury-travel-consultant-weddings-and-honeymoons-wedded-wond-wedded-wonderland-d16603) | Australia-wide or remote |  |  | 30 Dec |
-| **St Trinity \| Liviti** | [Luxury Travel Consultant, Weddings and Honeymoons \| Wedded Wonderland](https://joinippo.com/listing/luxury-travel-consultant-weddings-and-honeymoons-wedded-wond-st-trinity-liviti-735607) | Australia-wide or remote | A$65k/yr |  | 30 Dec |
-| **Fremantle Ports** | [Events Coordinator](https://joinippo.com/listing/events-coordinator-fremantle-ports-48c1fe) | Fremantle | A$97k/yr | 8 Jan | 30 Dec |
-
-### Banking & investment
-
-Open now on ippo: [33 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/banking_investment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Qube Research & Technologies** | [Quantitative Researcher (Japan Power)](https://joinippo.com/listing/quantitative-researcher-japan-power-qube-research-and-technologies-05a0d2) | Sydney | 30 Dec |
-| **IMC** | [Commodities Analyst](https://joinippo.com/listing/commodities-analyst-imc-78a67e) | Sydney | 30 Dec |
-| **IMC** | [Equity Analyst](https://joinippo.com/listing/equity-analyst-imc-1184ca) | Sydney | 30 Dec |
-| **Bloomberg** | [Enterprise Services - Fixed Income Electronic Trading (FIT) Client Services Specialist](https://joinippo.com/listing/enterprise-services-fixed-income-electronic-trading-fit-clie-bloomberg-a66ead) | Sydney | 30 Dec |
-| **Ausloans Finance Group** | [Car Loan Assistant – Training Pathway to Become an Asset Broker](https://joinippo.com/listing/car-loan-assistant-training-pathway-to-become-an-asset-broke-ausloans-finance-group-aeae43) | Gold Coast | 30 Dec |
-| **Goldman Sachs** | [Asset Management, Private Equity & Growth Equity Investing, Analyst / Associate](https://joinippo.com/listing/asset-management-private-equity-and-growth-equity-investing-goldman-sachs-3b487c) | Sydney | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **IHG** | [Outlet Manager - Skyline Bar \| Crowne Plaza Geelong](https://joinippo.com/listing/outlet-manager-skyline-bar-crowne-plaza-geelong-ihg-d8e7e5) | Geelong | 7 Jan | 31 Dec |
+| **IHG** | [Food & Beverage Manager](https://joinippo.com/listing/food-and-beverage-manager-ihg-69cd2c) | Pokolbin | 13 Jan | 31 Dec |
+| **T2 Tea** | [Buyer's Assistant](https://joinippo.com/listing/buyer-s-assistant-t2-tea-5da513) | Collingwood |  | 31 Dec |
+| **Cullen Jewellery** | [Digital Client Experience Manager](https://joinippo.com/listing/digital-client-experience-manager-cullen-jewellery-dbf3ec) | Kew |  | 31 Dec |
+| **Navan** | [Business Travel Consultant II](https://joinippo.com/listing/business-travel-consultant-ii-navan-0f4b50) | Sydney |  | 31 Dec |
+| **Fanatics Commerce** | [Assistant Merchandiser (Assistant Planner)](https://joinippo.com/listing/assistant-merchandiser-assistant-planner-fanatics-commerce-356028) | Fitzroy |  | 31 Dec |
 
 ### Construction & property
 
-Open now on ippo: [33 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/construction_property).
+Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **WSP** | [EOI Structural Engineers - Join our Property & Buildings Group in 2027!](https://joinippo.com/listing/eoi-structural-engineers-join-our-property-and-buildings-gro-wsp-c62e0a) | Adelaide | 31 Dec |
+| **Hunter Douglas** | [Architect & Interior Design (A&ID) Specialist](https://joinippo.com/listing/architect-and-interior-design-a-and-id-specialist-hunter-douglas-345614) | Rydalmere | 31 Dec |
+| **Amazon** | [Construction Project Manager, Kuiper Ground Infrastructure Design and Construction - SPACE](https://joinippo.com/listing/construction-project-manager-kuiper-ground-infrastructure-de-amazon-249255) | Australia-wide or remote | 30 Dec |
+| **CV2ME** | [Construction Administrator](https://joinippo.com/listing/construction-administrator-cv2me-pty-1d4cb5) | Brisbane | 30 Dec |
+| **Mirrastone** | [Construction Administrator](https://joinippo.com/listing/construction-administrator-ballarat-mirrastone-55645e) | Ballarat | 30 Dec |
+| **Mirrastone** | [Pre-site construction administrator](https://joinippo.com/listing/pre-site-construction-administrator-bendigo-mirrastone-b088ad) | Bendigo | 30 Dec |
+
+### Banking & investment
+
+Open now on ippo: [34 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/banking_investment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Amazon** | [Construction Project Manager, Kuiper Ground Infrastructure Design and Construction - SPACE](https://joinippo.com/listing/construction-project-manager-kuiper-ground-infrastructure-de-amazon-249255) | Australia-wide or remote |  | 30 Dec |
-| **CV2ME Pty** | [Construction Administrator](https://joinippo.com/listing/construction-administrator-cv2me-pty-1d4cb5) | Brisbane |  | 30 Dec |
-| **Mirrastone** | [Construction Administrator](https://joinippo.com/listing/construction-administrator-ballarat-mirrastone-55645e) | Ballarat |  | 30 Dec |
-| **Mirrastone** | [Pre-site construction administrator](https://joinippo.com/listing/pre-site-construction-administrator-bendigo-mirrastone-b088ad) | Bendigo |  | 30 Dec |
-| **Mazzei Group** | [Site Manager](https://joinippo.com/listing/site-manager-mazzei-group-0e35e2) | Australia-wide or remote, Adelaide |  | 30 Dec |
-| **Honeywell** | [Site Manager](https://joinippo.com/listing/site-manager-honeywell-d53306) | Darwin | 6 Feb | 30 Dec |
+| **Ford** | [IMG Portfolio Strategy Manager](https://joinippo.com/listing/img-portfolio-strategy-manager-ford-1fb84c) | Melbourne | 16 Jan | 31 Dec |
+| **Qube Research & Technologies** | [Quantitative Researcher (Japan Power)](https://joinippo.com/listing/quantitative-researcher-japan-power-qube-research-and-technologies-05a0d2) | Sydney |  | 30 Dec |
+| **IMC** | [Commodities Analyst](https://joinippo.com/listing/commodities-analyst-imc-78a67e) | Sydney |  | 30 Dec |
+| **IMC** | [Commodities Analyst – China](https://joinippo.com/listing/commodities-analyst-china-imc-849def) | Sydney |  | 30 Dec |
+| **Bloomberg** | [Enterprise Services - Fixed Income Electronic Trading (FIT) Client Services Specialist](https://joinippo.com/listing/enterprise-services-fixed-income-electronic-trading-fit-clie-bloomberg-a66ead) | Sydney |  | 30 Dec |
+| **Ausloans Finance Group** | [Car Loan Assistant – Training Pathway to Become an Asset Broker](https://joinippo.com/listing/car-loan-assistant-training-pathway-to-become-an-asset-broke-ausloans-finance-group-aeae43) | Gold Coast |  | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [30 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/hr_recruitment).
+Open now on ippo: [30 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/hr_recruitment).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Contour Education** | [Talent Partner](https://joinippo.com/listing/talent-partner-contour-education-57e5ba) | Glen Waverley, Melbourne | A$120k–A$140k/yr | 31 Dec |
+| **CareChoice** | [People & Culture Coordinator](https://joinippo.com/listing/people-and-culture-coordinator-carechoice-aea521) | Mulgrave |  | 31 Dec |
+| **G-P** | [HR Specialist](https://joinippo.com/listing/hr-specialist-g-p-f3772a) | Sydney |  | 31 Dec |
+| **D2L** | [People Operations and Office Coordinator](https://joinippo.com/listing/people-operations-and-office-coordinator-d2l-79d153) | Melbourne |  | 31 Dec |
 | **Optiver** | [APAC Mobility Partner (12-month contract)](https://joinippo.com/listing/apac-mobility-partner-12-month-contract-optiver-7796d1) | Sydney |  | 30 Dec |
 | **IMC** | [Recruiter (9 month Fixed Term Contract)](https://joinippo.com/listing/recruiter-9-month-fixed-term-contract-imc-b025be) | Sydney |  | 30 Dec |
-| **Amazon** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-amazon-77fe65) | Melbourne |  | 30 Dec |
-| **Entain** | [Talent Acquisition Advisor - 7 month contract](https://joinippo.com/listing/talent-acquisition-advisor-7-month-contract-entain-c491f2) | Brisbane |  | 30 Dec |
-| **HKA** | [Internal Recruiter](https://joinippo.com/listing/internal-recruiter-hka-817f35) | Sydney | 3 Jan | 30 Dec |
-| **Uber** | [People Partner II](https://joinippo.com/listing/people-partner-ii-uber-3e208d) | Sydney |  | 30 Dec |
-
-### Healthcare
-
-Open now on ippo: [26 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Gamuda** | [Health and Safety Administrator](https://joinippo.com/listing/health-and-safety-administrator-gamuda-7c38c4) | North Strathfield |  | 30 Dec |
-| **Gamuda** | [Health & Safety Advisor](https://joinippo.com/listing/health-and-safety-advisor-gamuda-6c18bd) | Karratha |  | 30 Dec |
-| **Telstra Health** | [Clinical Support Specialist - 1800RESPECT](https://joinippo.com/listing/clinical-support-specialist-1800respect-telstra-health-de0d8d) | Australia-wide or remote | 31 Dec | 30 Dec |
-| **Lilly** | [Medical Advisor- Neuroscience ANZ](https://joinippo.com/listing/medical-advisor-neuroscience-anz-lilly-1037e6) | Sydney |  | 30 Dec |
-| **Medibank** | [Skin Cancer Screening Clinician - Perth](https://joinippo.com/listing/skin-cancer-screening-clinician-perth-medibank-65c692) | Camperdown |  | 30 Dec |
-| **Northern Star Resources** | [Health & Safety Advisor](https://joinippo.com/listing/health-and-safety-advisor-northern-star-resources-55e043) | Kalgoorlie |  | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [25 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/science_research).
+Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/science_research).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Sherwin-Williams** | [Laboratory Chemist\_ANZ](https://joinippo.com/listing/laboratory-chemist-anz-sherwin-williams-1ebd06) | Thomastown |  |  | 31 Dec |
+| **Recorded Future** | [Threat Intelligence Analyst](https://joinippo.com/listing/threat-intelligence-analyst-recorded-future-a83aba) | Canberra |  |  | 31 Dec |
 | **Linical** | [Contract Clinical Research Associate](https://joinippo.com/listing/contract-clinical-research-associate-linical-39e725) | Melbourne |  |  | 30 Dec |
 | **Coates Group** | [Technology Lab Manager](https://joinippo.com/listing/technology-lab-manager-coates-group-c9fdab) | Sydney |  |  | 30 Dec |
 | **Human Rights Watch** | [Researcher, Australia](https://joinippo.com/listing/researcher-australia-human-rights-watch-291ee3) | Sydney | A$115k–A$126k/yr | 10 Jan | 30 Dec |
 | **Reckitt** | [R&D Associate](https://joinippo.com/listing/r-and-d-associate-reckitt-f70348) | Sydney |  |  | 30 Dec |
-| **The Royal Children's Hospital** | [Allied Health Assistant Gait Laboratory](https://joinippo.com/listing/allied-health-assistant-gait-laboratory-the-royal-children-s-hospital-edefa1) | Australia-wide or remote | A$68k/yr | 1 Jan | 30 Dec |
-| **Monash Health** | [Clinical Research Associate - Haematology and Oncology](https://joinippo.com/listing/clinical-research-associate-haematology-and-oncology-monash-health-8179dc) | Clayton |  | 3 Jan | 30 Dec |
 
 ### Cyber security
 
-Open now on ippo: [24 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/cyber_security).
+Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/cyber_security).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Foundant Technologies** | [Junior Security Engineer](https://joinippo.com/listing/junior-security-engineer-foundant-technologies-aee26b) | Australia-wide or remote |  | 31 Dec |
 | **Amazon** | [GRC Specialist](https://joinippo.com/listing/grc-specialist-amazon-ef7e76) | Melbourne |  | 30 Dec |
 | **Amazon** | [Security Engineer, AWS Security Incident Response](https://joinippo.com/listing/security-engineer-aws-security-incident-response-amazon-5086e2) | Sydney |  | 30 Dec |
 | **Future Group** | [Information Security Analyst](https://joinippo.com/listing/information-security-analyst-future-group-a7d85f) | Australia-wide or remote | 15 Jan | 30 Dec |
 | **Honeywell** | [Field Engineer - Security Systems](https://joinippo.com/listing/field-engineer-security-systems-honeywell-5a4845) | Cannon Hill |  | 30 Dec |
 | **Computershare** | [Cyber Threat Intelligence (CTI) Analyst](https://joinippo.com/listing/cyber-threat-intelligence-cti-analyst-computershare-e520a2) | Melbourne | 17 Jan | 30 Dec |
-| **Nova Systems** | [EWIS Cyber Security Consultant](https://joinippo.com/listing/ewis-cyber-security-consultant-nova-systems-0f49fc) | Sydney, Canberra |  | 30 Dec |
+
+### Psychology & social care
+
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/psychology_social_care).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Children's Ground** | [Early Years Educators - Part Time or Full Time option](https://joinippo.com/listing/early-years-educators-part-time-or-full-time-option-children-s-ground-95c7fb) | The Gap | A$81k–A$116k/yr | 31 Dec |
+| **CareChoice** | [Disability Support Workers - Eastern Suburbs](https://joinippo.com/listing/disability-support-workers-eastern-suburbs-carechoice-63abe4) | Bayswater |  | 31 Dec |
+| **CareChoice** | [Disability Support Workers - Southeast Suburbs](https://joinippo.com/listing/disability-support-workers-southeast-suburbs-carechoice-a41ea4) | Carrum Downs |  | 31 Dec |
+| **Children's Ground** | [Family Support Coordinator- Full time (Identified-position)](https://joinippo.com/listing/family-support-coordinator-full-time-identified-position-children-s-ground-ebeceb) | Australia-wide or remote |  | 31 Dec |
+| **Spectrum.Life ANZ** | [Health Coach (AHPRA Reg. Psychologist)](https://joinippo.com/listing/health-coach-ahpra-reg-psychologist-spectrum-life-anz-12b0c7) | Australia-wide or remote |  | 30 Dec |
+| **Spectrum.Life ANZ** | [AFFILIATE NETWORK - Psychologists, counsellors and psychotherapists, and social workers](https://joinippo.com/listing/affiliate-network-psychologists-counsellors-and-psychotherap-spectrum-life-anz-d26313) | Brisbane +2 more |  | 30 Dec |
+
+### Healthcare
+
+Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Accord Care** | [Enrolled Nurse](https://joinippo.com/listing/enrolled-nurse-accord-care-4ac9e7) | Cranbourne |  | 31 Dec |
+| **Amplifon** | [Overseas Qualified Audiologists \| Relocation to Australia](https://joinippo.com/listing/overseas-qualified-audiologists-relocation-to-australia-amplifon-3252a8) | Melbourne |  | 31 Dec |
+| **Accord Care** | [Enrolled Nurse (EN) – NDIS Complex Care](https://joinippo.com/listing/enrolled-nurse-en-ndis-complex-care-accord-care-43b48b) | Melbourne |  | 31 Dec |
+| **Telstra Health** | [Clinical Support Specialist - 1800RESPECT](https://joinippo.com/listing/clinical-support-specialist-1800respect-telstra-health-de0d8d) | Australia-wide or remote | 31 Dec | 30 Dec |
+| **Lilly** | [Medical Advisor- Neuroscience ANZ](https://joinippo.com/listing/medical-advisor-neuroscience-anz-lilly-1037e6) | Sydney |  | 30 Dec |
+| **Medibank** | [Skin Cancer Screening Clinician - Perth](https://joinippo.com/listing/skin-cancer-screening-clinician-perth-medibank-65c692) | Camperdown |  | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Easygo** | [Multimedia Designer](https://joinippo.com/listing/multimedia-designer-easygo-7d8ab8) | Melbourne |  | 31 Dec |
+| **Framestore** | [FX TD - Short Term](https://joinippo.com/listing/fx-td-short-term-framestore-d7dced) | Melbourne |  | 30 Dec |
+| **CFS** | [Product Designer](https://joinippo.com/listing/product-designer-cfs-64b154) | Sydney | 18 Jan | 30 Dec |
+| **COTTON ON** | [Assistant Designer - Cotton On Womenswear Global Support Centre](https://joinippo.com/listing/assistant-designer-cotton-on-womenswear-global-support-centr-cotton-on-6747f9) | Geelong |  | 30 Dec |
+| **Riot Games** | [Visual Design Artist - Unpublished R&D Product](https://joinippo.com/listing/visual-design-artist-unpublished-r-and-d-product-riot-games-306648) | Sydney |  | 30 Dec |
+| **Riot Games** | [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://joinippo.com/listing/technical-artist-tools-and-pipeline-unpublished-r-and-d-prod-riot-games-c970b9) | Sydney |  | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/insurance_actuarial).
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -412,35 +447,9 @@ Open now on ippo: [19 jobs asking for 1 to 5 years](https://joinippo.com/au/earl
 | **Chubb** | [Claims Business Analyst](https://joinippo.com/listing/claims-business-analyst-chubb-9dcee8) | North Sydney |  | 30 Dec |
 | **Chubb** | [Business Continuity & Operational Risk Analyst](https://joinippo.com/listing/business-continuity-and-operational-risk-analyst-chubb-cc21bc) | Sydney |  | 30 Dec |
 
-### Psychology & social care
-
-Open now on ippo: [17 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/psychology_social_care).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Spectrum.Life ANZ** | [Health Coach (AHPRA Reg. Psychologist)](https://joinippo.com/listing/health-coach-ahpra-reg-psychologist-spectrum-life-anz-12b0c7) | Australia-wide or remote |  |  | 30 Dec |
-| **Spectrum.Life ANZ** | [AFFILIATE NETWORK - Psychologists, counsellors and psychotherapists, and social workers](https://joinippo.com/listing/affiliate-network-psychologists-counsellors-and-psychotherap-spectrum-life-anz-d26313) | Victoria (Melbourne), New South Wales (Sydney) +1 more |  |  | 30 Dec |
-| **Telstra Health** | [Counsellor - 1800RESPECT](https://joinippo.com/listing/counsellor-1800respect-telstra-health-13ceb0) | Australia-wide or remote |  | 6 Jan | 30 Dec |
-| **Perenti** | [Health and Wellbeing Advisor](https://joinippo.com/listing/health-and-wellbeing-advisor-perenti-3bf032) | Canning Vale |  | 1 Jan | 30 Dec |
-| **NSW Department of Communities and Justice** | [Administration Assistant - Grafton Youth Justice Community Office, Youth Justice](https://joinippo.com/listing/administration-assistant-grafton-youth-justice-community-off-nsw-department-of-communities-1240d1) | Grafton | A$78k–A$85k/yr | 4 Jan | 30 Dec |
-| **Monash Health** | [Mental Health Clinician -CASEA](https://joinippo.com/listing/mental-health-clinician-casea-monash-health-45c001) | Clayton |  | 5 Jan | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [16 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Framestore** | [FX TD - Short Term](https://joinippo.com/listing/fx-td-short-term-framestore-d7dced) | Melbourne |  | 30 Dec |
-| **CFS** | [Product Designer](https://joinippo.com/listing/product-designer-cfs-64b154) | Sydney | 18 Jan | 30 Dec |
-| **COTTON ON** | [Assistant Designer - Cotton On Womenswear Global Support Centre](https://joinippo.com/listing/assistant-designer-cotton-on-womenswear-global-support-centr-cotton-on-6747f9) | Geelong |  | 30 Dec |
-| **Riot Games** | [Visual Design Artist - Unpublished R&D Product](https://joinippo.com/listing/visual-design-artist-unpublished-r-and-d-product-riot-games-306648) | Sydney |  | 30 Dec |
-| **Riot Games** | [Technical Artist, Tools & Pipeline - Unpublished R&D Product](https://joinippo.com/listing/technical-artist-tools-and-pipeline-unpublished-r-and-d-prod-riot-games-c970b9) | Sydney |  | 30 Dec |
-| **Ogilvy** | [Creative Team](https://joinippo.com/listing/creative-team-ogilvy-2eb2ce) | Melbourne |  | 30 Dec |
-
 ### Energy & environment
 
-Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/energy_environment).
+Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/energy_environment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -451,9 +460,35 @@ Open now on ippo: [15 jobs asking for 1 to 5 years](https://joinippo.com/au/earl
 | **Arcadis** | [Energy Advisor](https://joinippo.com/listing/energy-advisor-arcadis-359680) | Sydney, Melbourne +1 more |  | 30 Dec |
 | **Webuild** | [Environment Co-ordinator](https://joinippo.com/listing/environment-co-ordinator-webuild-adc9a3) | Brisbane |  | 30 Dec |
 
+### Media & journalism
+
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **VaynerMedia** | [Media Manager](https://joinippo.com/listing/media-manager-vaynermedia-109427) | Sydney |  | 31 Dec |
+| **VaynerMedia** | [Integrated Producer](https://joinippo.com/listing/integrated-producer-vaynermedia-cf8d37) | Sydney |  | 31 Dec |
+| **St Trinity \| Liviti** | [Partnership Delivery Manager, Media & Campaigns \| Wonder Group](https://joinippo.com/listing/partnership-delivery-manager-media-and-campaigns-wonder-grou-st-trinity-liviti-b5b333) | Sydney |  | 30 Dec |
+| **Entain** | [Digital Media Coordinator](https://joinippo.com/listing/digital-media-coordinator-entain-9b266b) | Brisbane |  | 30 Dec |
+| **Guardian** | [Assistant news editor](https://joinippo.com/listing/assistant-news-editor-guardian-948cfa) | Australia-wide or remote | 11 Jan | 30 Dec |
+| **InvoCare** | [Multimedia Assistant](https://joinippo.com/listing/multimedia-assistant-invocare-2556c4) | Morningside | 22 Jan | 30 Dec |
+
+### Teaching & education
+
+Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/education_teaching).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Contour Education** | [Campus Experience Coordinator](https://joinippo.com/listing/campus-experience-coordinator-contour-education-5d967a) | Brisbane, Parramatta | A$30/hr |  | 31 Dec |
+| **Contour Education** | [Campus Experience Coordinator - Epping (NSW)](https://joinippo.com/listing/campus-experience-coordinator-epping-nsw-contour-education-bcbaa1) | Epping | A$30/hr |  | 31 Dec |
+| **Amazon** | [Solution Architect, Education](https://joinippo.com/listing/solution-architect-education-amazon-d7332f) | Sydney |  |  | 30 Dec |
+| **Bmt** | [TUFLOW Product Trainer](https://joinippo.com/listing/tuflow-product-trainer-bmt-f8bb4d) | Brisbane |  |  | 30 Dec |
+| **The Redpath Group** | [Safety & Training Coordinator](https://joinippo.com/listing/safety-and-training-coordinator-the-redpath-group-c7908f) | Roxby Downs, Australia-wide or remote |  |  | 30 Dec |
+| **Perenti** | [Barminco General Trainer USA](https://joinippo.com/listing/barminco-general-trainer-usa-perenti-315103) | Perth |  | 12 Feb | 30 Dec |
+
 ### Pharma & biotech
 
-Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/pharma_biotech).
+Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -464,48 +499,22 @@ Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/au/earl
 | **Fortrea** | [Unblinded Clinical Research Associate I - Sydney](https://joinippo.com/listing/unblinded-clinical-research-associate-i-sydney-fortrea-7b90f0) | Macquarie Park |  | 24 Dec |
 | **Fortrea** | [Clinical Research Associate II (FSP) - Sydney](https://joinippo.com/listing/clinical-research-associate-ii-fsp-sydney-fortrea-585097) | Macquarie Park |  | 24 Dec |
 
-### Teaching & education
-
-Open now on ippo: [11 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/education_teaching).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Amazon** | [Solution Architect, Education](https://joinippo.com/listing/solution-architect-education-amazon-d7332f) | Sydney |  |  | 30 Dec |
-| **Bmt** | [TUFLOW Product Trainer](https://joinippo.com/listing/tuflow-product-trainer-bmt-f8bb4d) | Brisbane |  |  | 30 Dec |
-| **The Redpath Group** | [Safety & Training Coordinator](https://joinippo.com/listing/safety-and-training-coordinator-the-redpath-group-c7908f) | Roxby Downs |  |  | 30 Dec |
-| **Perenti** | [Barminco General Trainer USA](https://joinippo.com/listing/barminco-general-trainer-usa-perenti-315103) | Perth |  | 12 Feb | 30 Dec |
-| **Perenti** | [AUMS Maintenance Trainers Senegal 1](https://joinippo.com/listing/aums-maintenance-trainers-senegal-1-perenti-20d9f4) | Perth |  | 12 Feb | 30 Dec |
-| **Central Queensland University** | [Coordinator, International Admissions](https://joinippo.com/listing/coordinator-international-admissions-central-queensland-university-eabbb3) | Sydney, Melbourne | A$106k–A$136k/yr | 10 Jan | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [10 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **St Trinity \| Liviti** | [Partnership Delivery Manager, Media & Campaigns \| Wonder Group](https://joinippo.com/listing/partnership-delivery-manager-media-and-campaigns-wonder-grou-st-trinity-liviti-b5b333) | Sydney |  | 30 Dec |
-| **Entain** | [Digital Media Coordinator](https://joinippo.com/listing/digital-media-coordinator-entain-9b266b) | Brisbane |  | 30 Dec |
-| **Guardian** | [Assistant news editor](https://joinippo.com/listing/assistant-news-editor-guardian-948cfa) | Australia-wide or remote | 11 Jan | 30 Dec |
-| **InvoCare** | [Multimedia Assistant](https://joinippo.com/listing/multimedia-assistant-invocare-2556c4) | Morningside | 22 Jan | 30 Dec |
-| **WPP Media** | [Implementation & Activation Coordinator](https://joinippo.com/listing/implementation-and-activation-coordinator-wpp-media-b9f246) | Melbourne |  | 30 Dec |
-| **Fever** | [Event Producer](https://joinippo.com/listing/event-producer-fever-d646d8) | Sydney, Melbourne |  | 30 Dec |
-
 ### Agriculture & veterinary
 
-Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/agriculture_veterinary).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/agriculture_veterinary).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **SELECT HARVESTS** | [Assistant Farm Manager](https://joinippo.com/listing/assistant-farm-manager-select-harvests-016da0) | Australia-wide or remote |  |  | 31 Dec |
+| **SELECT HARVESTS** | [Farm Manager](https://joinippo.com/listing/farm-manager-select-harvests-69bb4f) | Australia-wide or remote, Paringa |  |  | 31 Dec |
 | **Australian Country Choice** | [Animal Husbandry Technician - Feedlot Operations](https://joinippo.com/listing/animal-husbandry-technician-feedlot-operations-australian-country-choice-ddf35f) | Rome, Cecil Plains +1 more | A$80k/yr | 15 Jan | 30 Dec |
 | **Australian Country Choice** | [Agricultural Technician - Feedlot Operations](https://joinippo.com/listing/agricultural-technician-feedlot-operations-australian-country-choice-b93d32) | Rome, Cecil Plains +1 more | A$80k/yr | 15 Jan | 30 Dec |
 | **Orica** | [Field Service Coordinator - Agriculture](https://joinippo.com/listing/field-service-coordinator-agriculture-orica-5d8eac) | Moree |  | 7 Jan | 30 Dec |
 | **JBS Australia** | [Agriculture Gap Year Opportunities - Beef City & Mungindi Feedlots](https://joinippo.com/listing/agriculture-gap-year-opportunities-beef-city-and-mungindi-fe-jbs-australia-1a3c2c) | Toowoomba |  |  | 24 Dec |
-| **United Exports** | [General Operator](https://joinippo.com/listing/general-operator-united-exports-538085) | Australia-wide or remote |  |  | 24 Dec |
-| **United Exports** | [Production Assistant](https://joinippo.com/listing/production-assistant-united-exports-920a7e) | Australia-wide or remote |  |  | 24 Dec |
 
 ### Public sector & policy
 
-Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/public_sector_policy).
+Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/public_sector_policy).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -514,7 +523,7 @@ Open now on ippo: [4 jobs asking for 1 to 5 years](https://joinippo.com/au/early
 
 ### Charity & NGO
 
-Open now on ippo: [2 jobs asking for 1 to 5 years](https://joinippo.com/au/early-careers/charity_ngo).
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/au/early-careers/charity_ngo).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -542,7 +551,7 @@ Open now on ippo: [1 degree apprenticeship](https://joinippo.com/au/types/degree
 
 ## Internships and placements
 
-Open now on ippo: [2 summer internships](https://joinippo.com/au/types/summer_internship), [13 internships](https://joinippo.com/au/types/internship), [4 placement years](https://joinippo.com/au/types/placement_year), [4 research internships](https://joinippo.com/au/types/research_internship).
+Open now on ippo: [2 summer internships](https://joinippo.com/au/types/summer_internship), [13 internships](https://joinippo.com/au/types/internship), [2 placement years](https://joinippo.com/au/types/placement_year), [4 research internships](https://joinippo.com/au/types/research_internship).
 
 | Employer | Job | Field | Where | Closes | Added |
 |---|---|---|---|---|---|
@@ -559,13 +568,11 @@ Open now on ippo: [2 summer internships](https://joinippo.com/au/types/summer_in
 | **Bloomberg** | [2027 News Summer Internship](https://joinippo.com/listing/2027-news-summer-internship-sydney-bloomberg-78205d) | Media & journalism | Sydney | 17 Jan | 19 Dec |
 | **Tower Research Capital** | [Quantitative Researcher Intern, Bachelor's or Master's](https://joinippo.com/listing/quantitative-researcher-intern-bachelor-s-or-master-s-tower-research-capital-e1e636) | Banking & investment | Sydney |  | 19 Dec |
 | **IMC** | [Deep Learning Research Intern - 2027](https://joinippo.com/listing/deep-learning-research-intern-2027-sydney-imc-221b67) | Data & AI | Sydney |  | 19 Dec |
-| **Zurich** | [Communications Manager - 10 month contract](https://joinippo.com/listing/communications-manager-10-month-contract-zurich-ca8353) | Marketing & PR | North Sydney | 13 Jan | 19 Dec |
-| **Zurich** | [Senior Reinsurance Analyst - 12 Month Fixed Term](https://joinippo.com/listing/senior-reinsurance-analyst-12-month-fixed-term-zurich-41c09d) | Insurance & actuarial | North Sydney | 7 Jan | 19 Dec |
 | **WTW** | [WTW Pacific Intern](https://joinippo.com/listing/wtw-pacific-intern-wtw-c5e3b9) | Insurance & actuarial | Sydney, Melbourne | 19 Mar | 19 Dec |
 | **WTW** | [Risk & Analytics Intern](https://joinippo.com/listing/risk-and-analytics-intern-wtw-30d56e) | Data & AI | Sydney, Melbourne | 19 Mar | 19 Dec |
 | **Secretariat** | [Intern, Construction Quantum](https://joinippo.com/listing/intern-construction-quantum-secretariat-572768) | Construction & property | Brisbane |  | 19 Dec |
 | **PsiQuantum** | [Internship Resume Submission – Australia only](https://joinippo.com/listing/internship-resume-submission-australia-only-psiquantum-e1f362) | Science & research | Australia-wide or remote |  | 19 Dec |
-| **PsiQuantum** | [Intern, Quantum Architecture](https://joinippo.com/listing/intern-quantum-architecture-psiquantum-d6b0ba) | Construction & property | Australia-wide or remote |  | 19 Dec |
+| **PsiQuantum** | [Intern, Quantum Architecture](https://joinippo.com/listing/intern-quantum-architecture-psiquantum-d6b0ba) | Engineering | Australia-wide or remote |  | 19 Dec |
 | **Pluralis Research** | [Research Engineer Intern](https://joinippo.com/listing/research-engineer-intern-pluralis-research-6f1042) | Science & research | Australia-wide or remote |  | 19 Dec |
 | **Pluralis Research** | [Research Scientist Intern](https://joinippo.com/listing/research-scientist-intern-pluralis-research-038fb5) | Science & research | Australia-wide or remote |  | 19 Dec |
 

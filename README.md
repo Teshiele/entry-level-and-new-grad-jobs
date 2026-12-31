@@ -2,428 +2,433 @@
 
 The newest first jobs in 29 countries, from employers' own careers sites. Not only software: engineering, finance, sales, law, healthcare, marketing, science and more. Made new every day by [ippo](https://joinippo.com), a free job site for the first few years of a career.
 
-**106,581 jobs are open on ippo today**, 30 December 2026: 85,333 ask for 1 to 5 years of experience, and 21,248 are for students and graduates. The newest are below and in each country's file. Every job leads to its page on ippo, with the details and the employer's own application link.
+**127,105 jobs are open on ippo today**, 31 December 2026: 103,933 are for people with 1 to 5 years of experience, and 23,172 are for students and graduates. The newest are below and in each country's file. Every job leads to its page on ippo, with the details and the employer's own application link.
 
 **On this page:** [Countries](#countries) · [United States](#united-states-new-grad-and-entry-level-jobs) · [United Kingdom](#united-kingdom-graduate-and-entry-level-jobs) · [How this list is made](#how-this-list-is-made)
 
 ## Countries
 
-| Country | For students and graduates | Asking for 1 to 5 years |
+| Country | For students and graduates | For 1 to 5 years of experience |
 |---|---:|---:|
-| 🇺🇸 [United States](united-states.md) | 7,029 | 42,844 |
-| 🇩🇪 [Germany](germany.md) | 4,011 | 3,638 |
-| 🇬🇧 [United Kingdom](united-kingdom.md) | 2,505 | 4,915 |
-| 🇮🇳 [India](india.md) | 790 | 6,074 |
-| 🇳🇱 [Netherlands](netherlands.md) | 1,280 | 3,438 |
-| 🇨🇦 [Canada](canada.md) | 589 | 3,823 |
-| 🇫🇷 [France](france.md) | 1,510 | 2,817 |
-| 🇪🇸 [Spain](spain.md) | 481 | 1,847 |
-| 🇮🇹 [Italy](italy.md) | 632 | 1,272 |
-| 🇸🇬 [Singapore](singapore.md) | 483 | 1,419 |
-| 🇵🇱 [Poland](poland.md) | 198 | 1,401 |
-| 🇦🇺 [Australia](australia.md) | 138 | 1,372 |
-| 🇦🇪 [United Arab Emirates](united-arab-emirates.md) | 122 | 1,228 |
-| 🇲🇾 [Malaysia](malaysia.md) | 228 | 1,119 |
-| 🇲🇽 [Mexico](mexico.md) | 130 | 1,082 |
-| 🇵🇭 [Philippines](philippines.md) | 73 | 850 |
-| 🇧🇪 [Belgium](belgium.md) | 173 | 738 |
-| 🇨🇭 [Switzerland](switzerland.md) | 199 | 629 |
-| 🇮🇪 [Ireland](ireland.md) | 100 | 650 |
-| 🇸🇪 [Sweden](sweden.md) | 88 | 583 |
-| 🇭🇰 [Hong Kong](hong-kong.md) | 99 | 525 |
-| 🇯🇵 [Japan](japan.md) | 49 | 574 |
-| 🇧🇷 [Brazil](brazil.md) | 130 | 476 |
-| 🇵🇹 [Portugal](portugal.md) | 58 | 545 |
-| 🇨🇴 [Colombia](colombia.md) | 45 | 506 |
-| 🇸🇦 [Saudi Arabia](saudi-arabia.md) | 39 | 364 |
-| 🇦🇷 [Argentina](argentina.md) | 19 | 332 |
-| 🇨🇱 [Chile](chile.md) | 27 | 154 |
-| 🇶🇦 [Qatar](qatar.md) | 23 | 118 |
+| 🇺🇸 [United States](united-states.md) | 8,165 | 56,235 |
+| 🇬🇧 [United Kingdom](united-kingdom.md) | 2,628 | 5,400 |
+| 🇩🇪 [Germany](germany.md) | 4,040 | 3,825 |
+| 🇮🇳 [India](india.md) | 911 | 6,508 |
+| 🇨🇦 [Canada](canada.md) | 656 | 4,902 |
+| 🇳🇱 [Netherlands](netherlands.md) | 1,292 | 3,500 |
+| 🇫🇷 [France](france.md) | 1,502 | 2,887 |
+| 🇪🇸 [Spain](spain.md) | 498 | 1,951 |
+| 🇸🇬 [Singapore](singapore.md) | 519 | 1,489 |
+| 🇮🇹 [Italy](italy.md) | 638 | 1,315 |
+| 🇲🇽 [Mexico](mexico.md) | 161 | 1,587 |
+| 🇵🇱 [Poland](poland.md) | 203 | 1,491 |
+| 🇦🇺 [Australia](australia.md) | 146 | 1,504 |
+| 🇵🇭 [Philippines](philippines.md) | 127 | 1,286 |
+| 🇲🇾 [Malaysia](malaysia.md) | 279 | 1,126 |
+| 🇦🇪 [United Arab Emirates](united-arab-emirates.md) | 131 | 1,206 |
+| 🇧🇪 [Belgium](belgium.md) | 184 | 846 |
+| 🇧🇷 [Brazil](brazil.md) | 198 | 817 |
+| 🇯🇵 [Japan](japan.md) | 70 | 902 |
+| 🇮🇪 [Ireland](ireland.md) | 105 | 747 |
+| 🇨🇭 [Switzerland](switzerland.md) | 212 | 637 |
+| 🇵🇹 [Portugal](portugal.md) | 80 | 728 |
+| 🇸🇪 [Sweden](sweden.md) | 121 | 667 |
+| 🇨🇴 [Colombia](colombia.md) | 64 | 643 |
+| 🇭🇰 [Hong Kong](hong-kong.md) | 114 | 558 |
+| 🇦🇷 [Argentina](argentina.md) | 32 | 456 |
+| 🇸🇦 [Saudi Arabia](saudi-arabia.md) | 43 | 380 |
+| 🇨🇱 [Chile](chile.md) | 30 | 225 |
+| 🇶🇦 [Qatar](qatar.md) | 23 | 115 |
 
-Each country's file has graduate and entry-level jobs, jobs asking for 1 to 5 years of experience, apprenticeships and internships.
+Each country's file has graduate and entry-level jobs, jobs for 1 to 5 years of experience, apprenticeships and internships.
 
 <details>
 <summary><b>What first jobs pay, and other figures from the ads</b></summary>
 
 ippo works these out from the ads themselves:
 
-- [What does a job with 1 to 3 years of experience pay?](https://joinippo.com/facts/first-job-pay): In the US, the typical ad asking for 1 to 3 years of experience offers $65,000 to $80,000 a year before tax. In the UK it is £40,000 to £45,000, in Canada C$65,000 to C$80,000 and in the Netherlands €40,000 to €53,500. Data and AI jobs pay the most in the US: $100,000 to $132,500.
-- [Do UK job ads have to say what the job pays?](https://joinippo.com/facts/uk-pay-in-job-ads): Not yet. The government said on 5 November 2026 that it will become the law for all employers, but no date is set. Today 31% of the UK ads for first jobs and early-career jobs that ippo reads give the pay. It is 46% for graduate schemes and training contracts, 19% for jobs asking for 1 to 3 years of experience and 5% for internships outside the summer.
-- [Which skills do early-career jobs ask for?](https://joinippo.com/facts/skills-employers-ask-for): Excel, more than any other tool: 18% of US ads asking for 1 to 5 years of experience name it, and 52% of those in accounting and finance. Python leads in data jobs (48%) and Salesforce in sales (27%). 53% of ads mention a degree, from 70% in accounting and finance to 11% in agriculture and veterinary.
-- [How many first jobs ask for AI skills?](https://joinippo.com/facts/ai-skills-in-job-ads): About 1 in 12. Of 38,689 open ads in English for first jobs and early-career jobs, 8% expect you to work with AI tools. Among jobs asking for 1 to 3 years of experience it is 18% in the UK and 7% in the US. Data and AI jobs ask most often (32%), then software and IT (21%) and design and creative (19%).
-- [Which countries' job ads say what the job pays?](https://joinippo.com/facts/pay-in-job-ads): Ads for first jobs and early-career jobs give the pay most often in Italy (54%) and the US (49%), then in the Netherlands (41%), Canada (40%) and the UK (31%). In Germany it is 15%. In Switzerland, Colombia, Singapore and the UAE almost no ad says what the job pays.
-- [Which US states' job ads say what the job pays?](https://joinippo.com/facts/pay-transparency-by-state): Mostly those whose law says so. In the 14 states and Washington, D.C. where a job ad must give the pay, 68% of the first-job and early-career ads ippo reads do. In the other states 28% do. Washington State (77%) and Colorado (76%) lead, and in Texas it is 20%.
-- [How many entry-level jobs require a degree?](https://joinippo.com/facts/degree-requirements): In the US, 22% of 15,342 ads for jobs asking for up to 2 years of experience say that a bachelor's degree or higher is a must, and another 9% take experience or something equal instead. 26% say that high school is enough, and 34% say nothing about education. Among the 10 countries compared, a degree is a must most often in Malaysia (42%) and Singapore (40%).
-- [How many entry-level jobs are remote?](https://joinippo.com/facts/remote-jobs): Few: 6% of the 106,283 first jobs and internships open on ippo say they can be done from home, and another 16% are hybrid. It gets easier with some experience: 7% of the jobs asking for 1 to 5 years are remote, against 3% of graduate and entry-level jobs. Argentina has the highest share (39%), and the US the most jobs (3,166).
+- [What does a job with 1 to 3 years of experience pay?](https://joinippo.com/facts/first-job-pay): In the US, the typical ad asking for 1 to 3 years of experience offers $62,500 to $77,000 a year before tax. In the UK it is £39,000 to £45,000, in Canada C$62,500 to C$75,000 and in the Netherlands €40,000 to €53,000. Software and IT jobs pay the most in the US: $93,000 to $128,000.
+- [Do UK job ads have to say what the job pays?](https://joinippo.com/facts/uk-pay-in-job-ads): Not yet. The government said on 5 November 2026 that it will become the law for all employers, but no date is set. Today 32% of the UK ads for first jobs and early-career jobs that ippo reads give the pay. It is 48% for graduate schemes and training contracts, 19% for jobs asking for 1 to 3 years of experience and 5% for internships outside the summer.
+- [Which skills do early-career jobs ask for?](https://joinippo.com/facts/skills-employers-ask-for): Excel, more than any other tool: 18% of US ads asking for 1 to 5 years of experience name it, and 53% of those in accounting and finance. Python leads in data jobs (48%) and Salesforce in sales (26%). 51% of ads mention a degree, from 70% in accounting and finance to 12% in agriculture and veterinary.
+- [How many first jobs ask for AI skills?](https://joinippo.com/facts/ai-skills-in-job-ads): About 1 in 13. Of 45,354 open ads in English for first jobs and early-career jobs, 8% expect you to work with AI tools. Among jobs asking for 1 to 3 years of experience it is 18% in the UK and 6% in the US. Data and AI jobs ask most often (32%), then software and IT (21%) and design and creative (20%).
+- [Which countries' job ads say what the job pays?](https://joinippo.com/facts/pay-in-job-ads): Ads for first jobs and early-career jobs give the pay most often in Italy (57%) and the US (49%), then in the Netherlands (42%), Canada (40%) and the UK (32%). In Germany it is 15%. In Singapore, the UAE, Switzerland and Hong Kong almost no ad says what the job pays.
+- [Which US states' job ads say what the job pays?](https://joinippo.com/facts/pay-transparency-by-state): Mostly those whose law says so. In the 14 states and Washington, D.C. where a job ad must give the pay, 68% of the first-job and early-career ads ippo reads do. In the other states 29% do. Colorado (78%) and Washington, D.C. (77%) lead, and in Texas it is 21%.
+- [How many entry-level jobs require a degree?](https://joinippo.com/facts/degree-requirements): In the US, 21% of 19,291 ads for jobs asking for up to 2 years of experience say that a bachelor's degree or higher is a must, and another 8% take experience or something equal instead. 25% say that high school is enough, and 35% say nothing about education. Among the 10 countries compared, a degree is a must most often in Malaysia (43%) and Singapore (40%).
+- [How many entry-level jobs are remote?](https://joinippo.com/facts/remote-jobs): Few: 7% of the 127,095 first jobs and internships open on ippo say they can be done from home, and another 15% are hybrid. It gets easier with some experience: 8% of the jobs for 1 to 5 years of experience are remote, against 3% of graduate and entry-level jobs. Argentina has the highest share (36%), and the US the most jobs (4,704).
 
 </details>
 
 ## United States: new grad and entry-level jobs
 
-The newest in each field. [More, with internships and jobs asking for 1 to 5 years](united-states.md)
+The newest in each field. [More, with internships and jobs for 1 to 5 years of experience](united-states.md)
 
 ### Engineering
 
-Open now on ippo: [433 entry-level jobs](https://joinippo.com/us/fields/engineering/entry_level), [23 new grad programs](https://joinippo.com/us/fields/engineering/graduate_scheme).
+Open now on ippo: [524 entry-level jobs](https://joinippo.com/us/fields/engineering/entry_level), [34 new grad programs](https://joinippo.com/us/fields/engineering/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Thomas & Hutton** | [Entry Level Civil Design Engineer in Training](https://joinippo.com/listing/entry-level-civil-design-engineer-in-training-thomas-and-hutton-39ee06) | Savannah |  | 30 Dec |
-| **AMT Engineering** | [Entry Level Site / Civil Engineer - May 2027](https://joinippo.com/listing/entry-level-site-civil-engineer-may-2027-amt-engineering-d505de) | Towson |  | 30 Dec |
-| **VSC Fire & Security** | [Fire Sprinkler Fitter Trainee](https://joinippo.com/listing/fire-sprinkler-fitter-trainee-vsc-fire-and-security-fb3b9d) | Roanoke | $19–$29/hr | 30 Dec |
-| **DH Pace** | [Commercial Door Service Technician Trainee](https://joinippo.com/listing/commercial-door-service-technician-trainee-dh-pace-7ad351) | Port St. Lucie |  | 30 Dec |
-| **WSP** | [Early Career Civil/Geotechnical Engineering](https://joinippo.com/listing/early-career-civil-geotechnical-engineering-wsp-d788fa) | Elko |  | 30 Dec |
+| **Carvana** | [Mid-Level Automotive Parts Associate](https://joinippo.com/listing/mid-level-automotive-parts-associate-carvana-e2d657) | Dallas | $17–$19/hr | 31 Dec |
+| **Larson Design Group** | [Highway Engineering Associate](https://joinippo.com/listing/highway-engineering-associate-larson-design-group-4759b5) | Lititz, Williamsport +3 more |  | 31 Dec |
+| **SST Direct** | [Junior Enviornmental Geologist/Scientist Engineer](https://joinippo.com/listing/junior-enviornmental-geologist-scientist-engineer-sst-direct-b8c75f) | Santa Ana |  | 31 Dec |
+| **VSC Fire & Security** | [Fire Alarm - Low Voltage Systems Technician Trainee](https://joinippo.com/listing/fire-alarm-low-voltage-systems-technician-trainee-vsc-fire-and-security-db6d63) | Baltimore | $25–$35/hr | 31 Dec |
+| **ROUSH** | [Vehicle Test Engineer I](https://joinippo.com/listing/vehicle-test-engineer-i-roush-580435) | Livonia |  | 31 Dec |
 
 ### Sales
 
-Open now on ippo: [287 entry-level jobs](https://joinippo.com/us/fields/sales_business_development/entry_level), [33 new grad programs](https://joinippo.com/us/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [418 entry-level jobs](https://joinippo.com/us/fields/sales_business_development/entry_level), [39 new grad programs](https://joinippo.com/us/fields/sales_business_development/graduate_scheme).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Black Diamond Networks** | [Entry Level Sales & Recruiting Phoenix, AZ](https://joinippo.com/listing/entry-level-sales-and-recruiting-phoenix-az-black-diamond-networks-d2e8d5) | Phoenix |  |  | 30 Dec |
-| **HOLT Group** | [Sales Associate Trainee - Texas First Rentals](https://joinippo.com/listing/sales-associate-trainee-texas-first-rentals-holt-group-b992b2) | Texas |  |  | 30 Dec |
-| **Socomec** | [Jr Technl Sales Support Engineer](https://joinippo.com/listing/jr-technl-sales-support-engineer-socomec-9afa77) | Watertown | $80k/yr | 29 Jan | 30 Dec |
-| **AP** | [Jr Field Estimator](https://joinippo.com/listing/jr-field-estimator-ap-dd83a8) | Maryland | $40k–$48k/yr |  | 30 Dec |
-| **Skild AI** | [Enterprise Account Executive – Warehouse Robotics (North America)](https://joinippo.com/listing/enterprise-account-executive-warehouse-robotics-north-americ-skild-ai-725ad4) | San Mateo | $150k/yr |  | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Third Bridge** | [Associate, Client Services - July 2027 Start](https://joinippo.com/listing/associate-client-services-july-2027-start-third-bridge-9be67f) | Los Angeles | $96k–$127k/yr | 31 Dec |
+| **STARK Carpet** | [Junior Sales Associate](https://joinippo.com/listing/junior-sales-associate-stark-carpet-4d29da) | New York | $55k–$60k/yr | 31 Dec |
+| **VeeFriends** | [Junior Sales Associate (Residency)](https://joinippo.com/listing/junior-sales-associate-residency-veefriends-7f6a08) | New York | $35/hr | 31 Dec |
+| **TRV Collective** | [Immediate Hire: Customer Service Representative - Entry Level](https://joinippo.com/listing/immediate-hire-customer-service-representative-entry-level-trv-collective-c05445) | Livermore |  | 31 Dec |
+| **Tidewater Consulting** | [Business Development \| Entry Level Management](https://joinippo.com/listing/business-development-entry-level-management-tidewater-consulting-f3c6d8) | Johns Creek |  | 31 Dec |
 
 ### Software & IT
 
-Open now on ippo: [299 entry-level jobs](https://joinippo.com/us/fields/technology_software/entry_level), [14 new grad programs](https://joinippo.com/us/fields/technology_software/graduate_scheme).
+Open now on ippo: [370 entry-level jobs](https://joinippo.com/us/fields/technology_software/entry_level), [23 new grad programs](https://joinippo.com/us/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **mthree** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-mthree-32aa0c) | US-wide or remote | $61k–$67k/yr | 30 Dec |
-| **TransPerfect** | [Junior Frontend Engineer (Only Open in Myrtle Beach)](https://joinippo.com/listing/junior-frontend-engineer-only-open-in-myrtle-beach-transperfect-d6b56d) | South Carolina |  | 30 Dec |
-| **Perforce** | [Associate IT Support Engineer](https://joinippo.com/listing/associate-it-support-engineer-perforce-24083c) | Minneapolis | $51k–$60k/yr | 30 Dec |
-| **Skild AI** | [Robotics Software Engineer](https://joinippo.com/listing/robotics-software-engineer-skild-ai-217c83) | San Mateo | $100k–$300k/yr | 30 Dec |
-| **Evolver** | [GenAI Engineer (Python)](https://joinippo.com/listing/genai-engineer-python-evolver-045c5f) | Palo Alto, New York |  | 30 Dec |
+| **VivSoft Technologies** | [Junior Salesforce Developer](https://joinippo.com/listing/junior-salesforce-developer-vivsoft-technologies-e97565) | Herndon | $90k–$110k/yr | 31 Dec |
+| **Zotec Partners** | [Security Platform Engineer I – Splunk, Analytics & Automation](https://joinippo.com/listing/security-platform-engineer-i-splunk-analytics-and-automation-zotec-partners-431b3e) | Carmel |  | 31 Dec |
+| **Garner Health** | [Associate Software Engineer](https://joinippo.com/listing/associate-software-engineer-garner-health-1bbb18) | New York | $165k/yr | 31 Dec |
+| **Synectic Solutions** | [Software Engineer I](https://joinippo.com/listing/software-engineer-i-synectic-solutions-2e6b2d) | Norco | $38.29–$46.97/hr | 31 Dec |
+| **J. R. Martin & Associates** | [Client Associate](https://joinippo.com/listing/client-associate-j-r-martin-and-associates-40a844) | Redding | $20–$25/hr | 31 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [158 entry-level jobs](https://joinippo.com/us/fields/operations_supply_chain/entry_level), [19 new grad programs](https://joinippo.com/us/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [254 entry-level jobs](https://joinippo.com/us/fields/operations_supply_chain/entry_level), [30 new grad programs](https://joinippo.com/us/fields/operations_supply_chain/graduate_scheme).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Westinghouse** | [Junior Electrical Procurement Engineer](https://joinippo.com/listing/junior-electrical-procurement-engineer-westinghouse-5e7d14) | Rock Hill | $40–$45/hr | 30 Dec |
-| **Penske** | [Sales and Operations Management Trainee](https://joinippo.com/listing/sales-and-operations-management-trainee-penske-dd9ef1) | Bensalem |  | 30 Dec |
-| **Securitas Security Services** | [Entry Level Security Officer](https://joinippo.com/listing/entry-level-security-officer-securitas-security-services-e7a277) | Fostoria | $17/hr | 30 Dec |
-| **Ohio Valley Electric Corporation / Indiana - Kentucky Electric** | [Auxiliary Equipment Operator Jr. (Applicant Pool)](https://joinippo.com/listing/auxiliary-equipment-operator-jr-applicant-pool-ohio-valley-electric-corporation-indiana-ke-6249f5) | Kyger Creek |  | 30 Dec |
-| **Howmet Aerospace** | [Demasker Trainee 3rd Shift](https://joinippo.com/listing/demasker-trainee-3rd-shift-howmet-aerospace-1a85ac) | Branford |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Stratagen** | [Junior Management & Program Analyst (Top Secret Clearance Required)](https://joinippo.com/listing/junior-management-and-program-analyst-top-secret-clearance-r-stratagen-728bee) | Washington | $75k–$85k/yr |  | 31 Dec |
+| **Unlimited Technology** | [Entry Level Installation Technician](https://joinippo.com/listing/entry-level-installation-technician-unlimited-technology-023508) | Herndon |  |  | 31 Dec |
+| **Virginia Department of Social Services** | [Self-Sufficiency Specialist I](https://joinippo.com/listing/self-sufficiency-specialist-i-virginia-department-of-social-services-a83b60) | Boydton, Courtland |  | 11 Jan | 31 Dec |
+| **FLC Haus** | [Entry Level - Event Assistant](https://joinippo.com/listing/entry-level-event-assistant-flc-haus-f8af3b) | Orlando | $45k–$50k/yr |  | 31 Dec |
+| **Peak Trust Company** | [Administrative Assistant](https://joinippo.com/listing/administrative-assistant-peak-trust-company-577537) | Anchorage |  |  | 31 Dec |
 
 ### Healthcare
 
-Open now on ippo: [109 entry-level jobs](https://joinippo.com/us/fields/healthcare_nursing/entry_level), [2 new grad programs](https://joinippo.com/us/fields/healthcare_nursing/graduate_scheme).
+Open now on ippo: [150 entry-level jobs](https://joinippo.com/us/fields/healthcare_nursing/entry_level), [2 new grad programs](https://joinippo.com/us/fields/healthcare_nursing/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Veterinary Emergency Group (VEG)** | [October 2027 New ER Doctor Program: 2027 Graduates](https://joinippo.com/listing/october-2027-new-er-doctor-program-2027-graduates-veterinary-emergency-group-veg-36dc01) | US-wide or remote |  | 30 Dec |
-| **Nabi Health** | [Nabi Registered Dietitian – Early Career (Full-Time)](https://joinippo.com/listing/nabi-registered-dietitian-early-career-full-time-nabi-health-4760e3) | US-wide or remote | $62k–$69k/yr | 30 Dec |
-| **Parkview Health** | [Nursing Graduate](https://joinippo.com/listing/nursing-graduate-parkview-health-8878dd) | Fort Wayne |  | 30 Dec |
-| **Great Falls Hospital** | [New Grad Residency - PACU RN](https://joinippo.com/listing/new-grad-residency-pacu-rn-great-falls-hospital-21f11f) | Great Falls |  | 28 Dec |
-| **BAYADA Home Health Care** | [RN Nurse Residency Program \| New Grad](https://joinippo.com/listing/rn-nurse-residency-program-new-grad-minneapolis-bayada-home-health-care-ff9fb0) | Minneapolis | $35–$37/hr | 25 Dec |
+| **Cortex TBI** | [FTUSAZ122926-EEG Tech](https://joinippo.com/listing/ftusaz122926-eeg-tech-cortex-tbi-0bbbde) | Scottsdale, Dallas +1 more |  | 31 Dec |
+| **Golden State Orthopedics & Spine** | [Clinical Assistant](https://joinippo.com/listing/clinical-assistant-golden-state-orthopedics-and-spine-8117d6) | San Jose |  | 31 Dec |
+| **Bluestone Physician Services** | [Care Coordinator, LSW (MSHO)](https://joinippo.com/listing/care-coordinator-lsw-msho-bluestone-physician-services-d2ecf2) | Robbinsdale, New Hope +5 more | $65k–$75k/yr | 31 Dec |
+| **Whittier Health Network** | [New Grad Registered Nurse - Whittier Rehabilitation Hospital](https://joinippo.com/listing/new-grad-registered-nurse-whittier-rehabilitation-hospital-whittier-health-network-33dff7) | Bradford | $40–$42/hr | 31 Dec |
+| **Hera Women's Health** | [Certified Nurse Midwife](https://joinippo.com/listing/certified-nurse-midwife-hera-women-s-health-a31edd) | San Tan Valley |  | 31 Dec |
 
 ### Science & research
 
-Open now on ippo: [99 entry-level jobs](https://joinippo.com/us/fields/science_research/entry_level), [8 new grad programs](https://joinippo.com/us/fields/science_research/graduate_scheme).
+Open now on ippo: [123 entry-level jobs](https://joinippo.com/us/fields/science_research/entry_level), [9 new grad programs](https://joinippo.com/us/fields/science_research/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Natera** | [Lab Assistant I](https://joinippo.com/listing/lab-assistant-i-natera-cd271b) | Austin | $19–$21/hr |  | 31 Dec |
 | **Anthropic** | [Research Associate, Biology](https://joinippo.com/listing/research-associate-biology-anthropic-78d517) | San Francisco | $95k–$120k/yr |  | 30 Dec |
 | **Vir Biotechnology** | [Research Associate (Temporary)](https://joinippo.com/listing/research-associate-temporary-vir-biotechnology-f18cec) | San Francisco | $33–$41/hr |  | 30 Dec |
 | **Yerba Madre** | [Temporary R&D Assistant](https://joinippo.com/listing/temporary-r-and-d-assistant-yerba-madre-044862) | Oakland | $33.71–$34/hr |  | 30 Dec |
-| **Sherwin-Williams** | [June 2027 Leadership Development Program R&D- Bowling Green, KY](https://joinippo.com/listing/june-2027-leadership-development-program-r-and-d-bowling-gre-sherwin-williams-c465df) | Bowling Green |  | 15 Jan | 30 Dec |
-| **Skild AI** | [Research Scientist](https://joinippo.com/listing/research-scientist-skild-ai-475815) | San Mateo | $100k–$300k/yr |  | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [82 entry-level jobs](https://joinippo.com/us/fields/energy_environment/entry_level), [2 new grad programs](https://joinippo.com/us/fields/energy_environment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **AMT Engineering** | [Entry Level Civil Engineer - Water / Wastewater Engineering](https://joinippo.com/listing/entry-level-civil-engineer-water-wastewater-engineering-amt-engineering-a050ad) | Rockville |  | 30 Dec |
-| **NextEra Energy** | [Wind Technician III (Entry Level) in McCamey, TX](https://joinippo.com/listing/wind-technician-iii-entry-level-in-mccamey-tx-nextera-energy-8b4841) | McCamey |  | 30 Dec |
-| **WSP** | [Environmental Engineer/Scientist/Geologist (entry level)](https://joinippo.com/listing/environmental-engineer-scientist-geologist-entry-level-wsp-6a48e7) | New York | $73k–$81k/yr | 30 Dec |
-| **Arcadis** | [Entry Level Environmental Engineer](https://joinippo.com/listing/entry-level-environmental-engineer-arcadis-e0a5e4) | Butte | $61k–$91k/yr | 30 Dec |
-| **Simtra BioPharma Solutions** | [Quality Technician - Environmental Monitoring (weekend PM)](https://joinippo.com/listing/quality-technician-environmental-monitoring-weekend-pm-simtra-biopharma-solutions-d4fcd5) | Bloomington |  | 27 Dec |
+| **Sherwin-Williams** | [R&D- Associate Chemist, General Finishes](https://joinippo.com/listing/r-and-d-associate-chemist-general-finishes-sherwin-williams-26b0a3) | Minneapolis |  | 1 Jan | 30 Dec |
 
 ### Data & AI
 
-Open now on ippo: [77 entry-level jobs](https://joinippo.com/us/fields/data_analytics_ai/entry_level), [6 new grad programs](https://joinippo.com/us/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [101 entry-level jobs](https://joinippo.com/us/fields/data_analytics_ai/entry_level), [8 new grad programs](https://joinippo.com/us/fields/data_analytics_ai/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Prolific Academic** | [Junior Doctor - AI Research Participants - United States (Remote)](https://joinippo.com/listing/junior-doctor-ai-research-participants-united-states-remote-prolific-academic-501f85) | US-wide or remote | $130/hr | 30 Dec |
-| **TransPerfect** | [Sales Operations Associate, AI & Automation (Entry Level)](https://joinippo.com/listing/sales-operations-associate-ai-and-automation-entry-level-transperfect-0f1b21) | Austin, Columbus +13 more |  | 30 Dec |
-| **Spiralyze** | [Junior Analytics Specialist](https://joinippo.com/listing/junior-analytics-specialist-spiralyze-86880a) | Georgia |  | 30 Dec |
-| **Cognitiv** | [Software Engineer, ML Infrastructure (New Grad 2027)](https://joinippo.com/listing/software-engineer-ml-infrastructure-new-grad-2027-cognitiv-da3289) | San Mateo | $145k–$175k/yr | 30 Dec |
-| **Skild AI** | [Machine Learning Engineer, Reinforcement Learning](https://joinippo.com/listing/machine-learning-engineer-reinforcement-learning-skild-ai-4b07b3) | San Mateo | $100k–$300k/yr | 30 Dec |
+| **Axtria** | [Campus 2027: AI & Data Analyst](https://joinippo.com/listing/campus-2027-ai-and-data-analyst-axtria-829c6c) | Berkeley Heights | $70k–$90k/yr | 31 Dec |
+| **Studyfetch** | [AI Research Assistant — Machine Learning & AI](https://joinippo.com/listing/ai-research-assistant-machine-learning-and-ai-studyfetch-811601) | Beverly Hills | $35–$50/hr | 31 Dec |
+| **Avathon** | [Associate AI Engineer, Physical AI](https://joinippo.com/listing/associate-ai-engineer-physical-ai-avathon-1d8234) | Pleasanton | $110k–$130k/yr | 31 Dec |
+| **Pronghorn Initiative Holdings** | [Jr. Data Analyst](https://joinippo.com/listing/jr-data-analyst-pronghorn-initiative-holdings-3a6fb1) | Alpharetta |  | 31 Dec |
+| **Corva** | [Jr. Completions Data Analyst](https://joinippo.com/listing/jr-completions-data-analyst-corva-0ee43d) | Houston |  | 31 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [53 entry-level jobs](https://joinippo.com/us/fields/banking_investment/entry_level), [21 new grad programs](https://joinippo.com/us/fields/banking_investment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **JPMorgan Chase** | [2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory](https://joinippo.com/listing/2028-global-investment-banking-sophomore-analyst-program-lat-jpmorgan-chase-970f1d) | New York |  | 4 Jan | 30 Dec |
-| **Deeter Analytics** | [Junior Quantitative Researcher](https://joinippo.com/listing/junior-quantitative-researcher-deeter-analytics-329e0b) | US-wide or remote |  |  | 30 Dec |
-| **Mapletree** | [Associate, Portfolio Management, Student Housing (Based in Dallas)](https://joinippo.com/listing/associate-portfolio-management-student-housing-based-in-dall-mapletree-a43b48) | Dallas |  |  | 24 Dec |
-| **Nucor** | [Trader Development Program](https://joinippo.com/listing/trader-development-program-nucor-838087) | Cincinnati | $77k/yr |  | 24 Dec |
-| **WorldQuant** | [Junior Execution Trader](https://joinippo.com/listing/junior-execution-trader-worldquant-fc16fb) | New York | $125k–$150k/yr |  | 24 Dec |
-
-### Agriculture & veterinary
-
-Open now on ippo: [73 entry-level jobs](https://joinippo.com/us/fields/agriculture_veterinary/entry_level).
+Open now on ippo: [75 entry-level jobs](https://joinippo.com/us/fields/banking_investment/entry_level), [29 new grad programs](https://joinippo.com/us/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Western Veterinary Partners** | [Credentialed Veterinary Technician](https://joinippo.com/listing/credentialed-veterinary-technician-western-veterinary-partners-00df34) | Roseburg | $24–$28/hr | 30 Dec |
-| **Bond Vet** | [Associate Veterinarian - 2027 MADE Program](https://joinippo.com/listing/associate-veterinarian-2027-made-program-bond-vet-58dccb) | New York, Boston +5 more | $125k–$135k/yr | 28 Dec |
-| **Nestlé** | [Associate Technician Trainee, Animal Care](https://joinippo.com/listing/associate-technician-trainee-animal-care-nestle-fb1b0c) | St. Joseph | $44k–$58k/yr | 24 Dec |
-| **Vetcare** | [Associate Veterinarian- VetCare](https://joinippo.com/listing/associate-veterinarian-vetcare-vetcare-076630) | Jonesboro |  | 23 Dec |
-| **Lakefield Veterinary Group** | [Associate Veterinarian- Encanto Pet Clinic](https://joinippo.com/listing/associate-veterinarian-encanto-pet-clinic-lakefield-veterinary-group-460a53) | Tucson |  | 23 Dec |
-
-### Consulting
-
-Open now on ippo: [47 entry-level jobs](https://joinippo.com/us/fields/consulting_strategy/entry_level), [5 new grad programs](https://joinippo.com/us/fields/consulting_strategy/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Avencore** | [(Junior) Consultant (f/m/d)](https://joinippo.com/listing/junior-consultant-f-m-d-avencore-6cb06e) | New York |  |  | 30 Dec |
-| **AO Garcia Agency** | [Fully Remote - Benefits Leadership Trainee](https://joinippo.com/listing/fully-remote-benefits-leadership-trainee-aogarciaagency-05ce08) | Plainfield |  |  | 29 Dec |
-| **EliseAI** | [Growth Strategy Analyst, Future Platforms \| Housing](https://joinippo.com/listing/growth-strategy-analyst-future-platforms-housing-eliseai-e180a4) | New York | $100k–$140k/yr |  | 29 Dec |
-| **American Furniture Warehouse** | [Home Furnishings Consultant Trainee](https://joinippo.com/listing/home-furnishings-consultant-trainee-american-furniture-warehouse-587e29) | Conroe | $16/hr | 7 Jan | 26 Dec |
-| **WSP** | [Early Careers Assistant Acoustic Consultant](https://joinippo.com/listing/early-careers-assistant-acoustic-consultant-wsp-396636) | Arlington | $73k–$95k/yr |  | 23 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [45 entry-level jobs](https://joinippo.com/us/fields/insurance_actuarial/entry_level), [1 new grad program](https://joinippo.com/us/fields/insurance_actuarial/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Farmers Insurance** | [Insurance Sales Trainee](https://joinippo.com/listing/insurance-sales-trainee-farmers-insurance-d4dfcd) | Laingsburg |  | 30 Dec |
-| **AAA Northeast** | [Inside Sales Insurance Agent Trainee](https://joinippo.com/listing/inside-sales-insurance-agent-trainee-aaa-northeast-bfa878) | Rhode Island |  | 30 Dec |
-| **Foundation Risk Partners** | [Junior Insurance Risk Management Consultant](https://joinippo.com/listing/junior-insurance-risk-management-consultant-foundation-risk-partners-1749b7) | Ramsey | $80k–$100k/yr | 29 Dec |
-| **Integrated Specialty Coverages** | [Account Associate - Commercial Insurance](https://joinippo.com/listing/account-associate-commercial-insurance-integrated-specialty-coverages-80cf97) | California | $24–$30/hr | 28 Dec |
-| **EPIC Brokers** | [Insurance Account Support (Entry-Level)](https://joinippo.com/listing/insurance-account-support-entry-level-epic-brokers-d7670d) | Greenwood Village | $30.77–$38.46/hr | 24 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [35 entry-level jobs](https://joinippo.com/us/fields/accounting_finance/entry_level), [10 new grad programs](https://joinippo.com/us/fields/accounting_finance/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **MacKay** | [Accounts Payable Assistant](https://joinippo.com/listing/accounts-payable-assistant-mackay-aa2e69) | Vancouver | $24–$30/hr | 30 Dec |
-| **Wei, Wei & Co** | [Junior Tax Accountant (Entry-Level)](https://joinippo.com/listing/junior-tax-accountant-entry-level-wei-wei-and-co-aab3fb) | New York |  | 30 Dec |
-| **TeleSolv Consulting** | [Junior Financial/Acquisition Management Analyst](https://joinippo.com/listing/junior-financial-acquisition-management-analyst-telesolv-consulting-51be8c) | District of Columbia |  | 30 Dec |
-| **WealthBridge Financial Group** | [Financial Advisor Trainee](https://joinippo.com/listing/financial-advisor-trainee-wealthbridge-financial-group-4ec9f8) | New York |  | 29 Dec |
-| **Integrated Specialty Coverages** | [Accounts Receivable Analyst I](https://joinippo.com/listing/accounts-receivable-analyst-i-integrated-specialty-coverages-e7d9ec) | California | $24.76–$30.95/hr | 28 Dec |
-
-### Teaching & education
-
-Open now on ippo: [45 entry-level jobs](https://joinippo.com/us/fields/education_teaching/entry_level).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Odyssey School of Denver** | [Special Education Paraprofessional 1:1 (Primary Aged Student)](https://joinippo.com/listing/special-education-paraprofessional-1-1-primary-aged-student-odyssey-school-of-denver-0ed2b5) | Denver | $23/hr |  | 30 Dec |
-| **Leadership Pathway** | [The Waters Edge Church Student Ministry Residency](https://joinippo.com/listing/the-waters-edge-church-student-ministry-residency-omaha-ne-leadership-pathway-f5c219) | Omaha |  |  | 30 Dec |
-| **TeachMichigan** | [Early Career Educator Fellowship '27](https://joinippo.com/listing/early-career-educator-fellowship-27-teachmichigan-bfb1c7) | Michigan | $35k/yr | 12 Mar | 30 Dec |
-| **The Menta Education Group** | [Paraprofessional with Student Transport](https://joinippo.com/listing/paraprofessional-with-student-transport-the-menta-education-group-c12b81) | Gilman | $17.97–$27.06/hr |  | 30 Dec |
-| **Bridge to Enter Advanced Mathematics (BEAM)** | [Saturday Teaching Assistant (Part Time - BEAM Gateway)](https://joinippo.com/listing/saturday-teaching-assistant-part-time-beam-gateway-bridge-to-enter-advanced-mathematics-be-4c6e4b) | Los Angeles | $19/hr |  | 25 Dec |
+| **JPMorgan Chase** | [Investment Banking - Capital Markets - Junior Analyst](https://joinippo.com/listing/investment-banking-capital-markets-junior-analyst-jpmorgan-chase-ca7fcf) | New York |  | 31 Dec |
+| **Greentown Labs** | [Portfolio Development Associate](https://joinippo.com/listing/portfolio-development-associate-greentown-labs-b23086) | Somerville | $18/hr | 31 Dec |
+| **Mutual of Omaha Mortgage** | [Junior Mortgage Consultant](https://joinippo.com/listing/junior-mortgage-consultant-mutual-of-omaha-mortgage-3ba3ae) | Seven Hills |  | 31 Dec |
+| **Asian Americans for Equality** | [Junior Small Business Loan Underwriter](https://joinippo.com/listing/junior-small-business-loan-underwriter-asian-americans-for-equality-a63978) | New York | $40k–$55k/yr | 31 Dec |
+| **Marshall Wace** | [Quant Developer - Quant Associate Programme - 2027](https://joinippo.com/listing/quant-developer-quant-associate-programme-2027-marshall-wace-e9dc9a) | London |  | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [38 entry-level jobs](https://joinippo.com/us/fields/marketing_advertising_pr/entry_level), [3 new grad programs](https://joinippo.com/us/fields/marketing_advertising_pr/graduate_scheme).
+Open now on ippo: [94 entry-level jobs](https://joinippo.com/us/fields/marketing_advertising_pr/entry_level), [3 new grad programs](https://joinippo.com/us/fields/marketing_advertising_pr/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Whole Team Innovation** | [Entry Level Marketing and Sales Assistant](https://joinippo.com/listing/entry-level-marketing-and-sales-assistant-whole-team-innovation-d3176e) | Elmhurst | 31 Dec |
+| **Valiant-Management** | [Brand Ambassador (Entry Level)](https://joinippo.com/listing/brand-ambassador-entry-level-valiant-management-954afa) | Valley Stream | 31 Dec |
+| **TRV Collective** | [Entry-Level Team Leadership & Campaign Trainee](https://joinippo.com/listing/entry-level-team-leadership-and-campaign-trainee-trv-collective-a9c500) | Hayward | 31 Dec |
+| **Tidewater Consulting** | [Entry Level Communications](https://joinippo.com/listing/entry-level-communications-tidewater-consulting-c877f5) | Lawrenceville | 31 Dec |
+| **SZ** | [Brand Promotions Assistant – Entry-Level \| Paid Training](https://joinippo.com/listing/brand-promotions-assistant-entry-level-paid-training-sz-bfde33) | Sacramento | 31 Dec |
+
+### Energy & environment
+
+Open now on ippo: [91 entry-level jobs](https://joinippo.com/us/fields/energy_environment/entry_level), [3 new grad programs](https://joinippo.com/us/fields/energy_environment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Air Apps** | [Junior Social Media Associate](https://joinippo.com/listing/junior-social-media-associate-airapps-eda18e) | San Francisco | $55k–$60k/yr | 28 Dec |
-| **Scorpion Enterprises** | [Marketing Assistant](https://joinippo.com/listing/marketing-assistant-scorpion-enterprises-7e4bb6) | Las Vegas | $52k–$60k/yr | 25 Dec |
-| **Lionsgate** | [Jr. Editor, AV, Creative Marketing](https://joinippo.com/listing/jr-editor-av-creative-marketing-lionsgate-ecce03) | Santa Monica | $70k–$75k/yr | 24 Dec |
-| **Sourceability** | [Junior Digital Growth Associate](https://joinippo.com/listing/junior-digital-growth-associate-sourceability-0d0933) | US-wide or remote |  | 23 Dec |
-| **Lightspeed Systems** | [Student Safety Specialist (Content Reviewer) - Weekend Days, Part-Time](https://joinippo.com/listing/student-safety-specialist-content-reviewer-weekend-days-part-lightspeed-systems-8c4ba8) | Austin |  | 23 Dec |
+| **AIMRIGHT Testing & Engineering** | [Entry Level - Geotechnical/Environmental Driller’s Helper](https://joinippo.com/listing/entry-level-geotechnical-environmental-driller-s-helper-aimright-testing-and-engineering-dde4da) | Tulsa | $18–$26/hr | 31 Dec |
+| **AMT Engineering** | [Entry Level Civil Engineer - Water / Wastewater Engineering](https://joinippo.com/listing/entry-level-civil-engineer-water-wastewater-engineering-amt-engineering-a050ad) | Rockville |  | 30 Dec |
+| **NextEra Energy** | [Wind Technician III (Entry Level) in McCamey, TX](https://joinippo.com/listing/wind-technician-iii-entry-level-in-mccamey-tx-nextera-energy-8b4841) | McCamey |  | 30 Dec |
+| **LHi Group** | [Entry-Level Recruitment Consultant- Piper Maddox (Nuclear)- New York](https://joinippo.com/listing/entry-level-recruitment-consultant-piper-maddox-nuclear-new-lhi-group-61c9b3) | New York | $50k/yr | 30 Dec |
+| **L3Harris Technologies** | [Associate, Environmental Health Safety & Sustainability](https://joinippo.com/listing/associate-environmental-health-safety-and-sustainability-l3harris-technologies-f579d8) | Salt Lake City |  | 30 Dec |
 
-### Creative arts & design
+### Accounting & finance
 
-Open now on ippo: [32 entry-level jobs](https://joinippo.com/us/fields/creative_arts_design/entry_level), [4 new grad programs](https://joinippo.com/us/fields/creative_arts_design/graduate_scheme).
+Open now on ippo: [65 entry-level jobs](https://joinippo.com/us/fields/accounting_finance/entry_level), [14 new grad programs](https://joinippo.com/us/fields/accounting_finance/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Bionic Prosthetics and Orthotics** | [Finance & Accounting Associate](https://joinippo.com/listing/finance-and-accounting-associate-bionic-prosthetics-and-orthotics-a50fc9) | Merrillville | 31 Dec |
+| **SOPREMA** | [Accounts Payable Finance Associate](https://joinippo.com/listing/accounts-payable-finance-associate-soprema-cba497) | Wadsworth | 31 Dec |
+| **DARCARS Automotive Group** | [Financial Reporting Analyst](https://joinippo.com/listing/financial-reporting-analyst-darcars-automotive-group-c3a602) | Bethesda | 31 Dec |
+| **Robertson, Anschutz, Schneid, Crane & Partners, PLLC** | [Payroll and Benefits Assistant - Entry Level](https://joinippo.com/listing/payroll-and-benefits-assistant-entry-level-robertson-anschutz-schneid-crane-and-partners-p-5e8c9f) | Boca Raton | 31 Dec |
+| **Decision Technologies** | [Financial Analyst (Junior-Mid)](https://joinippo.com/listing/financial-analyst-junior-mid-decision-technologies-a09e41) | Arlington | 31 Dec |
+
+### Agriculture & veterinary
+
+Open now on ippo: [79 entry-level jobs](https://joinippo.com/us/fields/agriculture_veterinary/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Negativ Design** | [3D Motion Graphics Artist - Junior (Remote)](https://joinippo.com/listing/3d-motion-graphics-artist-junior-remote-negativ-design-6c3736) | Irvine |  | 30 Dec |
-| **CompTech Computer Technologies** | [Technical Illustrator, Jr.](https://joinippo.com/listing/technical-illustrator-jr-comptech-computer-technologies-5b5afc) | Warner Robins | $22.19/hr | 28 Dec |
-| **Allied Maker** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-allied-maker-b08ac6) | Glen Cove | $75k–$85k/yr | 28 Dec |
-| **Crunchyroll** | [Junior Graphic Designer, Crunchyroll Ecommerce](https://joinippo.com/listing/junior-graphic-designer-crunchyroll-ecommerce-crunchyroll-4d62ba) | Los Angeles | $65k–$80k/yr | 24 Dec |
-| **tarte cosmetics** | [Junior Digital Designer](https://joinippo.com/listing/junior-digital-designer-tarte-cosmetics-0f9a6a) | New York | $66k–$67k/yr | 24 Dec |
+| **VetnCare** | [New Graduate Veterinarian](https://joinippo.com/listing/new-graduate-veterinarian-vetncare-5ad1ff) | Castro Valley | $160k/yr | 31 Dec |
+| **Ethos Veterinary Health** | [Veterinary Assistant Trainee](https://joinippo.com/listing/veterinary-assistant-trainee-ethos-veterinary-health-c8429b) | Tacoma | $18–$20/hr | 31 Dec |
+| **Western Veterinary Partners** | [Credentialed Veterinary Technician](https://joinippo.com/listing/credentialed-veterinary-technician-western-veterinary-partners-00df34) | Roseburg | $24–$28/hr | 30 Dec |
+| **Bond Vet** | [Associate Veterinarian - 2027 MADE Program](https://joinippo.com/listing/associate-veterinarian-2027-made-program-bond-vet-58dccb) | New York, Boston +6 more | $125k–$135k/yr | 28 Dec |
+| **Nestlé** | [Associate Technician Trainee, Animal Care](https://joinippo.com/listing/associate-technician-trainee-animal-care-nestle-fb1b0c) | St. Joseph | $44k–$58k/yr | 24 Dec |
+
+### Consulting
+
+Open now on ippo: [55 entry-level jobs](https://joinippo.com/us/fields/consulting_strategy/entry_level), [5 new grad programs](https://joinippo.com/us/fields/consulting_strategy/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Pondurance** | [Junior Incident Response Consultant - Hybrid](https://joinippo.com/listing/junior-incident-response-consultant-hybrid-pondurance-c33887) | McLean | $85k–$92k/yr | 31 Dec |
+| **AIL** | [Virtual Consultant Entry Level](https://joinippo.com/listing/virtual-consultant-entry-level-ail-9542ad) | Indianapolis |  | 31 Dec |
+| **Kroll** | [Analyst, Valuation Services](https://joinippo.com/listing/analyst-valuation-services-kroll-6a7fad) | Atlanta | $60k–$90k/yr | 30 Dec |
+| **Financial Technology Partners** | [2027 July Strategic Insights Full Time Analyst](https://joinippo.com/listing/2027-july-strategic-insights-full-time-analyst-san-francisco-financial-technology-partners-598030) | San Francisco | $100k/yr | 30 Dec |
+| **Oracle** | [Associate Clinical Consultant](https://joinippo.com/listing/associate-clinical-consultant-oracle-ee3baa) | Fort Atkinson | $25.82–$50.43/hr | 30 Dec |
 
 ### Construction & property
 
-Open now on ippo: [35 entry-level jobs](https://joinippo.com/us/fields/construction_property/entry_level), [1 new grad program](https://joinippo.com/us/fields/construction_property/graduate_scheme).
+Open now on ippo: [57 entry-level jobs](https://joinippo.com/us/fields/construction_property/entry_level), [1 new grad program](https://joinippo.com/us/fields/construction_property/graduate_scheme).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Hawthorne Residential Partners** | [Maintenance Technician I](https://joinippo.com/listing/maintenance-technician-i-hawthorne-residential-partners-5fc419) | Louisiana |  | 30 Dec |
-| **WSP** | [Construction Inspector Trainee](https://joinippo.com/listing/construction-inspector-trainee-wsp-e76cc3) | Asheville |  | 30 Dec |
-| **Pike Corporation** | [Groundman - Underground-UG (Laurens Co-op)](https://joinippo.com/listing/groundman-underground-ug-laurens-co-op-pike-corporation-c28459) | Woodruff | 4 Jan | 30 Dec |
-| **Gardiner and Theobald** | [Graduate Assistant Surveyor (Cost Management) - US Based](https://joinippo.com/listing/graduate-assistant-surveyor-cost-management-us-based-gardiner-and-theobald-bbde08) | New York | 31 Dec | 30 Dec |
-| **Cleveland Construction** | [Construction Technology Analyst](https://joinippo.com/listing/construction-technology-analyst-clevelandconstruction-3bf0c7) | Mentor |  | 25 Dec |
+| **Tolunay-Wong Engineers** | [Entry Level Construction Materials Testing Technician](https://joinippo.com/listing/entry-level-construction-materials-testing-technician-tolunay-wong-engineers-93704c) | Cedar Creek |  | 31 Dec |
+| **Lucayan Technology Solutions** | [Junior Windows Application Administrator (Night Shift)](https://joinippo.com/listing/junior-windows-application-administrator-night-shift-lucayan-technology-solutions-6487a9) | US-wide or remote |  | 31 Dec |
+| **King Surveyors** | [Entry Level Land Surveyors](https://joinippo.com/listing/entry-level-land-surveyors-king-surveyors-a983a0) | Windsor | $18–$23/hr | 31 Dec |
+| **AIMRIGHT Testing & Engineering** | [Entry-Level - Construction Materials Testing Technician Trainee](https://joinippo.com/listing/entry-level-construction-materials-testing-technician-traine-aimright-testing-and-engineer-f83b29) | Tulsa | $21–$23/hr | 31 Dec |
+| **Martek Global Services** | [Jr. Real Estate Analyst](https://joinippo.com/listing/jr-real-estate-analyst-fort-worth-tx-martek-global-services-f6db7c) | Fort Worth | $45k–$50k/yr | 31 Dec |
+
+### Teaching & education
+
+Open now on ippo: [55 entry-level jobs](https://joinippo.com/us/fields/education_teaching/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **TRV Collective** | [Entry-Level Event Assistant \| Immediate Hire \| Paid Training](https://joinippo.com/listing/entry-level-event-assistant-immediate-hire-paid-training-trv-collective-c81733) | Livermore |  | 31 Dec |
+| **SZ** | [Entry-Level Business Associate – No Experience Required \| Paid Training & Career Growth](https://joinippo.com/listing/entry-level-business-associate-no-experience-required-paid-t-sz-0243ed) | Citrus Heights |  | 31 Dec |
+| **Go4** | [Athletic Trainer - Dakota County Technical College](https://joinippo.com/listing/athletic-trainer-dakota-county-technical-college-go4-c6578d) | Rosemount | $45–$60/hr | 31 Dec |
+| **Bethel University** | [Tutor (Undergraduate)](https://joinippo.com/listing/tutor-undergraduate-bethel-university-26e7d3) | St. Paul |  | 31 Dec |
+| **IB Collective Co** | [Customer Service Representative - Entry Level \| Paid Training \| Immediate Hiring](https://joinippo.com/listing/customer-service-representative-entry-level-paid-training-im-ib-collective-co-735c0a) | Caldwell |  | 31 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [32 entry-level jobs](https://joinippo.com/us/fields/hr_recruitment/entry_level), [2 new grad programs](https://joinippo.com/us/fields/hr_recruitment/graduate_scheme).
+Open now on ippo: [50 entry-level jobs](https://joinippo.com/us/fields/hr_recruitment/entry_level), [4 new grad programs](https://joinippo.com/us/fields/hr_recruitment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Geoprobe Systems®** | [HR Assistant](https://joinippo.com/listing/hr-assistant-geoprobe-systems-d09120) | Kansas |  | 29 Dec |
-| **Basis AI** | [Recruiting Associate](https://joinippo.com/listing/recruiting-associate-basis-ai-ce2154) | New York |  | 29 Dec |
-| **ST Engineering** | [Aviation Assembler (Entry-Level, $20/hr)](https://joinippo.com/listing/aviation-assembler-entry-level-20-hr-st-engineering-ce3f9e) | Baltimore | $20/hr | 24 Dec |
-| **FORVIA Faurecia** | [HR Leadership Development Program](https://joinippo.com/listing/hr-leadership-development-program-forvia-faurecia-ed6428) | Auburn Hills |  | 24 Dec |
-| **Westinghouse** | [HR Generalist - Early Career Leadership Development Program](https://joinippo.com/listing/hr-generalist-early-career-leadership-development-program-westinghouse-c66836) | Hopkins | $75k/yr | 24 Dec |
+| **Empiric** | [Entry-Level Recruitment Consultant](https://joinippo.com/listing/entry-level-recruitment-consultant-empiric-cd13d3) | New York |  | 31 Dec |
+| **Crisp Recruit** | [Administrative Assistant](https://joinippo.com/listing/administrative-assistant-crisp-recruit-2d1dfa) | Jacksonville |  | 31 Dec |
+| **AmeriPro Roofing** | [Recruiting Specialist](https://joinippo.com/listing/recruiting-specialist-ameripro-roofing-293689) | Downers Grove | $25–$35/hr | 31 Dec |
+| **Ivo** | [Talent Coordinator](https://joinippo.com/listing/talent-coordinator-ivo-3c5da9) | San Francisco |  | 31 Dec |
+| **Boom Technology** | [Turbomachinery Engineer (Early Career, Exceptional Talent)](https://joinippo.com/listing/turbomachinery-engineer-early-career-exceptional-talent-boom-technology-247841) | Denver | $95k–$128k/yr | 31 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [45 entry-level jobs](https://joinippo.com/us/fields/insurance_actuarial/entry_level), [7 new grad programs](https://joinippo.com/us/fields/insurance_actuarial/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Marsh McLennan** | [Insurance Agency Associate - Early Career Program](https://joinippo.com/listing/insurance-agency-associate-early-career-program-marsh-mclennan-c8010f) | Chesterfield, Overland Park |  | 31 Dec |
+| **AO Platinum Agency** | [Entry-Level Insurance Agent – Remote Sales](https://joinippo.com/listing/entry-level-insurance-agent-remote-sales-ao-platinum-agency-e0178c) | Miami |  | 31 Dec |
+| **Rue Insurance** | [Small Business Insurance Placement Specialist](https://joinippo.com/listing/small-business-insurance-placement-specialist-rue-insurance-4e4ffe) | Hamilton | $55k–$80k/yr | 31 Dec |
+| **AIL** | [Work-From-Home Insurance Client Advisor – Entry Level](https://joinippo.com/listing/work-from-home-insurance-client-advisor-entry-level-ail-4743a4) | San Antonio |  | 31 Dec |
+| **Oklahoma Farm Bureau Insurance Company** | [Property Adjuster Trainee - OKC](https://joinippo.com/listing/property-adjuster-trainee-okc-oklahoma-farm-bureau-insurance-company-c5a763) | Oklahoma City | $50k/yr | 31 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [40 entry-level jobs](https://joinippo.com/us/fields/creative_arts_design/entry_level), [5 new grad programs](https://joinippo.com/us/fields/creative_arts_design/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Koddi** | [Associate UI/UX Product Designer](https://joinippo.com/listing/associate-ui-ux-product-designer-koddi-fa2ade) | Fort Worth |  | 31 Dec |
+| **Jackson Spalding** | [Junior Designer](https://joinippo.com/listing/junior-designer-jackson-spalding-4b9d0b) | Atlanta |  | 31 Dec |
+| **Burlebo** | [Junior Designer, Apparel](https://joinippo.com/listing/junior-designer-apparel-burlebo-10c012) | Austin |  | 31 Dec |
+| **Concord USA** | [Junior UX Researcher](https://joinippo.com/listing/junior-ux-researcher-concord-usa-9c65a5) | Tucson | $40–$50/hr | 31 Dec |
+| **Nalley Consulting** | [Graphic Designer - Jr](https://joinippo.com/listing/graphic-designer-jr-nalley-consulting-7e5510) | Camp Smith |  | 31 Dec |
+
+### Law
+
+Open now on ippo: [34 entry-level jobs](https://joinippo.com/us/fields/law/entry_level), [5 new grad programs](https://joinippo.com/us/fields/law/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Whiteman Osterman & Hanna** | [Legal Secretary - Entry Level](https://joinippo.com/listing/legal-secretary-entry-level-whiteman-osterman-and-hanna-2986f6) | Albany | $23.63/hr | 31 Dec |
+| **TEL Staffing & HR** | [People Compliance Specialist I](https://joinippo.com/listing/people-compliance-specialist-i-tel-staffing-and-hr-f525c3) | Savannah | $28–$29/hr | 31 Dec |
+| **Robertson, Anschutz, Schneid, Crane & Partners, PLLC** | [Legal Assistant - Bankruptcy](https://joinippo.com/listing/legal-assistant-bankruptcy-robertson-anschutz-schneid-crane-and-partners-pllc-b0b0d6) | Boca Raton |  | 31 Dec |
+| **Alger** | [Junior Compliance Officer](https://joinippo.com/listing/junior-compliance-officer-alger-baef51) | New York | $80k–$100k/yr | 31 Dec |
+| **DYADlaw, P.C.** | [Junior Associate Attorney - Immigration](https://joinippo.com/listing/junior-associate-attorney-immigration-dyadlaw-p-c-24365d) | Vista | $85k–$110k/yr | 31 Dec |
 
 ### Psychology & social care
 
-Open now on ippo: [27 entry-level jobs](https://joinippo.com/us/fields/psychology_social_care/entry_level).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Crestwood Behavioral Health** | [Recovery Coach \| Entry-Level Mental Health Aide](https://joinippo.com/listing/recovery-coach-entry-level-mental-health-aide-crestwood-behavioral-health-94f3cf) | Santa Barbara | $23/hr |  | 30 Dec |
-| **UT Health San Antonio** | [Mental Health Therapist Intern (Fort Hood)](https://joinippo.com/listing/mental-health-therapist-intern-fort-hood-ut-health-san-antonio-b787df) | San Antonio |  | 21 Jan | 23 Dec |
-| **Arlington County VA** | [Foster Care Social Worker (Bilingual) (Trainee Eligible)](https://joinippo.com/listing/foster-care-social-worker-bilingual-trainee-eligible-arlington-county-va-5486ac) | Arlington |  | 8 Jan | 20 Dec |
-| **Brave Health** | [Registered Mental Health Counselor Intern (RMHCI) - Remote - Spanish Speaking](https://joinippo.com/listing/registered-mental-health-counselor-intern-rmhci-remote-spani-bravehealth-8f4913) | Florida | $55k–$57k/yr |  | 19 Dec |
-
-### Pharma & biotech
-
-Open now on ippo: [24 entry-level jobs](https://joinippo.com/us/fields/pharma_biotech/entry_level).
+Open now on ippo: [33 entry-level jobs](https://joinippo.com/us/fields/psychology_social_care/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Headlands Research** | [Clinical Research Assistant](https://joinippo.com/listing/clinical-research-assistant-headlands-research-ccbf81) | California | $22–$25/hr | 26 Dec |
-| **Scismic** | [Research Associate, In Vivo Pharmacology](https://joinippo.com/listing/research-associate-in-vivo-pharmacology-scismic-7d62d7) | Cambridge |  | 21 Dec |
-| **LifeStance Health** | [Community Based Therapist - Master's Graduate](https://joinippo.com/listing/community-based-therapist-master-s-graduate-lifestance-health-924428) | Minneapolis | $55k–$70k/yr | 21 Dec |
-| **Corcept Therapeutics** | [Clinical Trial Assistant I](https://joinippo.com/listing/clinical-trial-assistant-i-corcept-therapeutics-791e0b) | Redwood City | $84k–$105k/yr | 20 Dec |
-| **UCSF** | [Jr. Ophthalmic Technician](https://joinippo.com/listing/jr-ophthalmic-technician-ucsf-9dfa32) | San Francisco |  | 20 Dec |
-
-### Law
-
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/us/fields/law/entry_level), [4 new grad programs](https://joinippo.com/us/fields/law/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Jerry.ai** | [Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)](https://joinippo.com/listing/associate-counsel-commercial-and-regulatory-growth-stage-tec-jerry-ai-42cd67) | Chicago, Arlington +4 more | $105k–$150k/yr | 25 Dec |
-| **TechnipFMC** | [Legal Commercial & Contracts Graduate](https://joinippo.com/listing/legal-commercial-and-contracts-graduate-technipfmc-8f919b) | Houston |  | 24 Dec |
-| **Global Lending Services** | [Entry Level Corporate Counsel](https://joinippo.com/listing/corporate-counsel-ii-global-lending-services-270bbd) | Greenville |  | 24 Dec |
-| **Fora Financial** | [Junior Litigation Counsel](https://joinippo.com/listing/junior-litigation-counsel-fora-financial-f1feaf) | New York | $90k–$100k/yr | 24 Dec |
-| **Financial Technology Partners** | [Jr. Paralegal - Compliance & Litigation](https://joinippo.com/listing/jr-paralegal-compliance-and-litigation-financial-technology-partners-022ac2) | New York | $68k/yr | 24 Dec |
-
-### Cyber security
-
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/us/fields/cyber_security/entry_level), [1 new grad program](https://joinippo.com/us/fields/cyber_security/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **SMX** | [Cloud Cybersecurity Information System Security Officer (ISSO) - Junior (5917)](https://joinippo.com/listing/cloud-cybersecurity-information-system-security-officer-isso-smx-d10111) | Maryland | $78k–$130k/yr | 5 Mar | 28 Dec |
-| **AGE Solutions** | [Security Control Assessor, Jr](https://joinippo.com/listing/security-control-assessor-jr-age-solutions-de5113) | Alexandria, Chambersburg +1 more | $60k/yr |  | 27 Dec |
-| **True Zero Technologies** | [Cyber Defense Incident Responders - Jr. (R-00269)](https://joinippo.com/listing/cyber-defense-incident-responders-jr-r-00269-true-zero-technologies-717aac) | Washington |  |  | 21 Dec |
-| **PingWind** | [Junior Systems Administrator](https://joinippo.com/listing/junior-systems-administrator-pingwind-80eb90) | US-wide or remote | $63k–$88k/yr |  | 21 Dec |
-| **Pluralsight** | [Cybersecurity, Incident Response & Hands-On Training Contract IT Instructor (Onsite and virtual live classes)](https://joinippo.com/listing/cybersecurity-incident-response-and-hands-on-training-contra-pluralsight-0a6235) | US-wide or remote |  |  | 21 Dec |
-
-### Media & journalism
-
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/us/fields/media_journalism_publishing/entry_level), [1 new grad program](https://joinippo.com/us/fields/media_journalism_publishing/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Farmers Insurance** | [Agent Trainee](https://joinippo.com/listing/agent-trainee-farmers-insurance-12ca6f) | Kalamazoo |  | 30 Dec |
-| **CompTech Computer Technologies** | [Technical Writer/ Editor, Jr.](https://joinippo.com/listing/technical-writer-editor-jr-comptech-computer-technologies-e17225) | Warner Robins | $20.32/hr | 28 Dec |
-| **Crossmedia** | [Assistant Buyer, Integrated Media Investment](https://joinippo.com/listing/assistant-buyer-integrated-media-investment-crossmedia-e5b962) | New York | $47k–$50k/yr | 26 Dec |
-| **Christ Fellowship** | [Jr. Producer](https://joinippo.com/listing/jr-producer-christ-fellowship-619d0f) | Palm Beach Gardens |  | 24 Dec |
-| **Deploy (AI models)** | [Analyst, Media & Sports](https://joinippo.com/listing/analyst-media-and-sports-hive-3be2d2) | San Francisco | $60k–$85k/yr | 21 Dec |
-
-### Public sector & policy
-
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/us/fields/public_sector_policy/entry_level).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Global Dimensions** | [Junior Open Source Intelligence (OSINT) Analyst](https://joinippo.com/listing/junior-open-source-intelligence-osint-analyst-global-dimensions-b7896d) | Quantico |  |  | 30 Dec |
-| **Riverlane** | [Quantum Scientist, Government Programs (QEC)](https://joinippo.com/listing/quantum-scientist-government-programs-qec-riverlane-357e18) | College Park, Maryland | $120k–$175k/yr |  | 30 Dec |
-| **The AI Policy Network** | [Junior Associate](https://joinippo.com/listing/junior-associate-the-ai-policy-network-6153d9) | District of Columbia, Washington | $55k–$75k/yr |  | 28 Dec |
-| **State of Illinois** | [DOC Joliet Treatment Center Security Unit Corrections Treatment Officer Trainee](https://joinippo.com/listing/doc-joliet-treatment-center-security-unit-corrections-treatm-state-of-illinois-da774f) | Joliet |  | 30 Jun | 24 Dec |
-| **Analytic Services** | [Junior All-Source Counterterrorism Intelligence Analyst](https://joinippo.com/listing/junior-all-source-counterterrorism-intelligence-analyst-analytic-services-bb98fe) | Arlington, Virginia | $69k–$100k/yr |  | 22 Dec |
+| **Cortica** | [Entry Level Behavioral Specialist (Paid Training)](https://joinippo.com/listing/entry-level-behavioral-specialist-paid-training-cortica-77860e) | Glendale | $20.87–$28/hr | 31 Dec |
+| **THE BLACK COLLABORATIVE INC C/O RACIAL AND HEALTH EQUITY** | [Youth Program Assistant](https://joinippo.com/listing/youth-program-assistant-the-black-collaborative-inc-c-o-racial-and-health-equity-9588e3) | Cincinnati | $12/hr | 31 Dec |
+| **Crestwood Behavioral Health** | [Recovery Coach \| Entry-Level Mental Health Aide](https://joinippo.com/listing/recovery-coach-entry-level-mental-health-aide-crestwood-behavioral-health-c97f40) | Fallbrook | $23–$24.17/hr | 30 Dec |
+| **Arlington Public Schools** | [X26/27Youth Development Assistant I-Pooled Position (Extended Day)](https://joinippo.com/listing/x26-27youth-development-assistant-i-pooled-position-extended-arlington-public-schools-75b47c) | Arlington | $21.55–$32.34/hr | 30 Dec |
+| **WestCoast Children's Clinic** | [Mental Health Clinician for High-Risk Youth](https://joinippo.com/listing/mental-health-clinician-for-high-risk-youth-westcoast-children-s-clinic-cd3986) | Oakland | $82k/yr | 24 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/us/fields/retail_fmcg_hospitality/entry_level).
+Open now on ippo: [27 entry-level jobs](https://joinippo.com/us/fields/retail_fmcg_hospitality/entry_level), [1 new grad program](https://joinippo.com/us/fields/retail_fmcg_hospitality/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Romantix** | [Junior Buyer-Full Time (This is NOT a remote position)](https://joinippo.com/listing/junior-buyer-full-time-this-is-not-a-remote-position-romantix-dbb28a) | Denver | $50k–$60k/yr | 31 Dec |
+| **Albertsons Companies** | [Front End Entry Level](https://joinippo.com/listing/front-end-entry-level-albertsons-companies-9ad3e3) | Roseville, Oakley +18 more |  | 31 Dec |
+| **Mr C Coconut Grove** | [Junior Sous Chef - Banquets](https://joinippo.com/listing/junior-sous-chef-banquets-mr-c-coconut-grove-8f0660) | Miami |  | 31 Dec |
 | **Princess Cruises** | [Jr Waiter (Japanese Speaking)](https://joinippo.com/listing/jr-waiter-japanese-speaking-princess-cruises-2181e0) | New York |  | 30 Dec |
-| **BCD Travel** | [Travel Consultant Trainee](https://joinippo.com/listing/travel-consultant-trainee-bcd-travel-4f7946) | US-wide or remote | $20–$21/hr | 30 Dec |
-| **Aramark** | [Student Jobs - Ole Miss Hospitality - Univ. of Mississippi](https://joinippo.com/listing/student-jobs-ole-miss-hospitality-univ-of-mississippi-aramark-f78375) | Oxford |  | 30 Dec |
-| **SpaceX** | [Jr. Sous Chef - Temporary](https://joinippo.com/listing/jr-sous-chef-temporary-starbase-spacex-5d969f) | Starbase, Brownsville |  | 22 Dec |
-| **Think Academy US** | [Part-Time Events Assistant](https://joinippo.com/listing/part-time-events-assistant-think-academy-us-8e6ecb) | San Jose |  | 20 Dec |
+| **Short Story** | [Sample Coordinator](https://joinippo.com/listing/sample-coordinator-short-story-b38ce5) | San Francisco | $22–$25/hr | 30 Dec |
 
-### Charity & NGO
+### Cyber security
 
-Open now on ippo: [8 entry-level jobs](https://joinippo.com/us/fields/charity_ngo/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Donor Development Strategies** | [Entry Level Nonprofit Canvasser for PBS & NPR - $20/hr](https://joinippo.com/listing/entry-level-nonprofit-canvasser-for-pbs-and-npr-20-hr-donor-development-strategies-8a6bdb) | Boston | $20/hr | 19 Dec |
-
-## United Kingdom: graduate and entry-level jobs
-
-The newest in each field. [More, with internships and jobs asking for 1 to 5 years](united-kingdom.md)
-
-### Law
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/law/entry_level), [344 graduate schemes](https://joinippo.com/uk/fields/law/graduate_scheme).
+Open now on ippo: [24 entry-level jobs](https://joinippo.com/us/fields/cyber_security/entry_level), [3 new grad programs](https://joinippo.com/us/fields/cyber_security/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **APTNEXUS** | [Project Coordinator (Cybersecurity Compliance)](https://joinippo.com/listing/project-coordinator-cybersecurity-compliance-aptnexus-bb9a56) | Washington | $52k–$70k/yr |  | 31 Dec |
+| **DT Professional Services** | [Junior System Administrator](https://joinippo.com/listing/junior-system-administrator-dt-professional-services-ba0c4d) | Norco | $33.24/hr |  | 31 Dec |
+| **The Newberry Group** | [Junior Security Control Assessor](https://joinippo.com/listing/junior-security-control-assessor-the-newberry-group-b5afd3) | Fort Meade | $60k–$74k/yr |  | 31 Dec |
+| **Anduril Industries** | [Associate Systems Security Engineer, Program Protection](https://joinippo.com/listing/associate-systems-security-engineer-program-protection-anduril-industries-731b8c) | Costa Mesa | $117k–$154k/yr |  | 30 Dec |
+| **DTCC** | [Cyber Security Risk Analyst \[2027 EDGE Program\]](https://joinippo.com/listing/cyber-security-risk-analyst-2027-edge-program-dtcc-59f6fd) | Jersey City, Tampa |  | 31 Jan | 30 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [27 entry-level jobs](https://joinippo.com/us/fields/pharma_biotech/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Omega Medical Imaging** | [Medical Device Sales Trainee – Interventional X-Ray](https://joinippo.com/listing/medical-device-sales-trainee-interventional-x-ray-omega-medical-imaging-7af7ea) | Sanford |  | 31 Dec |
+| **Adams Clinical** | [Clinical Research Assistant](https://joinippo.com/listing/clinical-research-assistant-adams-clinical-442b9b) | Watertown, Philadelphia +4 more | $24–$26.92/hr | 30 Dec |
+| **Remedy Robotics** | [Clinical Research Coordinator](https://joinippo.com/listing/clinical-research-coordinator-remedy-robotics-b8c213) | San Francisco |  | 30 Dec |
+| **LHi Group** | [Entry Level Recruitment Consultant – SciPro (Pharmaceuticals and Biotech)](https://joinippo.com/listing/entry-level-recruitment-consultant-scipro-pharmaceuticals-an-lhi-group-30e5cf) | New York | $50k/yr | 30 Dec |
+| **Headlands Research** | [Clinical Research Assistant](https://joinippo.com/listing/clinical-research-assistant-headlands-research-ccbf81) | Rolling Hills Estates | $22–$25/hr | 26 Dec |
+
+### Media & journalism
+
+Open now on ippo: [23 entry-level jobs](https://joinippo.com/us/fields/media_journalism_publishing/entry_level), [1 new grad program](https://joinippo.com/us/fields/media_journalism_publishing/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Hart** | [Programmatic & Digital Media Coordinator](https://joinippo.com/listing/programmatic-and-digital-media-coordinator-hart-30196b) | Detroit, Columbus +1 more |  | 31 Dec |
+| **Chat Sports** | [Junior Video Producer - NFL Shows on YouTube](https://joinippo.com/listing/junior-video-producer-nfl-shows-on-youtube-chat-sports-66fd0a) | Dallas |  | 31 Dec |
+| **Farmers Insurance** | [Agent Trainee](https://joinippo.com/listing/agent-trainee-farmers-insurance-12ca6f) | Kalamazoo |  | 30 Dec |
+| **CompTech Computer Technologies** | [Technical Writer/ Editor, Jr.](https://joinippo.com/listing/technical-writer-editor-jr-comptech-computer-technologies-e17225) | Warner Robins | $20.32/hr | 28 Dec |
+| **Crossmedia** | [Assistant Buyer, Integrated Media Investment](https://joinippo.com/listing/assistant-buyer-integrated-media-investment-crossmedia-e5b962) | New York | $47k–$50k/yr | 26 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [21 entry-level jobs](https://joinippo.com/us/fields/public_sector_policy/entry_level).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Winterthur Museum, Garden & Library** | [Public Safety Officer Full-Time](https://joinippo.com/listing/public-safety-officer-full-time-winterthur-museum-garden-and-library-57ce7b) | Winterthur | $15.25–$16/hr |  | 31 Dec |
+| **Office of the Director of National Intelligence** | [Investigative Analyst](https://joinippo.com/listing/investigative-analyst-office-of-the-director-of-national-intelligence-15ffcc) | McLean | $58k–$75k/yr | 13 Sept | 30 Dec |
+| **Global Dimensions** | [Junior Open Source Intelligence (OSINT) Analyst](https://joinippo.com/listing/junior-open-source-intelligence-osint-analyst-global-dimensions-b7896d) | Quantico |  |  | 30 Dec |
+| **Riverlane** | [Quantum Scientist, Government Programs (QEC)](https://joinippo.com/listing/quantum-scientist-government-programs-qec-riverlane-357e18) | College Park | $120k–$175k/yr |  | 30 Dec |
+| **The AI Policy Network** | [Junior Associate](https://joinippo.com/listing/junior-associate-the-ai-policy-network-6153d9) | Washington | $55k–$75k/yr |  | 28 Dec |
+
+### Charity & NGO
+
+Open now on ippo: [20 entry-level jobs](https://joinippo.com/us/fields/charity_ngo/entry_level).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **TRV Collective** | [Nonprofit Campaign Development Assistant - Entry Level](https://joinippo.com/listing/nonprofit-campaign-development-assistant-entry-level-trv-collective-9ac57f) | Livermore |  | 31 Dec |
+| **SZ** | [Charity Events & Fundraising Assistant - Entry Level](https://joinippo.com/listing/charity-events-and-fundraising-assistant-entry-level-sz-6fb726) | Elk Grove |  | 31 Dec |
+| **Global Events Marketing** | [Charity Event Assistant - Immediate Opening - Paid Training](https://joinippo.com/listing/charity-event-assistant-immediate-opening-paid-training-global-events-marketing-7b6fb0) | Oxen Hill |  | 31 Dec |
+| **IB Collective Co** | [Charity Events & Fundraising Assistant – Entry Level \| Paid Training](https://joinippo.com/listing/charity-events-and-fundraising-assistant-entry-level-paid-tr-ib-collective-co-96b076) | Boise |  | 31 Dec |
+| **Girls on the Run** | [Girls on the Run Snohomish County: Fund Development Coordinator](https://joinippo.com/listing/girls-on-the-run-snohomish-county-fund-development-coordinat-girls-on-the-run-02402d) | Washington | 8 Jan | 30 Dec |
+
+## United Kingdom: graduate and entry-level jobs
+
+The newest in each field. [More, with internships and jobs for 1 to 5 years of experience](united-kingdom.md)
+
+### Law
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/law/entry_level), [344 graduate schemes](https://joinippo.com/uk/fields/law/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Davies** | [Assistant File Handler](https://joinippo.com/listing/assistant-file-handler-davies-1996d8) | Bolton, Birmingham +1 more |  |  | 30 Dec |
 | **Essar Oil UK** | [Trainee Legal Counsel](https://joinippo.com/listing/trainee-legal-counsel-essar-oil-uk-961631) | Ellesmere Port |  | 9 Feb | 24 Dec |
 | **Civil Aviation Authority** | [Graduate - Legal](https://joinippo.com/listing/graduate-legal-civil-aviation-authority-b20b37) | London | £31k/yr | 4 Jan | 24 Dec |
 | **Octopus Legacy** | [Graduate Compliance Associate](https://joinippo.com/listing/graduate-compliance-associate-octopus-legacy-c985f2) | London |  |  | 24 Dec |
 | **University of Birmingham** | [Student Experience Officer - Arts and Law - 57824 - Grade 6](https://joinippo.com/listing/student-experience-officer-arts-and-law-57824-grade-6-uob-employee-fc34b2) | Birmingham | £35k–£37k/yr | 3 Jan | 20 Dec |
-| **Bank of England** | [2027 Trainee Solicitor Development Programme](https://joinippo.com/listing/2027-trainee-solicitor-development-programme-london-bank-of-england-467e86) | London |  | 6 Jan | 19 Dec |
 
 ### Engineering
 
-Open now on ippo: [89 entry-level jobs](https://joinippo.com/uk/fields/engineering/entry_level), [195 graduate schemes](https://joinippo.com/uk/fields/engineering/graduate_scheme).
+Open now on ippo: [84 entry-level jobs](https://joinippo.com/uk/fields/engineering/entry_level), [196 graduate schemes](https://joinippo.com/uk/fields/engineering/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Optiver** | [Graduate ASIC Physical Design Engineer](https://joinippo.com/listing/graduate-asic-physical-design-engineer-optiver-9877b8) | London |  |  | 30 Dec |
 | **Vertiv** | [Junior Project Support Engineer](https://joinippo.com/listing/junior-project-support-engineer-vertiv-61c7c6) | Warrington |  |  | 30 Dec |
+| **Actemium UK** | [Electrical Project Coordinator (Graduate/Junior)](https://joinippo.com/listing/electrical-project-coordinator-graduate-junior-actemium-uk-c03e40) | Across the UK | £35k/yr |  | 30 Dec |
 | **Babcock** | [Electrical, Control and Instrumentation Engineering Graduate Programme - Devonport Facilities](https://joinippo.com/listing/electrical-control-and-instrumentation-engineering-graduate-babcock-ec3c7a) | Plymouth | £35k/yr | 7 Jan | 24 Dec |
 | **UK Power Networks** | [Junior Civil Design Engineer](https://joinippo.com/listing/junior-civil-design-engineer-uk-power-networks-38f8c5) | Heathrow | £57k/yr |  | 24 Dec |
-| **Langan** | [Graduate Geotechnical Engineer](https://joinippo.com/listing/graduate-geotechnical-engineer-langan-11caed) | London |  |  | 24 Dec |
-| **Yunex Traffic** | [Electrical Installation Technician (Entry Level)](https://joinippo.com/listing/electrical-installation-technician-entry-level-yunex-traffic-e1a690) | London |  |  | 24 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [18 entry-level jobs](https://joinippo.com/uk/fields/accounting_finance/entry_level), [144 graduate schemes](https://joinippo.com/uk/fields/accounting_finance/graduate_scheme).
+Open now on ippo: [52 entry-level jobs](https://joinippo.com/uk/fields/accounting_finance/entry_level), [156 graduate schemes](https://joinippo.com/uk/fields/accounting_finance/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Moore Kingston Smith** | [Audit Graduate Programme (ACA) - September 2027](https://joinippo.com/listing/audit-graduate-programme-aca-romford-september-2027-moore-kingston-smith-2ef5c0) | Romford | £32k/yr | 6 Jan | 31 Dec |
+| **DJH** | [Tax Trainee](https://joinippo.com/listing/tax-trainee-djh-7c1018) | Weybridge |  | 4 Jan | 31 Dec |
+| **EY** | [Assurance (Audit) Associate Graduate \| Guernsey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-audit-associate-graduate-guernsey-ey-channel-islan-ey-e24807) | Across the UK |  | 30 Jun | 30 Dec |
 | **CFO Insights** | [Junior Financial Journalist](https://joinippo.com/listing/junior-financial-journalist-cfo-insights-c98721) | London |  |  | 30 Dec |
 | **Nivoda** | [Junior Financial Controller](https://joinippo.com/listing/junior-financial-controller-nivoda-7d9e54) | Across the UK |  |  | 30 Dec |
-| **Babcock** | [Trainee Assistant Project Controller (Train to Fit)](https://joinippo.com/listing/trainee-assistant-project-controller-train-to-fit-babcock-189695) | Plymouth | £30k/yr | 18 Jan | 24 Dec |
-| **Vodafone** | [VodafoneThree Graduate Finance Programme - Core Finance](https://joinippo.com/listing/vodafonethree-graduate-finance-programme-core-finance-vodafone-371a5e) | Newbury | £32k/yr | 15 Jan | 24 Dec |
-| **Amey** | [Finance Graduate](https://joinippo.com/listing/finance-graduate-amey-80c535) | Leyland | £29k/yr |  | 24 Dec |
 
 ### Software & IT
 
-Open now on ippo: [81 entry-level jobs](https://joinippo.com/uk/fields/technology_software/entry_level), [41 graduate schemes](https://joinippo.com/uk/fields/technology_software/graduate_scheme).
+Open now on ippo: [85 entry-level jobs](https://joinippo.com/uk/fields/technology_software/entry_level), [42 graduate schemes](https://joinippo.com/uk/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Gardiner and Theobald** | [Graduate Assistant Surveyor (Cost Management): Infrastructure & Major Projects Team](https://joinippo.com/listing/graduate-assistant-surveyor-cost-management-infrastructure-a-gardiner-and-theobald-a6e726) | London |  | 31 Jan | 31 Dec |
 | **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://joinippo.com/listing/backend-engineer-junior-mid-level-clearscore-technology-926d5a) | London |  |  | 30 Dec |
 | **CI&T** | [\[Job-32770\] Junior IT Support Analyst](https://joinippo.com/listing/job-32770-junior-it-support-analyst-ciandt-3bc998) | London |  |  | 27 Dec |
 | **ITV** | [Junior Core Engineer](https://joinippo.com/listing/junior-core-engineer-itv-857b21) | Leeds | £50k–£55k/yr | 7 Jan | 26 Dec |
-| **City Football Group** | [Graduate Software Engineer](https://joinippo.com/listing/graduate-software-engineer-city-football-group-9be99c) | Manchester |  | 4 Jan | 24 Dec |
-| **Vodafone** | [VodafoneThree Graduate Technology Future Leader Programme](https://joinippo.com/listing/vodafonethree-graduate-technology-future-leader-programme-vodafone-966491) | Newbury | £35k/yr | 15 Jan | 24 Dec |
+| **Amazon** | [Software Dev Engineer (Embedded Development), Amazon Devices - Ring & Blink](https://joinippo.com/listing/software-dev-engineer-embedded-development-amazon-devices-ri-amazon-910305) | Cambridge |  |  | 24 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/uk/fields/energy_environment/entry_level), [76 graduate schemes](https://joinippo.com/uk/fields/energy_environment/graduate_scheme).
+Open now on ippo: [9 entry-level jobs](https://joinippo.com/uk/fields/energy_environment/entry_level), [76 graduate schemes](https://joinippo.com/uk/fields/energy_environment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -433,101 +438,125 @@ Open now on ippo: [11 entry-level jobs](https://joinippo.com/uk/fields/energy_en
 | **Arcadis** | [Graduate Electrical Energy Engineer](https://joinippo.com/listing/graduate-electrical-energy-engineer-arcadis-f80f6c) | Glasgow, Edinburgh |  | 5 Feb | 20 Dec |
 | **Galliford Try** | [Graduate Process Design Engineer 2027 - Environment](https://joinippo.com/listing/graduate-process-design-engineer-2027-environment-galliford-try-8f2aa0) | Across the UK | £30k/yr | 14 Jan | 20 Dec |
 
-### Construction & property
-
-Open now on ippo: [40 entry-level jobs](https://joinippo.com/uk/fields/construction_property/entry_level), [45 graduate schemes](https://joinippo.com/uk/fields/construction_property/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Babcock** | [Building Surveying Graduate Programme](https://joinippo.com/listing/building-surveying-graduate-programme-babcock-da73ab) | Helensburgh | £35k/yr | 7 Jan | 24 Dec |
-| **Eversheds Sutherland** | [Graduate Property Surveyor](https://joinippo.com/listing/graduate-property-surveyor-eversheds-sutherland-ab9154) | Leeds, Birmingham |  | 27 Feb | 24 Dec |
-| **Amey** | [Graduate Landscape Architect](https://joinippo.com/listing/graduate-landscape-architect-amey-32a030) | Birmingham | £31k/yr | 1 Jan | 24 Dec |
-| **Associated British Ports** | [Graduate - Property](https://joinippo.com/listing/graduate-property-associated-british-ports-f31328) | Cardiff | £33k/yr | 30 Jan | 24 Dec |
-| **WSP** | [Junior Utility Surveyor](https://joinippo.com/listing/junior-utility-surveyor-wsp-4dc674) | Guildford |  |  | 23 Dec |
-
 ### Banking & investment
 
-Open now on ippo: [37 entry-level jobs](https://joinippo.com/uk/fields/banking_investment/entry_level), [41 graduate schemes](https://joinippo.com/uk/fields/banking_investment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Rothesay** | [Quantitative Risk Junior Trader](https://joinippo.com/listing/quantitative-risk-junior-trader-rothesay-724bc7) | London |  |  | 27 Dec |
-| **Bank of England** | [2027 Graduate Development Programme - Postgraduate](https://joinippo.com/listing/2027-graduate-development-programme-postgraduate-leeds-bank-of-england-6545f5) | Leeds | £34k/yr | 8 Jan | 22 Dec |
-| **JPMorgan Chase** | [2027 Global Private Bank - Advisor Analyst Training Program](https://joinippo.com/listing/2027-global-private-bank-advisor-analyst-training-program-lo-jpmorganchase-a46bf3) | London, Edinburgh +1 more |  | 15 Jan | 20 Dec |
-| **Hudson River Trading** | [Junior Trading Systems Engineer](https://joinippo.com/listing/junior-trading-systems-engineer-hudson-river-trading-c6b8eb) | London |  |  | 19 Dec |
-| **Five Rings** | [Campus Full Time 2027 - Quantitative Trader](https://joinippo.com/listing/campus-full-time-2027-quantitative-trader-london-five-rings-353983) | London |  |  | 19 Dec |
-
-### Data & AI
-
-Open now on ippo: [30 entry-level jobs](https://joinippo.com/uk/fields/data_analytics_ai/entry_level), [26 graduate schemes](https://joinippo.com/uk/fields/data_analytics_ai/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Vodafone** | [VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics](https://joinippo.com/listing/vodafonethree-graduate-finance-programme-customer-and-commer-vodafone-1d2246) | Newbury | £32k/yr | 15 Jan | 24 Dec |
-| **Yunex Traffic** | [Graduate Production Data Engineer](https://joinippo.com/listing/graduate-production-data-engineer-yunex-traffic-fec29f) | South West England | £31k/yr | 1 Jan | 24 Dec |
-| **Tradebe** | [Junior Insight Analyst](https://joinippo.com/listing/junior-insight-analyst-tradebe-d8b804) | Warrington | £37k/yr |  | 24 Dec |
-| **Bank of England** | [2027 Graduate Development Programme - Data](https://joinippo.com/listing/2027-graduate-development-programme-data-leeds-bank-of-england-e31215) | Leeds | £34k/yr | 8 Jan | 22 Dec |
-| **Marsh** | [Entry-level Data Analyst (Excel, PowerBI)](https://joinippo.com/listing/entry-level-data-analyst-excel-powerbi-marsh-32b0f4) | Norwich |  |  | 20 Dec |
-
-### Sales
-
-Open now on ippo: [39 entry-level jobs](https://joinippo.com/uk/fields/sales_business_development/entry_level), [15 graduate schemes](https://joinippo.com/uk/fields/sales_business_development/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Premier Foods** | [Graduate - Customer (Commercial)](https://joinippo.com/listing/graduate-customer-commercial-premier-foods-1d9d60) | St Albans | £30k/yr |  | 24 Dec |
-| **Fitch** | [Commercial Graduate Program, Fitch Solutions, London - September 2027](https://joinippo.com/listing/commercial-graduate-program-fitch-solutions-london-september-fitch-6b7357) | London |  | 24 Jan | 24 Dec |
-| **Vodafone** | [VodafoneThree Graduate Commercial Future Leader Programme](https://joinippo.com/listing/vodafonethree-graduate-commercial-future-leader-programme-vodafone-853bb9) | Newbury | £35k/yr | 31 Dec | 24 Dec |
-| **Müller** | [Commercial Graduate](https://joinippo.com/listing/commercial-graduate-muller-583133) | Market Drayton | £31k/yr | 23 Jan | 24 Dec |
-| **Amey** | [Commercial Graduate](https://joinippo.com/listing/commercial-graduate-amey-8f8c02) | Abingdon | £29k/yr |  | 24 Dec |
-
-### Consulting
-
-Open now on ippo: [25 entry-level jobs](https://joinippo.com/uk/fields/consulting_strategy/entry_level), [16 graduate schemes](https://joinippo.com/uk/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [41 entry-level jobs](https://joinippo.com/uk/fields/banking_investment/entry_level), [43 graduate schemes](https://joinippo.com/uk/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Marshall Wace** | [Quant Developer - Quant Associate Programme - 2027](https://joinippo.com/listing/quant-developer-quant-associate-programme-2027-marshall-wace-ab614e) | London | 30 Dec |
+| **Citi** | [Foreign Exchange Entry-Level Analyst](https://joinippo.com/listing/foreign-exchange-entry-level-analyst-citi-cde4a4) | Belfast | 30 Dec |
+| **ION Group** | [Rotational Analyst, 2027 Leadership Development Program](https://joinippo.com/listing/rotational-analyst-2027-leadership-development-program-londo-ion-group-8dd7ee) | London | 30 Dec |
+| **Isio** | [Graduate Technology Analyst, Wealth & Investment– Start date March 2027](https://joinippo.com/listing/graduate-technology-analyst-wealth-and-investment-start-date-isio-5c2ab8) | Manchester | 30 Dec |
+| **Rothesay** | [Quantitative Risk Junior Trader](https://joinippo.com/listing/quantitative-risk-junior-trader-rothesay-724bc7) | London | 27 Dec |
+
+### Sales
+
+Open now on ippo: [64 entry-level jobs](https://joinippo.com/uk/fields/sales_business_development/entry_level), [17 graduate schemes](https://joinippo.com/uk/fields/sales_business_development/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Sandline Global** | [Associate, Business Development (Inside Sales)](https://joinippo.com/listing/associate-business-development-inside-sales-sandline-global-a99907) | London | £30k–£40k/yr |  | 31 Dec |
+| **Third Bridge** | [Graduate Associate, Client Services - Korean Speaker (2027 Start)](https://joinippo.com/listing/graduate-associate-client-services-korean-speaker-2027-start-third-bridge-8db764) | London | £51k–£68k/yr |  | 30 Dec |
+| **Guidepoint** | [Associate, Client Service (Class of 2027)](https://joinippo.com/listing/associate-client-service-class-of-2027-guidepoint-526fe7) | Manchester |  |  | 30 Dec |
+| **AlphaSights** | [Associate, Client Service, 2027 (CV Drop)](https://joinippo.com/listing/associate-client-service-2027-cv-drop-alphasights-96772f) | London | £49k–£58k/yr |  | 30 Dec |
+| **Tesco** | [Graduate Associate – Customer & Commercial Leadership Programme](https://joinippo.com/listing/graduate-associate-customer-and-commercial-leadership-progra-tesco-96ee43) | London | £36k/yr | 31 Jan | 30 Dec |
+
+### Construction & property
+
+Open now on ippo: [33 entry-level jobs](https://joinippo.com/uk/fields/construction_property/entry_level), [46 graduate schemes](https://joinippo.com/uk/fields/construction_property/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Gardiner and Theobald** | [Graduate Assistant Surveyor (Cost Management)](https://joinippo.com/listing/graduate-assistant-surveyor-cost-management-gardiner-and-theobald-34c45e) | Glasgow |  | 31 Jan | 31 Dec |
+| **Acrobat Talent** | [Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027 London](https://joinippo.com/listing/latimer-by-clarion-housing-group-construction-delivery-gradu-acrobat-talent-bfd5f9) | London | £32k/yr | 8 Jan | 31 Dec |
+| **Bridges Electrical Engineers** | [Assistant Quantity Surveyor](https://joinippo.com/listing/assistant-quantity-surveyor-bridges-electrical-engineers-c10efd) | Midsomer Norton |  |  | 30 Dec |
+| **McDermott** | [Associate Construction Spec](https://joinippo.com/listing/associate-construction-spec-mcdermott-2f265d) | Chiswick, London |  |  | 30 Dec |
+| **Babcock** | [Building Surveying Graduate Programme](https://joinippo.com/listing/building-surveying-graduate-programme-babcock-da73ab) | Helensburgh | £35k/yr | 7 Jan | 24 Dec |
+
+### Data & AI
+
+Open now on ippo: [36 entry-level jobs](https://joinippo.com/uk/fields/data_analytics_ai/entry_level), [26 graduate schemes](https://joinippo.com/uk/fields/data_analytics_ai/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Mistral AI** | [Associate AI Deployment Strategist](https://joinippo.com/listing/associate-ai-deployment-strategist-mistral-ai-192c5d) | London |  |  | 24 Dec |
+| **Vodafone** | [VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics](https://joinippo.com/listing/vodafonethree-graduate-finance-programme-customer-and-commer-vodafone-1d2246) | Newbury | £32k/yr | 15 Jan | 24 Dec |
+| **Yunex Traffic** | [Graduate Production Data Engineer](https://joinippo.com/listing/graduate-production-data-engineer-yunex-traffic-fec29f) | South West England | £31k/yr | 1 Jan | 24 Dec |
+| **Tradebe** | [Junior Insight Analyst](https://joinippo.com/listing/junior-insight-analyst-tradebe-d8b804) | Warrington | £37k/yr |  | 24 Dec |
+| **Moody's** | [Data Specialist](https://joinippo.com/listing/data-specialist-moody-s-8928cd) | Manchester |  |  | 24 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [36 entry-level jobs](https://joinippo.com/uk/fields/operations_supply_chain/entry_level), [12 graduate schemes](https://joinippo.com/uk/fields/operations_supply_chain/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **EY** | [Assurance Associate Graduate \| Jersey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-associate-graduate-jersey-ey-channel-islands-fy28-ey-47e379) | St Helier |  | 30 Jun | 30 Dec |
+| **Jump Trading** | [Junior Tech Services Helpdesk](https://joinippo.com/listing/junior-tech-services-helpdesk-jump-trading-e2fa00) | London |  |  | 30 Dec |
+| **Acturis** | [Graduate Technical Business Analyst, Birmingham, 2026](https://joinippo.com/listing/graduate-technical-business-analyst-birmingham-2026-acturis-67969a) | Birmingham, London |  | 2 Jan | 30 Dec |
+| **CFC** | [Operations Assistant - Transaction Liability](https://joinippo.com/listing/operations-assistant-transaction-liability-cfc-dda977) | London |  |  | 30 Dec |
+| **Standard Life** | [Operational Resilience Analyst](https://joinippo.com/listing/operational-resilience-analyst-standard-life-b3edb0) | Edinburgh | £35k/yr | 11 Jan | 30 Dec |
+
+### Consulting
+
+Open now on ippo: [27 entry-level jobs](https://joinippo.com/uk/fields/consulting_strategy/entry_level), [16 graduate schemes](https://joinippo.com/uk/fields/consulting_strategy/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Actica Consulting** | [Graduate Consultant](https://joinippo.com/listing/graduate-consultant-actica-consulting-2dea08) | Across the UK | 31 Dec |
 | **Uniper** | [Graduate - Performance Strategy and Intelligence Team (limited 24 months)](https://joinippo.com/listing/graduate-performance-strategy-and-intelligence-team-limited-uniper-c5260e) | Nottingham | 24 Dec |
 | **WSP** | [Junior Land Consultant 6 month FTC](https://joinippo.com/listing/junior-land-consultant-6-month-ftc-wsp-7d0bf5) | London | 23 Dec |
 | **Solirius Reply** | [Junior Solution Architect](https://joinippo.com/listing/junior-solution-architect-solirius-reply-c2762e) | London | 20 Dec |
 | **Cantor Fitzgerald/BGC** | [Planning Graduate Programme 2026 - Assistant Planning Consultant](https://joinippo.com/listing/planning-graduate-programme-2026-assistant-planning-consulta-cantor-fitzgerald-bgc-a9112d) | London | 20 Dec |
-| **GHD** | [Graduate Electrical Consultant](https://joinippo.com/listing/graduate-electrical-consultant-ghd-d36fb4) | Newcastle | 20 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [24 entry-level jobs](https://joinippo.com/uk/fields/operations_supply_chain/entry_level), [12 graduate schemes](https://joinippo.com/uk/fields/operations_supply_chain/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Jump Trading** | [Junior Tech Services Helpdesk](https://joinippo.com/listing/junior-tech-services-helpdesk-jump-trading-e2fa00) | London |  |  | 30 Dec |
-| **Amey** | [Operations Graduate](https://joinippo.com/listing/operations-graduate-amey-b73dd7) | Dumfries | £29k/yr |  | 30 Dec |
-| **Premier Foods** | [Graduate - Supply Chain](https://joinippo.com/listing/graduate-supply-chain-premier-foods-5fc047) | St Albans | £30k/yr |  | 24 Dec |
-| **Yunex Traffic** | [Rotational Business Operations Graduate](https://joinippo.com/listing/rotational-business-operations-graduate-yunex-traffic-d57eb5) | South West England | £31k/yr | 1 Jan | 24 Dec |
-| **Franke** | [Junior Supply Chain & Logistics Analyst](https://joinippo.com/listing/junior-supply-chain-and-logistics-analyst-franke-a7b1f0) | Manchester |  |  | 24 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/uk/fields/marketing_advertising_pr/entry_level), [14 graduate schemes](https://joinippo.com/uk/fields/marketing_advertising_pr/graduate_scheme).
+Open now on ippo: [19 entry-level jobs](https://joinippo.com/uk/fields/marketing_advertising_pr/entry_level), [14 graduate schemes](https://joinippo.com/uk/fields/marketing_advertising_pr/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Coty** | [E-Commerce Assistant](https://joinippo.com/listing/e-commerce-assistant-coty-cb2412) | London | 30 Dec |
 | **ThriveCart** | [Junior Paid Ads Executive](https://joinippo.com/listing/junior-paid-ads-executive-thrivecart-a764e8) | London | 28 Dec |
 | **Sourceability** | [Junior Digital Growth Associate](https://joinippo.com/listing/junior-digital-growth-associate-sourceability-aeb2f6) | Across the UK | 23 Dec |
 | **CFO Insights** | [Marketing Graduate at CFO insights](https://joinippo.com/listing/marketing-graduate-at-cfo-insights-cfo-insights-9fd293) | London | 21 Dec |
 | **Cantor Fitzgerald/BGC** | [Junior Communications Administrator](https://joinippo.com/listing/junior-communications-administrator-cantor-fitzgerald-bgc-b7b84c) | London | 20 Dec |
-| **Unybrands** | [Junior Graphic Designer - Amazon Brands](https://joinippo.com/listing/junior-graphic-designer-amazon-brands-unybrands-b1ec4b) | Hemel Hempstead | 19 Dec |
 
 ### Science & research
 
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/uk/fields/science_research/entry_level), [4 graduate schemes](https://joinippo.com/uk/fields/science_research/graduate_scheme).
+Open now on ippo: [17 entry-level jobs](https://joinippo.com/uk/fields/science_research/entry_level), [5 graduate schemes](https://joinippo.com/uk/fields/science_research/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Castrol** | [Graduate Scientist](https://joinippo.com/listing/graduate-scientist-castrol-4fccb8) | Across the UK |  |  | 23 Dec |
+| **The Brattle Group** | [2026/27 Research Analyst - International Arbitration](https://joinippo.com/listing/2026-27-research-analyst-international-arbitration-london-the-brattle-group-d747e9) | London |  |  | 30 Dec |
+| **Castrol** | [Graduate Scientist](https://joinippo.com/listing/graduate-scientist-castrol-4fccb8) | Pangbourne |  |  | 23 Dec |
 | **AstraZeneca** | [Research and Development (R&D) Graduate programme – Chemistry](https://joinippo.com/listing/research-and-development-r-and-d-graduate-programme-chemistr-astrazeneca-81724e) | Cambridge |  | 3 Jan | 19 Dec |
 | **CoreTech Security** | [Junior Vulnerability Researcher - September 2027](https://joinippo.com/listing/junior-vulnerability-researcher-september-2027-coretechsecurity-130983) | Cheltenham | £38k/yr |  | 19 Dec |
 | **Legal 500** | [Research & Data Analyst](https://joinippo.com/listing/research-and-data-analyst-legal-500-b8a4dd) | Leeds | £29k/yr |  | 19 Dec |
-| **Prima** | [Math, Physics & Engineering Graduates](https://joinippo.com/listing/math-physics-and-engineering-graduates-prima-1e619c) | London | £80k–£160k/yr |  | 19 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [15 entry-level jobs](https://joinippo.com/uk/fields/creative_arts_design/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/creative_arts_design/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Aperture** | [Creative Assistant](https://joinippo.com/listing/creative-assistant-aperture-a49e82) | Across the UK |  | 31 Dec |
+| **The MISSION Group** | [Junior Digital Creative Designer](https://joinippo.com/listing/junior-digital-creative-designer-the-mission-group-943547) | Belfast |  | 30 Dec |
+| **Müller** | [Junior Digital Graphic Designer](https://joinippo.com/listing/junior-digital-graphic-designer-muller-630853) | Market Drayton | 9 Jan | 24 Dec |
+| **Soho House & Co** | [Junior Designer, 12 Month FTC](https://joinippo.com/listing/junior-designer-12-month-ftc-soho-house-and-co-5dd734) | London |  | 23 Dec |
+| **Next** | [Graduate Designer - Next Sourcing - Menswear Graphics](https://joinippo.com/listing/graduate-designer-next-sourcing-menswear-graphics-next-a63bd6) | Leicester | 31 Dec | 23 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/insurance_actuarial/entry_level), [10 graduate schemes](https://joinippo.com/uk/fields/insurance_actuarial/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Acturis** | [Graduate Technical Business Analyst, Insurance Products, Birmingham, 2026](https://joinippo.com/listing/graduate-technical-business-analyst-insurance-products-birmi-acturis-d8f6ed) | Birmingham, London |  | 2 Jan | 30 Dec |
+| **Guy Carpenter** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-guy-carpenter-04cd22) | London |  |  | 26 Dec |
+| **Marsh** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-marsh-a83154) | London |  |  | 26 Dec |
+| **WTW** | [Junior Broker - Delegated Authority and Binders](https://joinippo.com/listing/junior-broker-delegated-authority-and-binders-wtw-fce3bd) | London |  | 28 Mar | 25 Dec |
+| **Bank of England** | [2027 Graduate Development Programme - Risk](https://joinippo.com/listing/2027-graduate-development-programme-risk-leeds-bank-of-england-5217ff) | Leeds | £34k/yr | 8 Jan | 22 Dec |
 
 ### Public sector & policy
 
@@ -541,18 +570,6 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/uk/fields/public_sec
 | **Severn Trent** | [Graduate Strategy and Regulation - Economist](https://joinippo.com/listing/graduate-strategy-and-regulation-economist-severn-trent-b5f5cb) | Coventry | £32k/yr | 3 Jan | 19 Dec |
 | **Leonardo** | [Graduate Project Risk Manager](https://joinippo.com/listing/graduate-project-risk-manager-leonardo-bdd849) | Luton |  |  | 19 Dec |
 
-### Insurance & actuarial
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/insurance_actuarial/entry_level), [10 graduate schemes](https://joinippo.com/uk/fields/insurance_actuarial/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Guy Carpenter** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-guy-carpenter-04cd22) | London |  |  | 26 Dec |
-| **Marsh** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-marsh-a83154) | London |  |  | 26 Dec |
-| **WTW** | [Junior Broker - Delegated Authority and Binders](https://joinippo.com/listing/junior-broker-delegated-authority-and-binders-wtw-fce3bd) | London |  | 28 Mar | 25 Dec |
-| **Bank of England** | [2027 Graduate Development Programme - Risk](https://joinippo.com/listing/2027-graduate-development-programme-risk-leeds-bank-of-england-5217ff) | Leeds | £34k/yr | 8 Jan | 22 Dec |
-| **Prima** | [Junior Bodily Injury Claims Handler](https://joinippo.com/listing/junior-bodily-injury-claims-handler-prima-17d204) | Manchester |  |  | 19 Dec |
-
 ### Cyber security
 
 Open now on ippo: [7 entry-level jobs](https://joinippo.com/uk/fields/cyber_security/entry_level), [8 graduate schemes](https://joinippo.com/uk/fields/cyber_security/graduate_scheme).
@@ -565,17 +582,17 @@ Open now on ippo: [7 entry-level jobs](https://joinippo.com/uk/fields/cyber_secu
 | **BAE Systems** | [Graduate Product Security Engineer](https://joinippo.com/listing/graduate-product-security-engineer-bae-systems-bcb63a) | Filton, Portsmouth Naval Base | £34k/yr |  | 19 Dec |
 | **Kerv** | [Associate SOC Analyst](https://joinippo.com/listing/associate-soc-analyst-kerv-5679e7) | Cardiff |  |  | 19 Dec |
 
-### Creative arts & design
+### Teaching & education
 
-Open now on ippo: [12 entry-level jobs](https://joinippo.com/uk/fields/creative_arts_design/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/creative_arts_design/graduate_scheme).
+Open now on ippo: [8 entry-level jobs](https://joinippo.com/uk/fields/education_teaching/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/education_teaching/graduate_scheme).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Müller** | [Junior Digital Graphic Designer](https://joinippo.com/listing/junior-digital-graphic-designer-muller-630853) | Market Drayton | 9 Jan | 24 Dec |
-| **Soho House & Co** | [Junior Designer, 12 Month FTC](https://joinippo.com/listing/junior-designer-12-month-ftc-soho-house-and-co-5dd734) | London |  | 23 Dec |
-| **Next** | [Graduate Designer - Next Sourcing - Menswear Graphics](https://joinippo.com/listing/graduate-designer-next-sourcing-menswear-graphics-next-a63bd6) | Leicester | 31 Dec | 23 Dec |
-| **Palantir** | [Product Designer, New Grad](https://joinippo.com/listing/product-designer-new-grad-palantir-02a277) | London |  | 19 Dec |
-| **Ogilvy** | [Junior Creative Team](https://joinippo.com/listing/junior-creative-team-ogilvy-2fb8e1) | London |  | 19 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Bath Spa University** | [Student Success Tutor](https://joinippo.com/listing/student-success-tutor-bath-spa-university-98ca86) | Birmingham | £29k/yr | 3 Jan | 31 Dec |
+| **City of Norwich School, An Ormiston Academy** | [Learning Support Assistant](https://joinippo.com/listing/learning-support-assistant-city-of-norwich-school-an-ormiston-academy-b09239) | Norwich |  | 6 Jan | 30 Dec |
+| **Inspired Education** | [STEM Early Career Teachers \| UK & International Opportunities](https://joinippo.com/listing/stem-early-career-teachers-uk-and-international-opportunitie-inspired-education-eac13b) | London |  |  | 24 Dec |
+| **Teach First** | [Teach Lead Change: Teacher Training Programme (secondary)](https://joinippo.com/listing/teach-lead-change-teacher-training-programme-secondary-teach-first-8eaa65) | Across the UK | £24k–£35k/yr |  | 20 Dec |
+| **East Sussex County Council** | [Teaching Assistant Level 3 (or Trainee TA3) (Hurst Green CE Primary School and Nursery)](https://joinippo.com/listing/teaching-assistant-level-3-or-trainee-ta3-hurst-green-ce-pri-east-sussex-county-council-9a4600) | Etchingham |  | 8 Jan | 20 Dec |
 
 ### Healthcare & NHS
 
@@ -588,27 +605,49 @@ Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/healthcare
 | **Inizio Medical** | [Medical Communications Graduate Scheme - allegro.DRIVE](https://joinippo.com/listing/medical-communications-graduate-scheme-allegro-drive-inizio-medical-86acc2) | Manchester |  | 19 Dec |
 | **IVC Evidensia** | [Student Veterinary Nurse](https://joinippo.com/listing/student-veterinary-nurse-ivcevidensia-4e56e2) | Horsham |  | 19 Dec |
 
-### Teaching & education
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/education_teaching/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/education_teaching/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Inspired Education** | [STEM Early Career Teachers \| UK & International Opportunities](https://joinippo.com/listing/stem-early-career-teachers-uk-and-international-opportunitie-inspired-education-eac13b) | London |  |  | 24 Dec |
-| **Teach First** | [Teach Lead Change: Teacher Training Programme (secondary)](https://joinippo.com/listing/teach-lead-change-teacher-training-programme-secondary-teach-first-8eaa65) | Across the UK | £24k–£35k/yr |  | 20 Dec |
-| **East Sussex County Council** | [Teaching Assistant Level 3 (or Trainee TA3) (Hurst Green CE Primary School and Nursery)](https://joinippo.com/listing/teaching-assistant-level-3-or-trainee-ta3-hurst-green-ce-pri-east-sussex-county-council-9a4600) | Etchingham |  | 8 Jan | 20 Dec |
-| **Suffolk County Council** | [Entry Level Teaching Assistant](https://joinippo.com/listing/entry-level-teaching-assistant-suffolk-county-council-e97ac0) | Ipswich | £25k/yr | 6 Jan | 20 Dec |
-| **Leicestershire County Council** | [Graduate Transport Planner](https://joinippo.com/listing/graduate-transport-planner-leicestershire-county-council-734a32) | East Midlands | £30k–£44k/yr | 10 Jan | 20 Dec |
-
 ### Media & journalism
 
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/media_journalism_publishing/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/media_journalism_publishing/graduate_scheme).
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/media_journalism_publishing/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/media_journalism_publishing/graduate_scheme).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Financial Times** | [Junior Social Media Editor](https://joinippo.com/listing/junior-social-media-editor-financial-times-9caa2a) | London | 4 Jan | 19 Dec |
 | **The Business of Fashion** | [Editorial Operations Associate](https://joinippo.com/listing/editorial-operations-associate-the-business-of-fashion-423300) | London |  | 19 Dec |
 | **Tessl** | [Junior Video Editor & Camera Operator](https://joinippo.com/listing/junior-video-editor-and-camera-operator-tesslcareers-fafe7b) | London |  | 19 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/pharma_biotech/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/pharma_biotech/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Richmond Pharmacology** | [Clinical Trials Associate](https://joinippo.com/listing/clinical-trials-associate-richmond-pharmacology-baeffd) | London |  | 30 Dec |
+| **AstraZeneca** | [Pharmaceutical Technology & Development Graduate Programme](https://joinippo.com/listing/pharmaceutical-technology-and-development-graduate-programme-astrazeneca-acfe8b) | Macclesfield | 3 Jan | 19 Dec |
+| **IVC Evidensia** | [Trainee TB Tester](https://joinippo.com/listing/trainee-tb-tester-ivcevidensia-f9e300) | Uttoxeter |  | 19 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/uk/fields/retail_fmcg_hospitality/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/retail_fmcg_hospitality/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Mulberry** | [Junior Merchandiser](https://joinippo.com/listing/junior-merchandiser-mulberry-ad81c9) | Kensington, London |  |  | 31 Dec |
+| **University of Birmingham** | [Retail Team Leader - Professional Services - Campus Services Coop University Centre - Grade 3 -107147](https://joinippo.com/listing/retail-team-leader-professional-services-campus-services-coo-uob-employee-5954f2) | Birmingham | £26k–£28k/yr | 3 Jan | 23 Dec |
+| **Lidl** | [Buying Graduate Management Programme (2027)](https://joinippo.com/listing/buying-graduate-management-programme-2027-lidl-1e8165) | Tolworth |  |  | 20 Dec |
+| **Next** | [Trainee Merchandiser - 2027](https://joinippo.com/listing/trainee-merchandiser-2027-next-703966) | Leicester |  |  | 20 Dec |
+| **Aldi** | [Graduate Area Manager Programme](https://joinippo.com/listing/graduate-area-manager-programme-aldi-491452) | Atherstone | £52k/yr |  | 19 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/uk/fields/hr_recruitment/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/hr_recruitment/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **LHi Group** | [Graduate / Entry-level Recruitment Consultant](https://joinippo.com/listing/graduate-entry-level-recruitment-consultant-london-lhi-group-1aa889) | London | £30k/yr |  | 30 Dec |
+| **Heatherwick Studio** | [People Team Assistant](https://joinippo.com/listing/people-team-assistant-heatherwick-studio-307983) | London |  |  | 30 Dec |
+| **Zen Educate** | [Associate Recruitment Consultant](https://joinippo.com/listing/associate-recruitment-consultant-zen-educate-3e0bba) | Manchester | £28k/yr |  | 30 Dec |
+| **Vodafone** | [VodafoneThree Graduate HR Programme](https://joinippo.com/listing/vodafonethree-graduate-hr-programme-vodafone-803452) | Newbury | £32k/yr | 31 Dec | 24 Dec |
+| **QinetiQ** | [People Graduate - GRP 2027](https://joinippo.com/listing/people-graduate-grp-2027-qinetiq-33ac7f) | Farnborough | £34k/yr | 29 Jan | 19 Dec |
 
 ### Agriculture & veterinary
 
@@ -620,41 +659,13 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/uk/fields/agricultur
 | **University of Edinburgh** | [Trainee Animal Technical Assistant](https://joinippo.com/listing/trainee-animal-technical-assistant-university-of-edinburgh-5dc3f5) | Edinburgh | £26k–£27k/yr | 5 Jan | 20 Dec |
 | **IVC Evidensia** | [Graduate Vet Surgeon](https://joinippo.com/listing/graduate-vet-surgeon-ivcevidensia-fe99ae) | Across the UK | £36k–£41k/yr |  | 19 Dec |
 
-### Pharma & biotech
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/pharma_biotech/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/pharma_biotech/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **AstraZeneca** | [Pharmaceutical Technology & Development Graduate Programme](https://joinippo.com/listing/pharmaceutical-technology-and-development-graduate-programme-astrazeneca-acfe8b) | Macclesfield | 3 Jan | 19 Dec |
-| **IVC Evidensia** | [Trainee TB Tester](https://joinippo.com/listing/trainee-tb-tester-ivcevidensia-f9e300) | Uttoxeter |  | 19 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/uk/fields/retail_fmcg_hospitality/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/retail_fmcg_hospitality/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **University of Birmingham** | [Retail Team Leader - Professional Services - Campus Services Coop University Centre - Grade 3 -107147](https://joinippo.com/listing/retail-team-leader-professional-services-campus-services-coo-uob-employee-5954f2) | Birmingham | £26k–£28k/yr | 3 Jan | 23 Dec |
-| **Lidl** | [Buying Graduate Management Programme (2027)](https://joinippo.com/listing/buying-graduate-management-programme-2027-lidl-1e8165) | Tolworth |  |  | 20 Dec |
-| **Next** | [Trainee Merchandiser - 2027](https://joinippo.com/listing/trainee-merchandiser-2027-next-703966) | Leicester |  |  | 20 Dec |
-| **Aldi** | [Graduate Area Manager Programme](https://joinippo.com/listing/graduate-area-manager-programme-aldi-491452) | Atherstone | £52k/yr |  | 19 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/uk/fields/hr_recruitment/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/hr_recruitment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Vodafone** | [VodafoneThree Graduate HR Programme](https://joinippo.com/listing/vodafonethree-graduate-hr-programme-vodafone-803452) | Newbury | £32k/yr | 31 Dec | 24 Dec |
-| **QinetiQ** | [People Graduate - GRP 2027](https://joinippo.com/listing/people-graduate-grp-2027-qinetiq-33ac7f) | Farnborough | £34k/yr | 29 Jan | 19 Dec |
-
 ### Psychology & social care
 
-Open now on ippo: [1 entry-level job](https://joinippo.com/uk/fields/psychology_social_care/entry_level).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/uk/fields/psychology_social_care/entry_level).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Manor Green School** | [Psychology Graduates required for a Specialist Support Assistant role](https://joinippo.com/listing/psychology-graduates-required-for-a-specialist-support-assis-manor-green-school-2d7e1b) | Maidenhead |  | 4 Jan | 30 Dec |
 | **PCC** | [Student and Family Support Worker - Mayfield School](https://joinippo.com/listing/student-and-family-support-worker-mayfield-school-pcc-4dc3b6) | Portsmouth | £26k–£29k/yr | 16 Jan | 20 Dec |
 
 ## How this list is made

@@ -1,13 +1,17 @@
 # Graduate and entry-level jobs in the UK 2027, in most fields
 
-**7,420 jobs for the first few years of a career are open in the UK on [ippo](https://joinippo.com/uk)**, 30 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**8,028 jobs for the first few years of a career are open in the UK on [ippo](https://joinippo.com/uk)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
-**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs asking for 1 to 5 years of experience](#jobs-asking-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
+**On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
 **Well-known employers with student and graduate jobs open now:** Jane Street, JPMorgan, Amazon, Goldman Sachs, Morgan Stanley, Citadel Securities, Citadel, Palantir, Hudson River Trading, Microsoft Research, BlackRock, Optiver, Stripe, Slaughter and May, Rothschild & Co, Deutsche Bank, Barclays, Bloomberg, Freshfields, Point72, Citi, Jump Trading, Oliver Wyman, Databricks, IMC, Squarepoint, A&O Shearman, Herbert Smith Freehills Kramer, Qube Research, Standard Chartered.
 
 ## Good to know
 
+- [New graduate jobs, internships and apprenticeships in the UK: last 14 days](https://joinippo.com/uk/just-opened)
+- [New graduate schemes and jobs in the UK: last 14 days](https://joinippo.com/uk/just-opened/graduate-jobs)
+- [New internships and placements in the UK: last 14 days](https://joinippo.com/uk/just-opened/internships)
+- [New apprenticeships in the UK: last 14 days](https://joinippo.com/uk/just-opened/apprenticeships)
 - [Pupillage deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/pupillages)
 - [Graduate scheme deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/graduate-schemes)
 - [Degree apprenticeship deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/degree-apprenticeships)
@@ -18,12 +22,17 @@
 - [Research internship deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/research-internships)
 - [Spring week deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/spring-weeks)
 - [Training contract deadlines 2027 in the UK: closing dates by employer](https://joinippo.com/uk/deadlines/training-contracts)
-- [Jobs by degree in the UK](https://joinippo.com/uk/degrees): 1,447 of the 7,202 first jobs and internships open in the UK on ippo name the degree they want. Named most often: computer science (410), engineering (404), business (295), maths (219), electrical engineering (165).
-- [Remote graduate and entry-level jobs in the UK](https://joinippo.com/uk/remote-jobs): 332 remote jobs for the first years of a career are open in the UK on ippo, at 198 employers. 18 are for students and graduates, and 314 ask for 1 to 5 years of experience, 40 of them for up to one year. That is 4% of all first jobs and internships there, and another 19% are hybrid.
-- [UK employers that can sponsor a visa, with graduate and early-career jobs open](https://joinippo.com/uk/visa-sponsorship): 467 of the 2,333 UK employers with these jobs open on ippo hold a licence to sponsor a Skilled Worker visa. That doesn't mean the job comes with it. Of their 2,121 ads, 12 offer sponsorship, 184 rule it out and 183 have security rules on clearance or nationality. The others don't say, so ask before you apply.
-- [Which UK graduate schemes can sponsor a visa?](https://joinippo.com/uk/visa-sponsorship/graduate-schemes): 72 employers with a graduate scheme or training contract open on ippo hold a licence to sponsor a Skilled Worker visa, but few say whether they will. Barclays and Forsters say in the ad that they do or may. 53 don't say, and 10 of those have schemes starting at £33,400 or more, the lowest pay this visa usually accepts, so ask them first. 16 employers say no.
-- [Which graduate schemes accept a 2:2?](https://joinippo.com/uk/graduate-schemes-that-accept-a-2-2): 25 UK employers with graduate schemes or first jobs open now say in the ad that a 2:2 can be enough, or that they set no minimum. The ones with the most jobs open: National Grid, Menzies, BAE Systems, Leonardo, PKF Littlejohn, Arcadis, QinetiQ, SSE. On their own pages, the NHS Graduate Management Training Scheme, Lloyds Banking Group, Network Rail and most schemes of the Civil Service Fast Stream say so too. Of 225 graduate scheme ads that ippo has read to the end, 29% accept a 2:2 or set no minimum, 18% ask for a 2:1 or a first, and 52% name no class.
-- [Which UK jobs need no experience?](https://joinippo.com/uk/no-experience-jobs): 58 UK employers with jobs open now say in the ad that you need no experience, or none in that kind of work. They include Accenture, Citi, Deutsche Bank, Forvis Mazars, CFO Insights, Vadella, Saffery, RSM UK, Vodafone, Amoria Group, Apprentify Group, Central Bedfordshire Council, GKN Aerospace, Lancashire County Council. Most of these jobs are in accounting and finance, sales, teaching and education and construction and property. Of 245 entry-level ads that ippo has read to the end, 13% say that you need none, 5% ask for 0 to 2 years, and 4% for a year or more. The others name no number.
+- [January 2027 deadlines in the UK: graduate schemes and internships by closing date and employer](https://joinippo.com/uk/deadlines/january)
+- [February 2027 deadlines in the UK: graduate schemes and internships by closing date and employer](https://joinippo.com/uk/deadlines/february)
+- [March 2027 deadlines in the UK: graduate schemes and internships by closing date and employer](https://joinippo.com/uk/deadlines/march)
+- Closing dates by field: [Law](https://joinippo.com/uk/deadlines/law), [Engineering](https://joinippo.com/uk/deadlines/engineering), [Accounting & finance](https://joinippo.com/uk/deadlines/accounting_finance), [Software & IT](https://joinippo.com/uk/deadlines/technology_software), [Energy & environment](https://joinippo.com/uk/deadlines/energy_environment), [Construction & property](https://joinippo.com/uk/deadlines/construction_property), [Data & AI](https://joinippo.com/uk/deadlines/data_analytics_ai), [Banking & investment](https://joinippo.com/uk/deadlines/banking_investment), [Operations & supply chain](https://joinippo.com/uk/deadlines/operations_supply_chain), [Science & research](https://joinippo.com/uk/deadlines/science_research), [Sales](https://joinippo.com/uk/deadlines/sales_business_development), [Consulting](https://joinippo.com/uk/deadlines/consulting_strategy), [Cyber security](https://joinippo.com/uk/deadlines/cyber_security), [Marketing & PR](https://joinippo.com/uk/deadlines/marketing_advertising_pr)
+- [Jobs by degree in the UK](https://joinippo.com/uk/degrees): 1,561 of the 7,887 first jobs and internships open in the UK on ippo name the degree they want. Named most often: computer science (448), engineering (426), business (330), maths (225), finance (180).
+- [Remote graduate and entry-level jobs in the UK](https://joinippo.com/uk/remote-jobs): 394 remote jobs for the first years of a career are open in the UK on ippo, at 240 employers. 20 are for students and graduates, and 374 are for people with 1 to 5 years of experience. 43 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 20% are hybrid.
+- [UK employers that can sponsor a visa, with graduate and early-career jobs open](https://joinippo.com/uk/visa-sponsorship): 465 of the 2,534 UK employers with these jobs open on ippo hold a licence to sponsor a Skilled Worker visa. That doesn't mean the job comes with it. Of their 2,247 ads, 16 offer sponsorship, 211 rule it out and 183 have security rules on clearance or nationality. The others don't say, so ask before you apply.
+- [Which UK graduate schemes can sponsor a visa?](https://joinippo.com/uk/visa-sponsorship/graduate-schemes): 72 employers with a graduate scheme or training contract open on ippo hold a licence to sponsor a Skilled Worker visa, but few say whether they will. Barclays and Forsters say in the ad that they do or may. 51 don't say, and 10 of those have schemes starting at £33,400 or more, the lowest pay this visa usually accepts, so ask them first. 18 employers say no.
+- [Which graduate schemes accept a 2:2?](https://joinippo.com/uk/graduate-schemes-that-accept-a-2-2): 26 UK employers with graduate schemes or first jobs open now say in the ad that a 2:2 can be enough, or that they set no minimum. The ones with the most jobs open: National Grid, BAE Systems, Leonardo, Menzies, PKF Littlejohn, Arcadis, QinetiQ, SSE. On their own pages, the NHS Graduate Management Training Scheme, Lloyds Banking Group, Network Rail and most schemes of the Civil Service Fast Stream say so too. Of 226 graduate scheme ads that ippo has read to the end, 29% accept a 2:2 or set no minimum, 19% ask for a 2:1 or a first, and 53% name no class.
+- [Which UK jobs need no experience?](https://joinippo.com/uk/no-experience-jobs): 61 UK employers with jobs open now say in the ad that you need no experience, or none in that kind of work. They include Accenture, Citi, Deutsche Bank, Forvis Mazars, CFO Insights, Vadella, Saffery, RSM UK, Vodafone, Amoria Group, Apprentify Group, Central Bedfordshire Council, GKN Aerospace, Lancashire County Council. Most of these jobs are in accounting and finance, sales, teaching and education and marketing and PR. Of 337 entry-level ads that ippo has read to the end, 10% say that you need none, 3% ask for 0 to 2 years, and 4% for a year or more. The others name no number.
+- [Which internships in the UK are paid?](https://joinippo.com/uk/paid-internships): 184 internships open in the UK now name their pay, at 50 employers. The middle employer pays interns £26,239 a year, and half of them pay between £23,400 and £28,600. They include Siemens (£25,878 to £28,476 a year), BAE Systems (£25,900 a year), Microsoft Research (£4,853 a month). The highest pay is at Hudson River Trading (£4,350 a week), Niantic Spatial (£7,500 a month) and H Company (£5,417 a month). Another 202 say that they pay, without naming a sum. Of 415 internship ads that ippo has read to the end, 20% name the sum and 27% only say that they pay. The others don't mention pay.
 - [Where in the UK would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/uk/living): On £36,000 a year, Liverpool leaves the most after tax and a room, about £1,900 a month. London leaves the least, about £1,520.
 - [Could I live and work in London? Visa, take-home pay after a room, and open jobs](https://joinippo.com/uk/living/london): Yes, in a shared flat. You'd take home about £2,450 a month before any student loan or pension. A typical room is £932 with bills, which leaves about £1,520 for travel, food and everything else.
 - [Could I live and work in Manchester? Visa, take-home pay after a room, and open jobs](https://joinippo.com/uk/living/manchester): Yes, in a shared flat. You'd take home about £2,450 a month before any student loan or pension. A typical room is £685 with bills, which leaves about £1,770 for travel, food and everything else.
@@ -32,10 +41,11 @@
 
 ### Law
 
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/law/entry_level), [344 graduate schemes](https://joinippo.com/uk/fields/law/graduate_scheme).
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/law/entry_level), [344 graduate schemes](https://joinippo.com/uk/fields/law/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Davies** | [Assistant File Handler](https://joinippo.com/listing/assistant-file-handler-davies-1996d8) | Bolton, Birmingham +1 more |  |  | 30 Dec |
 | **Essar Oil UK** | [Trainee Legal Counsel](https://joinippo.com/listing/trainee-legal-counsel-essar-oil-uk-961631) | Ellesmere Port |  | 9 Feb | 24 Dec |
 | **Civil Aviation Authority** | [Graduate - Legal](https://joinippo.com/listing/graduate-legal-civil-aviation-authority-b20b37) | London | £31k/yr | 4 Jan | 24 Dec |
 | **Octopus Legacy** | [Graduate Compliance Associate](https://joinippo.com/listing/graduate-compliance-associate-octopus-legacy-c985f2) | London |  |  | 24 Dec |
@@ -47,20 +57,19 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/law/entry_
 | **DAC Beachcroft Claims Limited** | [Pupillage: 8 DAC Beachcroft Buildings – 12 month FTC – September 2027](https://joinippo.com/listing/8-dac-beachcroft-buildings-12-month-ftc-september-2027-manch-dac-beachcroft-claims-limited-9e3c90) | Manchester | £35k total | 28 Jan | 19 Dec |
 | **St Ives Barristers Limited** | [St Ives Chambers – 12 month pupillage – October 2027](https://joinippo.com/listing/st-ives-chambers-12-month-pupillage-october-2027-st-ives-barristers-limited-9fabeb) | Birmingham, Nottingham | £2.5k/mo | 28 Jan | 19 Dec |
 | **Legis Chambers** | [Pupillage: 12 months – August 2027](https://joinippo.com/listing/legis-chambers-12-months-august-2027-legis-chambers-32c86b) | London | £30k total | 28 Jan | 19 Dec |
-| **12CP Barristers** | [Pupillage: Crime – 12 Months – October 2027](https://joinippo.com/listing/12cp-barristers-crime-12-months-october-2027-12cp-barristers-fe7685) | Southampton | £35k total | 28 Jan | 19 Dec |
 
 ### Engineering
 
-Open now on ippo: [89 entry-level jobs](https://joinippo.com/uk/fields/engineering/entry_level), [195 graduate schemes](https://joinippo.com/uk/fields/engineering/graduate_scheme).
+Open now on ippo: [84 entry-level jobs](https://joinippo.com/uk/fields/engineering/entry_level), [196 graduate schemes](https://joinippo.com/uk/fields/engineering/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Optiver** | [Graduate ASIC Physical Design Engineer](https://joinippo.com/listing/graduate-asic-physical-design-engineer-optiver-9877b8) | London |  |  | 30 Dec |
 | **Vertiv** | [Junior Project Support Engineer](https://joinippo.com/listing/junior-project-support-engineer-vertiv-61c7c6) | Warrington |  |  | 30 Dec |
+| **Actemium UK** | [Electrical Project Coordinator (Graduate/Junior)](https://joinippo.com/listing/electrical-project-coordinator-graduate-junior-actemium-uk-c03e40) | Across the UK | £35k/yr |  | 30 Dec |
 | **Babcock** | [Electrical, Control and Instrumentation Engineering Graduate Programme - Devonport Facilities](https://joinippo.com/listing/electrical-control-and-instrumentation-engineering-graduate-babcock-ec3c7a) | Plymouth | £35k/yr | 7 Jan | 24 Dec |
-| **Babcock** | [Mechanical Engineering Graduate Programme](https://joinippo.com/listing/mechanical-engineering-graduate-programme-babcock-fe3d02) | Plymouth | £35k/yr | 8 Jan | 24 Dec |
+| **Babcock** | [Naval Architecture Graduate Programme](https://joinippo.com/listing/naval-architecture-graduate-programme-babcock-3c1363) | Plymouth | £35k/yr | 7 Jan | 24 Dec |
 | **UK Power Networks** | [Junior Civil Design Engineer](https://joinippo.com/listing/junior-civil-design-engineer-uk-power-networks-38f8c5) | Heathrow | £57k/yr |  | 24 Dec |
-| **Langan** | [Graduate Geotechnical Engineer](https://joinippo.com/listing/graduate-geotechnical-engineer-langan-11caed) | London |  |  | 24 Dec |
-| **Langan** | [Graduate Civil Engineer](https://joinippo.com/listing/graduate-civil-engineer-langan-cdf428) | London |  |  | 24 Dec |
 | **Yunex Traffic** | [Electrical Installation Technician (Entry Level)](https://joinippo.com/listing/electrical-installation-technician-entry-level-yunex-traffic-e1a690) | London |  |  | 24 Dec |
 | **Yunex Traffic** | [Graduate Traffic Signals Engineer](https://joinippo.com/listing/graduate-traffic-signals-engineer-yunex-traffic-ef6a04) | South West England | £31k/yr | 1 Jan | 24 Dec |
 | **Jenoptik** | [Trainee Field Engineer](https://joinippo.com/listing/trainee-field-engineer-jenoptik-eeab57) | Farnborough |  | 1 Feb | 24 Dec |
@@ -70,86 +79,72 @@ Open now on ippo: [89 entry-level jobs](https://joinippo.com/uk/fields/engineeri
 
 ### Accounting & finance
 
-Open now on ippo: [18 entry-level jobs](https://joinippo.com/uk/fields/accounting_finance/entry_level), [144 graduate schemes](https://joinippo.com/uk/fields/accounting_finance/graduate_scheme).
+Open now on ippo: [52 entry-level jobs](https://joinippo.com/uk/fields/accounting_finance/entry_level), [156 graduate schemes](https://joinippo.com/uk/fields/accounting_finance/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Moore Kingston Smith** | [Audit Graduate Programme (ACA) - September 2027](https://joinippo.com/listing/audit-graduate-programme-aca-romford-september-2027-moore-kingston-smith-2ef5c0) | Romford | £32k/yr | 6 Jan | 31 Dec |
+| **DJH** | [Tax Trainee](https://joinippo.com/listing/tax-trainee-djh-7c1018) | Weybridge |  | 4 Jan | 31 Dec |
+| **DJH** | [Audit Trainee](https://joinippo.com/listing/audit-trainee-djh-a4aa87) | Weybridge |  | 4 Jan | 31 Dec |
+| **EY** | [Assurance (Audit) Associate Graduate \| Guernsey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-audit-associate-graduate-guernsey-ey-channel-islan-ey-e24807) | Across the UK |  | 30 Jun | 30 Dec |
 | **CFO Insights** | [Junior Financial Journalist](https://joinippo.com/listing/junior-financial-journalist-cfo-insights-c98721) | London |  |  | 30 Dec |
 | **Nivoda** | [Junior Financial Controller](https://joinippo.com/listing/junior-financial-controller-nivoda-7d9e54) | Across the UK |  |  | 30 Dec |
+| **Bouygues Construction** | [Assistant Cost Controller](https://joinippo.com/listing/assistant-cost-controller-bouygues-construction-b70e30) | London |  |  | 30 Dec |
+| **TEAM LEWIS** | [Graduate Finance Coordinator](https://joinippo.com/listing/graduate-finance-coordinator-team-lewis-84a096) | London |  |  | 30 Dec |
+| **InPost UK** | [Graduate - Finance Business Analyst](https://joinippo.com/listing/graduate-finance-business-analyst-edinburgh-inpost-uk-e07bbe) | Edinburgh |  |  | 30 Dec |
+| **AAB** | [Finance Assistant](https://joinippo.com/listing/finance-assistant-aab-3adb28) | Glasgow |  | 8 Jan | 30 Dec |
 | **Babcock** | [Trainee Assistant Project Controller (Train to Fit)](https://joinippo.com/listing/trainee-assistant-project-controller-train-to-fit-babcock-189695) | Plymouth | £30k/yr | 18 Jan | 24 Dec |
 | **Vodafone** | [VodafoneThree Graduate Finance Programme - Core Finance](https://joinippo.com/listing/vodafonethree-graduate-finance-programme-core-finance-vodafone-371a5e) | Newbury | £32k/yr | 15 Jan | 24 Dec |
-| **Amey** | [Finance Graduate](https://joinippo.com/listing/finance-graduate-amey-80c535) | Leyland | £29k/yr |  | 24 Dec |
-| **Associated British Ports** | [Graduate - Finance](https://joinippo.com/listing/graduate-finance-associated-british-ports-2efe26) | Hull | £33k/yr | 30 Jan | 24 Dec |
-| **IVC Evidensia** | [Junior Payroll & Pension Administrator](https://joinippo.com/listing/junior-payroll-and-pension-administrator-ivcevidensia-3cd381) | Keynsham, Bristol |  |  | 23 Dec |
-| **Genius Sports** | [Junior Revenue Accountant](https://joinippo.com/listing/junior-revenue-accountant-genius-sports-dbd082) | London |  |  | 23 Dec |
-| **CFO Insights** | [Finance junior at CFO insights](https://joinippo.com/listing/finance-junior-at-cfo-insights-cfo-insights-bb00c2) | London |  |  | 21 Dec |
-| **Ministry of Defence** | [Finance Graduate Scheme](https://joinippo.com/listing/finance-graduate-scheme-ministry-of-defence-c054ae) | Bristol | £29k/yr | 11 Jan | 20 Dec |
-| **DP World** | [Graduate – Finance](https://joinippo.com/listing/graduate-finance-dp-world-7fb4e9) | Woking |  | 15 Jan | 20 Dec |
-| **University of Birmingham** | [Junior Functional Expert - Finance - CSOT - Grade 5 - 108547](https://joinippo.com/listing/junior-functional-expert-finance-csot-grade-5-108547-uob-employee-098f41) | Birmingham | £31k–£33k/yr | 12 Jan | 20 Dec |
 
 ### Software & IT
 
-Open now on ippo: [81 entry-level jobs](https://joinippo.com/uk/fields/technology_software/entry_level), [41 graduate schemes](https://joinippo.com/uk/fields/technology_software/graduate_scheme).
+Open now on ippo: [85 entry-level jobs](https://joinippo.com/uk/fields/technology_software/entry_level), [42 graduate schemes](https://joinippo.com/uk/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Gardiner and Theobald** | [Graduate Assistant Surveyor (Cost Management): Infrastructure & Major Projects Team](https://joinippo.com/listing/graduate-assistant-surveyor-cost-management-infrastructure-a-gardiner-and-theobald-a6e726) | London |  | 31 Jan | 31 Dec |
 | **ClearScore Technology** | [Backend Engineer (Junior-Mid Level)](https://joinippo.com/listing/backend-engineer-junior-mid-level-clearscore-technology-926d5a) | London |  |  | 30 Dec |
 | **CI&T** | [\[Job-32770\] Junior IT Support Analyst](https://joinippo.com/listing/job-32770-junior-it-support-analyst-ciandt-3bc998) | London |  |  | 27 Dec |
 | **ITV** | [Junior Core Engineer](https://joinippo.com/listing/junior-core-engineer-itv-857b21) | Leeds | £50k–£55k/yr | 7 Jan | 26 Dec |
+| **Amazon** | [Software Dev Engineer (Embedded Development), Amazon Devices - Ring & Blink](https://joinippo.com/listing/software-dev-engineer-embedded-development-amazon-devices-ri-amazon-910305) | Cambridge |  |  | 24 Dec |
 | **City Football Group** | [Graduate Software Engineer](https://joinippo.com/listing/graduate-software-engineer-city-football-group-9be99c) | Manchester |  | 4 Jan | 24 Dec |
 | **Vodafone** | [VodafoneThree Graduate Technology Future Leader Programme](https://joinippo.com/listing/vodafonethree-graduate-technology-future-leader-programme-vodafone-966491) | Newbury | £35k/yr | 15 Jan | 24 Dec |
 | **Essar Oil UK** | [Graduate - IT](https://joinippo.com/listing/graduate-it-essar-oil-uk-cf919e) | Ellesmere Port |  | 16 Jan | 24 Dec |
 | **Civil Aviation Authority** | [Graduate - Software Engineering](https://joinippo.com/listing/graduate-software-engineering-civil-aviation-authority-628b36) | Gatwick | £31k/yr | 4 Jan | 24 Dec |
-| **mthree** | [Junior Data Engineer – London, Glasgow](https://joinippo.com/listing/junior-data-engineer-london-glasgow-mthree-recruiting-portal-c210ef) | Across the UK |  |  | 24 Dec |
+| **mthree** | [Junior Data Engineer](https://joinippo.com/listing/junior-data-engineer-london-glasgow-mthree-recruiting-portal-c210ef) | London, Glasgow |  |  | 24 Dec |
 | **Bank of England** | [2027 Graduate Development Programme - Technology](https://joinippo.com/listing/2027-graduate-development-programme-technology-london-bank-of-england-7ae948) | London | £37k/yr | 8 Jan | 22 Dec |
 | **National Grid** | [Graduate Technology Architecture Specialist, IT & Digital](https://joinippo.com/listing/graduate-technology-architecture-specialist-it-and-digital-w-national-grid-7a0a06) | Warwick |  |  | 22 Dec |
-| **StarCompliance** | [Junior Application Support Engineer](https://joinippo.com/listing/junior-application-support-engineer-starcompliance-5648f1) | Leeds |  |  | 21 Dec |
-| **Mytos** | [Junior/Mid Software Engineer](https://joinippo.com/listing/junior-mid-software-engineer-mytos-02cd66) | London |  |  | 21 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/uk/fields/energy_environment/entry_level), [76 graduate schemes](https://joinippo.com/uk/fields/energy_environment/graduate_scheme).
+Open now on ippo: [9 entry-level jobs](https://joinippo.com/uk/fields/energy_environment/entry_level), [76 graduate schemes](https://joinippo.com/uk/fields/energy_environment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
 | **Amey** | [Graduate Civil Engineer - Water & Flood Management](https://joinippo.com/listing/graduate-civil-engineer-water-and-flood-management-amey-02f531) | Motherwell, Edinburgh | £31k/yr | 1 Jan | 24 Dec |
 | **Associated British Ports** | [Graduate - Health Safety & Environment](https://joinippo.com/listing/graduate-health-safety-and-environment-associated-british-ports-6531eb) | Immingham | £33k/yr | 30 Jan | 24 Dec |
 | **Costain Group** | [Graduate Safety, Health & Environmental Advisor - CMDP](https://joinippo.com/listing/graduate-safety-health-and-environmental-advisor-cmdp-costain-group-c6916e) | South East England |  |  | 23 Dec |
-| **Costain Group** | [Graduate Safety, Health & Environment (SHE) Advisor](https://joinippo.com/listing/graduate-safety-health-and-environment-she-advisor-costain-group-434f09) | South East England, London |  |  | 23 Dec |
+| **Costain Group** | [Graduate Safety, Health & Environment (SHE) Advisor](https://joinippo.com/listing/graduate-safety-health-and-environment-she-advisor-costain-group-434f09) | London + South East England |  |  | 23 Dec |
 | **Arcadis** | [Graduate Electrical Energy Engineer](https://joinippo.com/listing/graduate-electrical-energy-engineer-arcadis-f80f6c) | Glasgow, Edinburgh |  | 5 Feb | 20 Dec |
 | **Galliford Try** | [Graduate Process Design Engineer 2027 - Environment](https://joinippo.com/listing/graduate-process-design-engineer-2027-environment-galliford-try-8f2aa0) | Across the UK | £30k/yr | 14 Jan | 20 Dec |
 | **Galliford Try** | [Graduate Electrical Engineer 2027 - Environment](https://joinippo.com/listing/graduate-electrical-engineer-2027-environment-galliford-try-61695d) | Across the UK | £32k/yr | 14 Jan | 20 Dec |
 | **Systemiq** | [Junior Energy Associate](https://joinippo.com/listing/junior-energy-associate-systemiq-a2d171) | London |  | 4 Jan | 19 Dec |
 | **Severn Trent** | [Graduate Operational and Environmental Leadership Programme](https://joinippo.com/listing/graduate-operational-and-environmental-leadership-programme-severn-trent-c5a3d3) | Warwickshire | £32k/yr | 3 Jan | 19 Dec |
 | **SSE** | [Adult Trainee Jointer](https://joinippo.com/listing/adult-trainee-jointer-sse-200d2c) | Portsmouth, Poole +1 more | £31k–£38k/yr | 18 Mar | 19 Dec |
-| **Vadella** | [Trainee Asbestos Surveyor / Consultant](https://joinippo.com/listing/trainee-asbestos-surveyor-consultant-vadella-2af74e) | Blackpool | £29k/yr |  | 19 Dec |
 | **Vadella** | [Trainee Water Hygiene Technician](https://joinippo.com/listing/trainee-water-hygiene-technician-vadella-2c84aa) | Blackpool | £27k–£29k/yr |  | 19 Dec |
-
-### Construction & property
-
-Open now on ippo: [40 entry-level jobs](https://joinippo.com/uk/fields/construction_property/entry_level), [45 graduate schemes](https://joinippo.com/uk/fields/construction_property/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Babcock** | [Building Surveying Graduate Programme](https://joinippo.com/listing/building-surveying-graduate-programme-babcock-da73ab) | Helensburgh | £35k/yr | 7 Jan | 24 Dec |
-| **Babcock** | [Naval Architecture Graduate Programme](https://joinippo.com/listing/naval-architecture-graduate-programme-babcock-3c1363) | Plymouth | £35k/yr | 7 Jan | 24 Dec |
-| **Eversheds Sutherland** | [Graduate Property Surveyor](https://joinippo.com/listing/graduate-property-surveyor-eversheds-sutherland-ab9154) | Leeds, Birmingham |  | 27 Feb | 24 Dec |
-| **Amey** | [Graduate Landscape Architect](https://joinippo.com/listing/graduate-landscape-architect-amey-32a030) | Birmingham | £31k/yr | 1 Jan | 24 Dec |
-| **Associated British Ports** | [Graduate - Property](https://joinippo.com/listing/graduate-property-associated-british-ports-f31328) | Cardiff | £33k/yr | 30 Jan | 24 Dec |
-| **WSP** | [Junior Utility Surveyor](https://joinippo.com/listing/junior-utility-surveyor-wsp-4dc674) | Guildford |  |  | 23 Dec |
-| **Soho House & Co** | [Junior Architect](https://joinippo.com/listing/junior-architect-soho-house-and-co-b68c2f) | London |  |  | 23 Dec |
-| **Lidl** | [Facilities Graduate Programme (Property, 2027)](https://joinippo.com/listing/facilities-graduate-programme-property-2027-lidl-081b94) | Tolworth |  |  | 20 Dec |
-| **Lidl** | [Construction Graduate Programme (Property, 2027)](https://joinippo.com/listing/construction-graduate-programme-property-2027-lidl-f8d597) | Tolworth |  |  | 20 Dec |
-| **Costain Group** | [Graduate Quantity Surveyor - Devonport](https://joinippo.com/listing/graduate-quantity-surveyor-devonport-costain-group-8ad4be) | Plymouth |  | 5 Jan | 20 Dec |
-| **Costain Group** | [Graduate Quantity Surveyor](https://joinippo.com/listing/graduate-quantity-surveyor-gatwick-costain-group-6e6d99) | Gatwick |  | 11 Jan | 20 Dec |
-| **WSP** | [Junior Architect - WSP Architecture](https://joinippo.com/listing/junior-architect-wsp-architecture-wsp-331583) | London |  |  | 20 Dec |
+| **National Grid** | [Performance Improvement Graduate, Asset Operations Performance & Transformation](https://joinippo.com/listing/performance-improvement-graduate-asset-operations-performanc-national-grid-35ca1d) | Warwick |  |  | 19 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [37 entry-level jobs](https://joinippo.com/uk/fields/banking_investment/entry_level), [41 graduate schemes](https://joinippo.com/uk/fields/banking_investment/graduate_scheme).
+Open now on ippo: [41 entry-level jobs](https://joinippo.com/uk/fields/banking_investment/entry_level), [43 graduate schemes](https://joinippo.com/uk/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Marshall Wace** | [Quant Developer - Quant Associate Programme - 2027](https://joinippo.com/listing/quant-developer-quant-associate-programme-2027-marshall-wace-ab614e) | London |  |  | 30 Dec |
+| **Citi** | [Foreign Exchange Entry-Level Analyst](https://joinippo.com/listing/foreign-exchange-entry-level-analyst-citi-cde4a4) | Belfast |  |  | 30 Dec |
+| **Citi** | [Client - Citi Institutional Credit Management, Full Time Analyst, London, UK 2027](https://joinippo.com/listing/client-citi-institutional-credit-management-full-time-analys-citi-3b9f90) | London |  |  | 30 Dec |
+| **ION Group** | [Rotational Analyst, 2027 Leadership Development Program](https://joinippo.com/listing/rotational-analyst-2027-leadership-development-program-londo-ion-group-8dd7ee) | London |  |  | 30 Dec |
+| **Isio** | [Graduate Technology Analyst, Wealth & Investment– Start date March 2027](https://joinippo.com/listing/graduate-technology-analyst-wealth-and-investment-start-date-isio-5c2ab8) | Manchester |  |  | 30 Dec |
 | **Rothesay** | [Quantitative Risk Junior Trader](https://joinippo.com/listing/quantitative-risk-junior-trader-rothesay-724bc7) | London |  |  | 27 Dec |
 | **Bank of England** | [2027 Graduate Development Programme - Postgraduate](https://joinippo.com/listing/2027-graduate-development-programme-postgraduate-leeds-bank-of-england-6545f5) | Leeds | £34k/yr | 8 Jan | 22 Dec |
 | **JPMorgan Chase** | [2027 Global Private Bank - Advisor Analyst Training Program](https://joinippo.com/listing/2027-global-private-bank-advisor-analyst-training-program-lo-jpmorganchase-a46bf3) | London, Edinburgh +1 more |  | 15 Jan | 20 Dec |
@@ -157,21 +152,56 @@ Open now on ippo: [37 entry-level jobs](https://joinippo.com/uk/fields/banking_i
 | **Five Rings** | [Campus Full Time 2027 - Quantitative Trader](https://joinippo.com/listing/campus-full-time-2027-quantitative-trader-london-five-rings-353983) | London |  |  | 19 Dec |
 | **Jump Trading** | [Campus Quantitative Trader (Full-Time)](https://joinippo.com/listing/campus-quantitative-trader-full-time-jump-trading-60f0df) | London |  |  | 19 Dec |
 | **Jump Trading** | [Campus Crypto Researcher (Full-Time)](https://joinippo.com/listing/campus-crypto-researcher-full-time-jump-trading-3ccf0a) | London |  |  | 19 Dec |
-| **Squarepoint Capital** | [Trading Infrastructure Specialist – Graduate Program](https://joinippo.com/listing/trading-infrastructure-specialist-graduate-program-squarepoint-capital-386d4b) | London |  |  | 19 Dec |
-| **Squarepoint Capital** | [Junior Quant Researcher](https://joinippo.com/listing/junior-quant-researcher-squarepoint-capital-4427c1) | London |  |  | 19 Dec |
-| **Hudson River Trading** | [Junior Electronic Trading Support Engineer](https://joinippo.com/listing/junior-electronic-trading-support-engineer-hudson-river-trading-d0cc9c) | London |  |  | 19 Dec |
-| **Jane Street** | [Quantitative Trader – New Grad](https://joinippo.com/listing/quantitative-trader-new-grad-jane-street-55801f) | London |  |  | 19 Dec |
-| **Jane Street** | [Quantitative Researcher – New Grad](https://joinippo.com/listing/quantitative-researcher-new-grad-jane-street-ac4838) | London |  |  | 19 Dec |
 
-### Data & AI
+### Sales
 
-Open now on ippo: [30 entry-level jobs](https://joinippo.com/uk/fields/data_analytics_ai/entry_level), [26 graduate schemes](https://joinippo.com/uk/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [64 entry-level jobs](https://joinippo.com/uk/fields/sales_business_development/entry_level), [17 graduate schemes](https://joinippo.com/uk/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Sandline Global** | [Associate, Business Development (Inside Sales)](https://joinippo.com/listing/associate-business-development-inside-sales-sandline-global-a99907) | London | £30k–£40k/yr |  | 31 Dec |
+| **Third Bridge** | [Graduate Associate, Client Services - Korean Speaker (2027 Start)](https://joinippo.com/listing/graduate-associate-client-services-korean-speaker-2027-start-third-bridge-8db764) | London | £51k–£68k/yr |  | 30 Dec |
+| **Third Bridge** | [Graduate Associate, Client Services - French Speaker (January Start)](https://joinippo.com/listing/graduate-associate-client-services-french-speaker-january-st-third-bridge-2d132e) | London | £51k–£68k/yr |  | 30 Dec |
+| **Guidepoint** | [Associate, Client Service (Class of 2027)](https://joinippo.com/listing/associate-client-service-class-of-2027-guidepoint-526fe7) | Manchester |  |  | 30 Dec |
+| **Guidepoint** | [Associate, Client Service (Graduates 2026)](https://joinippo.com/listing/associate-client-service-graduates-2026-guidepoint-74dbd6) | Manchester |  |  | 30 Dec |
+| **AlphaSights** | [Associate, Client Service, 2027 (CV Drop)](https://joinippo.com/listing/associate-client-service-2027-cv-drop-alphasights-96772f) | London | £49k–£58k/yr |  | 30 Dec |
+| **Tesco** | [Graduate Associate – Customer & Commercial Leadership Programme](https://joinippo.com/listing/graduate-associate-customer-and-commercial-leadership-progra-tesco-96ee43) | London | £36k/yr | 31 Jan | 30 Dec |
+| **Marsh McLennan** | [Junior Account Manager (Employee Benefits)](https://joinippo.com/listing/junior-account-manager-employee-benefits-marsh-mclennan-369e0b) | Manchester |  |  | 30 Dec |
+| **Coty** | [Sales Coordinator](https://joinippo.com/listing/sales-coordinator-coty-2ad9b9) | London |  |  | 30 Dec |
+| **Premier Foods** | [Graduate - Customer (Commercial)](https://joinippo.com/listing/graduate-customer-commercial-premier-foods-1d9d60) | St Albans | £30k/yr |  | 24 Dec |
+| **Fitch** | [Commercial Graduate Program, Fitch Solutions, London - September 2027](https://joinippo.com/listing/commercial-graduate-program-fitch-solutions-london-september-fitch-6b7357) | London |  | 24 Jan | 24 Dec |
+| **Vodafone** | [VodafoneThree Graduate Commercial Future Leader Programme](https://joinippo.com/listing/vodafonethree-graduate-commercial-future-leader-programme-vodafone-853bb9) | Newbury | £35k/yr | 31 Dec | 24 Dec |
+
+### Construction & property
+
+Open now on ippo: [33 entry-level jobs](https://joinippo.com/uk/fields/construction_property/entry_level), [46 graduate schemes](https://joinippo.com/uk/fields/construction_property/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Gardiner and Theobald** | [Graduate Assistant Surveyor (Cost Management)](https://joinippo.com/listing/graduate-assistant-surveyor-cost-management-gardiner-and-theobald-34c45e) | Glasgow |  | 31 Jan | 31 Dec |
+| **Acrobat Talent** | [Latimer by Clarion Housing Group Construction Delivery Graduate Programme 2027 London](https://joinippo.com/listing/latimer-by-clarion-housing-group-construction-delivery-gradu-acrobat-talent-bfd5f9) | London | £32k/yr | 8 Jan | 31 Dec |
+| **Acrobat Talent** | [Clarion Housing Group, Property Graduate Programme London 2027](https://joinippo.com/listing/clarion-housing-group-property-graduate-programme-london-202-acrobat-talent-ce4097) | London | £32k/yr | 22 Jan | 31 Dec |
+| **Bridges Electrical Engineers** | [Assistant Quantity Surveyor](https://joinippo.com/listing/assistant-quantity-surveyor-bridges-electrical-engineers-c10efd) | Midsomer Norton |  |  | 30 Dec |
+| **McDermott** | [Associate Construction Spec](https://joinippo.com/listing/associate-construction-spec-mcdermott-2f265d) | Chiswick, London |  |  | 30 Dec |
+| **Babcock** | [Building Surveying Graduate Programme](https://joinippo.com/listing/building-surveying-graduate-programme-babcock-da73ab) | Helensburgh | £35k/yr | 7 Jan | 24 Dec |
+| **Babcock** | [Quantity Surveying Graduate Programme](https://joinippo.com/listing/quantity-surveying-graduate-programme-babcock-c4c276) | Plymouth | £35k/yr | 7 Jan | 24 Dec |
+| **Eversheds Sutherland** | [Graduate Property Surveyor](https://joinippo.com/listing/graduate-property-surveyor-eversheds-sutherland-ab9154) | Leeds, Birmingham |  | 27 Feb | 24 Dec |
+| **Amey** | [Graduate Landscape Architect](https://joinippo.com/listing/graduate-landscape-architect-amey-32a030) | Birmingham | £31k/yr | 1 Jan | 24 Dec |
+| **Associated British Ports** | [Graduate - Property](https://joinippo.com/listing/graduate-property-associated-british-ports-f31328) | Cardiff | £33k/yr | 30 Jan | 24 Dec |
+| **WSP** | [Junior Utility Surveyor](https://joinippo.com/listing/junior-utility-surveyor-wsp-4dc674) | Guildford |  |  | 23 Dec |
+| **Soho House & Co** | [Junior Architect](https://joinippo.com/listing/junior-architect-soho-house-and-co-b68c2f) | London |  |  | 23 Dec |
+
+### Data & AI
+
+Open now on ippo: [36 entry-level jobs](https://joinippo.com/uk/fields/data_analytics_ai/entry_level), [26 graduate schemes](https://joinippo.com/uk/fields/data_analytics_ai/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Mistral AI** | [Associate AI Deployment Strategist](https://joinippo.com/listing/associate-ai-deployment-strategist-mistral-ai-192c5d) | London |  |  | 24 Dec |
 | **Vodafone** | [VodafoneThree Graduate Finance Programme - Customer & Commercial Analytics](https://joinippo.com/listing/vodafonethree-graduate-finance-programme-customer-and-commer-vodafone-1d2246) | Newbury | £32k/yr | 15 Jan | 24 Dec |
 | **Yunex Traffic** | [Graduate Production Data Engineer](https://joinippo.com/listing/graduate-production-data-engineer-yunex-traffic-fec29f) | South West England | £31k/yr | 1 Jan | 24 Dec |
 | **Tradebe** | [Junior Insight Analyst](https://joinippo.com/listing/junior-insight-analyst-tradebe-d8b804) | Warrington | £37k/yr |  | 24 Dec |
+| **Moody's** | [Data Specialist](https://joinippo.com/listing/data-specialist-moody-s-8928cd) | Manchester |  |  | 24 Dec |
 | **Bank of England** | [2027 Graduate Development Programme - Data](https://joinippo.com/listing/2027-graduate-development-programme-data-leeds-bank-of-england-e31215) | Leeds | £34k/yr | 8 Jan | 22 Dec |
 | **Marsh** | [Entry-level Data Analyst (Excel, PowerBI)](https://joinippo.com/listing/entry-level-data-analyst-excel-powerbi-marsh-32b0f4) | Norwich |  |  | 20 Dec |
 | **Northumbrian Water Group** | [Graduate IS Vendor Management Analyst](https://joinippo.com/listing/graduate-is-vendor-management-analyst-northumbrian-water-group-6e7cec) | Durham |  | 4 Jan | 20 Dec |
@@ -179,34 +209,33 @@ Open now on ippo: [30 entry-level jobs](https://joinippo.com/uk/fields/data_anal
 | **Compare the Market** | [Machine Learning Graduate](https://joinippo.com/listing/machine-learning-graduate-compare-the-market-87bacb) | London |  |  | 20 Dec |
 | **Bloomberg** | [2027 - Analytics & Sales - London/South Africa Rotational Programme](https://joinippo.com/listing/2027-analytics-and-sales-london-south-africa-rotational-prog-bloomberg-e654f0) | London |  |  | 19 Dec |
 | **Squarepoint Capital** | [Junior Quant Researcher - ML Alpha Research](https://joinippo.com/listing/junior-quant-researcher-ml-alpha-research-squarepoint-capital-07bfdb) | London |  |  | 19 Dec |
-| **AstraZeneca** | [Research and Development (R&D) Graduate programme – Data Sciences & AI](https://joinippo.com/listing/research-and-development-r-and-d-graduate-programme-data-sci-astrazeneca-a863b6) | Cambridge |  | 3 Jan | 19 Dec |
-| **BAE Systems** | [Graduate Data Analyst](https://joinippo.com/listing/graduate-data-analyst-bae-systems-a27b8d) | Bristol | £34k/yr |  | 19 Dec |
 
-### Sales
+### Operations & supply chain
 
-Open now on ippo: [39 entry-level jobs](https://joinippo.com/uk/fields/sales_business_development/entry_level), [15 graduate schemes](https://joinippo.com/uk/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [36 entry-level jobs](https://joinippo.com/uk/fields/operations_supply_chain/entry_level), [12 graduate schemes](https://joinippo.com/uk/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Premier Foods** | [Graduate - Customer (Commercial)](https://joinippo.com/listing/graduate-customer-commercial-premier-foods-1d9d60) | St Albans | £30k/yr |  | 24 Dec |
-| **Fitch** | [Commercial Graduate Program, Fitch Solutions, London - September 2027](https://joinippo.com/listing/commercial-graduate-program-fitch-solutions-london-september-fitch-6b7357) | London |  | 24 Jan | 24 Dec |
-| **Vodafone** | [VodafoneThree Graduate Commercial Future Leader Programme](https://joinippo.com/listing/vodafonethree-graduate-commercial-future-leader-programme-vodafone-853bb9) | Newbury | £35k/yr | 31 Dec | 24 Dec |
-| **Müller** | [Commercial Graduate](https://joinippo.com/listing/commercial-graduate-muller-583133) | Market Drayton | £31k/yr | 23 Jan | 24 Dec |
-| **Amey** | [Commercial Graduate](https://joinippo.com/listing/commercial-graduate-amey-8f8c02) | Abingdon | £29k/yr |  | 24 Dec |
-| **Ebury** | [FX Sales Associate](https://joinippo.com/listing/fx-sales-associate-ebury-3e295a) | London |  |  | 24 Dec |
-| **VML** | [Junior Commercial Analyst](https://joinippo.com/listing/junior-commercial-analyst-vml-4c9a6c) | London |  |  | 22 Dec |
-| **Marsh** | [Trainee Sales Advisor](https://joinippo.com/listing/trainee-sales-advisor-marsh-bb93e7) | Leeds |  |  | 20 Dec |
-| **Emerson** | [Graduate Sales Engineer](https://joinippo.com/listing/graduate-sales-engineer-emerson-61c933) | Reading |  |  | 20 Dec |
-| **Virgin Media O2** | [Sales Graduate](https://joinippo.com/listing/sales-graduate-virgin-media-o2-e011ed) | Manchester |  | 11 Aug | 20 Dec |
-| **Financial Technology Partners** | [FinTech Strategy and Business Development First Year Analyst](https://joinippo.com/listing/fintech-strategy-and-business-development-first-year-analyst-financial-technology-partners-2e84b2) | London |  |  | 19 Dec |
-| **Ecosio** | [Junior Sales Representative - German Speaker (f/m/d)](https://joinippo.com/listing/junior-sales-representative-german-speaker-f-m-d-ecosio-d541f0) | Across the UK |  |  | 19 Dec |
+| **EY** | [Assurance Associate Graduate \| Jersey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-associate-graduate-jersey-ey-channel-islands-fy28-ey-47e379) | St Helier |  | 30 Jun | 30 Dec |
+| **Jump Trading** | [Junior Tech Services Helpdesk](https://joinippo.com/listing/junior-tech-services-helpdesk-jump-trading-e2fa00) | London |  |  | 30 Dec |
+| **Acturis** | [Graduate Technical Business Analyst, Birmingham, 2026](https://joinippo.com/listing/graduate-technical-business-analyst-birmingham-2026-acturis-67969a) | Birmingham, London |  | 2 Jan | 30 Dec |
+| **CFC** | [Operations Assistant - Transaction Liability](https://joinippo.com/listing/operations-assistant-transaction-liability-cfc-dda977) | London |  |  | 30 Dec |
+| **Standard Life** | [Operational Resilience Analyst](https://joinippo.com/listing/operational-resilience-analyst-standard-life-b3edb0) | Edinburgh | £35k/yr | 11 Jan | 30 Dec |
+| **Bertelsmann** | [DK International - International Rights Assistant](https://joinippo.com/listing/dk-international-international-rights-assistant-bertelsmann-bb91f3) | London | £29k/yr | 10 Jan | 30 Dec |
+| **Codan** | [Demonstration Assets Support Coordinator](https://joinippo.com/listing/demonstration-assets-support-coordinator-codan-03edef) | Whiteley |  | 29 Jan | 30 Dec |
+| **Acturis** | [Graduate Technical Business Analyst, Application Development](https://joinippo.com/listing/graduate-technical-business-analyst-application-development-acturis-1e0cf4) | London |  | 2 Jan | 30 Dec |
+| **Exolum Corporation** | [Graduate Assistant Buyer](https://joinippo.com/listing/graduate-assistant-buyer-exolum-corporation-642e00) | London | £36k–£40k/yr | 9 Jan | 30 Dec |
+| **Amey** | [Operations Graduate](https://joinippo.com/listing/operations-graduate-amey-b73dd7) | Dumfries | £29k/yr |  | 30 Dec |
+| **DP World** | [Warehouse Operative - Coop Wellingborough](https://joinippo.com/listing/warehouse-operative-coop-wellingborough-dp-world-56f232) | Wellingborough | £13.13/hr | 28 Jan | 30 Dec |
+| **Premier Foods** | [Graduate - Supply Chain](https://joinippo.com/listing/graduate-supply-chain-premier-foods-5fc047) | St Albans | £30k/yr |  | 24 Dec |
 
 ### Consulting
 
-Open now on ippo: [25 entry-level jobs](https://joinippo.com/uk/fields/consulting_strategy/entry_level), [16 graduate schemes](https://joinippo.com/uk/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [27 entry-level jobs](https://joinippo.com/uk/fields/consulting_strategy/entry_level), [16 graduate schemes](https://joinippo.com/uk/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Actica Consulting** | [Graduate Consultant](https://joinippo.com/listing/graduate-consultant-actica-consulting-2dea08) | Across the UK |  | 31 Dec |
 | **Uniper** | [Graduate - Performance Strategy and Intelligence Team (limited 24 months)](https://joinippo.com/listing/graduate-performance-strategy-and-intelligence-team-limited-uniper-c5260e) | Nottingham |  | 24 Dec |
 | **WSP** | [Junior Land Consultant 6 month FTC](https://joinippo.com/listing/junior-land-consultant-6-month-ftc-wsp-7d0bf5) | London |  | 23 Dec |
 | **Solirius Reply** | [Junior Solution Architect](https://joinippo.com/listing/junior-solution-architect-solirius-reply-c2762e) | London |  | 20 Dec |
@@ -218,33 +247,14 @@ Open now on ippo: [25 entry-level jobs](https://joinippo.com/uk/fields/consultin
 | **Arcadis** | [Junior Hydrogeology Consultant](https://joinippo.com/listing/junior-hydrogeology-consultant-arcadis-0032cd) | Birmingham, Bristol | 13 Jan | 20 Dec |
 | **Standard Chartered** | [2027 GSF Strategy and Talent Graduate UK](https://joinippo.com/listing/2027-gsf-strategy-and-talent-graduate-uk-standard-chartered-c1ee53) | London | 31 Dec | 19 Dec |
 | **KPMG** | [Graduate Programme: Consulting](https://joinippo.com/listing/graduate-programme-consulting-kpmg-3e1962) | Across the UK |  | 19 Dec |
-| **Spaulding Ridge** | [Revenue Excellence Consulting Analyst](https://joinippo.com/listing/revenue-excellence-consulting-analyst-spaulding-ridge-07d591) | London |  | 19 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [24 entry-level jobs](https://joinippo.com/uk/fields/operations_supply_chain/entry_level), [12 graduate schemes](https://joinippo.com/uk/fields/operations_supply_chain/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Jump Trading** | [Junior Tech Services Helpdesk](https://joinippo.com/listing/junior-tech-services-helpdesk-jump-trading-e2fa00) | London |  |  | 30 Dec |
-| **Amey** | [Operations Graduate](https://joinippo.com/listing/operations-graduate-amey-b73dd7) | Dumfries | £29k/yr |  | 30 Dec |
-| **Premier Foods** | [Graduate - Supply Chain](https://joinippo.com/listing/graduate-supply-chain-premier-foods-5fc047) | St Albans | £30k/yr |  | 24 Dec |
-| **Yunex Traffic** | [Rotational Business Operations Graduate](https://joinippo.com/listing/rotational-business-operations-graduate-yunex-traffic-d57eb5) | South West England | £31k/yr | 1 Jan | 24 Dec |
-| **Yunex Traffic** | [Service Operations Graduate](https://joinippo.com/listing/service-operations-graduate-yunex-traffic-e453db) | Across the UK, Leicester +2 more | £31k/yr | 1 Jan | 24 Dec |
-| **Franke** | [Junior Supply Chain & Logistics Analyst](https://joinippo.com/listing/junior-supply-chain-and-logistics-analyst-franke-a7b1f0) | Manchester |  |  | 24 Dec |
-| **Hinkley Point C Jobs Service** | [Junior Buyer](https://joinippo.com/listing/junior-buyer-hinkley-point-c-jobs-service-89e2f8) | Across the UK |  | 31 Jan | 24 Dec |
-| **Amey** | [Operations Project Graduate](https://joinippo.com/listing/operations-project-graduate-amey-741b53) | Liverpool | £29k/yr |  | 24 Dec |
-| **Costain Group** | [Junior Planner](https://joinippo.com/listing/junior-planner-costain-group-c16554) | Leiston |  |  | 20 Dec |
-| **Farrans** | [Trainee Estimator](https://joinippo.com/listing/trainee-estimator-farrans-c7db5b) | Dunmurry |  |  | 20 Dec |
-| **Oceaneering** | [NDT Trainee](https://joinippo.com/listing/ndt-trainee-oceaneering-44c1c7) | Immingham |  |  | 20 Dec |
-| **Oceaneering** | [NDT Technician - Trainee](https://joinippo.com/listing/ndt-technician-trainee-oceaneering-f6e7f7) | Rosyth |  |  | 20 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [17 entry-level jobs](https://joinippo.com/uk/fields/marketing_advertising_pr/entry_level), [14 graduate schemes](https://joinippo.com/uk/fields/marketing_advertising_pr/graduate_scheme).
+Open now on ippo: [19 entry-level jobs](https://joinippo.com/uk/fields/marketing_advertising_pr/entry_level), [14 graduate schemes](https://joinippo.com/uk/fields/marketing_advertising_pr/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Coty** | [E-Commerce Assistant](https://joinippo.com/listing/e-commerce-assistant-coty-cb2412) | London |  |  | 30 Dec |
 | **ThriveCart** | [Junior Paid Ads Executive](https://joinippo.com/listing/junior-paid-ads-executive-thrivecart-a764e8) | London |  |  | 28 Dec |
 | **Sourceability** | [Junior Digital Growth Associate](https://joinippo.com/listing/junior-digital-growth-associate-sourceability-aeb2f6) | Across the UK |  |  | 23 Dec |
 | **CFO Insights** | [Marketing Graduate at CFO insights](https://joinippo.com/listing/marketing-graduate-at-cfo-insights-cfo-insights-9fd293) | London |  |  | 21 Dec |
@@ -256,15 +266,16 @@ Open now on ippo: [17 entry-level jobs](https://joinippo.com/uk/fields/marketing
 | **Riplo** | [Founder's Associate](https://joinippo.com/listing/founder-s-associate-riplo-eb0438) | London |  |  | 19 Dec |
 | **QinetiQ** | [Marketing Graduate - GRP 2027](https://joinippo.com/listing/marketing-graduate-grp-2027-qinetiq-9f3083) | Farnborough | £34k/yr | 29 Jan | 19 Dec |
 | **Thermo Fisher Scientific** | [Marketing Specialist, Clinical Next Generation Sequencing, Early Talent Position (12 FTC)](https://joinippo.com/listing/marketing-specialist-clinical-next-generation-sequencing-ear-thermo-fisher-scientific-487351) | Paisley |  |  | 19 Dec |
-| **Elavate** | [Graduate Ecommerce Marketing Specialist](https://joinippo.com/listing/graduate-ecommerce-marketing-specialist-elavate-1a902c) | London | £35k–£50k/yr |  | 19 Dec |
 
 ### Science & research
 
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/uk/fields/science_research/entry_level), [4 graduate schemes](https://joinippo.com/uk/fields/science_research/graduate_scheme).
+Open now on ippo: [17 entry-level jobs](https://joinippo.com/uk/fields/science_research/entry_level), [5 graduate schemes](https://joinippo.com/uk/fields/science_research/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Castrol** | [Graduate Scientist](https://joinippo.com/listing/graduate-scientist-castrol-4fccb8) | Across the UK |  |  | 23 Dec |
+| **The Brattle Group** | [2026/27 Research Analyst - International Arbitration](https://joinippo.com/listing/2026-27-research-analyst-international-arbitration-london-the-brattle-group-d747e9) | London |  |  | 30 Dec |
+| **The Brattle Group** | [2027 Research Analyst - International Arbitration](https://joinippo.com/listing/2027-research-analyst-international-arbitration-london-the-brattle-group-9b26fa) | London |  |  | 30 Dec |
+| **Castrol** | [Graduate Scientist](https://joinippo.com/listing/graduate-scientist-castrol-4fccb8) | Pangbourne |  |  | 23 Dec |
 | **AstraZeneca** | [Research and Development (R&D) Graduate programme – Chemistry](https://joinippo.com/listing/research-and-development-r-and-d-graduate-programme-chemistr-astrazeneca-81724e) | Cambridge |  | 3 Jan | 19 Dec |
 | **AstraZeneca** | [Research and Development (R&D) Graduate programme – Bioscience](https://joinippo.com/listing/research-and-development-r-and-d-graduate-programme-bioscien-astrazeneca-50aee1) | Cambridge |  | 3 Jan | 19 Dec |
 | **CoreTech Security** | [Junior Vulnerability Researcher - September 2027](https://joinippo.com/listing/junior-vulnerability-researcher-september-2027-coretechsecurity-130983) | Cheltenham | £38k/yr |  | 19 Dec |
@@ -272,6 +283,43 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/uk/fields/science_r
 | **Prima** | [Math, Physics & Engineering Graduates](https://joinippo.com/listing/math-physics-and-engineering-graduates-prima-1e619c) | London | £80k–£160k/yr |  | 19 Dec |
 | **Prolific Academic** | [Management Trainee - Research Participants](https://joinippo.com/listing/management-trainee-research-participants-united-kingdom-prolific-academic-34f1ed) | Across the UK | £19/hr |  | 19 Dec |
 | **Cambridge Consultants** | [Graduate Technology Strategy Analyst, Physical Sciences / Engineering (2027 start)](https://joinippo.com/listing/graduate-technology-strategy-analyst-physical-sciences-engin-cambridge-consultants-c15712) | Across the UK |  |  | 19 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [15 entry-level jobs](https://joinippo.com/uk/fields/creative_arts_design/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/creative_arts_design/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Aperture** | [Creative Assistant](https://joinippo.com/listing/creative-assistant-aperture-a49e82) | Across the UK |  |  | 31 Dec |
+| **The MISSION Group** | [Junior Digital Creative Designer](https://joinippo.com/listing/junior-digital-creative-designer-the-mission-group-943547) | Belfast |  |  | 30 Dec |
+| **Müller** | [Junior Digital Graphic Designer](https://joinippo.com/listing/junior-digital-graphic-designer-muller-630853) | Market Drayton |  | 9 Jan | 24 Dec |
+| **Soho House & Co** | [Junior Designer, 12 Month FTC](https://joinippo.com/listing/junior-designer-12-month-ftc-soho-house-and-co-5dd734) | London |  |  | 23 Dec |
+| **Next** | [Graduate Designer - Next Sourcing - Menswear Graphics](https://joinippo.com/listing/graduate-designer-next-sourcing-menswear-graphics-next-a63bd6) | Leicester |  | 31 Dec | 23 Dec |
+| **Palantir** | [Product Designer, New Grad](https://joinippo.com/listing/product-designer-new-grad-palantir-02a277) | London |  |  | 19 Dec |
+| **Soho House & Co** | [Junior Interior Designer](https://joinippo.com/listing/junior-interior-designer-soho-house-and-co-434fe7) | London |  |  | 19 Dec |
+| **Ogilvy** | [Junior Creative Team](https://joinippo.com/listing/junior-creative-team-ogilvy-2fb8e1) | London |  |  | 19 Dec |
+| **Wiser** | [Creative x Commercial Graduate Programme](https://joinippo.com/listing/creative-x-commercial-graduate-programme-wiser-a096ca) | London | £33k/yr | 5 Jan | 19 Dec |
+| **Network Plus** | [Graduate Design Technician](https://joinippo.com/listing/graduate-design-technician-network-plus-7717bf) | Exeter | £30k/yr |  | 19 Dec |
+| **Native Design** | [UX/UI Designer (Graduate)](https://joinippo.com/listing/ux-ui-designer-graduate-native-design-db8d71) | London |  |  | 19 Dec |
+| **Quantum** | [Graduate Digital Designer](https://joinippo.com/listing/graduate-digital-designer-quantum-1a7043) | London |  |  | 19 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/insurance_actuarial/entry_level), [10 graduate schemes](https://joinippo.com/uk/fields/insurance_actuarial/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Acturis** | [Graduate Technical Business Analyst, Insurance Products, Birmingham, 2026](https://joinippo.com/listing/graduate-technical-business-analyst-insurance-products-birmi-acturis-d8f6ed) | Birmingham, London |  | 2 Jan | 30 Dec |
+| **Guy Carpenter** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-guy-carpenter-04cd22) | London |  |  | 26 Dec |
+| **Marsh** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-marsh-a83154) | London |  |  | 26 Dec |
+| **Marsh** | [Graduate Client Advisor](https://joinippo.com/listing/graduate-client-advisor-marsh-a6ec6c) | York |  |  | 26 Dec |
+| **WTW** | [Junior Broker - Delegated Authority and Binders](https://joinippo.com/listing/junior-broker-delegated-authority-and-binders-wtw-fce3bd) | London |  | 28 Mar | 25 Dec |
+| **Bank of England** | [2027 Graduate Development Programme - Risk](https://joinippo.com/listing/2027-graduate-development-programme-risk-leeds-bank-of-england-5217ff) | Leeds | £34k/yr | 8 Jan | 22 Dec |
+| **Prima** | [Junior Bodily Injury Claims Handler](https://joinippo.com/listing/junior-bodily-injury-claims-handler-prima-17d204) | Manchester |  |  | 19 Dec |
+| **Allianz** | [Allianz UK Pricing Graduate 2027](https://joinippo.com/listing/allianz-uk-pricing-graduate-2027-allianz-dbcfcd) | Guildford + London |  |  | 19 Dec |
+| **Aviva** | [Graduate Programme - Pricing](https://joinippo.com/listing/graduate-programme-pricing-aviva-fc1cae) | Across the UK |  |  | 19 Dec |
+| **Aviva** | [Graduate Programme - Actuarial](https://joinippo.com/listing/graduate-programme-actuarial-aviva-eb800a) | Across the UK |  |  | 19 Dec |
+| **Hiscox** | [UK Graduate Programme (Actuarial, Technology, Underwriting, Finance)](https://joinippo.com/listing/uk-graduate-programme-actuarial-technology-underwriting-fina-hiscox-93c289) | Across the UK |  |  | 19 Dec |
 
 ### Public sector & policy
 
@@ -287,23 +335,6 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/uk/fields/public_sec
 | **Leonardo** | [Graduate Project Risk Manager](https://joinippo.com/listing/graduate-project-risk-manager-leonardo-bdd849) | Luton |  |  | 19 Dec |
 | **Financial Conduct Authority** | [2027 Regulatory Graduate Programme](https://joinippo.com/listing/2027-regulatory-graduate-programme-financial-conduct-authority-5f00ab) | London, Leeds +1 more | £34k–£37k/yr |  | 19 Dec |
 | **Financial Conduct Authority** | [2027 Economics Graduate Programme](https://joinippo.com/listing/2027-economics-graduate-programme-london-financial-conduct-authority-eef2e3) | London | £34k–£37k/yr |  | 19 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/insurance_actuarial/entry_level), [10 graduate schemes](https://joinippo.com/uk/fields/insurance_actuarial/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Guy Carpenter** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-guy-carpenter-04cd22) | London |  |  | 26 Dec |
-| **Marsh** | [Marsh Re Risk Analyst Graduate Programme 2027](https://joinippo.com/listing/marsh-re-risk-analyst-graduate-programme-2027-marsh-a83154) | London |  |  | 26 Dec |
-| **Marsh** | [Graduate Client Advisor](https://joinippo.com/listing/graduate-client-advisor-marsh-a6ec6c) | York |  |  | 26 Dec |
-| **WTW** | [Junior Broker - Delegated Authority and Binders](https://joinippo.com/listing/junior-broker-delegated-authority-and-binders-wtw-fce3bd) | London |  | 28 Mar | 25 Dec |
-| **Bank of England** | [2027 Graduate Development Programme - Risk](https://joinippo.com/listing/2027-graduate-development-programme-risk-leeds-bank-of-england-5217ff) | Leeds | £34k/yr | 8 Jan | 22 Dec |
-| **Prima** | [Junior Bodily Injury Claims Handler](https://joinippo.com/listing/junior-bodily-injury-claims-handler-prima-17d204) | Manchester |  |  | 19 Dec |
-| **Allianz** | [Allianz UK Pricing Graduate 2027](https://joinippo.com/listing/allianz-uk-pricing-graduate-2027-allianz-dbcfcd) | Guildford, London |  |  | 19 Dec |
-| **Aviva** | [Graduate Programme - Pricing](https://joinippo.com/listing/graduate-programme-pricing-aviva-fc1cae) | Across the UK |  |  | 19 Dec |
-| **Aviva** | [Graduate Programme - Actuarial](https://joinippo.com/listing/graduate-programme-actuarial-aviva-eb800a) | Across the UK |  |  | 19 Dec |
-| **Hiscox** | [UK Graduate Programme (Actuarial, Technology, Underwriting, Finance)](https://joinippo.com/listing/uk-graduate-programme-actuarial-technology-underwriting-fina-hiscox-93c289) | Across the UK |  |  | 19 Dec |
 
 ### Cyber security
 
@@ -324,23 +355,21 @@ Open now on ippo: [7 entry-level jobs](https://joinippo.com/uk/fields/cyber_secu
 | **QinetiQ** | [Graduate Cyber Security Consultant](https://joinippo.com/listing/graduate-cyber-security-consultant-qinetiq-828a0a) | Malvern | £36k–£40k/yr |  | 19 Dec |
 | **Financial Conduct Authority** | [2027 Cyber Graduate Programme](https://joinippo.com/listing/2027-cyber-graduate-programme-london-financial-conduct-authority-f1de94) | London | £34k–£37k/yr |  | 19 Dec |
 
-### Creative arts & design
+### Teaching & education
 
-Open now on ippo: [12 entry-level jobs](https://joinippo.com/uk/fields/creative_arts_design/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/creative_arts_design/graduate_scheme).
+Open now on ippo: [8 entry-level jobs](https://joinippo.com/uk/fields/education_teaching/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/education_teaching/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Müller** | [Junior Digital Graphic Designer](https://joinippo.com/listing/junior-digital-graphic-designer-muller-630853) | Market Drayton |  | 9 Jan | 24 Dec |
-| **Soho House & Co** | [Junior Designer, 12 Month FTC](https://joinippo.com/listing/junior-designer-12-month-ftc-soho-house-and-co-5dd734) | London |  |  | 23 Dec |
-| **Next** | [Graduate Designer - Next Sourcing - Menswear Graphics](https://joinippo.com/listing/graduate-designer-next-sourcing-menswear-graphics-next-a63bd6) | Leicester |  | 31 Dec | 23 Dec |
-| **Palantir** | [Product Designer, New Grad](https://joinippo.com/listing/product-designer-new-grad-palantir-02a277) | London |  |  | 19 Dec |
-| **Soho House & Co** | [Junior Interior Designer](https://joinippo.com/listing/junior-interior-designer-soho-house-and-co-434fe7) | London |  |  | 19 Dec |
-| **Ogilvy** | [Junior Creative Team](https://joinippo.com/listing/junior-creative-team-ogilvy-2fb8e1) | London |  |  | 19 Dec |
-| **Wiser** | [Creative x Commercial Graduate Programme](https://joinippo.com/listing/creative-x-commercial-graduate-programme-wiser-a096ca) | London | £33k/yr | 5 Jan | 19 Dec |
-| **Native Design** | [UX/UI Designer (Graduate)](https://joinippo.com/listing/ux-ui-designer-graduate-native-design-db8d71) | London |  |  | 19 Dec |
-| **Quantum** | [Graduate Digital Designer](https://joinippo.com/listing/graduate-digital-designer-quantum-1a7043) | London |  |  | 19 Dec |
-| **Frontier** | [Graduate Character Artist](https://joinippo.com/listing/graduate-character-artist-frontier-cc4cdd) | Cambridge |  |  | 19 Dec |
-| **Deliveroo** | [Graduate Product Designer 2027](https://joinippo.com/listing/graduate-product-designer-2027-london-deliveroo-562a54) | London |  |  | 19 Dec |
+| **Bath Spa University** | [Student Success Tutor](https://joinippo.com/listing/student-success-tutor-bath-spa-university-98ca86) | Birmingham | £29k/yr | 3 Jan | 31 Dec |
+| **City of Norwich School, An Ormiston Academy** | [Learning Support Assistant](https://joinippo.com/listing/learning-support-assistant-city-of-norwich-school-an-ormiston-academy-b09239) | Norwich |  | 6 Jan | 30 Dec |
+| **Inspired Education** | [STEM Early Career Teachers \| UK & International Opportunities](https://joinippo.com/listing/stem-early-career-teachers-uk-and-international-opportunitie-inspired-education-eac13b) | London |  |  | 24 Dec |
+| **Teach First** | [Teach Lead Change: Teacher Training Programme (secondary)](https://joinippo.com/listing/teach-lead-change-teacher-training-programme-secondary-teach-first-8eaa65) | Across the UK | £24k–£35k/yr |  | 20 Dec |
+| **East Sussex County Council** | [Teaching Assistant Level 3 (or Trainee TA3) (Hurst Green CE Primary School and Nursery)](https://joinippo.com/listing/teaching-assistant-level-3-or-trainee-ta3-hurst-green-ce-pri-east-sussex-county-council-9a4600) | Etchingham |  | 8 Jan | 20 Dec |
+| **East Sussex County Council** | [Teaching Assistant Working in ASD Facility (Ocklynge Junior School - South Downs Learning Trust)](https://joinippo.com/listing/teaching-assistant-working-in-asd-facility-ocklynge-junior-s-east-sussex-county-council-bb9868) | Eastbourne | £26k/yr | 22 Jan | 20 Dec |
+| **Suffolk County Council** | [Entry Level Teaching Assistant](https://joinippo.com/listing/entry-level-teaching-assistant-suffolk-county-council-e97ac0) | Ipswich | £25k/yr | 6 Jan | 20 Dec |
+| **Leicestershire County Council** | [Graduate Transport Planner](https://joinippo.com/listing/graduate-transport-planner-leicestershire-county-council-734a32) | East Midlands | £30k–£44k/yr | 10 Jan | 20 Dec |
+| **Teach First** | [Teach First Training Programme (Teach Lead Change)](https://joinippo.com/listing/teach-first-training-programme-teach-lead-change-teach-first-8fbfbd) | Across the UK |  |  | 19 Dec |
 
 ### Healthcare & NHS
 
@@ -353,23 +382,9 @@ Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/healthcare
 | **Inizio Medical** | [Medical Communications Graduate Scheme - allegro.DRIVE](https://joinippo.com/listing/medical-communications-graduate-scheme-allegro-drive-inizio-medical-86acc2) | Manchester |  | 19 Dec |
 | **IVC Evidensia** | [Student Veterinary Nurse](https://joinippo.com/listing/student-veterinary-nurse-ivcevidensia-4e56e2) | Horsham |  | 19 Dec |
 
-### Teaching & education
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/education_teaching/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/education_teaching/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Inspired Education** | [STEM Early Career Teachers \| UK & International Opportunities](https://joinippo.com/listing/stem-early-career-teachers-uk-and-international-opportunitie-inspired-education-eac13b) | London |  |  | 24 Dec |
-| **Teach First** | [Teach Lead Change: Teacher Training Programme (secondary)](https://joinippo.com/listing/teach-lead-change-teacher-training-programme-secondary-teach-first-8eaa65) | Across the UK | £24k–£35k/yr |  | 20 Dec |
-| **East Sussex County Council** | [Teaching Assistant Level 3 (or Trainee TA3) (Hurst Green CE Primary School and Nursery)](https://joinippo.com/listing/teaching-assistant-level-3-or-trainee-ta3-hurst-green-ce-pri-east-sussex-county-council-9a4600) | Etchingham |  | 8 Jan | 20 Dec |
-| **East Sussex County Council** | [Teaching Assistant Working in ASD Facility (Ocklynge Junior School - South Downs Learning Trust)](https://joinippo.com/listing/teaching-assistant-working-in-asd-facility-ocklynge-junior-s-east-sussex-county-council-bb9868) | Eastbourne | £26k/yr | 22 Jan | 20 Dec |
-| **Suffolk County Council** | [Entry Level Teaching Assistant](https://joinippo.com/listing/entry-level-teaching-assistant-suffolk-county-council-e97ac0) | Ipswich | £25k/yr | 6 Jan | 20 Dec |
-| **Leicestershire County Council** | [Graduate Transport Planner](https://joinippo.com/listing/graduate-transport-planner-leicestershire-county-council-734a32) | East Midlands | £30k–£44k/yr | 10 Jan | 20 Dec |
-| **Teach First** | [Teach First Training Programme (Teach Lead Change)](https://joinippo.com/listing/teach-first-training-programme-teach-lead-change-teach-first-8fbfbd) | Across the UK |  |  | 19 Dec |
-
 ### Media & journalism
 
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/media_journalism_publishing/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/media_journalism_publishing/graduate_scheme).
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/media_journalism_publishing/entry_level), [2 graduate schemes](https://joinippo.com/uk/fields/media_journalism_publishing/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -377,6 +392,42 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/media_jour
 | **The Business of Fashion** | [Editorial Operations Associate](https://joinippo.com/listing/editorial-operations-associate-the-business-of-fashion-423300) | London |  |  | 19 Dec |
 | **Tessl** | [Junior Video Editor & Camera Operator](https://joinippo.com/listing/junior-video-editor-and-camera-operator-tesslcareers-fafe7b) | London |  |  | 19 Dec |
 | **Financial Times** | [Paul McClean Graduate Trainee Programme](https://joinippo.com/listing/paul-mcclean-graduate-trainee-programme-financial-times-4eabb1) | London | £33k/yr | 7 Jan | 19 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/uk/fields/pharma_biotech/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/pharma_biotech/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Richmond Pharmacology** | [Clinical Trials Associate](https://joinippo.com/listing/clinical-trials-associate-richmond-pharmacology-baeffd) | London |  | 30 Dec |
+| **AstraZeneca** | [Pharmaceutical Technology & Development Graduate Programme](https://joinippo.com/listing/pharmaceutical-technology-and-development-graduate-programme-astrazeneca-acfe8b) | Macclesfield | 3 Jan | 19 Dec |
+| **IVC Evidensia** | [Trainee TB Tester](https://joinippo.com/listing/trainee-tb-tester-ivcevidensia-f9e300) | Uttoxeter |  | 19 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/uk/fields/retail_fmcg_hospitality/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/retail_fmcg_hospitality/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Mulberry** | [Junior Merchandiser](https://joinippo.com/listing/junior-merchandiser-mulberry-ad81c9) | Kensington, London |  |  | 31 Dec |
+| **University of Birmingham** | [Retail Team Leader - Professional Services - Campus Services Coop University Centre - Grade 3 -107147](https://joinippo.com/listing/retail-team-leader-professional-services-campus-services-coo-uob-employee-5954f2) | Birmingham | £26k–£28k/yr | 3 Jan | 23 Dec |
+| **Lidl** | [Buying Graduate Management Programme (2027)](https://joinippo.com/listing/buying-graduate-management-programme-2027-lidl-1e8165) | Tolworth |  |  | 20 Dec |
+| **Lidl** | [Retail Graduate Management Programme](https://joinippo.com/listing/retail-graduate-management-programme-lidl-f5eb33) | Across the UK | £40k/yr |  | 20 Dec |
+| **Next** | [Trainee Merchandiser - 2027](https://joinippo.com/listing/trainee-merchandiser-2027-next-703966) | Leicester |  |  | 20 Dec |
+| **Next** | [Trainee Merchandiser](https://joinippo.com/listing/trainee-merchandiser-next-e79fc2) | Market Harborough |  | 4 Jan | 20 Dec |
+| **Aldi** | [Graduate Area Manager Programme](https://joinippo.com/listing/graduate-area-manager-programme-aldi-491452) | Atherstone | £52k/yr |  | 19 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/uk/fields/hr_recruitment/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/hr_recruitment/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **LHi Group** | [Graduate / Entry-level Recruitment Consultant](https://joinippo.com/listing/graduate-entry-level-recruitment-consultant-london-lhi-group-1aa889) | London | £30k/yr |  | 30 Dec |
+| **Heatherwick Studio** | [People Team Assistant](https://joinippo.com/listing/people-team-assistant-heatherwick-studio-307983) | London |  |  | 30 Dec |
+| **Zen Educate** | [Associate Recruitment Consultant](https://joinippo.com/listing/associate-recruitment-consultant-zen-educate-3e0bba) | Manchester | £28k/yr |  | 30 Dec |
+| **Vodafone** | [VodafoneThree Graduate HR Programme](https://joinippo.com/listing/vodafonethree-graduate-hr-programme-vodafone-803452) | Newbury | £32k/yr | 31 Dec | 24 Dec |
+| **QinetiQ** | [People Graduate - GRP 2027](https://joinippo.com/listing/people-graduate-grp-2027-qinetiq-33ac7f) | Farnborough | £34k/yr | 29 Jan | 19 Dec |
 
 ### Agriculture & veterinary
 
@@ -389,362 +440,332 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/uk/fields/agricultur
 | **University of Edinburgh** | [Trainee Animal Technical Assistant](https://joinippo.com/listing/trainee-animal-technical-assistant-university-of-edinburgh-5dc3f5) | Edinburgh | £26k–£27k/yr | 5 Jan | 20 Dec |
 | **IVC Evidensia** | [Graduate Vet Surgeon](https://joinippo.com/listing/graduate-vet-surgeon-ivcevidensia-fe99ae) | Across the UK | £36k–£41k/yr |  | 19 Dec |
 
-### Pharma & biotech
-
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/uk/fields/pharma_biotech/entry_level), [1 graduate scheme](https://joinippo.com/uk/fields/pharma_biotech/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **AstraZeneca** | [Pharmaceutical Technology & Development Graduate Programme](https://joinippo.com/listing/pharmaceutical-technology-and-development-graduate-programme-astrazeneca-acfe8b) | Macclesfield | 3 Jan | 19 Dec |
-| **IVC Evidensia** | [Trainee TB Tester](https://joinippo.com/listing/trainee-tb-tester-ivcevidensia-f9e300) | Uttoxeter |  | 19 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/uk/fields/retail_fmcg_hospitality/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/retail_fmcg_hospitality/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **University of Birmingham** | [Retail Team Leader - Professional Services - Campus Services Coop University Centre - Grade 3 -107147](https://joinippo.com/listing/retail-team-leader-professional-services-campus-services-coo-uob-employee-5954f2) | Birmingham | £26k–£28k/yr | 3 Jan | 23 Dec |
-| **Lidl** | [Buying Graduate Management Programme (2027)](https://joinippo.com/listing/buying-graduate-management-programme-2027-lidl-1e8165) | Tolworth |  |  | 20 Dec |
-| **Lidl** | [Retail Graduate Management Programme](https://joinippo.com/listing/retail-graduate-management-programme-lidl-f5eb33) | Across the UK | £40k/yr |  | 20 Dec |
-| **Next** | [Trainee Merchandiser - 2027](https://joinippo.com/listing/trainee-merchandiser-2027-next-703966) | Leicester |  |  | 20 Dec |
-| **Next** | [Trainee Merchandiser](https://joinippo.com/listing/trainee-merchandiser-next-e79fc2) | Market Harborough |  | 4 Jan | 20 Dec |
-| **Aldi** | [Graduate Area Manager Programme](https://joinippo.com/listing/graduate-area-manager-programme-aldi-491452) | Atherstone | £52k/yr |  | 19 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/uk/fields/hr_recruitment/entry_level), [3 graduate schemes](https://joinippo.com/uk/fields/hr_recruitment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Vodafone** | [VodafoneThree Graduate HR Programme](https://joinippo.com/listing/vodafonethree-graduate-hr-programme-vodafone-803452) | Newbury | £32k/yr | 31 Dec | 24 Dec |
-| **QinetiQ** | [People Graduate - GRP 2027](https://joinippo.com/listing/people-graduate-grp-2027-qinetiq-33ac7f) | Farnborough | £34k/yr | 29 Jan | 19 Dec |
-
 ### Psychology & social care
 
-Open now on ippo: [1 entry-level job](https://joinippo.com/uk/fields/psychology_social_care/entry_level).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/uk/fields/psychology_social_care/entry_level).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Manor Green School** | [Psychology Graduates required for a Specialist Support Assistant role](https://joinippo.com/listing/psychology-graduates-required-for-a-specialist-support-assis-manor-green-school-2d7e1b) | Maidenhead |  | 4 Jan | 30 Dec |
 | **PCC** | [Student and Family Support Worker - Mayfield School](https://joinippo.com/listing/student-and-family-support-worker-mayfield-school-pcc-4dc3b6) | Portsmouth | £26k–£29k/yr | 16 Jan | 20 Dec |
 
-## Jobs asking for 1 to 5 years of experience
+## Jobs for 1 to 5 years of experience
 
 ### Sales
 
-Open now on ippo: [853 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/sales_business_development).
+Open now on ippo: [963 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/sales_business_development).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Stripe** | [Customer Success Manager (French-speaking)](https://joinippo.com/listing/customer-success-manager-french-speaking-stripe-e1725f) | London | 30 Dec |
-| **Stripe** | [Account Executive, Hunter (Stripe Crypto)](https://joinippo.com/listing/account-executive-hunter-stripe-crypto-stripe-3f4ee6) | London | 30 Dec |
-| **Figma** | [Customer Success Manager - Figma Weave](https://joinippo.com/listing/customer-success-manager-figma-weave-london-united-kingdom-figma-f3944f) | London | 30 Dec |
-| **Amazon** | [Technical Customer Support Associate (Spanish), Ring](https://joinippo.com/listing/technical-customer-support-associate-spanish-ring-amazon-69a704) | Across the UK | 30 Dec |
-| **Mistral AI** | [Partner Success Manager, GSI](https://joinippo.com/listing/partner-success-manager-gsi-mistral-ai-d9be05) | London | 30 Dec |
-| **DRW** | [Business Development Manager - Cumberland](https://joinippo.com/listing/business-development-manager-cumberland-drw-b2a0af) | London | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Bloomberg** | [Technical Account Manager - ETFs and Mutual Funds](https://joinippo.com/listing/technical-account-manager-etfs-and-mutual-funds-bloomberg-827dbd) | London |  | 31 Dec |
+| **World 50 Group** | [Sales Development Representative](https://joinippo.com/listing/sales-development-representative-world-50-group-db80e7) | London |  | 31 Dec |
+| **VIMACHEM - IIOT PHARMA 4.0 AI PLATFORM** | [Business Development Representative – (Native English-speaking)](https://joinippo.com/listing/business-development-representative-native-english-speaking-vimachem-iiot-pharma-4-0-ai-pl-29d452) | Across the UK |  | 31 Dec |
+| **Vasion** | [Partner Sales Manager - UK&I/Northern Europe](https://joinippo.com/listing/partner-sales-manager-uk-and-i-northern-europe-vasion-8d5bbe) | London |  | 31 Dec |
+| **UE Systems** | [Internal Sales & Customer Development Executive](https://joinippo.com/listing/internal-sales-and-customer-development-executive-uk-ue-systems-b9f133) | Birmingham | £30k–£35k/yr | 31 Dec |
+| **Rag & Bone** | [Sales Specialist Full Time](https://joinippo.com/listing/sales-specialist-full-time-rag-and-bone-a6654a) | London | £13/hr | 31 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [798 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/operations_supply_chain).
+Open now on ippo: [883 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Goldman Sachs** | [GBM - Public Dept-London-Associate-Listed Derivatives Client Service Operations](https://joinippo.com/listing/gbm-public-dept-london-associate-listed-derivatives-client-s-goldman-sachs-2f715f) | London |  |  | 30 Dec |
-| **Jane Street** | [Technical Operations Engineer](https://joinippo.com/listing/technical-operations-engineer-jane-street-0b0131) | London |  |  | 30 Dec |
-| **EY** | [Assurance Associate Graduate \| Jersey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-associate-graduate-jersey-ey-channel-islands-fy28-ey-47e379) | St Helier |  | 30 Jun | 30 Dec |
-| **Barclays** | [Transaction Monitoring UK and International Corporate Quality Assurance Analyst](https://joinippo.com/listing/transaction-monitoring-uk-and-international-corporate-qualit-barclays-3becba) | Glasgow |  |  | 30 Dec |
-| **BAE Systems** | [Personal Assistant](https://joinippo.com/listing/personal-assistant-bae-systems-f99356) | Glasgow | £37k/yr | 31 Dec | 30 Dec |
-| **Amazon** | [Analyst, EU Amazon Logistics S&OP](https://joinippo.com/listing/analyst-eu-amazon-logistics-s-and-op-amazon-418070) | London |  |  | 30 Dec |
+| **JPMorgan Chase** | [Privacy Operations Analyst](https://joinippo.com/listing/privacy-operations-analyst-jpmorgan-chase-a79b9b) | Edinburgh |  | 4 Jan | 31 Dec |
+| **JPMorgan Chase** | [Business Assistant Analyst](https://joinippo.com/listing/business-assistant-analyst-jpmorgan-chase-bba0f6) | London |  |  | 31 Dec |
+| **Obsequio Group** | [Premier Fire: Service Co-Ordinator](https://joinippo.com/listing/premier-fire-service-co-ordinator-obsequio-group-b37221) | Romsey | £28k/yr |  | 31 Dec |
+| **GA Telesis** | [Procurement Specialist](https://joinippo.com/listing/procurement-specialist-leatherhead-uk-ga-telesis-dbb5cc) | Leatherhead |  |  | 31 Dec |
+| **Dwelly** | [Technical Operations Analyst, Payments](https://joinippo.com/listing/technical-operations-analyst-payments-dwelly-4a53c9) | London |  |  | 31 Dec |
+| **Axya** | [Customer Care Specialist](https://joinippo.com/listing/customer-care-specialist-axya-b57b0b) | Across the UK |  |  | 31 Dec |
 
 ### Teaching & education
 
-Open now on ippo: [776 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/education_teaching).
+Open now on ippo: [777 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/education_teaching).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Les Petites Etoiles** | [French Teacher - Nursery in Angel](https://joinippo.com/listing/french-teacher-nursery-in-angel-les-petites-etoiles-d58da7) | Islington, London | £25k/yr |  | 30 Dec |
-| **Les Petites Etoiles** | [French Teacher - Nursery in West Hampstead](https://joinippo.com/listing/french-teacher-nursery-in-west-hampstead-les-petites-etoiles-8b29fd) | London | £25k/yr |  | 30 Dec |
-| **Arden University** | [Lecturer - Health & Care Management (UG)](https://joinippo.com/listing/lecturer-health-and-care-management-ug-newcastle-arden-university-d1c897) | Newcastle | £43k–£49k/yr | 3 Jan | 30 Dec |
-| **Arden University** | [Lecturer in Defence Studies](https://joinippo.com/listing/lecturer-in-defence-studies-arden-university-11c977) | Across the UK | £43k–£49k/yr | 10 Jan | 30 Dec |
-| **Apprentify Group** | [Associate Digital Skills Trainer](https://joinippo.com/listing/associate-digital-skills-trainer-apprentify-group-a9e174) | Birmingham |  |  | 30 Dec |
-| **Beacon Academy** | [Welfare Assistant](https://joinippo.com/listing/welfare-assistant-beacon-academy-97b20c) | Across the UK | £27k/yr | 6 Jan | 30 Dec |
+| **Study Group** | [Lecturer - Business and Management](https://joinippo.com/listing/lecturer-business-and-management-study-group-615ef8) | Stratford | £45.78/hr |  | 31 Dec |
+| **Nudge Education** | [Education and SEND Practitioner](https://joinippo.com/listing/education-and-send-practitioner-nudge-education-3518e6) | Workington, North West England | £16.48–£25.75/hr |  | 31 Dec |
+| **Nudge Education** | [Education Practitioner](https://joinippo.com/listing/education-practitioner-nudge-education-b95b9c) | Leicester, Northampton +1 more | £16.48–£25.75/hr |  | 31 Dec |
+| **The City of Edinburgh Council** | [Assistant Libraries Officer - Waverley Court](https://joinippo.com/listing/assistant-libraries-officer-waverley-court-the-city-of-edinburgh-council-737443) | Edinburgh | £30k–£34k/yr | 13 Jan | 31 Dec |
+| **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-2f20b0) | London |  |  | 31 Dec |
+| **French Consulting** | [Athletic Trainer](https://joinippo.com/listing/athletic-trainer-french-consulting-1201ef) | East of England |  |  | 31 Dec |
 
 ### Software & IT
 
-Open now on ippo: [589 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/technology_software).
+Open now on ippo: [694 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/technology_software).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Stripe** | [Full Stack Engineer, Money Movement](https://joinippo.com/listing/full-stack-engineer-money-movement-stripe-1b43ab) | London | 30 Dec |
-| **Squarepoint Capital** | [Software Developer - Data Platform](https://joinippo.com/listing/software-developer-data-platform-squarepoint-capital-776404) | London | 30 Dec |
-| **Qube Research & Technologies** | [Data Engineer - BDA](https://joinippo.com/listing/data-engineer-bda-qube-research-and-technologies-17a907) | London | 30 Dec |
-| **Point72** | [IT Operations Engineer, Application Support](https://joinippo.com/listing/it-operations-engineer-application-support-point72-818572) | London | 30 Dec |
-| **Jane Street** | [IT Security Operations Engineer](https://joinippo.com/listing/it-security-operations-engineer-jane-street-e5b72e) | London | 30 Dec |
-| **DRW** | [Cloud Performance Engineer](https://joinippo.com/listing/cloud-performance-engineer-drw-47ad1d) | London | 30 Dec |
+| **Goldman Sachs** | [Foundation Engineering - SRE Platforms - Site Reliability Engineer – Associate](https://joinippo.com/listing/foundation-engineering-sre-platforms-site-reliability-engine-goldman-sachs-cd3ecd) | London | 31 Dec |
+| **Goldman Sachs** | [Software Engineer \| Associate \| 2026](https://joinippo.com/listing/software-engineer-associate-birmingham-2026-goldman-sachs-ffba76) | Birmingham | 31 Dec |
+| **JPMorgan Chase** | [Product Associate – Post-Trade Platform](https://joinippo.com/listing/product-associate-post-trade-platform-jpmorgan-chase-e82dec) | London | 31 Dec |
+| **OneFootball** | [Product Manager, Games](https://joinippo.com/listing/product-manager-games-onefootball-7912b4) | London | 31 Dec |
+| **Cirata** | [Software Engineer](https://joinippo.com/listing/software-engineer-cirata-c293ec) | Belfast | 31 Dec |
+| **Assured Data Protection** | [Platform Specialist](https://joinippo.com/listing/platform-specialist-assured-data-protection-004b2b) | Leeds | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [356 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/data_analytics_ai).
+Open now on ippo: [386 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Goldman Sachs** | [Risk - AI Model Validation - Associate](https://joinippo.com/listing/risk-ai-model-validation-associate-london-goldman-sachs-63bf73) | London | 30 Dec |
-| **Epic Games** | [ML Engineer, Memory](https://joinippo.com/listing/ml-engineer-memory-epic-games-3b75f5) | London | 30 Dec |
-| **DRW** | [PostgreSQL Database Engineer](https://joinippo.com/listing/postgresql-database-engineer-drw-f5b7a1) | London | 30 Dec |
-| **Databricks** | [AI Forward Deployed Engineer (AI FDE - All levels)](https://joinippo.com/listing/ai-forward-deployed-engineer-ai-fde-all-levels-databricks-393f4b) | London | 30 Dec |
-| **Bloomberg** | [Product Manager, Unstructured Data Platform MCP, Enterprise Data](https://joinippo.com/listing/product-manager-unstructured-data-platform-mcp-enterprise-da-bloomberg-c37345) | London | 30 Dec |
-| **BlackRock** | [Associate, AI Native Engineer](https://joinippo.com/listing/associate-ai-native-engineer-blackrock-cf29cc) | Edinburgh | 30 Dec |
+| **Oracle** | [Data Manager – NIS](https://joinippo.com/listing/data-manager-nis-oracle-0514b8) | London | 31 Dec |
+| **TalentNeuron** | [Implementation Consultant, Data-as-a-Service (DaaS)](https://joinippo.com/listing/implementation-consultant-data-as-a-service-daas-talentneuron-274d11) | London | 31 Dec |
+| **Tripledot Studios** | [Fraud Analyst](https://joinippo.com/listing/fraud-analyst-tripledot-studios-15ba5d) | London | 31 Dec |
+| **Tripledot Studios** | [Data Analyst](https://joinippo.com/listing/data-analyst-tripledot-studios-8f0222) | London | 31 Dec |
+| **RECYCLEYE** | [Machine Learning Engineer](https://joinippo.com/listing/machine-learning-engineer-recycleye-9755da) | Stratford-upon-Avon, London | 31 Dec |
+| **NewRocket** | [Forward Deployed AI Engineer-Anthropic-Netherlands/Western Europe](https://joinippo.com/listing/forward-deployed-ai-engineer-anthropic-netherlands-western-e-newrocket-5b4bb1) | Across the UK | 31 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [293 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/marketing_advertising_pr).
+Open now on ippo: [347 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Qube Research & Technologies** | [Content & Brand Officer - External Communications](https://joinippo.com/listing/content-and-brand-officer-external-communications-qube-research-and-technologies-0b0bfd) | London | 30 Dec |
-| **Amazon** | [Content Security Specialist, GME Content Security](https://joinippo.com/listing/content-security-specialist-gme-content-security-amazon-9d6601) | London | 30 Dec |
-| **Stripe** | [Marketing Operations Manager, EMEA Events](https://joinippo.com/listing/marketing-operations-manager-emea-events-stripe-f8aa43) | London | 30 Dec |
-| **Mistral AI** | [Executive Engagement Manager](https://joinippo.com/listing/executive-engagement-manager-mistral-ai-927b2b) | London | 30 Dec |
-| **CFO Insights** | [Audience Growth Specialist](https://joinippo.com/listing/audience-growth-specialist-cfo-insights-f36e00) | London | 30 Dec |
-| **CFO Insights** | [Audience Growth Engineer](https://joinippo.com/listing/audience-growth-engineer-cfo-insights-3d05db) | London | 30 Dec |
+| **Omilia** | [Field Marketing Manager, UK & ANZ](https://joinippo.com/listing/field-marketing-manager-uk-and-anz-omilia-cd47c0) | Across the UK | 31 Dec |
+| **MM Coaching** | [Marketing Ops & Automation Specialist](https://joinippo.com/listing/marketing-ops-and-automation-specialist-mm-coaching-09571b) | Across the UK | 31 Dec |
+| **Aperture** | [Paid Media / Performance Marketing Manager (apps)](https://joinippo.com/listing/paid-media-performance-marketing-manager-apps-aperture-75e4ce) | Across the UK | 31 Dec |
+| **IP House** | [Client Success Manager](https://joinippo.com/listing/client-success-manager-ip-house-252d53) | London | 31 Dec |
+| **Everbridge** | [Strategic Growth Executive (Remote in the UK)](https://joinippo.com/listing/strategic-growth-executive-remote-in-the-uk-everbridge-1da88d) | Across the UK | 31 Dec |
+| **Crosslake Technologies** | [Growth Operations Manager](https://joinippo.com/listing/growth-operations-manager-crosslake-technologies-096625) | London | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [292 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/accounting_finance).
+Open now on ippo: [307 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/accounting_finance).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Goldman Sachs** | [Internal Audit - Executive Assistant](https://joinippo.com/listing/internal-audit-executive-assistant-birmingham-goldman-sachs-d344c8) | Birmingham |  | 30 Dec |
-| **Squarepoint Capital** | [Payroll Accountant](https://joinippo.com/listing/payroll-accountant-squarepoint-capital-c3b29c) | London |  | 30 Dec |
-| **Squarepoint Capital** | [Assistant Controller — CLO Products](https://joinippo.com/listing/assistant-controller-clo-products-squarepoint-capital-8ddbbb) | London |  | 30 Dec |
-| **Bloomberg** | [Fixed Income Index Solutions Specialist, Financial Solutions](https://joinippo.com/listing/fixed-income-index-solutions-specialist-financial-solutions-bloomberg-990e43) | London |  | 30 Dec |
-| **BlackRock** | [Alternatives Fund Accounting, Associate](https://joinippo.com/listing/alternatives-fund-accounting-associate-blackrock-613cf3) | Edinburgh |  | 30 Dec |
-| **EY** | [Assurance (Audit) Associate Graduate \| Guernsey, EY Channel Islands \| FY28 (August 2027 start)](https://joinippo.com/listing/assurance-audit-associate-graduate-guernsey-ey-channel-islan-ey-e24807) | Across the UK | 30 Jun | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Goldman Sachs** | [Internal Audit, Credit Risk, Associate](https://joinippo.com/listing/internal-audit-credit-risk-associate-london-goldman-sachs-4dfe7a) | London | 31 Dec |
+| **Kraken Robotics** | [Payroll Coordinator](https://joinippo.com/listing/payroll-coordinator-kraken-robotics-684746) | Yateley | 31 Dec |
+| **Camlin Energy** | [Finance Purchase Ledger Assistant](https://joinippo.com/listing/finance-purchase-ledger-assistant-camlin-energy-55daa4) | Lisburn | 31 Dec |
+| **McAllister** | [Finance Manager](https://joinippo.com/listing/finance-manager-mcallister-d33fac) | Across the UK | 31 Dec |
+| **Hypersonica** | [Financial Controller - CAPEX](https://joinippo.com/listing/financial-controller-capex-hypersonica-efee19) | London | 31 Dec |
+| **Regent College London** | [Company Accountant](https://joinippo.com/listing/company-accountant-regent-college-london-a76c94) | London | 31 Dec |
 
 ### Engineering
 
-Open now on ippo: [217 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/engineering).
+Open now on ippo: [231 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/engineering).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Amazon** | [Physical Security Systems Engineer, PS3](https://joinippo.com/listing/physical-security-systems-engineer-ps3-amazon-91578b) | South East England |  |  | 30 Dec |
-| **Optiver** | [Graduate ASIC Physical Design Engineer](https://joinippo.com/listing/graduate-asic-physical-design-engineer-optiver-9877b8) | London |  |  | 30 Dec |
-| **BAE Systems** | [Space Systems Engineer](https://joinippo.com/listing/space-systems-engineer-bae-systems-d0280a) | Alton |  |  | 30 Dec |
-| **Sofidel** | [Mechanical Engineer (on days)](https://joinippo.com/listing/mechanical-engineer-on-days-sofidel-c5a354) | Leicester | £20.84/hr | 1 Jan | 30 Dec |
-| **Joseph Gallagher** | [CAD Engineer](https://joinippo.com/listing/cad-engineer-joseph-gallagher-8b299e) | Belfast | £30k–£40k/yr |  | 30 Dec |
-| **Dechra** | [Facilities Coordinator](https://joinippo.com/listing/facilities-coordinator-dechra-cb0e93) | Across the UK |  |  | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Obsequio Group** | [Drax 360: Small Works Engineer - North London](https://joinippo.com/listing/drax-360-small-works-engineer-north-london-obsequio-group-4b1eb6) | Letchworth Garden City | £45k/yr | 31 Dec |
+| **Kraken Robotics** | [Mechanical Design Engineer](https://joinippo.com/listing/mechanical-design-engineer-kraken-robotics-2d9ad0) | Yateley |  | 31 Dec |
+| **Camlin Energy** | [Customer Support & Training Engineer](https://joinippo.com/listing/customer-support-and-training-engineer-camlin-energy-d1487c) | Coventry |  | 31 Dec |
+| **Sherwin-Williams** | [Process Engineer](https://joinippo.com/listing/process-engineer-sherwin-williams-8d94c6) | Deeside | £42k–£55k/yr | 31 Dec |
+| **Arcadis** | [Quality Manager](https://joinippo.com/listing/quality-manager-arcadis-dd212e) | London, Edinburgh +2 more |  | 31 Dec |
+| **Humanoid** | [Robotics Engineering Technician](https://joinippo.com/listing/robotics-engineering-technician-humanoid-e75972) | London |  | 31 Dec |
 
 ### Law
 
-Open now on ippo: [192 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/law).
+Open now on ippo: [207 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/law).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Palantir** | [Intellectual Property Counsel](https://joinippo.com/listing/intellectual-property-counsel-palantir-87153c) | London |  |  | 30 Dec |
-| **Amazon** | [Corporate Counsel, AWS Marketing and Communications](https://joinippo.com/listing/corporate-counsel-aws-marketing-and-communications-amazon-49a352) | London |  |  | 30 Dec |
-| **Amazon** | [Legal Counsel, Prime Air Europe](https://joinippo.com/listing/legal-counsel-prime-air-europe-amazon-d36b7e) | London |  |  | 30 Dec |
-| **Mistral AI** | [Anti-Corruption & Trade Compliance Legal Counsel](https://joinippo.com/listing/anti-corruption-and-trade-compliance-legal-counsel-mistral-ai-51c537) | London |  |  | 30 Dec |
-| **Mistral AI** | [Privacy Legal Counsel](https://joinippo.com/listing/privacy-legal-counsel-mistral-ai-8b03f2) | London |  |  | 30 Dec |
-| **Bank of England** | [Legal Counsel in Central Banking Division -Legal Directorate](https://joinippo.com/listing/legal-counsel-in-central-banking-division-legal-directorate-bank-of-england-f6a386) | Leeds | £72k–£81k/yr | 17 Jan | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **JPMorgan Chase** | [Paralegal – Associate](https://joinippo.com/listing/paralegal-associate-jpmorgan-chase-0242ea) | Edinburgh | 31 Dec |
+| **ACE Money Transfer** | [Regulatory Compliance Manager](https://joinippo.com/listing/regulatory-compliance-manager-ace-money-transfer-dd9d32) | Manchester | 31 Dec |
+| **Rocket Lawyer** | [Consultant Solicitor (Remote)](https://joinippo.com/listing/consultant-solicitor-remote-rocket-lawyer-83c4fa) | Across the UK | 31 Dec |
+| **Ebury** | [Legal Counsel - Finance](https://joinippo.com/listing/legal-counsel-finance-ebury-33c4e3) | London | 31 Dec |
+| **Teya** | [Regulatory Affairs Lawyer](https://joinippo.com/listing/regulatory-affairs-lawyer-teya-f1f3ae) | London | 31 Dec |
+| **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-d392f1) | London | 31 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [179 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/banking_investment).
+Open now on ippo: [198 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/banking_investment).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **JPMorgan Chase** | [Global Pricing Direct Evaluator – Analyst or Associate](https://joinippo.com/listing/global-pricing-direct-evaluator-analyst-or-associate-jpmorgan-chase-25c5bc) | London |  |  | 30 Dec |
-| **Goldman Sachs** | [Global Banking & Markets - Software Engineer - Associate](https://joinippo.com/listing/global-banking-and-markets-software-engineer-associate-londo-goldman-sachs-cb28b8) | London |  |  | 30 Dec |
-| **Goldman Sachs** | [Private Wealth Management, Investment Strategy Group, Analyst/Associate](https://joinippo.com/listing/private-wealth-management-investment-strategy-group-analyst-goldman-sachs-2327cb) | London |  |  | 30 Dec |
-| **Bank of England** | [Associate, Payments and Settlement Oversight in Payments, Settlement and Innovation Supervision](https://joinippo.com/listing/associate-payments-and-settlement-oversight-in-payments-sett-bank-of-england-c3dd01) | Leeds | £38k–£42k/yr | 17 Jan | 30 Dec |
-| **Bank of England** | [Analyst, Resolution Directorate](https://joinippo.com/listing/analyst-resolution-directorate-bank-of-england-fbac5f) | Leeds | £39k–£43k/yr | 10 Jan | 30 Dec |
-| **Qube Research & Technologies** | [Quantitative Developer - Front End, React/C\#](https://joinippo.com/listing/quantitative-developer-front-end-react-c-qube-research-and-technologies-83fd3e) | London |  |  | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **JPMorgan Chase** | [Market Risk Coverage Associate – Equities](https://joinippo.com/listing/market-risk-coverage-associate-equities-jpmorgan-chase-81a4a2) | London | 31 Dec |
+| **Goldman Sachs** | [Goldman Sachs Asset & Wealth Management - Client Solutions Group (Dutch Speaking)- Analyst/Associate](https://joinippo.com/listing/goldman-sachs-asset-and-wealth-management-client-solutions-g-goldman-sachs-573e46) | London | 31 Dec |
+| **Goldman Sachs** | [Internal Audit, Global Banking & Markets - Equities, Associate](https://joinippo.com/listing/internal-audit-global-banking-and-markets-equities-associate-goldman-sachs-354e52) | Birmingham | 31 Dec |
+| **JPMorgan Chase** | [Investment Banking - France & BeNeLux ECM - Analyst](https://joinippo.com/listing/investment-banking-france-and-benelux-ecm-analyst-london-jpmorgan-chase-6c008c) | London | 31 Dec |
+| **Eurasia Group** | [Associate, Global Markets Advisory](https://joinippo.com/listing/associate-global-markets-advisory-eurasia-group-fc74d6) | London | 31 Dec |
+| **Smartodds** | [Quantitative Analyst – Football](https://joinippo.com/listing/quantitative-analyst-football-smartodds-7b5499) | London | 31 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [168 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [12 months - Program Manager, EU Entertainment Licensed Products, EU Toys Retail](https://joinippo.com/listing/12-months-program-manager-eu-entertainment-licensed-products-amazon-5b1d6d) | London | 30 Dec |
-| **Browns Jewellers** | [Christimas Casual - Meadowhall](https://joinippo.com/listing/christimas-casual-meadowhall-browns-jewellers-91b10b) | Sheffield | 30 Dec |
-| **Belmond** | [Food & Beverage Steward](https://joinippo.com/listing/food-and-beverage-steward-belmond-25df06) | Edinburgh | 30 Dec |
-| **JoJo Maman Bébé** | [Assistant Merchandiser](https://joinippo.com/listing/assistant-merchandiser-jojo-maman-bebe-c99e3c) | London | 30 Dec |
-| **Honey Birdette** | [Assistant Boutique Manager \| Westfield London (10-month Contract)](https://joinippo.com/listing/assistant-boutique-manager-westfield-london-10-month-contrac-honey-birdette-6b60d2) | London | 30 Dec |
-| **Honey Birdette** | [Assistant Boutique Manager \| Stratford Westfield](https://joinippo.com/listing/assistant-boutique-manager-stratford-westfield-honey-birdette-535f18) | Stratford, London | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [148 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/hr_recruitment).
+Open now on ippo: [182 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **JPMorgan Chase** | [German Speaking Recruiter - Associate](https://joinippo.com/listing/german-speaking-recruiter-associate-jpmorgan-chase-31f600) | Edinburgh |  |  | 30 Dec |
-| **Hudson River Trading** | [Front Desk Coordinator](https://joinippo.com/listing/front-desk-coordinator-hudson-river-trading-f3d1f5) | London |  |  | 30 Dec |
-| **Point72** | [Academy Recruiter, EMEA](https://joinippo.com/listing/academy-recruiter-emea-point72-8ff303) | Across the UK |  |  | 30 Dec |
-| **BAE Systems** | [Employee Benefits Administrator](https://joinippo.com/listing/employee-benefits-administrator-bae-systems-c794ac) | Preston | £26k–£29k/yr | 7 Jan | 30 Dec |
-| **Amazon** | [Project Coordinator, Amazon University Talent Acquisition (AUTA)](https://joinippo.com/listing/project-coordinator-amazon-university-talent-acquisition-aut-amazon-052335) | London |  |  | 30 Dec |
-| **Amazon** | [HR Specialist, Global Risk Intelligence](https://joinippo.com/listing/hr-specialist-global-risk-intelligence-amazon-f90f01) | London |  |  | 30 Dec |
+| **Therabody** | [International Digital Retail & eCommerce Manager](https://joinippo.com/listing/international-digital-retail-and-ecommerce-manager-therabody-5bbd57) | London |  |  | 31 Dec |
+| **Accommodations Plus International** | [Hotel Sourcing Specialist-United Kingdom](https://joinippo.com/listing/hotel-sourcing-specialist-united-kingdom-accommodations-plus-international-9fac9b) | Across the UK | £30k–£35k/yr |  | 31 Dec |
+| **Lancashire County Council** | [Mobile Catering Assistant (Peripatetic) \| Burnley District](https://joinippo.com/listing/mobile-catering-assistant-peripatetic-burnley-district-lancashire-county-council-8f06e7) | Burnley, Pendle | £13.45/hr | 4 Jan | 31 Dec |
+| **Lancashire County Council** | [Catering Assistant - The Parish Of St Laurence](https://joinippo.com/listing/catering-assistant-the-parish-of-st-laurence-chorley-lancashire-county-council-0b7bd8) | Chorley | £13.45/hr | 3 Jan | 31 Dec |
+| **Mulberry** | [Assistant Merchandiser](https://joinippo.com/listing/assistant-merchandiser-mulberry-532543) | Kensington, London |  |  | 31 Dec |
+| **Presidents Summit** | [Events Manager at Presidents Summit](https://joinippo.com/listing/events-manager-at-presidents-summit-presidents-summit-1dc578) | London |  |  | 31 Dec |
 
 ### Consulting
 
-Open now on ippo: [141 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/consulting_strategy).
+Open now on ippo: [167 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **DRW** | [Business Enablement Specialist - Cumberland](https://joinippo.com/listing/business-enablement-specialist-cumberland-drw-f3d784) | London | 30 Dec |
-| **Standard Chartered** | [Strategic Supplier Relationship Manager(UK/ Poland)](https://joinippo.com/listing/strategic-supplier-relationship-manager-uk-poland-standard-chartered-194403) | London | 30 Dec |
-| **EY** | [Consultant - Financial Crime Analyst](https://joinippo.com/listing/consultant-financial-crime-analyst-ey-6be58b) | Newcastle | 30 Dec |
-| **BlackRock** | [Implementation Consultant - Associate](https://joinippo.com/listing/implementation-consultant-associate-blackrock-ffa746) | Edinburgh | 30 Dec |
-| **BWB Consulting** | [Air Quality Consultant](https://joinippo.com/listing/air-quality-consultant-bwb-consulting-3568de) | London, Manchester +1 more | 30 Dec |
-| **BearingPoint** | [Salesforce Functional Consultant](https://joinippo.com/listing/salesforce-functional-consultant-bearingpoint-5be477) | London | 30 Dec |
+| **JPMorgan Chase** | [Strategy Associate](https://joinippo.com/listing/strategy-associate-jpmorgan-chase-2802bb) | London | 31 Dec |
+| **EY** | [Consultant - Financial Crime Analyst (6-Month FTC)](https://joinippo.com/listing/consultant-financial-crime-analyst-6-month-ftc-ey-e6107d) | Newcastle | 31 Dec |
+| **Kinsmen Group** | [Solution Consultant](https://joinippo.com/listing/solution-consultant-kinsmen-group-8a87b1) | Glasgow | 31 Dec |
+| **Era4** | [Policy & Strategy Analyst](https://joinippo.com/listing/policy-and-strategy-analyst-era4-370847) | London | 31 Dec |
+| **TalentNeuron** | [Solution Consultant](https://joinippo.com/listing/solution-consultant-talentneuron-670cdf) | London | 31 Dec |
+| **Yext** | [Platform Consultant (Bilingual - English/German)](https://joinippo.com/listing/platform-consultant-bilingual-english-german-yext-23a01e) | London | 31 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [158 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Zeelo** | [People Operations Manager](https://joinippo.com/listing/people-operations-manager-zeelo-7dbf94) | London |  |  | 31 Dec |
+| **Rippling** | [Counsel, HR Products](https://joinippo.com/listing/counsel-hr-products-rippling-bfccc0) | London |  |  | 31 Dec |
+| **West Midlands Police** | [HR Admin Assistant (12 month FTC)](https://joinippo.com/listing/hr-admin-assistant-12-month-ftc-west-midlands-police-b124e7) | Birmingham | £28k–£29k/yr | 13 Jan | 31 Dec |
+| **Whalar** | [Talent Coordinator](https://joinippo.com/listing/talent-coordinator-whalar-eb3c10) | London |  |  | 31 Dec |
+| **Quantexa** | [Recruitment Coordinator - 6 month Contract](https://joinippo.com/listing/recruitment-coordinator-6-month-contract-quantexa-615bee) | London |  |  | 31 Dec |
+| **Evolve AI** | [Recruitment Consultant](https://joinippo.com/listing/recruitment-consultant-evolve-ai-613d33) | Milton Keynes |  |  | 31 Dec |
 
 ### Science & research
 
-Open now on ippo: [122 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/science_research).
+Open now on ippo: [132 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/science_research).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Goldman Sachs** | [Global Investment Research, Global Macro Research, Interest Rates Strategy, London, Associate](https://joinippo.com/listing/global-investment-research-global-macro-research-interest-ra-goldman-sachs-eda601) | London |  | 30 Dec |
-| **EY** | [Next Frontier Quantum Associate](https://joinippo.com/listing/next-frontier-quantum-associate-ey-4f7f46) | London |  | 30 Dec |
-| **Bloomberg** | [Bloomberg Intelligence European Autos Research Analyst](https://joinippo.com/listing/bloomberg-intelligence-european-autos-research-analyst-bloomberg-6d92d0) | London |  | 30 Dec |
-| **Medik8** | [Junior Packaging Technologist](https://joinippo.com/listing/junior-packaging-technologist-medik8-c32324) | Aylesbury | £35k–£40k/yr | 30 Dec |
-| **Bolt Insight** | [Product Scientist](https://joinippo.com/listing/product-scientist-bolt-insight-c772fb) | London |  | 30 Dec |
-| **Biotage** | [Laboratory Coordinator](https://joinippo.com/listing/laboratory-coordinator-biotage-ed29e6) | Cambridge |  | 30 Dec |
+| **ZRG Partners** | [Research Associate](https://joinippo.com/listing/research-associate-zrg-partners-fc6e31) | London |  | 31 Dec |
+| **MATS Research** | [Research Manager](https://joinippo.com/listing/research-manager-mats-research-25f7fd) | London |  | 31 Dec |
+| **Focaldata** | [Research Manager (Consulting & Analytics)](https://joinippo.com/listing/research-manager-consulting-and-analytics-focaldata-e9ca93) | London | £52k–£60k/yr | 31 Dec |
+| **Sherwin-Williams** | [Plant Chemist](https://joinippo.com/listing/plant-chemist-sherwin-williams-4928cd) | Deeside | £36k–£47k/yr | 31 Dec |
+| **Recorded Future** | [Threat Intelligence Analyst](https://joinippo.com/listing/threat-intelligence-analyst-recorded-future-b3c41c) | London |  | 31 Dec |
+| **Recorded Future** | [Associate Threat Intelligence Analyst](https://joinippo.com/listing/associate-threat-intelligence-analyst-recorded-future-a5d6c7) | London |  | 31 Dec |
 
 ### Healthcare & NHS
 
-Open now on ippo: [115 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/healthcare_nursing).
+Open now on ippo: [121 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **JD Healthcare** | [Sonographer](https://joinippo.com/listing/sonographer-jd-healthcare-a142fd) | Guildford, Cambridge |  |  | 30 Dec |
-| **JD Healthcare** | [Healthcare Assistant (HCA)](https://joinippo.com/listing/healthcare-assistant-hca-jd-healthcare-1fa615) | Bristol, Tunbridge Wells +1 more | £27k–£31k/yr |  | 30 Dec |
-| **Hopscotch Day Nurseries** | [Day Nursery Manager-Sholing](https://joinippo.com/listing/day-nursery-manager-sholing-hopscotch-day-nurseries-3522bd) | Southampton | £43k–£54k/yr | 8 Jan | 30 Dec |
-| **Family Adventures Group** | [Early years practitioner - Bank Staff, Pontcanna](https://joinippo.com/listing/early-years-practitioner-bank-staff-pontcanna-cardiff-family-adventures-group-754616) | Cardiff | £12.71–£13/hr |  | 30 Dec |
-| **Direct Medics** | [Experienced Registrar/MG Emergency Medicine -Royal Victoria Hospital](https://joinippo.com/listing/experienced-registrar-mg-emergency-medicine-royal-victoria-h-direct-medics-c182bc) | Belfast |  |  | 30 Dec |
-| **Advantage Medical Staffing** | [Community GP Opportunity \| Private Healthcare](https://joinippo.com/listing/community-gp-opportunity-london-private-healthcare-advantage-medical-staffing-3bbd58) | London |  |  | 30 Dec |
+| **Spire Healthcare** | [Perioperative Practitioner](https://joinippo.com/listing/perioperative-practitioner-spire-healthcare-09ca28) | Blackpool, Southend +1 more |  | 22 Jan | 31 Dec |
+| **Spire Healthcare** | [Endoscopy Practitioner](https://joinippo.com/listing/endoscopy-practitioner-spire-healthcare-4e9886) | Macclesfield, Southend |  | 22 Jan | 31 Dec |
+| **Liquid Personnel** | [Specialist Occupational Therapist](https://joinippo.com/listing/specialist-occupational-therapist-liquid-personnel-398a9b) | East of England | £45k/yr |  | 31 Dec |
+| **Liquid Personnel** | [Occupational Therapist - Reablement Team](https://joinippo.com/listing/occupational-therapist-reablement-team-liquid-personnel-cb378c) | South West England | £36/hr |  | 31 Dec |
+| **SINGU** | [Implementation Project Manager – Healthcare UK](https://joinippo.com/listing/implementation-project-manager-healthcare-uk-singu-9bf7a0) | London |  |  | 31 Dec |
+| **Fortinet** | [Regional Account Manager - NHS North](https://joinippo.com/listing/regional-account-manager-nhs-north-fortinet-0c269e) | Manchester |  |  | 31 Dec |
 
 ### Construction & property
 
-Open now on ippo: [110 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/construction_property).
+Open now on ippo: [121 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/construction_property).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **BlackRock** | [Private Real Estate Risk- Associate](https://joinippo.com/listing/private-real-estate-risk-associate-blackrock-43be83) | London |  | 30 Dec |
-| **Bridges Electrical Engineers** | [Assistant Quantity Surveyor](https://joinippo.com/listing/assistant-quantity-surveyor-bridges-electrical-engineers-c10efd) | Across the UK |  | 30 Dec |
-| **LRG** | [Property Management Administrator](https://joinippo.com/listing/property-management-administrator-lrg-eb1489) | Across the UK | £26k/yr | 30 Dec |
-| **LRG** | [Commercial Surveyor](https://joinippo.com/listing/commercial-surveyor-lrg-87728f) | London |  | 30 Dec |
-| **HLM Architects** | [Architectural Technologist](https://joinippo.com/listing/architectural-technologist-hlm-architects-c77186) | Cardiff |  | 30 Dec |
-| **HLM Architects** | [Architect - Education](https://joinippo.com/listing/architect-education-hlm-architects-6ddc62) | Sheffield |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Dwelly** | [Property Specialist](https://joinippo.com/listing/property-specialist-dwelly-c8ebbb) | Across the UK |  |  | 31 Dec |
+| **ARCAN Capital** | [Property / Resident Concierge](https://joinippo.com/listing/property-resident-concierge-arcan-capital-591edb) | East Midlands |  |  | 31 Dec |
+| **ABM UK** | [UKG Technical Analyst](https://joinippo.com/listing/ukg-technical-analyst-abm-uk-af497c) | Hounslow |  |  | 31 Dec |
+| **Lancashire County Council** | [Assistant Building Services Engineer \| Building Design Team](https://joinippo.com/listing/assistant-building-services-engineer-building-design-team-lancashire-county-council-85aac2) | Preston | £38k–£42k/yr | 31 Jan | 31 Dec |
+| **Vertiv** | [EHS Construction Specialist](https://joinippo.com/listing/ehs-construction-specialist-vertiv-e52cbc) | Bedford, London +1 more |  |  | 31 Dec |
+| **Mulberry** | [Property and Maintenance Administrator](https://joinippo.com/listing/property-and-maintenance-administrator-mulberry-1b19ea) | Kensington, London | £29k/yr |  | 31 Dec |
 
 ### Cyber security
 
-Open now on ippo: [75 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/cyber_security).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **KPMG** | [Cyber Security Transformation Analyst - Defence](https://joinippo.com/listing/cyber-security-transformation-analyst-defence-kpmg-7d60e6) | London |  | 30 Dec |
-| **Palantir** | [Information Security Engineer - Infrastructure Security](https://joinippo.com/listing/information-security-engineer-infrastructure-security-palantir-d28c6e) | London |  | 30 Dec |
-| **Amazon** | [Physical SOC Analyst, Strategic Security Design and Operations (SSDO)](https://joinippo.com/listing/physical-soc-analyst-strategic-security-design-and-operation-amazon-ba7160) | London |  | 30 Dec |
-| **K3 Advisory Group** | [Cyber Security Analyst](https://joinippo.com/listing/cyber-security-analyst-k3-advisory-group-ab5365) | Across the UK | £40k–£50k/yr | 30 Dec |
-| **Emplyfy** | [Technical Support Specialist](https://joinippo.com/listing/technical-support-specialist-emplyfy-09fc6f) | Richmond, Ashford +52 more | £30k–£40k/yr | 30 Dec |
-| **Emplyfy** | [Infrastructure Engineer](https://joinippo.com/listing/infrastructure-engineer-emplyfy-c5e621) | Richmond, Ashford +52 more | £30k–£40k/yr | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [74 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Amazon** | [Junior Music Editor, UK Music Programming, Amazon Music](https://joinippo.com/listing/junior-music-editor-uk-music-programming-amazon-music-amazon-fb409e) | London |  |  | 30 Dec |
-| **M+C Saatchi Group** | [Social Creative & Account Manager](https://joinippo.com/listing/social-creative-and-account-manager-m-c-saatchi-group-efc0bc) | London |  |  | 30 Dec |
-| **Fashion Heaven** | [Junior Designer](https://joinippo.com/listing/junior-designer-fashion-heaven-454db7) | London |  |  | 30 Dec |
-| **Fashion Heaven** | [Assistant Designer](https://joinippo.com/listing/assistant-designer-fashion-heaven-215b03) | London |  |  | 30 Dec |
-| **Elavate** | [Junior Creative Strategist](https://joinippo.com/listing/junior-creative-strategist-elavate-836c52) | London | £40k–£50k/yr |  | 30 Dec |
-| **The Minster School** | [Music and Performing Arts Co-Ordinator](https://joinippo.com/listing/music-and-performing-arts-co-ordinator-the-minster-school-c79747) | East Midlands | £26k–£27k/yr | 3 Jan | 30 Dec |
-
-### Insurance & actuarial
-
-Open now on ippo: [56 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/insurance_actuarial).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Everywhen** | [Insurance Development Executive](https://joinippo.com/listing/insurance-development-executive-everywhen-dde3b7) | Telford |  | 30 Dec |
-| **Acturis** | [Technical Business Analyst, Insurance Software](https://joinippo.com/listing/technical-business-analyst-insurance-software-birmingham-acturis-37a153) | Birmingham, London |  | 30 Dec |
-| **Davies** | [Pre Litigated EL/PL Claims Handler](https://joinippo.com/listing/pre-litigated-el-pl-claims-handler-davies-3f457e) | Liverpool | £50k/yr | 30 Dec |
-| **Compre Group** | [Actuarial Analyst \[Pricing\]](https://joinippo.com/listing/actuarial-analyst-pricing-compre-group-174cfc) | London | £20/mo | 30 Dec |
-| **CFC** | [Assistant Claims Adjuster - Professions](https://joinippo.com/listing/assistant-claims-adjuster-professions-cfc-03e0aa) | London |  | 30 Dec |
-| **CFC** | [Actuarial Analyst](https://joinippo.com/listing/actuarial-analyst-cfc-3de994) | London |  | 30 Dec |
-
-### Energy & environment
-
-Open now on ippo: [48 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/energy_environment).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Bloomberg** | [BloombergNEF European Onshore Wind Analyst](https://joinippo.com/listing/bloombergnef-european-onshore-wind-analyst-bloomberg-a70366) | London |  |  | 30 Dec |
-| **BlackRock** | [Associate, Corporate Sustainability Reporting](https://joinippo.com/listing/associate-corporate-sustainability-reporting-blackrock-8baecd) | Edinburgh |  |  | 30 Dec |
-| **Sofidel** | [Environment Assistant](https://joinippo.com/listing/environment-assistant-sofidel-f5c87e) | Leicester |  | 30 Jan | 30 Dec |
-| **HLM Architects** | [Environmental Designer - Embodied Carbon Specialist](https://joinippo.com/listing/environmental-designer-embodied-carbon-specialist-hlm-architects-5fbf38) | Sheffield, London +5 more |  |  | 30 Dec |
-| **T.E.S** | [PMO (m/f)](https://joinippo.com/listing/pmo-m-f-t-e-s-bb675e) | South West England | £46k–£55k/yr |  | 30 Dec |
-| **Stef & Philips** | [Utilities & Council Tax Administrator](https://joinippo.com/listing/utilities-and-council-tax-administrator-stef-and-philips-23dc62) | London | £26k–£28k/yr |  | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [41 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/media_journalism_publishing).
+Open now on ippo: [93 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/cyber_security).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Bloomberg** | [Photo Editor](https://joinippo.com/listing/photo-editor-bloomberg-a3818a) | London | 30 Dec |
-| **Cedar Group** | [Assistant Editor](https://joinippo.com/listing/assistant-editor-cedar-group-c9b61b) | London | 30 Dec |
-| **LADbible Group** | [Journalist](https://joinippo.com/listing/journalist-ladbible-group-49617d) | Manchester | 30 Dec |
-| **IMA** | [Assistant Producer](https://joinippo.com/listing/assistant-producer-ima-87b90d) | Leeds | 30 Dec |
-| **Hollis** | [Engineer](https://joinippo.com/listing/engineer-hollis-b75ace) | London | 30 Dec |
-| **UKTV** | [Media Planning Assistant FTC](https://joinippo.com/listing/media-planning-assistant-ftc-uktv-d538ee) | London | 30 Dec |
+| **Saturn** | [Security Engineer](https://joinippo.com/listing/security-engineer-saturn-ff4743) | London | 31 Dec |
+| **Foundant Technologies** | [Junior Security Engineer](https://joinippo.com/listing/junior-security-engineer-foundant-technologies-056e4a) | Across the UK | 31 Dec |
+| **Drawbridge Partners** | [Cybersecurity Consultant](https://joinippo.com/listing/cybersecurity-consultant-uk-drawbridge-partners-c145d0) | London | 31 Dec |
+| **BlueVoyant** | [Client Executive](https://joinippo.com/listing/client-executive-bluevoyant-774842) | Across the UK | 31 Dec |
+| **BlueVoyant** | [Client Executive - German Speaking](https://joinippo.com/listing/client-executive-german-speaking-bluevoyant-f330e5) | Across the UK | 31 Dec |
+| **Spektrum** | [Cyber Security Technician](https://joinippo.com/listing/cyber-security-technician-spektrum-3b0c55) | Leeds | 31 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [79 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **OakNorth** | [Product Designer](https://joinippo.com/listing/product-designer-oaknorth-db7b36) | London |  |  | 31 Dec |
+| **Finisterre UK** | [Knitwear Design Assistant](https://joinippo.com/listing/knitwear-design-assistant-finisterre-uk-95c7e3) | St Agnes | £26k/yr | 8 Jan | 31 Dec |
+| **Lancashire County Council** | [Operations Manager Design \| Street Lighting](https://joinippo.com/listing/operations-manager-design-street-lighting-lancashire-county-council-8d0466) | Burnley | £48k–£53k/yr | 1 Jan | 31 Dec |
+| **Advantage HQ** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-united-kingdom-advantage-hq-3da4e7) | London |  |  | 31 Dec |
+| **Edra** | [Founding Product Designer](https://joinippo.com/listing/founding-product-designer-london-edra-0bab02) | London |  |  | 31 Dec |
+| **Biller Genie** | [UX Designer, Product](https://joinippo.com/listing/ux-designer-product-biller-genie-96827c) | Belfast |  |  | 31 Dec |
+
+### Media & journalism
+
+Open now on ippo: [59 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Yaqeen Institute** | [Digital Producer](https://joinippo.com/listing/digital-producer-yaqeen-institute-410574) | Across the UK |  | 31 Dec |
+| **VaynerMedia** | [Social Content Creator / Sheditor](https://joinippo.com/listing/social-content-creator-sheditor-vaynermedia-39913d) | London |  | 31 Dec |
+| **Presidents Summit** | [Events Producer at Presidents Summit](https://joinippo.com/listing/events-producer-at-presidents-summit-presidents-summit-b5c2fb) | London |  | 31 Dec |
+| **Public Library of Science** | [Publishing Operations Analyst](https://joinippo.com/listing/publishing-operations-analyst-public-library-of-science-2db191) | Across the UK | £42k–£47k/yr | 31 Dec |
+| **Monks** | [Producer/Project Manager - FTC](https://joinippo.com/listing/producer-project-manager-ftc-monks-01d4f8) | London |  | 31 Dec |
+| **Advanced Systems Group** | [Live Broadcast Operator (BOC) UK](https://joinippo.com/listing/live-broadcast-operator-boc-uk-advanced-systems-group-19ad0a) | London | £68k–£72k/yr | 31 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [58 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **JPMorgan Chase** | [Product Associate - Brokerage (London or Madrid)](https://joinippo.com/listing/product-associate-brokerage-london-or-madrid-jpmorgan-chase-9feb52) | London | 31 Dec |
+| **Reserv** | [Third Party Property Damage Claims Adjuster](https://joinippo.com/listing/third-party-property-damage-claims-adjuster-uk-reserv-220e1a) | Across the UK | 31 Dec |
+| **Mission Underwriting Services** | [Professional Indemnity Underwriter](https://joinippo.com/listing/professional-indemnity-underwriter-mission-underwriting-services-8025f0) | London | 31 Dec |
+| **EXL** | [Part-qualified Actuary](https://joinippo.com/listing/part-qualified-actuary-exl-960dfc) | London | 31 Dec |
+| **WTW** | [Operational Risk Associate](https://joinippo.com/listing/operational-risk-associate-wtw-b8a8c6) | Redhill | 31 Dec |
+| **Everywhen** | [Insurance Development Executive](https://joinippo.com/listing/insurance-development-executive-everywhen-dde3b7) | Telford | 30 Dec |
+
+### Energy & environment
+
+Open now on ippo: [56 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/energy_environment).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **WSP** | [Assistant Civil Engineer (Water / Wastewater)](https://joinippo.com/listing/assistant-civil-engineer-water-wastewater-wsp-b99b81) | Bristol, Derby +12 more |  | 31 Dec |
+| **Vertiv** | [EHS Officer](https://joinippo.com/listing/ehs-officer-vertiv-3bd9cb) | Derry |  | 31 Dec |
+| **Honeywell** | [Project Manager Renewables-Gas](https://joinippo.com/listing/project-manager-renewables-gas-honeywell-947c87) | Leicester |  | 31 Dec |
+| **Bloomberg** | [BloombergNEF European Onshore Wind Analyst](https://joinippo.com/listing/bloombergnef-european-onshore-wind-analyst-bloomberg-a70366) | London |  | 30 Dec |
+| **BlackRock** | [Associate, Corporate Sustainability Reporting](https://joinippo.com/listing/associate-corporate-sustainability-reporting-blackrock-8baecd) | Edinburgh |  | 30 Dec |
+| **Sofidel** | [Environment Assistant](https://joinippo.com/listing/environment-assistant-sofidel-f5c87e) | Leicester | 30 Jan | 30 Dec |
 
 ### Psychology & social care
 
-Open now on ippo: [31 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/psychology_social_care).
+Open now on ippo: [43 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/psychology_social_care).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Liquid Personnel** | [Social Worker – Children's Services](https://joinippo.com/listing/social-worker-children-s-services-liquid-personnel-90279b) | Wales, Swansea |  |  | 31 Dec |
+| **Liquid Personnel** | [Social Worker - Locality Team](https://joinippo.com/listing/social-worker-locality-team-liquid-personnel-932d97) | South West England, Wales |  |  | 31 Dec |
+| **Croydon Council** | [Social Worker](https://joinippo.com/listing/social-worker-croydon-council-d60771) | Croydon, London | £45k/yr | 13 Jan | 31 Dec |
+| **French Consulting** | [Behavioral Health Technician](https://joinippo.com/listing/behavioral-health-technician-french-consulting-e9f6ed) | East of England |  |  | 31 Dec |
 | **VINCI Energies UK & RoI** | [Health, Safety & Wellbeing Manager](https://joinippo.com/listing/health-safety-and-wellbeing-manager-vinci-energies-uk-and-roi-391e7b) | Across the UK |  |  | 30 Dec |
 | **Mindler** | [Remote Psychological Wellbeing Practitioners (PWP) - Care UK](https://joinippo.com/listing/remote-psychological-wellbeing-practitioners-pwp-care-uk-mindler-3187ae) | Across the UK |  |  | 30 Dec |
-| **Health & Care Management LTD (HCML)** | [Specialist Case Manager - NW/Midlands (Complex Brain or Spinal Injuries)](https://joinippo.com/listing/specialist-case-manager-nw-midlands-complex-brain-or-spinal-health-and-care-management-ltd-25a786) | Across the UK | £45k/yr |  | 30 Dec |
-| **Manor Green School** | [Psychology Graduates required for a Specialist Support Assistant role](https://joinippo.com/listing/psychology-graduates-required-for-a-specialist-support-assis-manor-green-school-2d7e1b) | Maidenhead |  | 4 Jan | 30 Dec |
-| **Oaks Park High School** | [Mental Health Support Assistant](https://joinippo.com/listing/mental-health-support-assistant-oaks-park-high-school-79d619) | London |  | 31 Dec | 30 Dec |
-| **Together for Mental Wellbeing** | [Forensic Mental Health Practitioner](https://joinippo.com/listing/forensic-mental-health-practitioner-together-for-mental-wellbeing-2d16c8) | London | £39k/yr | 11 Jan | 30 Dec |
 
 ### Pharma & biotech
 
-Open now on ippo: [28 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/pharma_biotech).
+Open now on ippo: [30 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Civia Health** | [Clinical Research Coordinator/Clinical Research Nurse](https://joinippo.com/listing/clinical-research-coordinator-clinical-research-nurse-sunder-civia-health-5177ca) | Sunderland |  |  | 31 Dec |
+| **Fortrea** | [Clinical Research Associate II](https://joinippo.com/listing/clinical-research-associate-ii-fortrea-312963) | Maidenhead |  |  | 31 Dec |
 | **TFS HealthScience** | [Clinical Research Professional](https://joinippo.com/listing/clinical-research-professional-tfs-healthscience-e716b4) | London |  |  | 30 Dec |
 | **Masimo** | [Clinical Specialist](https://joinippo.com/listing/clinical-specialist-masimo-7325f9) | Edinburgh, Glasgow |  |  | 30 Dec |
 | **Domino** | [Engagement Manager, Life Sciences](https://joinippo.com/listing/engagement-manager-life-sciences-domino-11e36d) | Across the UK |  |  | 30 Dec |
 | **Newcastle University** | [Clinical Research Associate](https://joinippo.com/listing/clinical-research-associate-newcastle-university-51a193) | Newcastle | £46k–£77k/yr | 3 Jan | 30 Dec |
-| **Mindler** | [Step 3 CBT Therapist](https://joinippo.com/listing/step-3-cbt-therapist-mindler-84fb33) | Across the UK |  |  | 30 Dec |
-| **KaneHR** | [Production Medical/Life Science Engineer](https://joinippo.com/listing/production-medical-life-science-engineer-kanehr-9e1651) | Walsall | £30k–£33k/yr |  | 30 Dec |
 
 ### Public sector & policy
 
-Open now on ippo: [9 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/public_sector_policy).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/public_sector_policy).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Cisco** | [Account Executive / Public Sector - Splunk](https://joinippo.com/listing/account-executive-public-sector-splunk-cisco-6a43e6) | London |  | 31 Dec |
 | **Palantir** | [Administrative Business Partner - UK Government](https://joinippo.com/listing/administrative-business-partner-uk-government-palantir-ed50d7) | London |  | 30 Dec |
 | **Amazon** | [Intelligence Analyst, Europe, Global Security Intel](https://joinippo.com/listing/intelligence-analyst-europe-global-security-intel-amazon-90dd45) | London |  | 30 Dec |
 | **Hanbury Strategy** | [Account Manager (Public Affairs)](https://joinippo.com/listing/account-manager-public-affairs-hanbury-strategy-5987fb) | London |  | 30 Dec |
 | **Legora** | [GTM Manager - Public Sector](https://joinippo.com/listing/gtm-manager-public-sector-legora-6f1919) | London |  | 30 Dec |
 | **West Midlands Police** | [Police Constable - Degree Holder Entry Programme - (DHEP)](https://joinippo.com/listing/police-constable-degree-holder-entry-programme-dhep-west-midlands-police-1ba9dd) | West Midlands | £32k/yr | 24 Dec |
-| **West Midlands Police** | [Police Constable Entry Programme (PCEP)](https://joinippo.com/listing/police-constable-entry-programme-pcep-west-midlands-police-65c834) | West Midlands | £32k/yr | 24 Dec |
 
 ### Agriculture & veterinary
 
-Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/uk/early-careers/agriculture_veterinary).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/agriculture_veterinary).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -755,39 +776,40 @@ Open now on ippo: [6 jobs asking for 1 to 5 years](https://joinippo.com/uk/early
 
 ### Charity & NGO
 
-Open now on ippo: [1 job asking for 1 to 5 year](https://joinippo.com/uk/early-careers/charity_ngo).
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/uk/early-careers/charity_ngo).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Yaqeen Institute** | [Fractional Regional Fundraising Manager](https://joinippo.com/listing/fractional-regional-fundraising-manager-yaqeen-institute-160a39) | Across the UK | 31 Dec |
 | **EQT Group** | [Fundraising Coordinator](https://joinippo.com/listing/fundraising-coordinator-eqt-group-37e9c6) | London | 30 Dec |
 
 ## Apprenticeships
 
 ### Engineering
 
-Open now on ippo: [98 degree apprenticeships](https://joinippo.com/uk/fields/engineering/degree_apprenticeship), [70 apprenticeships](https://joinippo.com/uk/fields/engineering/apprenticeship).
+Open now on ippo: [98 degree apprenticeships](https://joinippo.com/uk/fields/engineering/degree_apprenticeship), [71 apprenticeships](https://joinippo.com/uk/fields/engineering/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Barnet and Southgate College** | [Apprenticeship Assessor/Trainer – Gas Engineering (0.6 FTE)](https://joinippo.com/listing/apprenticeship-assessor-trainer-gas-engineering-0-6-fte-barnet-and-southgate-college-d61ab8) | London | £29k–£31k/yr | 31 Jan | 31 Dec |
+| **Indie Campers** | [Campervan Mechanical Apprenticeship](https://joinippo.com/listing/campervan-mechanical-apprenticeship-indie-campers-linkedin-246b39) | Edinburgh |  |  | 31 Dec |
 | **MCFT** | [Apprentice Refrigeration Equipment Engineer](https://joinippo.com/listing/apprentice-refrigeration-equipment-engineer-coventry-mcft-7e0083) | Coventry | £29k/yr |  | 30 Dec |
-| **Indie Campers** | [Campervan Mechanical Apprenticeship](https://joinippo.com/listing/campervan-mechanical-apprenticeship-indie-campers-e6d787) | Edinburgh |  |  | 30 Dec |
 | **Babcock** | [Rail Engineering Apprentice - Overhead Line](https://joinippo.com/listing/rail-engineering-apprentice-overhead-line-babcock-5bb166) | Glasgow |  | 11 Mar | 24 Dec |
 | **Babcock** | [Electrical Manufacturing Apprenticeship](https://joinippo.com/listing/electrical-manufacturing-apprenticeship-babcock-be2a78) | Leicester |  | 11 Mar | 24 Dec |
 | **Currys** | [Gas Engineer Apprentice](https://joinippo.com/listing/gas-engineer-apprentice-currys-3728c1) | Stevenage | £29k/yr | 8 Jan | 24 Dec |
-| **REHAU** | [Engineering Apprentice Toolroom Department](https://joinippo.com/listing/engineering-apprentice-toolroom-department-rehau-8c219a) | Across the UK |  |  | 24 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [62 degree apprenticeships](https://joinippo.com/uk/fields/accounting_finance/degree_apprenticeship), [5 apprenticeships](https://joinippo.com/uk/fields/accounting_finance/apprenticeship).
+Open now on ippo: [71 degree apprenticeships](https://joinippo.com/uk/fields/accounting_finance/degree_apprenticeship), [5 apprenticeships](https://joinippo.com/uk/fields/accounting_finance/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Moore Kingston Smith** | [Audit Apprenticeship (AAT) - September 2027](https://joinippo.com/listing/audit-apprenticeship-aat-godalming-september-2027-moore-kingston-smith-1fc8b8) | Godalming | £28k/yr | 6 Jan | 31 Dec |
 | **Babcock** | [Finance Apprenticeship](https://joinippo.com/listing/finance-apprenticeship-babcock-b4d172) | Plymouth | £23k/yr | 11 Mar | 24 Dec |
 | **E.ON** | [Level 7 Apprenticeship in Accountancy/Taxation (ACCA)](https://joinippo.com/listing/level-7-apprenticeship-in-accountancy-taxation-acca-e-on-c647b8) | Solihull, Nottingham | £22k/yr | 1 Feb | 20 Dec |
 | **Newham Council** | [Finance Apprentices](https://joinippo.com/listing/finance-apprentices-newham-council-ddb319) | Across the UK | £29k/yr | 17 Jan | 20 Dec |
 | **Morgan Stanley** | [2027 Accounting Graduate Apprenticeship Programme](https://joinippo.com/listing/2027-accounting-graduate-apprenticeship-programme-glasgow-morgan-stanley-49edc2) | Glasgow |  | 14 Feb | 19 Dec |
 | **KPMG** | [Degree and School Leaver Apprenticeships](https://joinippo.com/listing/degree-and-school-leaver-apprenticeships-kpmg-293ae6) | Across the UK |  |  | 19 Dec |
-| **Saffery** | [School Leaver Accounts/Audit Trainee (ICAS) - September 2027](https://joinippo.com/listing/school-leaver-accounts-audit-trainee-icas-inverness-septembe-saffery-6ba059) | Inverness |  | 24 Jan | 19 Dec |
 
 ### Energy & environment
 
@@ -817,16 +839,16 @@ Open now on ippo: [17 degree apprenticeships](https://joinippo.com/uk/fields/ope
 
 ### Software & IT
 
-Open now on ippo: [42 degree apprenticeships](https://joinippo.com/uk/fields/technology_software/degree_apprenticeship), [18 apprenticeships](https://joinippo.com/uk/fields/technology_software/apprenticeship).
+Open now on ippo: [45 degree apprenticeships](https://joinippo.com/uk/fields/technology_software/degree_apprenticeship), [19 apprenticeships](https://joinippo.com/uk/fields/technology_software/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Accenture** | [Glasgow Technology Degree Apprenticeship 2027](https://joinippo.com/listing/glasgow-technology-degree-apprenticeship-2027-accenture-8c1e91) | Glasgow | £26k/yr |  | 31 Dec |
+| **Accenture** | [Newcastle Technology Degree Apprenticeship 2027 – 2028: Software Engineering Specialism](https://joinippo.com/listing/newcastle-technology-degree-apprenticeship-2027-2028-softwar-accenture-d26942) | Newcastle | £26k/yr |  | 31 Dec |
+| **Airtanker** | [Fleet Engineering Apprentice 2027](https://joinippo.com/listing/fleet-engineering-apprentice-2027-airtanker-724cfe) | South East England |  | 14 Feb | 31 Dec |
 | **MCFT** | [Apprentice Catering Equipment Engineer](https://joinippo.com/listing/apprentice-catering-equipment-engineer-mcft-765197) | Derby | £29k/yr |  | 30 Dec |
 | **Atos** | [1st Line Service Desk Apprentice](https://joinippo.com/listing/1st-line-service-desk-apprentice-atos-c2be9e) | Birmingham |  |  | 24 Dec |
 | **Atos** | [1st Line Service Desk Apprentice - Term Time](https://joinippo.com/listing/1st-line-service-desk-apprentice-term-time-atos-987fd3) | Birmingham |  |  | 24 Dec |
-| **REHAU** | [Engineering Apprentice Maintenance Departmente](https://joinippo.com/listing/engineering-apprentice-maintenance-departmente-rehau-dd6451) | Across the UK |  |  | 24 Dec |
-| **Vodafone** | [VodafoneThree 2027 Level 6 Network Engineering Apprenticeship](https://joinippo.com/listing/vodafonethree-2027-level-6-network-engineering-apprenticeshi-vodafone-391a47) | Newbury | £28k/yr | 12 Feb | 24 Dec |
-| **Vodafone** | [VodafoneThree 2027 Level 6 MES Network Engineering Apprenticeship](https://joinippo.com/listing/vodafonethree-2027-level-6-mes-network-engineering-apprentic-vodafone-ce8fa7) | Across the UK | £28k/yr | 12 Feb | 24 Dec |
 
 ### Construction & property
 
@@ -854,6 +876,19 @@ Open now on ippo: [21 degree apprenticeships](https://joinippo.com/uk/fields/dat
 | **Vodafone** | [VodafoneThree 2027 Level 6 AI Machine Learning Apprenticeship](https://joinippo.com/listing/vodafonethree-2027-level-6-ai-machine-learning-apprenticeshi-vodafone-83ca6e) | Newbury | £28k–£30k/yr | 12 Feb | 24 Dec |
 | **Yunex Traffic** | [Degree Apprentice Data Analytics Engineer](https://joinippo.com/listing/degree-apprentice-data-analytics-engineer-yunex-traffic-b92b37) | South West England | £20k/yr | 1 Jan | 24 Dec |
 
+### Law
+
+Open now on ippo: [15 degree apprenticeships](https://joinippo.com/uk/fields/law/degree_apprenticeship), [1 apprenticeship](https://joinippo.com/uk/fields/law/apprenticeship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **DJH** | [Legal Apprentice](https://joinippo.com/listing/legal-apprentice-djh-ad719a) | Stoke-On-Trent |  | 4 Jan | 31 Dec |
+| **Slaughter and May** | [Solicitor Apprenticeship Programme 2027](https://joinippo.com/listing/solicitor-apprenticeship-programme-2027-slaughter-and-may-159d98) | London |  | 6 Jan | 19 Dec |
+| **Herbert Smith Freehills Kramer** | [Solicitor Apprenticeship](https://joinippo.com/listing/solicitor-apprenticeship-london-herbert-smith-freehills-kramer-09f7e0) | London | £28k/yr |  | 19 Dec |
+| **Freshfields** | [UK Solicitor Apprenticeship Programme 2027](https://joinippo.com/listing/uk-solicitor-apprenticeship-programme-2027-freshfields-bc2f5f) | London |  | 21 Jan | 19 Dec |
+| **TLT** | [TLT Legal Solicitor Apprenticeship 2027](https://joinippo.com/listing/tlt-legal-solicitor-apprenticeship-2027-tlt-678e88) | Bristol, London +2 more |  | 21 Feb | 19 Dec |
+| **Simmons & Simmons** | [Solicitor Apprenticeship 2027](https://joinippo.com/listing/solicitor-apprenticeship-2027-bristol-simmons-and-simmons-40ed07) | Bristol | £29k/yr | 5 Feb | 19 Dec |
+
 ### Banking & investment
 
 Open now on ippo: [14 degree apprenticeships](https://joinippo.com/uk/fields/banking_investment/degree_apprenticeship), [1 apprenticeship](https://joinippo.com/uk/fields/banking_investment/apprenticeship).
@@ -864,25 +899,12 @@ Open now on ippo: [14 degree apprenticeships](https://joinippo.com/uk/fields/ban
 | **Bank of England** | [2027 Degree Apprenticeship Development Programme - Supervision](https://joinippo.com/listing/2027-degree-apprenticeship-development-programme-supervision-bank-of-england-4586ae) | Leeds | £27k/yr | 8 Jan | 22 Dec |
 | **Deutsche Bank** | [Deutsche Bank Apprenticeship Programme - Corporate Bank - 2027](https://joinippo.com/listing/deutsche-bank-apprenticeship-programme-corporate-bank-london-deutsche-bank-ae4144) | London |  | 21 Feb | 19 Dec |
 | **Deutsche Bank** | [Deutsche Bank Apprenticeship Programme - Investment Bank: Fixed Income & Currencies - 2027](https://joinippo.com/listing/deutsche-bank-apprenticeship-programme-investment-bank-fixed-deutsche-bank-d96309) | London |  | 21 Feb | 19 Dec |
-| **National Grid** | [Capital Development Higher Apprentice - Commercial and Portfolio, Asset Operations (Warwick)](https://joinippo.com/listing/capital-development-higher-apprentice-commercial-and-portfol-national-grid-ee812a) | Across the UK |  |  | 19 Dec |
+| **National Grid** | [Capital Development Higher Apprentice - Commercial and Portfolio, Asset Operations](https://joinippo.com/listing/capital-development-higher-apprentice-commercial-and-portfol-national-grid-ee812a) | Warwick |  |  | 19 Dec |
 | **AJ Bell** | [Investment Operations Specialist Apprenticeship](https://joinippo.com/listing/investment-operations-specialist-apprenticeship-aj-bell-5c9414) | Manchester |  | 28 Feb | 19 Dec |
-
-### Law
-
-Open now on ippo: [15 degree apprenticeships](https://joinippo.com/uk/fields/law/degree_apprenticeship).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Slaughter and May** | [Solicitor Apprenticeship Programme 2027](https://joinippo.com/listing/solicitor-apprenticeship-programme-2027-slaughter-and-may-159d98) | London |  | 6 Jan | 19 Dec |
-| **Herbert Smith Freehills Kramer** | [Solicitor Apprenticeship](https://joinippo.com/listing/solicitor-apprenticeship-london-herbert-smith-freehills-kramer-09f7e0) | London | £28k/yr |  | 19 Dec |
-| **Freshfields** | [UK Solicitor Apprenticeship Programme 2027](https://joinippo.com/listing/uk-solicitor-apprenticeship-programme-2027-freshfields-bc2f5f) | London |  | 21 Jan | 19 Dec |
-| **TLT** | [TLT Legal Solicitor Apprenticeship 2027](https://joinippo.com/listing/tlt-legal-solicitor-apprenticeship-2027-tlt-678e88) | Bristol, London +2 more |  | 21 Feb | 19 Dec |
-| **Simmons & Simmons** | [Solicitor Apprenticeship 2027](https://joinippo.com/listing/solicitor-apprenticeship-2027-bristol-simmons-and-simmons-40ed07) | Bristol | £29k/yr | 5 Feb | 19 Dec |
-| **Mishcon de Reya** | [Solicitor Apprenticeship 2027](https://joinippo.com/listing/solicitor-apprenticeship-2027-mishcon-de-reya-f7fa62) | London | £31k/yr |  | 19 Dec |
 
 ### Consulting
 
-Open now on ippo: [11 degree apprenticeships](https://joinippo.com/uk/fields/consulting_strategy/degree_apprenticeship), [2 apprenticeships](https://joinippo.com/uk/fields/consulting_strategy/apprenticeship).
+Open now on ippo: [12 degree apprenticeships](https://joinippo.com/uk/fields/consulting_strategy/degree_apprenticeship), [2 apprenticeships](https://joinippo.com/uk/fields/consulting_strategy/apprenticeship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -997,6 +1019,19 @@ Open now on ippo: [1 apprenticeship](https://joinippo.com/uk/fields/education_te
 
 ## Internships and placements
 
+### Software & IT
+
+Open now on ippo: [34 summer internships](https://joinippo.com/uk/fields/technology_software/summer_internship), [44 internships](https://joinippo.com/uk/fields/technology_software/internship), [36 placement years](https://joinippo.com/uk/fields/technology_software/placement_year), [6 research internships](https://joinippo.com/uk/fields/technology_software/research_internship), [8 spring weeks](https://joinippo.com/uk/fields/technology_software/spring_week).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Gardiner and Theobald** | [Intern - Infrastructure & Major Projects Team](https://joinippo.com/listing/intern-infrastructure-and-major-projects-team-gardiner-and-theobald-1bf982) | London | 31 Jan | 31 Dec |
+| **CFC** | [Technology Industrial Placement - 2027](https://joinippo.com/listing/technology-industrial-placement-2027-cfc-4185fa) | London | 10 Jan | 31 Dec |
+| **Red Bull Technology** | [IT Student Placement](https://joinippo.com/listing/it-student-placement-red-bull-technology-031b68) | Milton Keynes | 4 Jan | 26 Dec |
+| **Oxford Instruments** | [Software Engineering Placement Student](https://joinippo.com/listing/software-engineering-placement-student-oxford-instruments-b75645) | Belfast | 10 Jan | 24 Dec |
+| **Honda Motor Europe** | [Undergraduate - IT Operational Support](https://joinippo.com/listing/undergraduate-it-operational-support-honda-motor-europe-cdffca) | Bracknell | 3 Feb | 24 Dec |
+| **Honda Motor Europe** | [Undergraduate - IT Project Support](https://joinippo.com/listing/undergraduate-it-project-support-honda-motor-europe-60ccf6) | Bracknell | 3 Feb | 24 Dec |
+
 ### Engineering
 
 Open now on ippo: [28 summer internships](https://joinippo.com/uk/fields/engineering/summer_internship), [15 internships](https://joinippo.com/uk/fields/engineering/internship), [84 placement years](https://joinippo.com/uk/fields/engineering/placement_year), [1 research internship](https://joinippo.com/uk/fields/engineering/research_internship).
@@ -1010,31 +1045,18 @@ Open now on ippo: [28 summer internships](https://joinippo.com/uk/fields/enginee
 | **AMETEK** | [Student Placement - Mechanical Engineer](https://joinippo.com/listing/student-placement-mechanical-engineer-ametek-c24f38) | Leicester |  | 1 Feb | 24 Dec |
 | **Müller** | [Process Engineering Intern](https://joinippo.com/listing/process-engineering-intern-muller-e6a8f6) | Severnside | £27k/yr | 2 Jan | 24 Dec |
 
-### Software & IT
-
-Open now on ippo: [33 summer internships](https://joinippo.com/uk/fields/technology_software/summer_internship), [44 internships](https://joinippo.com/uk/fields/technology_software/internship), [35 placement years](https://joinippo.com/uk/fields/technology_software/placement_year), [6 research internships](https://joinippo.com/uk/fields/technology_software/research_internship), [8 spring weeks](https://joinippo.com/uk/fields/technology_software/spring_week).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Red Bull Technology** | [IT Student Placement](https://joinippo.com/listing/it-student-placement-red-bull-technology-031b68) | Milton Keynes |  | 4 Jan | 26 Dec |
-| **Oxford Instruments** | [Software Engineering Placement Student](https://joinippo.com/listing/software-engineering-placement-student-oxford-instruments-b75645) | Belfast |  | 10 Jan | 24 Dec |
-| **Honda Motor Europe** | [Undergraduate - IT Operational Support](https://joinippo.com/listing/undergraduate-it-operational-support-honda-motor-europe-cdffca) | Bracknell |  | 3 Feb | 24 Dec |
-| **Honda Motor Europe** | [Undergraduate - IT Project Support](https://joinippo.com/listing/undergraduate-it-project-support-honda-motor-europe-60ccf6) | Bracknell |  | 3 Feb | 24 Dec |
-| **Eutelsat** | [Satellite Systems Modelling Engineering Intern](https://joinippo.com/listing/satellite-systems-modelling-engineering-intern-eutelsat-faf139) | London |  |  | 24 Dec |
-| **Uniper** | [Engineering Undergraduate - Project Development](https://joinippo.com/listing/engineering-undergraduate-project-development-uniper-a95012) | Nottingham | £27k/yr | 1 Jan | 24 Dec |
-
 ### Banking & investment
 
-Open now on ippo: [49 summer internships](https://joinippo.com/uk/fields/banking_investment/summer_internship), [26 internships](https://joinippo.com/uk/fields/banking_investment/internship), [3 placement years](https://joinippo.com/uk/fields/banking_investment/placement_year), [12 research internships](https://joinippo.com/uk/fields/banking_investment/research_internship), [5 spring weeks](https://joinippo.com/uk/fields/banking_investment/spring_week), [5 insight days](https://joinippo.com/uk/fields/banking_investment/insight_day).
+Open now on ippo: [50 summer internships](https://joinippo.com/uk/fields/banking_investment/summer_internship), [27 internships](https://joinippo.com/uk/fields/banking_investment/internship), [3 placement years](https://joinippo.com/uk/fields/banking_investment/placement_year), [12 research internships](https://joinippo.com/uk/fields/banking_investment/research_internship), [5 spring weeks](https://joinippo.com/uk/fields/banking_investment/spring_week), [5 insight days](https://joinippo.com/uk/fields/banking_investment/insight_day).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Keyrock** | [Innovation Quant Developer Intern (DeFi/Corporate Development)](https://joinippo.com/listing/innovation-quant-developer-intern-defi-corporate-development-keyrock-1a49c4) | London | 30 Dec | 28 Dec |
-| **Keyrock** | [DeFi Quant Trader Intern (Credit)](https://joinippo.com/listing/defi-quant-trader-intern-credit-london-keyrock-3ad0e0) | London | 30 Dec | 28 Dec |
+| **Keyrock** | [Innovation Quant Developer Intern (DeFi/Corporate Development)](https://joinippo.com/listing/innovation-quant-developer-intern-defi-corporate-development-keyrock-1a49c4) | London | 18 Jan | 28 Dec |
+| **Keyrock** | [DeFi Quant Trader Intern (Credit)](https://joinippo.com/listing/defi-quant-trader-intern-credit-london-keyrock-3ad0e0) | London | 18 Jan | 28 Dec |
 | **Point72** | [Quantitative Researcher Intern](https://joinippo.com/listing/quantitative-researcher-intern-point72-45cc02) | London |  | 25 Dec |
+| **JPMorgan Chase** | [2027 Applied Research Internship - Associate Program](https://joinippo.com/listing/2027-applied-research-internship-associate-program-jpmorgan-chase-3e0afc) | London |  | 23 Dec |
 | **William Blair** | [London Investment Banking Summer Analyst, Debt Advisory](https://joinippo.com/listing/london-investment-banking-summer-analyst-debt-advisory-william-blair-4e6831) | London | 15 Jan | 22 Dec |
 | **Intropic** | [Equity L/S Client & Growth Intern](https://joinippo.com/listing/equity-l-s-client-and-growth-intern-intropic-da2985) | London |  | 21 Dec |
-| **Hudson River Trading** | [Explore HRT](https://joinippo.com/listing/explore-hrt-hudson-river-trading-ce4c11) | London |  | 20 Dec |
 
 ### Accounting & finance
 
@@ -1064,7 +1086,7 @@ Open now on ippo: [44 summer internships](https://joinippo.com/uk/fields/law/sum
 
 ### Data & AI
 
-Open now on ippo: [18 summer internships](https://joinippo.com/uk/fields/data_analytics_ai/summer_internship), [18 internships](https://joinippo.com/uk/fields/data_analytics_ai/internship), [17 placement years](https://joinippo.com/uk/fields/data_analytics_ai/placement_year), [22 research internships](https://joinippo.com/uk/fields/data_analytics_ai/research_internship), [2 spring weeks](https://joinippo.com/uk/fields/data_analytics_ai/spring_week).
+Open now on ippo: [17 summer internships](https://joinippo.com/uk/fields/data_analytics_ai/summer_internship), [18 internships](https://joinippo.com/uk/fields/data_analytics_ai/internship), [17 placement years](https://joinippo.com/uk/fields/data_analytics_ai/placement_year), [21 research internships](https://joinippo.com/uk/fields/data_analytics_ai/research_internship), [2 spring weeks](https://joinippo.com/uk/fields/data_analytics_ai/spring_week).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -1073,15 +1095,15 @@ Open now on ippo: [18 summer internships](https://joinippo.com/uk/fields/data_an
 | **Honda Motor Europe** | [Undergraduate - Data Analytics & AI](https://joinippo.com/listing/undergraduate-data-analytics-and-ai-honda-motor-europe-489b54) | Bracknell | 25 Feb | 24 Dec |
 | **Honda Motor Europe** | [Undergraduate - Data & AI Governance](https://joinippo.com/listing/undergraduate-data-and-ai-governance-honda-motor-europe-5cd185) | Bracknell | 25 Feb | 24 Dec |
 | **Travelport** | [Analytics Intern](https://joinippo.com/listing/analytics-intern-travelport-d1b651) | Langley | 25 Jan | 23 Dec |
-| **JPMorgan Chase** | [2027 AI Research Associate Program - Internship](https://joinippo.com/listing/2027-ai-research-associate-program-internship-jpmorganchase-0b15b6) | London |  | 20 Dec |
+| **Vialto Partners** | [LRC AI Interns, EMEA](https://joinippo.com/listing/lrc-ai-interns-emea-vialto-partners-6ecb9f) | London |  | 20 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [2 summer internships](https://joinippo.com/uk/fields/operations_supply_chain/summer_internship), [47 internships](https://joinippo.com/uk/fields/operations_supply_chain/internship), [22 placement years](https://joinippo.com/uk/fields/operations_supply_chain/placement_year).
+Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/operations_supply_chain/summer_internship), [46 internships](https://joinippo.com/uk/fields/operations_supply_chain/internship), [21 placement years](https://joinippo.com/uk/fields/operations_supply_chain/placement_year).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **DP World** | [Warehouse Operative - Coop Wellingborough](https://joinippo.com/listing/warehouse-operative-coop-wellingborough-dp-world-56f232) | Wellingborough | £13.13/hr | 28 Jan | 30 Dec |
+| **Gardiner and Theobald** | [Intern - Project Management](https://joinippo.com/listing/intern-project-management-gardiner-and-theobald-6b8e80) | Glasgow |  | 31 Jan | 31 Dec |
 | **Oxford Instruments** | [Operations & Sales Support Placement Student](https://joinippo.com/listing/operations-and-sales-support-placement-student-oxford-instruments-29dab0) | Belfast |  | 10 Jan | 24 Dec |
 | **Yunex Traffic** | [Business Analyst Digitalisation Intern](https://joinippo.com/listing/business-analyst-digitalisation-intern-yunex-traffic-e066e5) | South West England |  | 1 Jan | 24 Dec |
 | **Yunex Traffic** | [Business Operations Intern](https://joinippo.com/listing/business-operations-intern-yunex-traffic-e02383) | Enfield |  | 1 Jan | 24 Dec |
@@ -1097,9 +1119,9 @@ Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/science_
 | **Mistral AI** | [Applied Scientist (Internship), EMEA](https://joinippo.com/listing/applied-scientist-internship-emea-mistral-ai-a33dd8) | London |  | 24 Dec |
 | **H Company** | [Research Intern (PhD), Reinforcement Learning](https://joinippo.com/listing/research-intern-phd-reinforcement-learning-team-hcompany-ed5475) | London | £5.4k/mo | 24 Dec |
 | **H Company** | [Research Intern (PhD), Safety and Alignment](https://joinippo.com/listing/research-intern-phd-hcompany-cd7d67) | London | £5.4k/mo | 24 Dec |
-| **JPMorgan Chase** | [2027 Applied Research Internship - Associate Program](https://joinippo.com/listing/2027-applied-research-internship-associate-program-jpmorgan-chase-3e0afc) | London |  | 23 Dec |
 | **Oxford Nanopore Technologies** | [Research Chemistry Intern (12-Months)](https://joinippo.com/listing/research-chemistry-intern-12-months-oxford-nanopore-technologies-808418) | Oxford |  | 23 Dec |
 | **Nokia** | [Summer Research Intern](https://joinippo.com/listing/summer-research-intern-nokia-f986aa) | Cambridge |  | 20 Dec |
+| **UL Solutions** | [SAR Laboratory Intern - January 2027 Start](https://joinippo.com/listing/sar-laboratory-intern-january-2027-start-ul-solutions-bf5a6f) | Basingstoke |  | 20 Dec |
 
 ### Marketing & PR
 
@@ -1121,11 +1143,11 @@ Open now on ippo: [13 summer internships](https://joinippo.com/uk/fields/consult
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Uniper** | [Undergraduate - Performance Strategy & Intelligence Team](https://joinippo.com/listing/undergraduate-performance-strategy-and-intelligence-team-uniper-b8cc36) | Nottingham | 24 Dec |
+| **Prophet Application** | [Associate Intern](https://joinippo.com/listing/associate-intern-prophet-application-24a66c) | London | 21 Dec |
 | **CFO Insights** | [Management Consulting Internship at CFO Insights](https://joinippo.com/listing/management-consulting-internship-at-cfo-insights-cfo-insights-723f76) | London | 21 Dec |
 | **CFO Insights** | [Global Consulting Internship at CFO Insights](https://joinippo.com/listing/global-consulting-internship-at-cfo-insights-cfo-insights-88a52b) | London | 21 Dec |
 | **PwC** | [Black Talent in Business - Strategy Consulting](https://joinippo.com/listing/black-talent-in-business-strategy-consulting-london-pwc-bff913) | London | 20 Dec |
 | **PwC** | [Black Talent in Business - Economics Consulting](https://joinippo.com/listing/black-talent-in-business-economics-consulting-london-pwc-50e28b) | London | 20 Dec |
-| **GHD** | [Consulting Intern](https://joinippo.com/listing/consulting-intern-ghd-31b33b) | London | 20 Dec |
 
 ### Energy & environment
 
@@ -1166,6 +1188,19 @@ Open now on ippo: [31 placement years](https://joinippo.com/uk/fields/pharma_bio
 | **Haleon** | [Social Impact Industrial Placement](https://joinippo.com/listing/social-impact-industrial-placement-haleon-1653f0) | London | £30k/yr | 8 Jan | 19 Dec |
 | **Haleon** | [Global Culture & Engagement Industrial Placement](https://joinippo.com/listing/global-culture-and-engagement-industrial-placement-haleon-658869) | London | £30k/yr | 8 Jan | 19 Dec |
 
+### Construction & property
+
+Open now on ippo: [5 summer internships](https://joinippo.com/uk/fields/construction_property/summer_internship), [6 placement years](https://joinippo.com/uk/fields/construction_property/placement_year).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Alternative Heat** | [Quantity Surveyor Placement Student](https://joinippo.com/listing/quantity-surveyor-placement-student-alternative-heat-f6456a) | Belfast |  |  | 31 Dec |
+| **Siemens** | [Quantity Surveyor Intern (12 months)](https://joinippo.com/listing/quantity-surveyor-intern-12-months-siemens-9d919d) | Chippenham | £26k/yr | 31 Dec | 19 Dec |
+| **Severn Trent** | [Summer Placement - Asset Planning](https://joinippo.com/listing/summer-placement-asset-planning-severn-trent-f4b33d) | Coventry | £25k/yr | 3 Jan | 19 Dec |
+| **SSE** | [Land Summer Placements](https://joinippo.com/listing/land-summer-placements-sse-f86f4f) | Perth, Aberdeen | £26k/yr | 18 Mar | 19 Dec |
+| **Laing O'Rourke** | [2027 Building Services Industry placement](https://joinippo.com/listing/2027-building-services-industry-placement-laing-o-rourke-321754) | Across the UK |  | 18 Mar | 19 Dec |
+| **Balfour Beatty** | [Student Placement - Quantity Surveyor](https://joinippo.com/listing/student-placement-quantity-surveyor-balfour-beatty-8b6c9b) | Motherwell |  | 31 Jan | 19 Dec |
+
 ### HR & recruitment
 
 Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/hr_recruitment/summer_internship), [2 internships](https://joinippo.com/uk/fields/hr_recruitment/internship), [4 placement years](https://joinippo.com/uk/fields/hr_recruitment/placement_year).
@@ -1178,18 +1213,6 @@ Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/hr_recru
 | **Siemens** | [Talent Development & Engagement Intern - Strategic Student Program](https://joinippo.com/listing/talent-development-and-engagement-intern-strategic-student-p-siemens-57f024) | Solihull | £27k/yr |  | 19 Dec |
 | **Siemens** | [HR Internship - 12 Months](https://joinippo.com/listing/hr-internship-12-months-siemens-8e7bba) | Poole | £26k/yr |  | 19 Dec |
 | **Qube Research & Technologies** | [2027 - Internship, HR Technology](https://joinippo.com/listing/2027-internship-hr-technology-qube-research-and-technologies-7a2482) | London |  |  | 19 Dec |
-
-### Construction & property
-
-Open now on ippo: [5 summer internships](https://joinippo.com/uk/fields/construction_property/summer_internship), [5 placement years](https://joinippo.com/uk/fields/construction_property/placement_year).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Siemens** | [Quantity Surveyor Intern (12 months)](https://joinippo.com/listing/quantity-surveyor-intern-12-months-siemens-9d919d) | Chippenham | £26k/yr | 31 Dec | 19 Dec |
-| **Severn Trent** | [Summer Placement - Asset Planning](https://joinippo.com/listing/summer-placement-asset-planning-severn-trent-f4b33d) | Coventry | £25k/yr | 3 Jan | 19 Dec |
-| **SSE** | [Land Summer Placements](https://joinippo.com/listing/land-summer-placements-sse-f86f4f) | Perth, Aberdeen | £26k/yr | 18 Mar | 19 Dec |
-| **Laing O'Rourke** | [2027 Building Services Industry placement](https://joinippo.com/listing/2027-building-services-industry-placement-laing-o-rourke-321754) | Across the UK |  | 18 Mar | 19 Dec |
-| **Balfour Beatty** | [Student Placement - Quantity Surveyor](https://joinippo.com/listing/student-placement-quantity-surveyor-balfour-beatty-8b6c9b) | Motherwell |  | 31 Jan | 19 Dec |
 
 ### Healthcare & NHS
 
@@ -1221,6 +1244,19 @@ Open now on ippo: [7 internships](https://joinippo.com/uk/fields/retail_fmcg_hos
 |---|---|---|---|---|
 | **Shiseido** | [Visual Merchandising Intern - 12 MONTHS FTC](https://joinippo.com/listing/visual-merchandising-intern-12-months-ftc-shiseido-ec6bf6) | London | £27k/yr | 24 Dec |
 
+### Cyber security
+
+Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/cyber_security/summer_internship), [1 internship](https://joinippo.com/uk/fields/cyber_security/internship), [2 placement years](https://joinippo.com/uk/fields/cyber_security/placement_year).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **CFC** | [CFC Cyber Security Industrial Placement - 2027](https://joinippo.com/listing/cfc-cyber-security-industrial-placement-2027-cfc-00c050) | London |  | 10 Jan | 31 Dec |
+| **BAE Systems** | [Summer Internship: Operational Cyber Engineer](https://joinippo.com/listing/summer-internship-operational-cyber-engineer-bae-systems-dc82c4) | Gloucester | £26k/yr |  | 19 Dec |
+| **QinetiQ** | [Cyber Year in Industry Placement - UKI 2027](https://joinippo.com/listing/cyber-year-in-industry-placement-uki-2027-qinetiq-81bda7) | Malvern | £28k/yr | 29 Jan | 19 Dec |
+| **Severn Trent** | [Summer Placement - Cyber](https://joinippo.com/listing/summer-placement-cyber-severn-trent-fa1462) | Coventry | £25k/yr | 3 Jan | 19 Dec |
+| **DV Trading** | [Security Engineer Intern - Summer 2027](https://joinippo.com/listing/security-engineer-intern-summer-2027-dv-trading-df2a4d) | London |  |  | 19 Dec |
+| **National Grid** | [Cyber Security Summer Internship](https://joinippo.com/listing/cyber-security-summer-internship-warwick-national-grid-a36af2) | Warwick | £26k/yr |  | 19 Dec |
+
 ### Agriculture & veterinary
 
 Open now on ippo: [1 summer internship](https://joinippo.com/uk/fields/agriculture_veterinary/summer_internship), [3 internships](https://joinippo.com/uk/fields/agriculture_veterinary/internship), [1 placement year](https://joinippo.com/uk/fields/agriculture_veterinary/placement_year), [2 research internships](https://joinippo.com/uk/fields/agriculture_veterinary/research_internship).
@@ -1243,17 +1279,6 @@ Open now on ippo: [3 internships](https://joinippo.com/uk/fields/creative_arts_d
 | **HOW+HOW** | [Design Intern Submissions—London](https://joinippo.com/listing/design-intern-submissions-london-how-how-f9f178) | London |  | 19 Dec |
 | **Prophet** | [Design Intern](https://joinippo.com/listing/design-intern-prophet-be237d) | London |  | 19 Dec |
 | **Cambridge Consultants** | [Industrial Design Internship (2027 start)](https://joinippo.com/listing/industrial-design-internship-2027-start-cambridge-consultants-e43f87) | Across the UK |  | 19 Dec |
-
-### Cyber security
-
-Open now on ippo: [4 summer internships](https://joinippo.com/uk/fields/cyber_security/summer_internship), [1 internship](https://joinippo.com/uk/fields/cyber_security/internship), [1 placement year](https://joinippo.com/uk/fields/cyber_security/placement_year).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **BAE Systems** | [Summer Internship: Operational Cyber Engineer](https://joinippo.com/listing/summer-internship-operational-cyber-engineer-bae-systems-dc82c4) | Gloucester | £26k/yr |  | 19 Dec |
-| **QinetiQ** | [Cyber Year in Industry Placement - UKI 2027](https://joinippo.com/listing/cyber-year-in-industry-placement-uki-2027-qinetiq-81bda7) | Malvern | £28k/yr | 29 Jan | 19 Dec |
-| **Severn Trent** | [Summer Placement - Cyber](https://joinippo.com/listing/summer-placement-cyber-severn-trent-fa1462) | Coventry | £25k/yr | 3 Jan | 19 Dec |
-| **National Grid** | [Cyber Security Summer Internship](https://joinippo.com/listing/cyber-security-summer-internship-warwick-national-grid-a36af2) | Warwick | £26k/yr |  | 19 Dec |
 
 ### Public sector & policy
 
