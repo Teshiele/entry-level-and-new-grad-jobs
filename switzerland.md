@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Switzerland 2027, in most fields
 
-**847 jobs for the first few years of a career are open in Switzerland on [ippo](https://joinippo.com/ch)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**858 jobs for the first few years of a career are open in Switzerland on [ippo](https://joinippo.com/ch)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,9 +9,9 @@
 ## Good to know
 
 - [New graduate jobs, internships and apprenticeships in Switzerland: last 14 days](https://joinippo.com/ch/just-opened)
-- [Remote entry-level jobs in Switzerland](https://joinippo.com/ch/remote-jobs): 43 remote jobs for the first years of a career are open in Switzerland on ippo, at 27 employers. 4 are for students and graduates, and 39 are for people with 1 to 5 years of experience. 3 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 15% are hybrid.
-- [First jobs and internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers): English is enough for 313 of the 819 first jobs and internships open in Switzerland on ippo (38%), at 142 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (136), Lausanne (32) and Geneva (29).
-- [Internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers/internships): English is enough for 66 of the 143 internships and student jobs open in Switzerland on ippo (46%), at 32 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (23), Lausanne (12) and Basel (10).
+- [Remote entry-level jobs in Switzerland](https://joinippo.com/ch/remote-jobs): 45 remote jobs for the first years of a career are open in Switzerland on ippo, at 28 employers. 4 are for students and graduates, and 41 are for people with 1 to 5 years of experience. 3 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 15% are hybrid.
+- [First jobs and internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers): English is enough for 324 of the 830 first jobs and internships open in Switzerland on ippo (39%), at 148 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (142), Lausanne (32) and Geneva (30).
+- [Internships in Switzerland where English is enough](https://joinippo.com/ch/jobs-for-english-speakers/internships): English is enough for 65 of the 141 internships and student jobs open in Switzerland on ippo (46%), at 32 employers. That means the ad is in English and doesn't ask for German, French or Italian. Most of them are in Zürich (23), Basel (10) and Geneva (7).
 - [Could I live and work in Zurich? Visa, take-home pay after a room, and open jobs](https://joinippo.com/ch/living/zurich): Yes, comfortably in a shared apartment. You'd take home about CHF 5,030 a month after tax and insurance. A typical room is CHF 1,490, which leaves about CHF 3,540 for travel, food and everything else.
 
 ## Graduate and entry-level jobs
@@ -22,7 +22,7 @@ Open now on ippo: [36 entry-level jobs](https://joinippo.com/ch/types/entry_leve
 |---|---|---|---|---|---|---|
 | **EY** | [Consultant - Client Tax Reporting](https://joinippo.com/listing/consultant-client-tax-reporting-ey-8eca53) | Accounting & finance | Zürich |  | 31 Jul | 30 Dec |
 | **EY** | [Assistant(e) Audit Industries - Octobre 2027 - Genève (Graduate)](https://joinippo.com/listing/assistant-e-audit-industries-octobre-2027-geneve-graduate-ey-c2fa98) | Accounting & finance | Geneva |  |  | 30 Dec |
-| **BSI Software** | [Junior Cloud Operations Engineer (all genders) CH](https://joinippo.com/listing/junior-cloud-operations-engineer-all-genders-ch-bsi-software-1e95ce) | Software & IT | Baar, Rest of Switzerland +2 more |  |  | 30 Dec |
+| **BSI Software** | [Junior Cloud Operations Engineer (all genders) CH](https://joinippo.com/listing/junior-cloud-operations-engineer-all-genders-ch-bsi-software-1e95ce) | Software & IT | Baar, Baden +2 more |  |  | 30 Dec |
 | **Bachem** | [Associate Scientist (QC Sample Management) 100% (a)](https://joinippo.com/listing/associate-scientist-qc-sample-management-100-a-bachem-0a1f27) | Science & research | Bubendorf |  | 1 Apr | 30 Dec |
 | **Zurich** | [(Junior) Underwriter Haftpflicht International (m/w/d)](https://joinippo.com/listing/junior-underwriter-haftpflicht-international-m-w-d-zurich-e5bee2) | Insurance & actuarial | Zürich |  |  | 30 Dec |
 | **Oxygen at Work AG** | [(Junior) Business Development Representative in Zürich (100%)](https://joinippo.com/listing/junior-business-development-representative-in-zurich-100-oxygen-at-work-ag-b8665a) | Sales | Zürich |  |  | 30 Dec |
@@ -55,59 +55,59 @@ Open now on ippo: [36 entry-level jobs](https://joinippo.com/ch/types/entry_leve
 
 ### Operations & supply chain
 
-Open now on ippo: [125 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/operations_supply_chain).
+Open now on ippo: [126 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **RM Staffing** | [Technical Project Manager - Data Center (Remote)](https://joinippo.com/listing/technical-project-manager-data-center-remote-rm-staffing-b83a64) | Rest of Switzerland |  | 1 Jan |
+| **Toradex** | [Procurement Specialist – Buyer & Supply Planner Electronics (80–100%)](https://joinippo.com/listing/procurement-specialist-buyer-and-supply-planner-electronics-toradex-dc0f42) | Lucerne |  | 1 Jan |
+| **Toradex** | [RMA Quality Analyst](https://joinippo.com/listing/rma-quality-analyst-toradex-15a2e8) | Lucerne |  | 1 Jan |
 | **Amplifon** | [Customer Offering Manager (D/F/E) 100%](https://joinippo.com/listing/customer-offering-manager-d-f-e-100-amplifon-b6c874) | Baar |  | 31 Dec |
 | **EY** | [Executive Assistant - Core Business Services - 100% Lausanne](https://joinippo.com/listing/executive-assistant-core-business-services-100-lausanne-ey-7fcd78) | Zürich, Renens | 30 Sept | 30 Dec |
 | **Amazon** | [Health and Safety Manager, DCHS](https://joinippo.com/listing/health-and-safety-manager-dchs-amazon-475bf5) | Zürich |  | 30 Dec |
-| **MKS PAMP** | [Procurement Category Manager](https://joinippo.com/listing/procurement-category-manager-mks-pamp-d62e2b) | Switzerland-wide or remote |  | 30 Dec |
-| **MKS PAMP** | [Project Engineer](https://joinippo.com/listing/project-engineer-mks-pamp-f76036) | Switzerland-wide or remote |  | 30 Dec |
-| **Infotree Global Solutions** | [CSA Project Manager](https://joinippo.com/listing/csa-project-manager-infotree-global-solutions-80d628) | Zürich |  | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [111 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/technology_software).
+Open now on ippo: [116 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/technology_software).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Fincons Group** | [Software Engineer (Java & Python)](https://joinippo.com/listing/software-engineer-java-and-python-fincons-group-132726) | Lugano | 31 Dec |
-| **Fincons Group** | [QA/Software Test Engineer](https://joinippo.com/listing/qa-software-test-engineer-fincons-group-bcb650) | Lugano | 31 Dec |
-| **Digital Asset** | [Technical Product Manager - Ledger](https://joinippo.com/listing/technical-product-manager-ledger-digital-asset-48d714) | Zürich | 31 Dec |
-| **Cisco** | [Splunk Solutions Engineer](https://joinippo.com/listing/splunk-solutions-engineer-switzerland-cisco-070f97) | Wallisellen | 31 Dec |
-| **OpenAI** | [Forward Deployed Engineer](https://joinippo.com/listing/forward-deployed-engineer-zurich-openai-d90a87) | Zürich | 31 Dec |
-| **ElevenLabs** | [Safety Engineer (Backend Leaning)](https://joinippo.com/listing/safety-engineer-backend-leaning-elevenlabs-f9de4d) | Zürich | 31 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Wingtra AG** | [Production Quality Control Specialist (Software/Electronics)](https://joinippo.com/listing/production-quality-control-specialist-software-electronics-wingtra-ag-e771b1) | Zürich |  | 1 Jan |
+| **Verisign** | [Software Engineer - C/C++/Rust](https://joinippo.com/listing/software-engineer-c-c-rust-verisign-3f9662) | Fribourg |  | 1 Jan |
+| **Porters** | [Product Engineer](https://joinippo.com/listing/product-engineer-porters-37e48b) | Zürich |  | 1 Jan |
+| **Jua** | [Member of the technical staff (Software Engineer)](https://joinippo.com/listing/member-of-the-technical-staff-software-engineer-jua-5194e0) | Zürich | CHF 125k–CHF 160k/yr | 1 Jan |
+| **Jua** | [Member of Technical Staff (Backend & Infrastructure)](https://joinippo.com/listing/member-of-technical-staff-backend-and-infrastructure-jua-1bf6f9) | Zürich | CHF 125k–CHF 160k/yr | 1 Jan |
+| **Fincons Group** | [Software Engineer (Java & Python)](https://joinippo.com/listing/software-engineer-java-and-python-fincons-group-132726) | Lugano |  | 31 Dec |
 
 ### Engineering
 
-Open now on ippo: [90 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/engineering).
+Open now on ippo: [96 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/engineering).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **OnTarget Communications** | [Ingénieur Aéronautique (EASA B1) - Maintenance en Base](https://joinippo.com/listing/ingenieur-aeronautique-easa-b1-maintenance-en-base-ontarget-communications-28f6ed) | Basel | 1 Jan |
+| **Wingtra AG** | [Reliability Engineer](https://joinippo.com/listing/reliability-engineer-wingtra-ag-ac635d) | Zürich | 1 Jan |
+| **Wingtra AG** | [Production & Manufacturing Specialist](https://joinippo.com/listing/production-and-manufacturing-specialist-wingtra-ag-651649) | Zürich | 1 Jan |
+| **Vaxcyte** | [Quality Assurance Specialist III, External Manufacturing](https://joinippo.com/listing/quality-assurance-specialist-iii-external-manufacturing-vaxcyte-bee364) | Visp | 1 Jan |
+| **PHENOGY AG** | [Sales Engineer](https://joinippo.com/listing/sales-engineer-phenogy-ag-e566eb) | Lucerne | 1 Jan |
 | **Axalp Technologies AG** | [Aircraft Subsystems Engineer - Fluidics](https://joinippo.com/listing/aircraft-subsystems-engineer-fluidics-axalp-technologies-ag-c93263) | Olten | 31 Dec |
-| **Amazon** | [Mechanical Engineer - New Product Development, RIVR](https://joinippo.com/listing/mechanical-engineer-new-product-development-rivr-amazon-dc966b) | Zürich | 30 Dec |
-| **Amazon** | [Electronics Engineer, RIVR](https://joinippo.com/listing/electronics-engineer-rivr-amazon-891cd8) | Zürich | 30 Dec |
-| **LIGENTEC** | [Application Engineer Integrated Photonics](https://joinippo.com/listing/application-engineer-integrated-photonics-ligentec-86abd1) | Lausanne | 30 Dec |
-| **Actual Switzerland SA** | [Mécanicien régleur CNC](https://joinippo.com/listing/mecanicien-regleur-cnc-actual-switzerland-sa-02ec2c) | Switzerland-wide or remote, Geneva | 30 Dec |
-| **Groupe Grisoni** | [Responsable de l'atelier ferroviaire (H/F)](https://joinippo.com/listing/responsable-de-l-atelier-ferroviaire-h-f-groupe-grisoni-5ed565) | Switzerland-wide or remote | 30 Dec |
 
 ### Sales
 
-Open now on ippo: [82 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/sales_business_development).
+Open now on ippo: [86 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/sales_business_development).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Ripple** | [Account Executive, Ripple Treasury (German Speaking)](https://joinippo.com/listing/account-executive-ripple-treasury-german-speaking-ripple-d88045) | Geneva |  | 1 Jan |
+| **Cato Networks** | [Commercial Account Executive](https://joinippo.com/listing/commercial-account-executive-cato-networks-3b4bad) | Switzerland-wide or remote |  | 1 Jan |
+| **Jua** | [Account Executive](https://joinippo.com/listing/account-executive-jua-c8fef6) | Zürich |  | 1 Jan |
 | **IHG** | [Sales Manager - Six Senses Crans Montana](https://joinippo.com/listing/sales-manager-six-senses-crans-montana-ihg-82c8f6) | Crans-Montana | 31 Jan | 31 Dec |
 | **Fortinet** | [Inside Regional Account Manager](https://joinippo.com/listing/inside-regional-account-manager-fortinet-e6e936) | Zürich |  | 31 Dec |
 | **Fortinet** | [Regional Account Manager](https://joinippo.com/listing/regional-account-manager-fortinet-5a3e62) | Zürich |  | 31 Dec |
-| **Transnetyx** | [Regional Sales Manager, Southern Europe](https://joinippo.com/listing/regional-sales-manager-southern-europe-transnetyx-be93d5) | Switzerland-wide or remote |  | 31 Dec |
-| **Celonis** | [Account Executive - Cross Industries](https://joinippo.com/listing/account-executive-cross-industries-celonis-c3a498) | Zürich |  | 31 Dec |
-| **Cisco** | [Account Executive - Portfolio](https://joinippo.com/listing/account-executive-portfolio-cisco-b4cf5e) | Wallisellen |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/data_analytics_ai).
+Open now on ippo: [60 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -120,46 +120,46 @@ Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Accounting & finance
 
-Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/accounting_finance).
+Open now on ippo: [38 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/accounting_finance).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Grape Health** | [Payroll Implementation Manager](https://joinippo.com/listing/payroll-implementation-manager-grape-health-fd7e39) | Zürich |  | 31 Dec |
-| **EY** | [Consultant(e) - Corporate Tax (Lausanne)](https://joinippo.com/listing/consultant-e-corporate-tax-lausanne-ey-c19b97) | Renens |  | 30 Dec |
-| **SD Worx** | [SAP HCM Consultant (Payroll & Time Management) - German speaking](https://joinippo.com/listing/sap-hcm-consultant-payroll-and-time-management-german-speaki-sd-worx-924bc6) | Vernier, Zürich |  | 30 Dec |
-| **Gold Standard** | [Accountant, Finance Operations (Temporary)](https://joinippo.com/listing/accountant-finance-operations-temporary-gold-standard-173fcb) | Vernier | 10 Jan | 30 Dec |
-| **EBU** | [Financial Analyst](https://joinippo.com/listing/financial-analyst-ebu-6d5392) | Geneva |  | 30 Dec |
-| **Avenir Group** | [Payroll Manager Schweiz & Deutschland (90-100%)](https://joinippo.com/listing/payroll-manager-schweiz-and-deutschland-90-100-avenir-group-204c94) | Zürich |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Swiss IT Security Group AG** | [Sachbearbeiter (m/w/d) Buchhaltung 50-70% (befristet auf ein Jahr)](https://joinippo.com/listing/sachbearbeiter-m-w-d-buchhaltung-50-70-befristet-auf-ein-jah-swiss-it-security-group-ag-b951b6) | St. Gallen, Wettingen |  |  | 1 Jan |
+| **PHENOGY AG** | [Finance Manager (f/m/d) - 80-100%](https://joinippo.com/listing/finance-manager-f-m-d-80-100-phenogy-ag-664f11) | Lucerne |  |  | 1 Jan |
+| **Grape Health** | [Payroll Implementation Manager](https://joinippo.com/listing/payroll-implementation-manager-grape-health-fd7e39) | Zürich |  |  | 31 Dec |
+| **EY** | [Consultant(e) - Corporate Tax (Lausanne)](https://joinippo.com/listing/consultant-e-corporate-tax-lausanne-ey-c19b97) | Renens |  |  | 30 Dec |
+| **SD Worx** | [SAP HCM Consultant (Payroll & Time Management) - German speaking](https://joinippo.com/listing/sap-hcm-consultant-payroll-and-time-management-german-speaki-sd-worx-924bc6) | Blonay, Vernier +1 more |  |  | 30 Dec |
+| **Gold Standard** | [Accountant, Finance Operations (Temporary)](https://joinippo.com/listing/accountant-finance-operations-temporary-gold-standard-173fcb) | Vernier | No visa sponsorship | 10 Jan | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/science_research).
+Open now on ippo: [34 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **IMPACT Initiatives** | [Research Specialist - Emergency Response and Crisis Monitoring for HQ, based in Geneva (External Applicants)](https://joinippo.com/listing/research-specialist-emergency-response-and-crisis-monitoring-impact-initiatives-6c37ab) | Geneva | 1 Jan |
 | **Numeus** | [Crypto Manager Research Analyst](https://joinippo.com/listing/crypto-manager-research-analyst-numeus-ceea74) | Zug, Baar | 31 Dec |
 | **Amazon** | [Applied Scientist – Dexterous Manipulation with Imitation and Reinforcement Learning, RIVR, RIVR](https://joinippo.com/listing/applied-scientist-dexterous-manipulation-with-imitation-and-amazon-6bea45) | Zürich | 30 Dec |
 | **Amazon** | [Applied Scientist – Reinforcement Learning for Mobile Loco-Manipulation, RIVR, RIVR](https://joinippo.com/listing/applied-scientist-reinforcement-learning-for-mobile-loco-man-amazon-869929) | Zürich | 30 Dec |
 | **Decisis Services AG** | [Macroeconomics & Interest Rate Analyst – Comparis Research, 80–100% (f/m/x)](https://joinippo.com/listing/macroeconomics-and-interest-rate-analyst-comparis-research-8-decisis-services-ag-2875ee) | Zürich | 30 Dec |
 | **Ipsos** | [Research Manager, PRS IN VIVO](https://joinippo.com/listing/research-manager-prs-in-vivo-geneva-ipsos-6e0781) | Geneva | 30 Dec |
-| **Element Biosciences** | [Lab Manager](https://joinippo.com/listing/lab-manager-zurich-element-biosciences-e51152) | Zürich | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/marketing_advertising_pr).
+Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Wingtra AG** | [Product Marketing Manager](https://joinippo.com/listing/product-marketing-manager-wingtra-ag-0b1899) | Zürich | 1 Jan |
+| **Neural Concept** | [Product Marketing Manager](https://joinippo.com/listing/product-marketing-manager-neural-concept-5bfd14) | Lausanne | 1 Jan |
 | **Amazon** | [General Marketing Manager](https://joinippo.com/listing/general-marketing-manager-amazon-c32a52) | Zürich | 30 Dec |
-| **The Quality Group** | [Marketing Manager (gn) - More Nutrition Schweiz](https://joinippo.com/listing/marketing-manager-gn-more-nutrition-schweiz-the-quality-group-0a56ce) | Switzerland-wide or remote | 30 Dec |
 | **Huzzle** | [Meta & Google Ads Specialist (DACH Market)](https://joinippo.com/listing/meta-and-google-ads-specialist-dach-market-huzzle-94b071) | Switzerland-wide or remote | 30 Dec |
 | **Polestar** | [Retail Marketing Manager](https://joinippo.com/listing/retail-marketing-manager-polestar-200332) | Zürich | 30 Dec |
 | **David Kennedy Recruitment** | [Mid-Level Performance Marketer – Mainstream & RTB](https://joinippo.com/listing/mid-level-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-d72100) | Bern, Geneva +2 more | 30 Dec |
-| **Tether Operations** | [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://joinippo.com/listing/technical-content-creator-pear-bare-p2p-remote-europe-tether-operations-0c589a) | Lugano | 30 Dec |
 
 ### Law
 
-Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/law).
+Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -179,35 +179,35 @@ Open now on ippo: [27 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-795c50) | Switzerland-wide or remote | 31 Dec |
 | **Blockstream** | [Technical Solutions Consultant (Pre-Sales)](https://joinippo.com/listing/technical-solutions-consultant-pre-sales-blockstream-f39956) | Zürich, Geneva | 31 Dec |
 | **Axmed** | [Global Health Advisory - Engagement Manager](https://joinippo.com/listing/global-health-advisory-engagement-manager-axmed-a21832) | Switzerland-wide or remote | 30 Dec |
-| **Sword Technologies** | [Consultant Support L2/L3 – Environnements Apple & Microsoft 365 / Azure](https://joinippo.com/listing/consultant-support-l2-l3-environnements-apple-and-microsoft-sword-technologies-sa-1bd3ef) | Vaud (Lausanne) | 30 Dec |
+| **Sword Technologies** | [Consultant Support L2/L3 – Environnements Apple & Microsoft 365 / Azure](https://joinippo.com/listing/consultant-support-l2-l3-environnements-apple-and-microsoft-sword-technologies-sa-1bd3ef) | Eysins | 30 Dec |
 | **CSP AG** | [Beraterin/Projektleiterin Transformation und Strategie im Justizumfeld (a), Hybrid 80 – 100%](https://joinippo.com/listing/beraterin-projektleiterin-transformation-und-strategie-im-ju-csp-ag-640002) | St. Gallen, Bern +3 more | 30 Dec |
 | **DERTOUR Suisse** | [Conseiller:ère en voyages chez Kuoni à Lausanne Rue Haldimand (70 % - m/f/d)](https://joinippo.com/listing/conseiller-ere-en-voyages-chez-kuoni-a-lausanne-rue-haldiman-dertour-suisse-393c6c) | Lausanne | 30 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/banking_investment).
+Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/banking_investment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **AB InBev \| Growth Group** | [Global Manager, Asset Management](https://joinippo.com/listing/global-manager-asset-management-ab-inbev-growth-group-d0b2ae) | Zug | 1 Jan |
 | **EXANTE** | [Fixed Income & Structured Products Trader](https://joinippo.com/listing/fixed-income-and-structured-products-trader-exante-b12b81) | Switzerland-wide or remote | 31 Dec |
 | **EY** | [Assistant(e) Asset Management Audit](https://joinippo.com/listing/assistant-e-asset-management-audit-ey-0db776) | Geneva | 30 Dec |
 | **EY** | [Quant & Analytics Consultant - Financial Services Risk Consulting](https://joinippo.com/listing/quant-and-analytics-consultant-financial-services-risk-consu-ey-c6beff) | Zürich | 30 Dec |
 | **Oepfelbaum IT Management AG** | [Business Analyst Banking](https://joinippo.com/listing/business-analyst-banking-oepfelbaum-it-management-ag-d18b5b) | Zürich | 30 Dec |
 | **Mathrix** | [Quant Analyst](https://joinippo.com/listing/quant-analyst-mathrix-70475e) | Zug | 30 Dec |
-| **Mathrix** | [Quant Trader](https://joinippo.com/listing/quant-trader-mathrix-baded1) | Zug | 30 Dec |
 
 ### HR & recruitment
 
 Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/hr_recruitment).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Darest Consulting Services** | [Responsable Ressources Humaines (60-80%)](https://joinippo.com/listing/responsable-ressources-humaines-60-80-darest-consulting-services-8d88e5) | Geneva |  |  | 30 Dec |
-| **INFORS-HT Switzerland** | [HR Generalist (m/w/d) 100%](https://joinippo.com/listing/hr-generalist-m-w-d-100-infors-ht-switzerland-f9b182) | Basel |  |  | 30 Dec |
-| **EDGE Strategy** | [Pay Equity Expert, Customer Experience Team (F-M-D)](https://joinippo.com/listing/pay-equity-expert-customer-experience-team-f-m-d-edge-strategy-30f3d8) | Baar | CHF 100k/yr |  | 30 Dec |
-| **ZURZACH Care** | [HR Assistentin / Assistent 80 %](https://joinippo.com/listing/hr-assistentin-assistent-80-zurzach-care-2cd4eb) | Bad Zurzach |  |  | 30 Dec |
-| **ZURZACH Care** | [HR Sachbearbeiterin / Sachbearbeiter - Systeme und Prozesse 100 %](https://joinippo.com/listing/hr-sachbearbeiterin-sachbearbeiter-systeme-und-prozesse-100-zurzach-care-e548f7) | Bad Zurzach |  |  | 30 Dec |
-| **State of Fribourg** | [Sachbearbeiter/in HR Lohnwesen](https://joinippo.com/listing/sachbearbeiter-in-hr-lohnwesen-state-of-fribourg-5323c5) | Fribourg |  | 3 Jan | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-d72368) | Rest of Switzerland |  | 1 Jan |
+| **Darest Consulting Services** | [Responsable Ressources Humaines (60-80%)](https://joinippo.com/listing/responsable-ressources-humaines-60-80-darest-consulting-services-8d88e5) | Geneva |  | 30 Dec |
+| **INFORS-HT Switzerland** | [HR Generalist (m/w/d) 100%](https://joinippo.com/listing/hr-generalist-m-w-d-100-infors-ht-switzerland-f9b182) | Bottmingen |  | 30 Dec |
+| **EDGE Strategy** | [Pay Equity Expert, Customer Experience Team (F-M-D)](https://joinippo.com/listing/pay-equity-expert-customer-experience-team-f-m-d-edge-strategy-30f3d8) | Baar | CHF 100k/yr | 30 Dec |
+| **ZURZACH Care** | [HR Assistentin / Assistent 80 %](https://joinippo.com/listing/hr-assistentin-assistent-80-zurzach-care-2cd4eb) | Bad Zurzach |  | 30 Dec |
+| **ZURZACH Care** | [HR Sachbearbeiterin / Sachbearbeiter - Systeme und Prozesse 100 %](https://joinippo.com/listing/hr-sachbearbeiterin-sachbearbeiter-systeme-und-prozesse-100-zurzach-care-e548f7) | Bad Zurzach |  | 30 Dec |
 
 ### Pharma & biotech
 
@@ -224,16 +224,16 @@ Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Construction & property
 
-Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/construction_property).
+Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/construction_property).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Itten+Brechbühl AG** | [Bauleiter:in im Engadin 80-100%](https://joinippo.com/listing/bauleiter-in-im-engadin-80-100-itten-brechbuhl-ag-514f6d) | Zürich | 30 Dec |
 | **Infotree Global Solutions** | [Mechanical Project Manager (Construction)](https://joinippo.com/listing/mechanical-project-manager-construction-infotree-global-solutions-53bef6) | Switzerland-wide or remote | 30 Dec |
 | **Infotree Global Solutions** | [Mechanical Construction Manager](https://joinippo.com/listing/mechanical-construction-manager-infotree-global-solutions-e7335d) | Switzerland-wide or remote | 30 Dec |
-| **CKW** | [(Junior) Elektro Bauleiter/in Niederlenz (w/m/d)](https://joinippo.com/listing/junior-elektro-bauleiter-in-niederlenz-w-m-d-ckw-24b914) | Switzerland-wide or remote | 30 Dec |
-| **CKW** | [(Junior) Elektro Bauleiter/in Suhr (w/m/d)](https://joinippo.com/listing/junior-elektro-bauleiter-in-suhr-w-m-d-ckw-0d9bcd) | Switzerland-wide or remote | 30 Dec |
+| **CKW** | [(Junior) Elektro Bauleiter/in Suhr (w/m/d)](https://joinippo.com/listing/junior-elektro-bauleiter-in-suhr-w-m-d-ckw-0d9bcd) | Suhr, Niederlenz | 30 Dec |
 | **Property One** | [Bauleiter:in 80 - 100%](https://joinippo.com/listing/bauleiter-in-80-100-property-one-1c5345) | Zürich | 30 Dec |
+| **Jobster** | [Bauleiter:in Wohnen \| Gewerbe bei Ducksch Anliker AG](https://joinippo.com/listing/bauleiter-in-wohnen-gewerbe-bei-ducksch-anliker-ag-jobster-e59d35) | Bern | 30 Dec |
 
 ### Creative arts & design
 
@@ -248,6 +248,18 @@ Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Inceptive** | [Computational design of biological experiments for model development](https://joinippo.com/listing/computational-design-of-biological-experiments-for-model-dev-inceptive-ed208a) | Zürich | 30 Dec |
 | **BJAK** | [Product Designer (UI/UX)](https://joinippo.com/listing/product-designer-ui-ux-bjak-ba87c1) | Zürich | 30 Dec |
 
+### Cyber security
+
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Cornèr Banca SA** | [Information Security Specialist - ref. 1108](https://joinippo.com/listing/information-security-specialist-ref-1108-corner-banca-sa-3be673) | Lugano | 1 Jan |
+| **BSI Software** | [Cyber Security Engineer/ Analyst (all genders) CH](https://joinippo.com/listing/cyber-security-engineer-analyst-all-genders-ch-bsi-software-97803d) | Baar, Baden +2 more | 30 Dec |
+| **ELCA** | [SOC Analyst L1](https://joinippo.com/listing/soc-analyst-l1-elca-445144) | Zürich | 30 Dec |
+| **BLP Digital** | [Information Security Engineer](https://joinippo.com/listing/information-security-engineer-blp-digital-1214f9) | Zürich | 30 Dec |
+| **ELCA** | [SOC Analyst L2 / Security Analyst L2](https://joinippo.com/listing/soc-analyst-l2-security-analyst-l2-elca-298044) | Zürich | 24 Dec |
+
 ### Insurance & actuarial
 
 Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/insurance_actuarial).
@@ -259,17 +271,6 @@ Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/c
 | **Zurich** | [Schadenspezialist MF-Auslandschaden (m/w/d)](https://joinippo.com/listing/schadenspezialist-mf-auslandschaden-m-w-d-zurich-e28b03) | Zürich |  | 30 Dec |
 | **Swiss Re** | [Underwriting Initiatives Manager (Hybrid; m/f/x/d)](https://joinippo.com/listing/underwriting-initiatives-manager-hybrid-m-f-x-d-swiss-re-b5a2e3) | Zürich |  | 30 Dec |
 | **Swiss Re** | [Underwriting Initiatives Manager (Hybrid; m/f/x/d; 80-100%)](https://joinippo.com/listing/underwriting-initiatives-manager-hybrid-m-f-x-d-80-100-swiss-re-5e57c5) | Zürich | CHF 100k–CHF 150k/yr | 30 Dec |
-
-### Cyber security
-
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/cyber_security).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **BSI Software** | [Cyber Security Engineer/ Analyst (all genders) CH](https://joinippo.com/listing/cyber-security-engineer-analyst-all-genders-ch-bsi-software-97803d) | Baar, Rest of Switzerland +2 more | 30 Dec |
-| **ELCA** | [SOC Analyst L1](https://joinippo.com/listing/soc-analyst-l1-elca-445144) | Zürich | 30 Dec |
-| **BLP Digital** | [Information Security Engineer](https://joinippo.com/listing/information-security-engineer-blp-digital-1214f9) | Zürich | 30 Dec |
-| **ELCA** | [SOC Analyst L2 / Security Analyst L2](https://joinippo.com/listing/soc-analyst-l2-security-analyst-l2-elca-298044) | Zürich | 24 Dec |
 
 ### Teaching & education
 
@@ -284,19 +285,6 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/c
 | **Rolex** | [Animateur en bonnes pratiques de production (H/F)](https://joinippo.com/listing/animateur-en-bonnes-pratiques-de-production-h-f-rolex-022835) | Geneva |  | 30 Dec |
 | **Nord Anglia Education** | [Learning Support Assistants](https://joinippo.com/listing/learning-support-assistants-nord-anglia-education-60d90a) | Aubonne | 31 Jul | 24 Dec |
 
-### Healthcare
-
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Scholar Rock** | [Field Medical Advisor, Switzerland and Austria](https://joinippo.com/listing/field-medical-advisor-switzerland-and-austria-scholar-rock-b87c04) | Zug | 31 Dec |
-| **Magellan** | [Assistant·e médical·e, Secrétaire médical·e ou Infirmier·ère – CDI, Centre médical de Vevey](https://joinippo.com/listing/assistant-e-medical-e-secretaire-medical-e-ou-infirmier-ere-magellan-8d359a) | Vevey | 30 Dec |
-| **Panorama Resort & Spa** | [Raumpfleger:in für Couverture-Service](https://joinippo.com/listing/raumpfleger-in-fur-couverture-service-panorama-resort-and-spa-24199f) | Rest of Switzerland | 30 Dec |
-| **Bellevue Residenz AG** | [RAI Verantwortliche/r](https://joinippo.com/listing/rai-verantwortliche-r-bellevue-residenz-ag-322e46) | Zürich | 30 Dec |
-| **The Kusnacht Practice AG** | [Medical Nurse](https://joinippo.com/listing/medical-nurse-the-kusnacht-practice-ag-666ffa) | Zollikon | 30 Dec |
-| **Rehaklinik Bellikon** | [Zivildienstleistender Allrounder Patiententransport und Logistik](https://joinippo.com/listing/zivildienstleistender-allrounder-patiententransport-und-logi-rehaklinik-bellikon-7d4a50) | Switzerland-wide or remote | 30 Dec |
-
 ### Retail, FMCG & hospitality
 
 Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/retail_fmcg_hospitality).
@@ -307,6 +295,19 @@ Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/c
 | **DP World** | [Storekeeper / Buyer / Reefer Service (m/w/d)](https://joinippo.com/listing/storekeeper-buyer-reefer-service-m-w-d-dp-world-2d9fef) | Frenkendorf | 30 Apr | 30 Dec |
 | **DERTOUR Suisse** | [Reiseberater:in Golf and Travel Root (80 - 100% - m/w/d)](https://joinippo.com/listing/reiseberater-in-golf-and-travel-root-80-100-m-w-d-dertour-suisse-6ad4bc) | Root |  | 24 Dec |
 | **IHG** | [Steward (Winter Season) - Six Senses Crans Montana](https://joinippo.com/listing/steward-winter-season-six-senses-crans-montana-ihg-a061fe) | Crans-Montana | 31 Jan | 24 Dec |
+
+### Healthcare
+
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/ch/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Scholar Rock** | [Field Medical Advisor, Switzerland and Austria](https://joinippo.com/listing/field-medical-advisor-switzerland-and-austria-scholar-rock-b87c04) | Zug | 31 Dec |
+| **Magellan** | [Assistant·e médical·e, Secrétaire médical·e ou Infirmier·ère – CDI, Centre médical de Vevey](https://joinippo.com/listing/assistant-e-medical-e-secretaire-medical-e-ou-infirmier-ere-magellan-8d359a) | Vevey | 30 Dec |
+| **Bellevue Residenz AG** | [RAI Verantwortliche/r](https://joinippo.com/listing/rai-verantwortliche-r-bellevue-residenz-ag-322e46) | Zürich | 30 Dec |
+| **The Kusnacht Practice AG** | [Medical Nurse](https://joinippo.com/listing/medical-nurse-the-kusnacht-practice-ag-666ffa) | Zollikon | 30 Dec |
+| **Rehaklinik Bellikon** | [Zivildienstleistender Allrounder Patiententransport und Logistik](https://joinippo.com/listing/zivildienstleistender-allrounder-patiententransport-und-logi-rehaklinik-bellikon-7d4a50) | Switzerland-wide or remote | 30 Dec |
+| **Kantonsspital Graubünden** | [Teamleiter:in Intermediate Care Walenstadt](https://joinippo.com/listing/teamleiter-in-intermediate-care-walenstadt-kantonsspital-graubunden-32704c) | Walenstadt | 24 Dec |
 
 ### Psychology & social care
 
@@ -327,7 +328,7 @@ Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/c
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Felfel** | [(Junior) Global Paid Media Manager](https://joinippo.com/listing/junior-global-paid-media-manager-felfel-2920d8) | Zürich | 24 Dec |
+| **FELFEL** | [(Junior) Global Paid Media Manager](https://joinippo.com/listing/junior-global-paid-media-manager-felfel-2920d8) | Zürich | 24 Dec |
 
 ### Energy & environment
 
@@ -354,7 +355,7 @@ Open now on ippo: [6 dual study programmes](https://joinippo.com/ch/types/degree
 | **ZURZACH Care** | [Lehrstelle Assistentin / Assistent Gesundheit und Soziales (AGS) EBA - Start 2027](https://joinippo.com/listing/lehrstelle-assistentin-assistent-gesundheit-und-soziales-ags-zurzach-care-47a54f) | Psychology & social care | Baden, Bad Zurzach | 1 Jul | 30 Dec |
 | **Tertianum** | [Lernende/r Assistent/in Gesundheit und Soziales EBA](https://joinippo.com/listing/lernende-r-assistent-in-gesundheit-und-soziales-eba-tertianum-2a55be) | Psychology & social care | Lucerne |  | 30 Dec |
 | **Tertianum** | [Lernende/r Assistent/in Gesundheit und Soziales ab Sommer 2027](https://joinippo.com/listing/lernende-r-assistent-in-gesundheit-und-soziales-ab-sommer-20-tertianum-3a13f1) | Psychology & social care | Switzerland-wide or remote |  | 30 Dec |
-| **ALDI / HOFER** | [Apprenti logisticien CFC / AFP](https://joinippo.com/listing/apprenti-logisticien-cfc-afp-aldi-hofer-ed9d2a) | Operations & supply chain | Domdidier |  | 24 Dec |
+| **ALDI** | [Apprenti logisticien CFC / AFP](https://joinippo.com/listing/apprenti-logisticien-cfc-afp-aldi-hofer-ed9d2a) | Operations & supply chain | Domdidier |  | 24 Dec |
 | **Nestlé** | [Apprentissage Logisticien-ne (CFC)](https://joinippo.com/listing/apprentissage-logisticien-ne-cfc-nestle-820360) | Operations & supply chain | Switzerland-wide or remote |  | 24 Dec |
 | **skyguide** | [Apprenti·e en Informatique (CFC Exploitation et Infrastructure - 1e année)](https://joinippo.com/listing/apprenti-e-en-informatique-cfc-exploitation-et-infrastructur-skyguide-2c3bb6) | Software & IT | Geneva |  | 24 Dec |
 | **SICPA** | [Apprenti·e opérateur·rice en informatique CFC (H/F)](https://joinippo.com/listing/apprenti-e-operateur-rice-en-informatique-cfc-h-f-sicpa-1af744) | Software & IT | Prilly |  | 24 Dec |
@@ -383,16 +384,16 @@ Open now on ippo: [17 internships](https://joinippo.com/ch/fields/data_analytics
 
 ### Science & research
 
-Open now on ippo: [13 internships](https://joinippo.com/ch/fields/science_research/internship), [8 research internships](https://joinippo.com/ch/fields/science_research/research_internship).
+Open now on ippo: [13 internships](https://joinippo.com/ch/fields/science_research/internship), [7 research internships](https://joinippo.com/ch/fields/science_research/research_internship).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Kandou AI** | [Advanced R&D - Internship - Digital Design](https://joinippo.com/listing/advanced-r-and-d-internship-digital-design-kandou-ai-d265d3) | Switzerland-wide or remote |  | 30 Dec |
-| **Kandou AI** | [Advanced R&D - Internship - Signal Processing](https://joinippo.com/listing/advanced-r-and-d-internship-signal-processing-kandou-ai-52a44e) | Switzerland-wide or remote |  | 30 Dec |
-| **Adaptyv** | [Intern, Molecular Biology](https://joinippo.com/listing/intern-molecular-biology-adaptyv-9d91bf) | Lausanne |  | 26 Dec |
-| **Adaptyv** | [Lab Automation Internship](https://joinippo.com/listing/lab-automation-internship-adaptyv-4f2299) | Lausanne |  | 26 Dec |
-| **Nestlé** | [Analytical Chemistry Intern for Food Research](https://joinippo.com/listing/analytical-chemistry-intern-for-food-research-nestle-d476c5) | Lausanne | 31 Dec | 24 Dec |
-| **Nestlé** | [R&D Chefs Culinarium Intern - Nestlé Research](https://joinippo.com/listing/r-and-d-chefs-culinarium-intern-nestle-research-nestle-8b57c6) | Lausanne |  | 24 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Kandou AI** | [Advanced R&D - Internship - Digital Design](https://joinippo.com/listing/advanced-r-and-d-internship-digital-design-kandou-ai-d265d3) | Switzerland-wide or remote | 30 Dec |
+| **Kandou AI** | [Advanced R&D - Internship - Signal Processing](https://joinippo.com/listing/advanced-r-and-d-internship-signal-processing-kandou-ai-52a44e) | Switzerland-wide or remote | 30 Dec |
+| **Adaptyv** | [Intern, Molecular Biology](https://joinippo.com/listing/intern-molecular-biology-adaptyv-9d91bf) | Lausanne | 26 Dec |
+| **Adaptyv** | [Lab Automation Internship](https://joinippo.com/listing/lab-automation-internship-adaptyv-4f2299) | Lausanne | 26 Dec |
+| **Nestlé** | [R&D Chefs Culinarium Intern - Nestlé Research](https://joinippo.com/listing/r-and-d-chefs-culinarium-intern-nestle-research-nestle-8b57c6) | Lausanne | 24 Dec |
+| **Roche** | [Research Intern - AAV engineering (Basel, 9-12 month)](https://joinippo.com/listing/research-intern-aav-engineering-basel-9-12-month-roche-922441) | Basel | 21 Dec |
 
 ### Software & IT
 
@@ -400,7 +401,7 @@ Open now on ippo: [13 internships](https://joinippo.com/ch/fields/technology_sof
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **BSI Software** | [Praktikum Software Engineer (all genders) CH](https://joinippo.com/listing/praktikum-software-engineer-all-genders-ch-bsi-software-b33218) | Baar, Rest of Switzerland +2 more |  | 30 Dec |
+| **BSI Software** | [Praktikum Software Engineer (all genders) CH](https://joinippo.com/listing/praktikum-software-engineer-all-genders-ch-bsi-software-b33218) | Baar, Baden +2 more |  | 30 Dec |
 | **Dialectic** | [Blockchain Developer Intern](https://joinippo.com/listing/blockchain-developer-intern-dialectic-5b7f0e) | Zug |  | 30 Dec |
 | **BCV** | [Stage de Master (80%) - Infrastructures IT](https://joinippo.com/listing/stage-de-master-80-infrastructures-it-bcv-e55c66) | Lausanne |  | 24 Dec |
 | **Rolex** | [Stagiaire en développement d'applications web (H/F)](https://joinippo.com/listing/stagiaire-en-developpement-d-applications-web-h-f-rolex-0bc3f5) | Geneva |  | 24 Dec |
@@ -439,7 +440,7 @@ Open now on ippo: [8 internships](https://joinippo.com/ch/fields/marketing_adver
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **FileWave AG** | [Internship: Content & Storytelling](https://joinippo.com/listing/internship-content-and-storytelling-filewave-ag-c08a62) | Switzerland-wide or remote |  | 30 Dec |
+| **FileWave AG** | [Internship: Content & Storytelling](https://joinippo.com/listing/internship-content-and-storytelling-filewave-ag-c08a62) | Wil |  | 30 Dec |
 | **CH Media** | [Praktikum Social Media Tele M1](https://joinippo.com/listing/praktikum-social-media-tele-m1-ch-media-37ba76) | Aarau |  | 28 Dec |
 | **SIX Group** | [Working Student Social Marketing 60%](https://joinippo.com/listing/working-student-social-marketing-60-six-group-66df9a) | Zürich |  | 24 Dec |
 | **Puig** | [Marketing Brand Management Internship](https://joinippo.com/listing/marketing-brand-management-internship-puig-e4269e) | Switzerland-wide or remote | 22 Jan | 24 Dec |
@@ -458,19 +459,6 @@ Open now on ippo: [2 summer internships](https://joinippo.com/ch/fields/consulti
 | **Consileon Frankfurt** | [Praktikant (m/w/d) Strategy, FinTech & Banking](https://joinippo.com/listing/praktikant-m-w-d-strategy-fintech-and-banking-consileon-frankfurt-61cfbe) | Basel |  | 21 Dec |
 | **Charles River Associates** | [Intern/Strategy Consulting (Life Sciences practice) - Summer 2027](https://joinippo.com/listing/intern-strategy-consulting-life-sciences-practice-summer-202-charles-river-associates-a9868f) | Zürich |  | 21 Dec |
 | **Alpha Financial Markets Consulting** | [Intern Consultant](https://joinippo.com/listing/intern-consultant-zurich-alpha-financial-markets-consulting-early-careers-cf668b) | Zürich | CHF 76k/yr | 21 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [9 internships](https://joinippo.com/ch/fields/hr_recruitment/internship).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Pipecare Group** | [Intern, Office Administration and HR](https://joinippo.com/listing/intern-office-administration-and-hr-pipecare-group-a01cac) | Zug |  | 31 Dec |
-| **Lotus Bakeries** | [HR Assistant - Internship 6 months](https://joinippo.com/listing/hr-assistant-internship-6-months-lotus-bakeries-7a3bf2) | Baar |  | 24 Dec |
-| **State of Fribourg** | [Stagiaire pré-HEG/HES en Ressources Humaines](https://joinippo.com/listing/stagiaire-pre-heg-hes-en-ressources-humaines-state-of-fribourg-01b262) | Fribourg | 17 Jan | 24 Dec |
-| **Nestlé** | [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://joinippo.com/listing/stagiaire-ressources-humaines-pre-heg-mpc-3-1-nestle-43d561) | Orbe |  | 24 Dec |
-| **Rolex** | [Stagiaire en soutien aux activités RH liées à l'apprentissage (H/F)](https://joinippo.com/listing/stagiaire-en-soutien-aux-activites-rh-liees-a-l-apprentissag-rolex-d7d3ce) | Fribourg |  | 24 Dec |
-| **Rolex** | [Stage MP3+1 : Soutenir les activités administratives d'un service RH (H/F)](https://joinippo.com/listing/stage-mp3-1-soutenir-les-activites-administratives-d-un-serv-rolex-0c8878) | Geneva | 31 Dec | 24 Dec |
 
 ### Accounting & finance
 
@@ -493,6 +481,19 @@ Open now on ippo: [1 summer internship](https://joinippo.com/ch/fields/pharma_bi
 |---|---|---|---|---|
 | **Oviva** | [ZMB Praktikum/Des. Ernährungsberater\*in BSc (a)](https://joinippo.com/listing/zmb-praktikum-des-ernahrungsberater-in-bsc-a-oviva-9990d5) | Zürich | CHF 2.5k/mo | 28 Dec |
 | **Roche** | [Praktikum für StudentInnen in Mikrobiologie, Pharmatechnik oder Biotechnologie (Basel, 12 Monate)](https://joinippo.com/listing/praktikum-fur-studentinnen-in-mikrobiologie-pharmatechnik-od-roche-9d9376) | Basel |  | 21 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [8 internships](https://joinippo.com/ch/fields/hr_recruitment/internship).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **PIPECARE Group** | [Intern, Office Administration and HR](https://joinippo.com/listing/intern-office-administration-and-hr-pipecare-group-a01cac) | Zug |  | 31 Dec |
+| **Lotus Bakeries** | [HR Assistant - Internship 6 months](https://joinippo.com/listing/hr-assistant-internship-6-months-lotus-bakeries-7a3bf2) | Baar |  | 24 Dec |
+| **State of Fribourg** | [Stagiaire pré-HEG/HES en Ressources Humaines](https://joinippo.com/listing/stagiaire-pre-heg-hes-en-ressources-humaines-state-of-fribourg-01b262) | Fribourg | 17 Jan | 24 Dec |
+| **Nestlé** | [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://joinippo.com/listing/stagiaire-ressources-humaines-pre-heg-mpc-3-1-nestle-43d561) | Orbe |  | 24 Dec |
+| **Rolex** | [Stagiaire en soutien aux activités RH liées à l'apprentissage (H/F)](https://joinippo.com/listing/stagiaire-en-soutien-aux-activites-rh-liees-a-l-apprentissag-rolex-d7d3ce) | Fribourg |  | 24 Dec |
+| **Rolex** | [Stagiaire en soutien aux activités de recrutement et de gestion RH (H/F)](https://joinippo.com/listing/stagiaire-en-soutien-aux-activites-de-recrutement-et-de-gest-rolex-a033f4) | Geneva |  | 24 Dec |
 
 ### Banking & investment
 
@@ -556,7 +557,7 @@ Open now on ippo: [4 internships](https://joinippo.com/ch/fields/media_journalis
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **CH Media** | [Praktikum Redaktion Luzerner Zeitung (a) 100 %](https://joinippo.com/listing/praktikum-redaktion-luzerner-zeitung-a-100-ch-media-dff000) | Lucerne | 28 Dec |
-| **CH Media** | [Praktikum Lokalredaktion Brugg (a) 80 - 100 %](https://joinippo.com/listing/praktikum-lokalredaktion-brugg-a-80-100-ch-media-137fcb) | Rest of Switzerland | 28 Dec |
+| **CH Media** | [Praktikum Lokalredaktion Brugg (a) 80 - 100 %](https://joinippo.com/listing/praktikum-lokalredaktion-brugg-a-80-100-ch-media-137fcb) | Brugg | 28 Dec |
 | **TX Group AG** | [Praktikant\*in Newsdesk / Video / Social Media – Basler Zeitung](https://joinippo.com/listing/praktikant-in-newsdesk-video-social-media-basler-zeitung-tx-group-ag-4a6cc1) | Basel | 21 Dec |
 
 ### Construction & property

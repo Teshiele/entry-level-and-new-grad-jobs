@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Spain 2027, in most fields
 
-**2,449 jobs for the first few years of a career are open in Spain on [ippo](https://joinippo.com/es)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**2,473 jobs for the first few years of a career are open in Spain on [ippo](https://joinippo.com/es)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -9,9 +9,9 @@
 ## Good to know
 
 - [New graduate jobs and internships in Spain: last 14 days](https://joinippo.com/es/just-opened)
-- [Remote entry-level jobs in Spain](https://joinippo.com/es/remote-jobs): 210 remote jobs for the first years of a career are open in Spain on ippo, at 115 employers. 14 are for students and graduates, and 196 are for people with 1 to 5 years of experience. 18 of those ask for one year at most. That is 9% of all first jobs and internships there, and another 22% are hybrid.
-- [First jobs and internships in Spain where English is enough](https://joinippo.com/es/jobs-for-english-speakers): English is enough for 850 of the 2,448 first jobs and internships open in Spain on ippo (35%), at 370 employers. That means the ad is in English and doesn't ask for Spanish. Most of them are in Barcelona (314), Madrid (283) and Valencia (44).
-- [Internships in Spain where English is enough](https://joinippo.com/es/jobs-for-english-speakers/internships): English is enough for 99 of the 332 internships and student jobs open in Spain on ippo (30%), at 48 employers. That means the ad is in English and doesn't ask for Spanish. Most of them are in Barcelona (46), Madrid (40) and Valencia (12).
+- [Remote entry-level jobs in Spain](https://joinippo.com/es/remote-jobs): 226 remote jobs for the first years of a career are open in Spain on ippo, at 132 employers. 14 are for students and graduates, and 212 are for people with 1 to 5 years of experience. 15 of those ask for one year at most. That is 9% of all first jobs and internships there, and another 21% are hybrid.
+- [First jobs and internships in Spain where English is enough](https://joinippo.com/es/jobs-for-english-speakers): English is enough for 885 of the 2,472 first jobs and internships open in Spain on ippo (36%), at 389 employers. That means the ad is in English and doesn't ask for Spanish. Most of them are in Barcelona (331), Madrid (293) and Valencia (46).
+- [Internships in Spain where English is enough](https://joinippo.com/es/jobs-for-english-speakers/internships): English is enough for 102 of the 331 internships and student jobs open in Spain on ippo (31%), at 49 employers. That means the ad is in English and doesn't ask for Spanish. Most of them are in Barcelona (49), Madrid (40) and Valencia (12).
 - [Where in Spain would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/es/living): On €28,000 a year, Madrid leaves the most after tax and a room, about €1,210 a month. Barcelona leaves the least, about €1,150.
 - [Could I live and work in Madrid? Visa, take-home pay after a room, and open jobs](https://joinippo.com/es/living/madrid): Yes, in a shared apartment. You'd take home about €1,840 a month after tax and social insurance. A typical room is €631, which leaves about €1,210 for bills, travel, food and everything else.
 - [Could I live and work in Barcelona? Visa, take-home pay after a room, and open jobs](https://joinippo.com/es/living/barcelona): Yes, in a shared apartment. You'd take home about €1,820 a month after tax and social insurance. A typical room is €662, which leaves about €1,150 for bills, travel, food and everything else.
@@ -22,48 +22,47 @@
 
 Open now on ippo: [47 entry-level jobs](https://joinippo.com/es/fields/accounting_finance/entry_level), [2 graduate programmes](https://joinippo.com/es/fields/accounting_finance/graduate_scheme).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **EY** | [Auditor/a Junior Barcelona Septiembre 2027](https://joinippo.com/listing/auditor-a-junior-barcelona-septiembre-2027-ey-cfc965) | Barcelona, Madrid |  | 30 Jul | 31 Dec |
-| **EY** | [Auditor/a Junior](https://joinippo.com/listing/auditor-a-junior-ey-0e6990) | Málaga |  | 1 Jan | 30 Dec |
-| **Deloitte** | [Analista Transactions Bilbao - Septiembre 2027](https://joinippo.com/listing/analista-transactions-bilbao-septiembre-2027-deloitte-df8f9f) | Bilbao |  | 30 Apr | 30 Dec |
-| **Deloitte** | [Junior/Beca en el equipo de Fiscal - Zaragoza 1](https://joinippo.com/listing/junior-beca-en-el-equipo-de-fiscal-zaragoza-1-deloitte-5b4134) | Palma de Mallorca |  | 27 May | 30 Dec |
-| **Nivoda** | [Junior Financial Controller](https://joinippo.com/listing/junior-financial-controller-nivoda-92b9ac) | Barcelona, Madrid |  |  | 30 Dec |
-| **Inspired Education** | [Técnico/a de Contabilidad General Junior](https://joinippo.com/listing/tecnico-a-de-contabilidad-general-junior-inspired-education-357d73) | Madrid | €25k/yr |  | 30 Dec |
-| **Endivo Consulting** | [Auditor Interno Junior](https://joinippo.com/listing/auditor-interno-junior-madrid-endivo-consulting-189b7f) | Madrid |  |  | 30 Dec |
-| **Boluda Corporación Marítima** | [Controller económico (junior)](https://joinippo.com/listing/controller-economico-junior-boluda-corporacion-maritima-47700d) | Las Palmas |  |  | 30 Dec |
-| **KPMG** | [Graduate Program Zaragoza Auditoria - Octubre 2027](https://joinippo.com/listing/graduate-program-zaragoza-auditoria-octubre-2027-kpmg-62aee8) | Zaragoza |  | 4 Oct | 24 Dec |
-| **KPMG** | [Fiscalista Junior - Corporate Tax Services (1-3 años de experiencia)](https://joinippo.com/listing/fiscalista-junior-corporate-tax-services-1-3-anos-de-experie-kpmg-31c440) | Madrid |  |  | 24 Dec |
-| **Coty** | [FP&A & Finance Data Analyst Trainee](https://joinippo.com/listing/fp-and-a-and-finance-data-analyst-trainee-coty-62c684) | Barcelona |  |  | 24 Dec |
-| **Ogilvy** | [Finance Assistant (Graduate Program)](https://joinippo.com/listing/finance-assistant-graduate-program-ogilvy-ccebeb) | Barcelona | €700/mo |  | 22 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **EY** | [Auditor/a Junior Barcelona Septiembre 2027](https://joinippo.com/listing/auditor-a-junior-barcelona-septiembre-2027-ey-cfc965) | Barcelona, Madrid |  |  | 30 Jul | 31 Dec |
+| **EY** | [Auditor/a Junior](https://joinippo.com/listing/auditor-a-junior-ey-0e6990) | Málaga |  |  | 1 Jan | 30 Dec |
+| **Deloitte** | [Analista Transactions Bilbao - Septiembre 2027](https://joinippo.com/listing/analista-transactions-bilbao-septiembre-2027-deloitte-df8f9f) | Bilbao |  |  | 30 Apr | 30 Dec |
+| **Deloitte** | [Junior/Beca en el equipo de Fiscal - Zaragoza 1](https://joinippo.com/listing/junior-beca-en-el-equipo-de-fiscal-zaragoza-1-deloitte-5b4134) | Palma de Mallorca |  |  | 27 May | 30 Dec |
+| **Nivoda** | [Junior Financial Controller](https://joinippo.com/listing/junior-financial-controller-nivoda-92b9ac) | Barcelona, Madrid | No visa sponsorship |  |  | 30 Dec |
+| **Inspired Education** | [Técnico/a de Contabilidad General Junior](https://joinippo.com/listing/tecnico-a-de-contabilidad-general-junior-inspired-education-357d73) | Madrid |  | €25k/yr |  | 30 Dec |
+| **Endivo Consulting** | [Auditor Interno Junior](https://joinippo.com/listing/auditor-interno-junior-madrid-endivo-consulting-189b7f) | Madrid |  |  |  | 30 Dec |
+| **Boluda Corporación Marítima** | [Controller económico (junior)](https://joinippo.com/listing/controller-economico-junior-boluda-corporacion-maritima-47700d) | Las Palmas |  |  |  | 30 Dec |
+| **KPMG** | [Graduate Program Zaragoza Auditoria - Octubre 2027](https://joinippo.com/listing/graduate-program-zaragoza-auditoria-octubre-2027-kpmg-62aee8) | Zaragoza |  |  | 4 Oct | 24 Dec |
+| **KPMG** | [Fiscalista Junior - Corporate Tax Services (1-3 años de experiencia)](https://joinippo.com/listing/fiscalista-junior-corporate-tax-services-1-3-anos-de-experie-kpmg-31c440) | Madrid |  |  |  | 24 Dec |
+| **Coty** | [FP&A & Finance Data Analyst Trainee](https://joinippo.com/listing/fp-and-a-and-finance-data-analyst-trainee-coty-62c684) | Barcelona |  |  |  | 24 Dec |
+| **Ogilvy** | [Finance Assistant (Graduate Program)](https://joinippo.com/listing/finance-assistant-graduate-program-ogilvy-ccebeb) | Barcelona |  | €700/mo |  | 22 Dec |
 
 ### Consulting
 
-Open now on ippo: [25 entry-level jobs](https://joinippo.com/es/fields/consulting_strategy/entry_level), [2 graduate programmes](https://joinippo.com/es/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [23 entry-level jobs](https://joinippo.com/es/fields/consulting_strategy/entry_level), [2 graduate programmes](https://joinippo.com/es/fields/consulting_strategy/graduate_scheme).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **KPMG** | [Graduate Program Strategy & Value Creation - Strategy Madrid - Septiembre 2027](https://joinippo.com/listing/graduate-program-strategy-and-value-creation-strategy-madrid-kpmg-5c5b18) | Madrid |  |  | 30 Dec |
-| **Fujitsu** | [Consultor Junior formación](https://joinippo.com/listing/consultor-junior-formacion-fujitsu-daa18f) | Madrid | €26k–€33k/yr |  | 30 Dec |
-| **Fujitsu** | [Junior Training Consultant](https://joinippo.com/listing/junior-training-consultant-fujitsu-46e798) | Madrid | €26k–€33k/yr |  | 30 Dec |
-| **Appian** | [Associate Consultant](https://joinippo.com/listing/associate-consultant-appian-b72506) | Seville | €25k–€75k/yr |  | 30 Dec |
-| **Endivo Consulting** | [Consultor Junior de Protección de Datos/CNMV](https://joinippo.com/listing/consultor-junior-de-proteccion-de-datos-cnmv-madrid-endivo-consulting-ff46b7) | Madrid |  |  | 30 Dec |
-| **Euro-Funding International, S.L.** | [Consultor/a junior de proyectos de I+D+i](https://joinippo.com/listing/consultor-a-junior-de-proyectos-de-i-d-i-santiago-de-compost-euro-funding-international-s-9e9a38) | Santiago de Compostela |  |  | 30 Dec |
-| **OCA Global** | [Consultor/a Comercial B2B Junior](https://joinippo.com/listing/consultor-a-comercial-b2b-junior-oca-global-5e5561) | Spain-wide or remote |  |  | 28 Dec |
-| **Deloitte** | [Consultor/a Junior IT - RPA](https://joinippo.com/listing/consultor-a-junior-it-rpa-madrid-deloitte-2863d4) | Madrid |  | 28 Feb | 24 Dec |
-| **KPMG** | [Graduate Program - FS Strategy - Septiembre 2027](https://joinippo.com/listing/graduate-program-fs-strategy-septiembre-2027-kpmg-58bc77) | Madrid |  |  | 24 Dec |
-| **Oliver Wyman** | [2027 Oliver Wyman – Entry-level Consultant - Portuguese speaker (m/f/d)](https://joinippo.com/listing/2027-oliver-wyman-entry-level-consultant-portuguese-speaker-oliver-wyman-af6275) | Madrid | €46k/yr |  | 21 Dec |
-| **Oliver Wyman** | [2027 Oliver Wyman – Entry-level Consultant - Spanish speaker (m/f/d)](https://joinippo.com/listing/2027-oliver-wyman-entry-level-consultant-spanish-speaker-m-f-oliver-wyman-d8eb21) | Madrid | €46k/yr |  | 21 Dec |
-| **EY** | [Consultor/a Junior - Sostenibilidad Ambiental](https://joinippo.com/listing/consultor-a-junior-sostenibilidad-ambiental-ey-037190) | Madrid |  | 28 Feb | 21 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **KPMG** | [Graduate Program Strategy & Value Creation - Strategy Madrid - Septiembre 2027](https://joinippo.com/listing/graduate-program-strategy-and-value-creation-strategy-madrid-kpmg-5c5b18) | Madrid |  |  |  | 30 Dec |
+| **Fujitsu** | [Consultor Junior formación](https://joinippo.com/listing/consultor-junior-formacion-fujitsu-daa18f) | Madrid |  | €26k–€33k/yr |  | 30 Dec |
+| **Fujitsu** | [Junior Training Consultant](https://joinippo.com/listing/junior-training-consultant-fujitsu-46e798) | Madrid |  | €26k–€33k/yr |  | 30 Dec |
+| **Appian** | [Associate Consultant](https://joinippo.com/listing/associate-consultant-appian-b72506) | Seville | No visa sponsorship | €25k–€75k/yr |  | 30 Dec |
+| **Endivo Consulting** | [Consultor Junior de Protección de Datos/CNMV](https://joinippo.com/listing/consultor-junior-de-proteccion-de-datos-cnmv-madrid-endivo-consulting-ff46b7) | Madrid |  |  |  | 30 Dec |
+| **Euro-Funding International, S.L.** | [Consultor/a junior de proyectos de I+D+i](https://joinippo.com/listing/consultor-a-junior-de-proyectos-de-i-d-i-santiago-de-compost-euro-funding-international-s-9e9a38) | Santiago de Compostela |  |  |  | 30 Dec |
+| **OCA Global** | [Consultor/a Comercial B2B Junior](https://joinippo.com/listing/consultor-a-comercial-b2b-junior-oca-global-5e5561) | Pontevedra |  |  |  | 28 Dec |
+| **Deloitte** | [Consultor/a Junior IT - RPA](https://joinippo.com/listing/consultor-a-junior-it-rpa-madrid-deloitte-2863d4) | Madrid |  |  | 28 Feb | 24 Dec |
+| **KPMG** | [Graduate Program - FS Strategy - Septiembre 2027](https://joinippo.com/listing/graduate-program-fs-strategy-septiembre-2027-kpmg-58bc77) | Madrid |  |  |  | 24 Dec |
+| **Oliver Wyman** | [2027 Oliver Wyman – Entry-level Consultant - Portuguese speaker (m/f/d)](https://joinippo.com/listing/2027-oliver-wyman-entry-level-consultant-portuguese-speaker-oliver-wyman-af6275) | Madrid |  | €46k/yr |  | 21 Dec |
+| **Oliver Wyman** | [2027 Oliver Wyman – Entry-level Consultant - Spanish speaker (m/f/d)](https://joinippo.com/listing/2027-oliver-wyman-entry-level-consultant-spanish-speaker-m-f-oliver-wyman-d8eb21) | Madrid |  | €46k/yr |  | 21 Dec |
+| **EY** | [Consultor/a Junior - Sostenibilidad Ambiental](https://joinippo.com/listing/consultor-a-junior-sostenibilidad-ambiental-ey-037190) | Madrid |  |  | 28 Feb | 21 Dec |
 
 ### Software & IT
 
-Open now on ippo: [25 entry-level jobs](https://joinippo.com/es/fields/technology_software/entry_level).
+Open now on ippo: [24 entry-level jobs](https://joinippo.com/es/fields/technology_software/entry_level).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
 | **Montarelo Recruiting** | [VMware Cloud Foundation Junior Engineer (Madrid - hybrid)](https://joinippo.com/listing/vmware-cloud-foundation-junior-engineer-madrid-hybrid-montarelo-recruiting-c82019) | Madrid |  |  | 31 Dec |
-| **TransPerfect** | [Junior Helpdesk Support Specialist](https://joinippo.com/listing/junior-helpdesk-support-specialist-barcelona-transperfect-d50a60) | Barcelona |  |  | 30 Dec |
 | **MIGx Georgia** | [Junior IT Engineer](https://joinippo.com/listing/junior-it-engineer-migx-georgia-f13c81) | Barcelona |  |  | 30 Dec |
 | **Larian Studios** | [Junior Graphics Programmer](https://joinippo.com/listing/junior-graphics-programmer-larian-studios-8b2c47) | Barcelona |  |  | 29 Dec |
 | **Fever** | [Graduate Software Engineer](https://joinippo.com/listing/graduate-software-engineer-fever-610ff6) | Spain-wide or remote | €24k/yr |  | 27 Dec |
@@ -74,6 +73,7 @@ Open now on ippo: [25 entry-level jobs](https://joinippo.com/es/fields/technolog
 | **Ebury** | [Business Developer](https://joinippo.com/listing/business-developer-ebury-b832d2) | Madrid |  |  | 24 Dec |
 | **Stripe** | [Software Engineer, New Grad - Frontend](https://joinippo.com/listing/software-engineer-new-grad-frontend-stripe-0467b0) | Barcelona |  |  | 21 Dec |
 | **UL Solutions** | [Junior Software Implementation consultant](https://joinippo.com/listing/junior-software-implementation-consultant-ul-solutions-b6e962) | Barcelona |  |  | 21 Dec |
+| **Actual Talent** | [Ingeniero/a Mecánico Junior](https://joinippo.com/listing/ingeniero-a-mecanico-junior-actual-talent-0becf7) | Mallorca |  |  | 21 Dec |
 
 ### Sales
 
@@ -89,7 +89,7 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/es/fields/sales_bus
 | **Innovamat** | [Formador/a de docents de matemàtiques (Junior)](https://joinippo.com/listing/formador-a-de-docents-de-matematiques-junior-innovamat-737ffc) | Sant Cugat del Vallès |  | 21 Dec |
 | **Click&Boat** | [January - Junior Sales Executive - Spanish Market](https://joinippo.com/listing/january-junior-sales-executive-spanish-market-click-and-boat-639a23) | Barcelona | €1.8k/mo | 21 Dec |
 | **Click&Boat** | [Junior Sales Executive - Spanish Market (April start)](https://joinippo.com/listing/junior-sales-executive-spanish-market-april-start-click-and-boat-41f111) | Barcelona | €1.8k/mo | 21 Dec |
-| **Lexroom** | [Graduate Program Sales \| Spanish Market](https://joinippo.com/listing/graduate-program-sales-spanish-market-madrid-lexroom-f6d647) | Madrid | €40k–€60k/yr | 21 Dec |
+| **Lexroom** | [Graduate Program Sales \| Spanish Market](https://joinippo.com/listing/graduate-program-sales-spanish-market-madrid-lexroom-f6d647) | Madrid | €40k–€60k incl. bonus | 21 Dec |
 
 ### Marketing & PR
 
@@ -104,7 +104,7 @@ Open now on ippo: [13 entry-level jobs](https://joinippo.com/es/fields/marketing
 | **Puig** | [Digital Content Technology Graduate](https://joinippo.com/listing/digital-content-technology-graduate-puig-3bfe29) | Barcelona | €28k/yr |  | 24 Dec |
 | **Grifols** | [EMEA Customer Marketing Trainee](https://joinippo.com/listing/emea-customer-marketing-trainee-grifols-c8cb47) | Sant Cugat del Vallès |  |  | 24 Dec |
 | **EverAI** | [Junior Performance Marketer (Remote - Spain)](https://joinippo.com/listing/junior-performance-marketer-remote-spain-everai-8bce1a) | Spain-wide or remote | €37k–€47k/yr |  | 24 Dec |
-| **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-591682) | Barcelona, Madrid +11 more |  |  | 21 Dec |
+| **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-591682) | Barcelona, Madrid +13 more |  |  | 21 Dec |
 | **SAMY** | [Content Creator Trainee](https://joinippo.com/listing/content-creator-trainee-samy-4b1d28) | Madrid |  |  | 21 Dec |
 | **SOL-ESP** | [Marketing Trainee](https://joinippo.com/listing/marketing-trainee-sol-esp-092fa3) | Murcia |  |  | 21 Dec |
 
@@ -126,15 +126,27 @@ Open now on ippo: [13 entry-level jobs](https://joinippo.com/es/fields/data_anal
 
 ### Law
 
-Open now on ippo: [13 entry-level jobs](https://joinippo.com/es/fields/law/entry_level).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/es/fields/law/entry_level).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Deloitte** | [Junior/Beca en Deloitte Legal - Sevilla - Septiembre 2027](https://joinippo.com/listing/junior-beca-en-deloitte-legal-sevilla-septiembre-2027-deloitte-099419) | Seville | 22 Jul | 30 Dec |
-| **Deloitte** | [Junior/Bec en Deloitte Legal Barcelona - Septiembre 2027](https://joinippo.com/listing/junior-bec-en-deloitte-legal-barcelona-septiembre-2027-deloitte-101130) | Barcelona, Madrid | 31 Dec | 30 Dec |
+| **Deloitte** | [Junior en Deloitte Legal - Fiscal Alicante](https://joinippo.com/listing/junior-en-deloitte-legal-fiscal-alicante-deloitte-1b7f87) | Alicante | 31 Aug | 24 Dec |
 | **Puig** | [Employment Law & HR Compliance Graduate](https://joinippo.com/listing/employment-law-and-hr-compliance-graduate-puig-2471f6) | Barcelona |  | 24 Dec |
 | **Zurich** | [Trainee Compliance](https://joinippo.com/listing/trainee-compliance-zurich-07feb5) | Barcelona | 16 Feb | 21 Dec |
 | **SeQura** | [Junior Legal Operations Analyst](https://joinippo.com/listing/junior-legal-operations-analyst-sequra-beb5ec) | Barcelona |  | 21 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [8 entry-level jobs](https://joinippo.com/es/fields/operations_supply_chain/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **ELAWAN ENERGY SLU** | [Junior High Voltage Engineer – O&M](https://joinippo.com/listing/junior-high-voltage-engineer-o-and-m-elawan-energy-slu-323eae) | Madrid | 1 Jan |
+| **Yanfeng** | [Plant Buyer](https://joinippo.com/listing/plant-buyer-yanfeng-5407e3) | Valencia | 24 Dec |
+| **Amazon** | [Graduate System Engineer, ESC Managed Operations](https://joinippo.com/listing/graduate-system-engineer-esc-managed-operations-amazon-9cad46) | Madrid | 21 Dec |
+| **CXG** | [Freelance Operations and Community Associate - German Speaker](https://joinippo.com/listing/freelance-operations-and-community-associate-german-speaker-cxg-f282df) | Spain-wide or remote | 21 Dec |
+| **SumUp** | [Junior Credit Management Analyst w/ German](https://joinippo.com/listing/junior-credit-management-analyst-w-german-sumup-dea504) | Barcelona | 21 Dec |
 
 ### HR & recruitment
 
@@ -144,21 +156,9 @@ Open now on ippo: [8 entry-level jobs](https://joinippo.com/es/fields/hr_recruit
 |---|---|---|---|---|
 | **Ferruelo y Velasco** | [HR Trainee](https://joinippo.com/listing/hr-trainee-ferruelo-y-velasco-7ac3ea) | Bilbao |  | 30 Dec |
 | **JD España** | [Human Resources Trainee](https://joinippo.com/listing/human-resources-trainee-jd-espana-788903) | Madrid |  | 30 Dec |
-| **OCA Global** | [Inspector/a Técnico/a Junior Toledo](https://joinippo.com/listing/inspector-a-tecnico-a-junior-toledo-oca-global-350e87) | Madrid |  | 28 Dec |
-| **OCA Global** | [Inspector/a Técnico/a Junior Guadalajara](https://joinippo.com/listing/inspector-a-tecnico-a-junior-guadalajara-oca-global-544a70) | Spain-wide or remote |  | 28 Dec |
+| **OCA Global** | [Inspector/a Técnico/a Junior Toledo](https://joinippo.com/listing/inspector-a-tecnico-a-junior-toledo-oca-global-350e87) | Toledo, Madrid |  | 28 Dec |
 | **Puig** | [Iberia HR Graduate](https://joinippo.com/listing/iberia-hr-graduate-puig-cdeff7) | L'Hospitalet de Llobregat | 2 Feb | 24 Dec |
 | **Meliá Hotels International** | [HR TRAINEE - Sol Pelicanos Ocas](https://joinippo.com/listing/hr-trainee-sol-pelicanos-ocas-melia-hotels-international-2c783e) | Alicante |  | 24 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [7 entry-level jobs](https://joinippo.com/es/fields/operations_supply_chain/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Yanfeng** | [Plant Buyer](https://joinippo.com/listing/plant-buyer-yanfeng-5407e3) | Valencia | 24 Dec |
-| **Amazon** | [Graduate System Engineer, ESC Managed Operations](https://joinippo.com/listing/graduate-system-engineer-esc-managed-operations-amazon-9cad46) | Madrid | 21 Dec |
-| **CXG** | [Freelance Operations and Community Associate - German Speaker](https://joinippo.com/listing/freelance-operations-and-community-associate-german-speaker-cxg-f282df) | Spain-wide or remote | 21 Dec |
-| **SumUp** | [Junior Credit Management Analyst w/ German](https://joinippo.com/listing/junior-credit-management-analyst-w-german-sumup-dea504) | Barcelona | 21 Dec |
 
 ### Media & journalism
 
@@ -225,15 +225,7 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/es/fields/agriculture
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **AniCura Group** | [Veterinario/a Junior - AniCura Alhaurín](https://joinippo.com/listing/veterinario-a-junior-anicura-alhaurin-malaga-anicura-group-a31ae2) | Málaga | 21 Dec |
-
-### Banking & investment
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/es/fields/banking_investment/entry_level).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **KPMG** | [Consultor/a Junior CF M&A FIG](https://joinippo.com/listing/consultor-a-junior-cf-m-and-a-fig-kpmg-f3e35a) | Madrid | 31 Dec | 24 Dec |
+| **AniCura Group** | [Veterinario/a Junior - AniCura Alhaurín (Málaga)](https://joinippo.com/listing/veterinario-a-junior-anicura-alhaurin-malaga-anicura-group-a31ae2) | Alhaurín el Grande | 21 Dec |
 
 ### Engineering
 
@@ -247,81 +239,81 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/es/fields/engineering
 
 ### Software & IT
 
-Open now on ippo: [410 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/technology_software).
+Open now on ippo: [433 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/technology_software).
 
-| Employer | Job | Where | Pay | Added |
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Ebury** | [Product Manager - Application Ledger](https://joinippo.com/listing/product-manager-application-ledger-ebury-fabd42) | Málaga, Madrid +1 more |  | 31 Dec |
-| **ThreatDown** | [Technical Support Engineer, L3 (2nd Shift 3am - 12 Noon EST) - Remote (Estonia, Portugal, Spain)](https://joinippo.com/listing/technical-support-engineer-l3-2nd-shift-3am-12-noon-est-remo-threatdown-b246d4) | Spain-wide or remote | €45k–€50k/yr | 31 Dec |
-| **Nerdio** | [Internal Support Engineer](https://joinippo.com/listing/internal-support-engineer-nerdio-992097) | Spain-wide or remote |  | 31 Dec |
-| **Malwarebytes** | [Product Manager, Platform Growth](https://joinippo.com/listing/product-manager-platform-growth-malwarebytes-3a1f1d) | Spain-wide or remote |  | 31 Dec |
-| **Montarelo Recruiting** | [Líder de Proyectos de Implantación Software de Ciberseguridad/IAM](https://joinippo.com/listing/lider-de-proyectos-de-implantacion-software-de-cibersegurida-montarelo-recruiting-e1a16f) | Palma de Mallorca | €40k–€50k/yr | 31 Dec |
-| **IRIUM - Spain** | [SAP ABAP HANA Developer](https://joinippo.com/listing/sap-abap-hana-developer-irium-spain-19ce90) | Spain-wide or remote |  | 31 Dec |
+| **RM Staffing** | [Data Center Technician - ES - On-site](https://joinippo.com/listing/data-center-technician-es-valencia-on-site-rm-staffing-4d5bd8) | Valencia |  | 1 Jan |
+| **RM Staffing** | [Data Center Technician - ES - Torrevieja - On-site](https://joinippo.com/listing/data-center-technician-es-torrevieja-on-site-rm-staffing-a00ac6) | Rest of Spain |  | 1 Jan |
+| **Emburse** | [Software Engineer in Test (Automation)](https://joinippo.com/listing/software-engineer-in-test-automation-emburse-2fced1) | Barcelona |  | 1 Jan |
+| **Thunes** | [Software Engineer (Treasury Automation)](https://joinippo.com/listing/software-engineer-treasury-automation-thunes-28fe64) | Barcelona |  | 1 Jan |
+| **Referral Board** | [Site Reliability Engineer - Platform Reliability](https://joinippo.com/listing/site-reliability-engineer-platform-reliability-referral-board-e0e02a) | Spain-wide or remote |  | 1 Jan |
+| **Infront** | [Oracle Database Developer](https://joinippo.com/listing/oracle-database-developer-infront-cdbdf7) | Madrid | No visa sponsorship | 1 Jan |
 
 ### Sales
 
-Open now on ippo: [345 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/sales_business_development).
+Open now on ippo: [352 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/sales_business_development).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Hero Group** | [Key Account Manager Retail](https://joinippo.com/listing/key-account-manager-retail-hero-group-b7e32e) | Spain-wide or remote | 31 Dec |
-| **Quince** | [French Speaking Customer Experience Specialist](https://joinippo.com/listing/french-speaking-customer-experience-specialist-quince-6896dd) | Barcelona | 31 Dec |
-| **Quince** | [German Speaking - Customer Experience Specialist](https://joinippo.com/listing/german-speaking-customer-experience-specialist-quince-cc9333) | Barcelona | 31 Dec |
-| **Lexroom** | [BDR \| Italian Market](https://joinippo.com/listing/bdr-italian-market-barcelona-lexroom-765837) | Barcelona | 31 Dec |
-| **BizAway** | [Customer Success Executive - DACH Market](https://joinippo.com/listing/customer-success-executive-dach-market-bizaway-683bd7) | Barcelona | 31 Dec |
-| **BizAway** | [Sales Development Representative - Finnish Market](https://joinippo.com/listing/sales-development-representative-finnish-market-bizaway-4cc91f) | Barcelona | 31 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Lighthouse** | [Account Executive - English Speaker](https://joinippo.com/listing/account-executive-english-speaker-lighthouse-71fb26) | Barcelona | €37k–€46k/yr | 1 Jan |
+| **Amenitiz** | [Business Development Representative - Mercado español](https://joinippo.com/listing/business-development-representative-mercado-espanol-amenitiz-9bbf91) | Barcelona |  | 1 Jan |
+| **SkyGeo** | [Customer Success Manager, Geotechnical Applications \| Latin America](https://joinippo.com/listing/customer-success-manager-geotechnical-applications-latin-ame-skygeo-d9bf18) | Barcelona |  | 1 Jan |
+| **Wing Assistant** | [Inside Sales Manager](https://joinippo.com/listing/inside-sales-manager-wing-assistant-665452) | Valencia, Madrid |  | 1 Jan |
+| **Twilio** | [Digital Sales Representative](https://joinippo.com/listing/digital-sales-representative-twilio-c488df) | Spain-wide or remote |  | 1 Jan |
+| **Lokalise** | [Account Executive](https://joinippo.com/listing/account-executive-lokalise-af52e8) | Spain-wide or remote |  | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [321 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/operations_supply_chain).
+Open now on ippo: [318 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **EY** | [Administrativo/a para Prevención de Blanqueo - Junior - EY GDS Spain - Hybrid](https://joinippo.com/listing/administrativo-a-para-prevencion-de-blanqueo-junior-ey-gds-s-ey-8afedd) | Málaga |  | 31 Dec |
-| **Axya** | [Customer Care Specialist](https://joinippo.com/listing/customer-care-specialist-axya-003d91) | Spain-wide or remote |  | 31 Dec |
-| **Rippling** | [Global Payroll Operations Specialist](https://joinippo.com/listing/global-payroll-operations-specialist-spain-rippling-4bc470) | Spain-wide or remote |  | 31 Dec |
-| **IHG** | [Assistant Food & Beverage Manager - Kimpton Vividora Barcelona](https://joinippo.com/listing/assistant-food-and-beverage-manager-kimpton-vividora-barcelo-ihg-0f6db9) | Barcelona |  | 31 Dec |
-| **Hilton Grand Vacations** | [Técnico/a Informático/a](https://joinippo.com/listing/tecnico-a-informatico-a-hilton-grand-vacations-cd1a94) | Spain-wide or remote | €26k–€31k/yr | 31 Dec |
-| **Ford** | [Customs Manager](https://joinippo.com/listing/customs-manager-ford-2b3686) | Valencia |  | 31 Dec |
+| **Boluda Corporación Marítima** | [Operario Electromecánico (Terminal marítima)](https://joinippo.com/listing/operario-electromecanico-terminal-maritima-boluda-corporacion-maritima-6d7e90) | Las Palmas |  | 1 Jan |
+| **RM Staffing** | [Technical Project Manager - Data Center (Remote)](https://joinippo.com/listing/technical-project-manager-data-center-remote-rm-staffing-aab57c) | Albacete, Alicante |  | 1 Jan |
+| **Jeeves (business banking)** | [Payment Operations Specialist](https://joinippo.com/listing/payment-operations-specialist-jeeves-business-banking-ad6bd9) | Madrid |  | 1 Jan |
+| **Rain** | [Strategy and Operations, Europe](https://joinippo.com/listing/strategy-and-operations-europe-rain-1947d7) | Madrid | €60k–€90k/yr | 1 Jan |
+| **Constructor** | [Technical Project Manager (EMEA)](https://joinippo.com/listing/technical-project-manager-emea-constructor-3a2273) | Barcelona |  | 1 Jan |
+| **Arrive** | [Field Service Technician](https://joinippo.com/listing/field-service-technician-arrive-642906) | Barcelona |  | 1 Jan |
 
 ### Data & AI
 
-Open now on ippo: [182 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/data_analytics_ai).
+Open now on ippo: [180 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Winning** | [Data Scientist](https://joinippo.com/listing/data-scientist-winning-ee5b49) | Madrid | 31 Dec |
-| **Winning** | [Data Migration](https://joinippo.com/listing/data-migration-winning-f97b9c) | Madrid | 31 Dec |
-| **Rancho BioSciences** | [Scientific Ontologist](https://joinippo.com/listing/scientific-ontologist-rancho-biosciences-843362) | Spain-wide or remote | 31 Dec |
-| **Superside** | [AI Creative Technologist](https://joinippo.com/listing/ai-creative-technologist-superside-cf4fed) | Spain-wide or remote | 31 Dec |
-| **TAPTAP Digital** | [Data Engineer](https://joinippo.com/listing/data-engineer-taptap-digital-b02efc) | Madrid | 31 Dec |
-| **Smadex SLU** | [Data Scientist – Supply Analyst](https://joinippo.com/listing/data-scientist-supply-analyst-smadex-slu-2c20f5) | Barcelona | 31 Dec |
+| **Logicalis Spain** | [Data Engineer SSIS +PBI](https://joinippo.com/listing/data-engineer-ssis-pbi-logicalis-spain-6d15c9) | Madrid | 1 Jan |
+| **Emburse** | [Data Analytics and Automation Analyst](https://joinippo.com/listing/data-analytics-and-automation-analyst-emburse-7435ca) | Barcelona | 1 Jan |
+| **Thunes** | [Business Intelligence Analyst](https://joinippo.com/listing/business-intelligence-analyst-thunes-00b033) | Barcelona | 1 Jan |
+| **Pragmatike** | [ML Ops Engineer (EMEA Remote)](https://joinippo.com/listing/ml-ops-engineer-emea-remote-pragmatike-7fad1c) | Madrid | 1 Jan |
+| **Pragmatike** | [AI Infrastructure Engineer (GPU) - Remote EMEA](https://joinippo.com/listing/ai-infrastructure-engineer-gpu-remote-emea-pragmatike-970b93) | Madrid | 1 Jan |
+| **Block Labs** | [Applied AI Engineer](https://joinippo.com/listing/applied-ai-engineer-block-labs-202191) | Málaga | 1 Jan |
 
 ### Consulting
 
-Open now on ippo: [162 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/consulting_strategy).
+Open now on ippo: [163 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Payhawk** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-payhawk-a1e343) | Barcelona |  | 1 Jan |
 | **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-062791) | Spain-wide or remote |  | 31 Dec |
 | **Winning** | [Consultor/a de Mejora Continua y Procesos](https://joinippo.com/listing/consultor-a-de-mejora-continua-y-procesos-winning-0c289f) | Barcelona |  | 31 Dec |
 | **OMP** | [Advisory Consultant](https://joinippo.com/listing/advisory-consultant-omp-54180b) | Barcelona |  | 31 Dec |
 | **Elastic** | [Partner Revenue Strategy & Operations Manager](https://joinippo.com/listing/partner-revenue-strategy-and-operations-manager-elastic-9ae1ff) | Barcelona | €62k–€98k/yr | 31 Dec |
 | **EY** | [Consultor/a RPA - Junior UiPath](https://joinippo.com/listing/consultor-a-rpa-junior-uipath-ey-930ce0) | Barcelona, Bilbao |  | 30 Dec |
-| **EY** | [Business Central 365 Functional Consultant](https://joinippo.com/listing/business-central-365-functional-consultant-ey-6aad4f) | Madrid |  | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [156 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/accounting_finance).
+Open now on ippo: [159 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/accounting_finance).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Auditor/a Junior Sector Público](https://joinippo.com/listing/auditor-a-junior-sector-publico-ey-9f53bd) | Barcelona | 28 Jan | 31 Dec |
-| **BizAway** | [Accounts Payable Specialist](https://joinippo.com/listing/accounts-payable-specialist-barcelona-bizaway-b7be84) | Barcelona |  | 31 Dec |
-| **IHG** | [Finance Manager - Kimpton Vividora Barcelona](https://joinippo.com/listing/finance-manager-kimpton-vividora-barcelona-ihg-1ca773) | Spain-wide or remote |  | 31 Dec |
-| **Contentsquare** | [Workday Finance Specialist](https://joinippo.com/listing/workday-finance-specialist-contentsquare-5a98e2) | Spain-wide or remote |  | 31 Dec |
-| **IRIUM - Spain** | [Experto/a Contable – Análisis Financiero, Presupuestos y Financiación](https://joinippo.com/listing/experto-a-contable-analisis-financiero-presupuestos-y-financ-irium-spain-e29873) | Madrid |  | 31 Dec |
-| **BizAway** | [Product Manager – Accounting & Payments](https://joinippo.com/listing/product-manager-accounting-and-payments-bizaway-ed14ec) | Barcelona |  | 31 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **SD Worx** | [Payroll Consultant - Portuguese Payroll](https://joinippo.com/listing/payroll-consultant-portuguese-payroll-sd-worx-f420b1) | Granada, Barcelona +3 more | €29k–€36k/yr |  | 1 Jan |
+| **Prosper AI** | [Finance Operations Associate](https://joinippo.com/listing/finance-operations-associate-prosper-ai-21312e) | Barcelona |  |  | 1 Jan |
+| **Western Union** | [Collections Associate – Portuguese Speaking](https://joinippo.com/listing/collections-associate-portuguese-speaking-western-union-257e0f) | Madrid |  | 27 Jan | 1 Jan |
+| **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote EU](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-eu-oktober-ea3dfa) | Spain-wide or remote |  |  | 1 Jan |
+| **Perk** | [Accounts Receivable and Collections Analyst](https://joinippo.com/listing/accounts-receivable-and-collections-analyst-perk-7e7b96) | Barcelona | €28k–€36k/yr |  | 1 Jan |
+| **EY** | [Auditor/a Junior Sector Público](https://joinippo.com/listing/auditor-a-junior-sector-publico-ey-9f53bd) | Barcelona |  | 28 Jan | 31 Dec |
 
 ### Engineering
 
@@ -329,38 +321,38 @@ Open now on ippo: [138 jobs for 1 to 5 years of experience](https://joinippo.com
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Lodgify** | [Automation QA Engineer](https://joinippo.com/listing/automation-qa-engineer-lodgify-65ab60) | Spain-wide or remote | 1 Jan |
+| **Thunes** | [Partner Quality Specialist](https://joinippo.com/listing/partner-quality-specialist-thunes-f2230d) | Barcelona | 1 Jan |
 | **Cisco** | [ASIC Physical Design Engineer](https://joinippo.com/listing/asic-physical-design-engineer-cisco-5352d6) | Barcelona | 31 Dec |
 | **Vertiv** | [Junior Customer Engineer Thermal](https://joinippo.com/listing/junior-customer-engineer-thermal-vertiv-25bf45) | Madrid | 31 Dec |
 | **Sanhua International** | [Process Engineer - NPD (Chinese)](https://joinippo.com/listing/process-engineer-npd-chinese-sanhua-international-4a2cbb) | Zaragoza | 31 Dec |
 | **Sanhua International** | [Process Quality Engineer (Chinese)](https://joinippo.com/listing/process-quality-engineer-chinese-sanhua-international-576a66) | Zaragoza | 31 Dec |
-| **Rondo Energy** | [Project Controls Engineer - Cost & Planning](https://joinippo.com/listing/project-controls-engineer-cost-and-planning-rondo-energy-cabb3a) | Madrid | 31 Dec |
-| **ICEYE** | [Global QMS Manager](https://joinippo.com/listing/global-qms-manager-iceye-76731c) | Valencia | 31 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [130 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/marketing_advertising_pr).
+Open now on ippo: [134 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Smadex SLU** | [Programmatic Campaign Analyst](https://joinippo.com/listing/programmatic-campaign-analyst-smadex-slu-44add3) | Barcelona |  | 31 Dec |
-| **Centro.team** | [Marketing Coordinator](https://joinippo.com/listing/marketing-coordinator-centro-team-da54e4) | Barcelona |  | 31 Dec |
-| **Entravision** | [Sales Marketing Analyst](https://joinippo.com/listing/sales-marketing-analyst-entravision-a9ff19) | Barcelona |  | 31 Dec |
-| **Qoria** | [CRM Manager](https://joinippo.com/listing/crm-manager-qoria-ec39ee) | Barcelona | €38k–€40k/yr | 31 Dec |
-| **JustWatch** | [Campaign Manager](https://joinippo.com/listing/campaign-manager-spain-justwatch-4f4d89) | Madrid |  | 31 Dec |
-| **VISEO - Spain** | [Salesforce Marketing Cloud Business Analyst (Multinacional)](https://joinippo.com/listing/salesforce-marketing-cloud-business-analyst-multinacional-viseo-spain-75dd9b) | Madrid |  | 31 Dec |
+| **MDPI Spain** | [Marketing Assistant](https://joinippo.com/listing/marketing-assistant-mdpi-spain-779d28) | Barcelona |  | 1 Jan |
+| **Leadtech** | [Performance Marketing Specialist](https://joinippo.com/listing/performance-marketing-specialist-leadtech-795f2c) | Barcelona | €36k/yr | 1 Jan |
+| **Sporty Group** | [Marketing Manager - Media](https://joinippo.com/listing/marketing-manager-media-sporty-group-c54cb3) | Spain-wide or remote |  | 1 Jan |
+| **Payhawk** | [Content Manager - Dutch Speaking](https://joinippo.com/listing/content-manager-dutch-speaking-payhawk-aefbea) | Barcelona |  | 1 Jan |
+| **Payhawk** | [Content Manager - Spanish Speaking](https://joinippo.com/listing/content-manager-spanish-speaking-payhawk-07cbd1) | Barcelona |  | 1 Jan |
+| **Cato Networks** | [GTM Product Marketing Manager EMEA](https://joinippo.com/listing/gtm-product-marketing-manager-emea-cato-networks-6855ec) | Spain-wide or remote |  | 1 Jan |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [102 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [97 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Soeur** | [Responsable de Tienda](https://joinippo.com/listing/responsable-de-tienda-soeur-e44ad1) | Madrid |  |  | 1 Jan |
+| **Axon** | [Events Specialist](https://joinippo.com/listing/events-specialist-axon-ec8715) | Madrid | €35k–€60k/yr |  | 1 Jan |
 | **IHG** | [Guest Experience Manager - Kimpton Aysla Mallorca](https://joinippo.com/listing/guest-experience-manager-kimpton-aysla-mallorca-ihg-beb0b0) | Spain-wide or remote |  | 31 Jan | 31 Dec |
 | **IHG** | [Front Office Manager - Kimpton Aysla Mallorca](https://joinippo.com/listing/front-office-manager-kimpton-aysla-mallorca-ihg-501f6f) | Spain-wide or remote |  | 31 Jan | 31 Dec |
 | **Accommodations Plus International** | [Hotel Sourcing Specialist-Spain](https://joinippo.com/listing/hotel-sourcing-specialist-spain-accommodations-plus-international-411d1b) | Spain-wide or remote | €35k/yr |  | 31 Dec |
 | **Belmond** | [F&B Supervisor - La Residencia (Mallorca)](https://joinippo.com/listing/f-and-b-supervisor-la-residencia-mallorca-belmond-007e19) | Deià |  |  | 30 Dec |
-| **Actual Talent** | [Executive Search Consultant FMCG](https://joinippo.com/listing/executive-search-consultant-fmcg-actual-talent-39460b) | Barcelona |  |  | 30 Dec |
-| **Luxury Hotel Partners** | [Encargado/a de Mantenimiento (Hotel Teranka, Formentera)](https://joinippo.com/listing/encargado-a-de-mantenimiento-hotel-teranka-formentera-luxury-hotel-partners-a45996) | Spain-wide or remote |  |  | 30 Dec |
 
 ### Law
 
@@ -368,25 +360,38 @@ Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Unison Infrastructure** | [Closing Attorney](https://joinippo.com/listing/closing-attorney-unison-infrastructure-9e8947) | Madrid |  | 1 Jan |
+| **Getnet** | [Legal Associate](https://joinippo.com/listing/legal-associate-getnet-15a36b) | Boadilla del Monte, Madrid |  | 1 Jan |
 | **Ebury** | [Legal Counsel - Finance](https://joinippo.com/listing/legal-counsel-finance-ebury-5f6ec3) | Madrid |  | 31 Dec |
 | **Deloitte** | [Abogado/a Relaciones Laborales](https://joinippo.com/listing/abogado-a-relaciones-laborales-deloitte-747afa) | Madrid | 31 May | 30 Dec |
-| **KPMG** | [Abogado/a Mercantil](https://joinippo.com/listing/abogado-a-mercantil-malaga-kpmg-84da62) | Málaga | 31 Dec | 30 Dec |
 | **KPMG** | [Abogado/a Fiscalista - Sector Financiero](https://joinippo.com/listing/abogado-a-fiscalista-sector-financiero-kpmg-f8b908) | Madrid |  | 30 Dec |
-| **Ebury** | [FCC Analyst - Escalations](https://joinippo.com/listing/fcc-analyst-escalations-ebury-8ec683) | Málaga |  | 30 Dec |
-| **Actual Talent** | [Paralegal / IP Administrative Assistant](https://joinippo.com/listing/paralegal-ip-administrative-assistant-actual-talent-e8d147) | Barcelona |  | 30 Dec |
+| **KPMG** | [Manager - Governance, Risk & Compliance](https://joinippo.com/listing/manager-governance-risk-and-compliance-bilbao-kpmg-5de881) | Bilbao |  | 30 Dec |
 
 ### Cyber security
 
 Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/cyber_security).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **IOActive** | [Associate Security Consultant](https://joinippo.com/listing/associate-security-consultant-ioactive-346825) | Madrid | €40k–€50k/yr |  | 31 Dec |
-| **Aleph** | [Security Operations & Incident Response Analyst](https://joinippo.com/listing/security-operations-and-incident-response-analyst-aleph-d5a5e0) | Madrid | €48k/yr |  | 31 Dec |
-| **Smadex SLU** | [Cybersecurity Engineer](https://joinippo.com/listing/cybersecurity-engineer-smadex-slu-ccc083) | Barcelona |  |  | 31 Dec |
-| **Deloitte** | [Vendor Cyber Risk Assessment Service Manager](https://joinippo.com/listing/vendor-cyber-risk-assessment-service-manager-deloitte-8d97b1) | Madrid |  | 31 Mar | 30 Dec |
-| **Deloitte** | [Cyber Defense Engineer - Data Management](https://joinippo.com/listing/cyber-defense-engineer-data-management-deloitte-487713) | Madrid |  | 31 Mar | 30 Dec |
-| **MKS PAMP** | [Cyber Security Engineer](https://joinippo.com/listing/cyber-security-engineer-mks-pamp-5a75be) | Barcelona |  |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Thunes** | [Security Assurance Analyst](https://joinippo.com/listing/security-assurance-analyst-thunes-3e7cdb) | Barcelona |  |  |  | 1 Jan |
+| **IOActive** | [Associate Security Consultant](https://joinippo.com/listing/associate-security-consultant-ioactive-346825) | Madrid |  | €40k–€50k/yr |  | 31 Dec |
+| **Aleph** | [Security Operations & Incident Response Analyst](https://joinippo.com/listing/security-operations-and-incident-response-analyst-aleph-d5a5e0) | Madrid |  | €48k/yr |  | 31 Dec |
+| **Smadex SLU** | [Cybersecurity Engineer](https://joinippo.com/listing/cybersecurity-engineer-smadex-slu-ccc083) | Barcelona | No visa sponsorship |  |  | 31 Dec |
+| **Deloitte** | [Vendor Cyber Risk Assessment Service Manager](https://joinippo.com/listing/vendor-cyber-risk-assessment-service-manager-deloitte-8d97b1) | Madrid |  |  | 31 Mar | 30 Dec |
+| **Deloitte** | [Cyber Defense Engineer - Data Management](https://joinippo.com/listing/cyber-defense-engineer-data-management-deloitte-487713) | Madrid |  |  | 31 Mar | 30 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **MDPI Spain** | [HR Generalist (100% on-site)](https://joinippo.com/listing/hr-generalist-100-on-site-mdpi-spain-ac4e48) | Barcelona | 1 Jan |
+| **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-83d135) | Albacete, Alicante | 1 Jan |
+| **Lodgify** | [Junior Talent Acquisition Sourcer](https://joinippo.com/listing/junior-talent-acquisition-sourcer-lodgify-810317) | Barcelona | 1 Jan |
+| **Globalli** | [Regional HR Service Delivery Manager (EMEA)](https://joinippo.com/listing/regional-hr-service-delivery-manager-emea-globalli-fe42a8) | Spain-wide or remote | 1 Jan |
+| **BizAway** | [International Recruiter](https://joinippo.com/listing/international-recruiter-vigo-spain-bizaway-330356) | Vigo | 31 Dec |
+| **Wonderful** | [Talent Acquisition](https://joinippo.com/listing/talent-acquisition-wonderful-962e9c) | Barcelona | 31 Dec |
 
 ### Banking & investment
 
@@ -401,44 +406,57 @@ Open now on ippo: [44 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Antai Ventures** | [Founder New Venture](https://joinippo.com/listing/founder-new-venture-antai-ventures-2cb30f) | Barcelona, Madrid |  | 31 Dec |
 | **Merlin Digital Partner** | [Venture Capital Analyst](https://joinippo.com/listing/venture-capital-analyst-merlin-digital-partner-542015) | Barcelona |  | 30 Dec |
 
-### HR & recruitment
+### Pharma & biotech
 
-Open now on ippo: [42 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/hr_recruitment).
+Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/pharma_biotech).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **BizAway** | [International Recruiter](https://joinippo.com/listing/international-recruiter-vigo-spain-bizaway-330356) | Vigo |  | 31 Dec |
-| **Wonderful** | [Talent Acquisition](https://joinippo.com/listing/talent-acquisition-wonderful-962e9c) | Barcelona |  | 31 Dec |
-| **Deloitte** | [HR Generalist Audit & Assurance](https://joinippo.com/listing/hr-generalist-audit-and-assurance-deloitte-90257c) | Barcelona | 31 May | 30 Dec |
-| **Deloitte** | [SAP SuccessFactors Analyst - Talent](https://joinippo.com/listing/sap-successfactors-analyst-talent-deloitte-4e289e) | Madrid | 31 May | 30 Dec |
-| **KPMG** | [HR Specialist -Centro de Calidad y Eficiencia](https://joinippo.com/listing/hr-specialist-centro-de-calidad-y-eficiencia-kpmg-020028) | Zaragoza |  | 30 Dec |
-| **Hero Group** | [HR Manufacturing Specialist](https://joinippo.com/listing/hr-manufacturing-specialist-hero-group-32ee31) | Alcantarilla |  | 30 Dec |
+| **SMOLLAN** | [Delegado/a Comercial de Farmacia](https://joinippo.com/listing/delegado-a-comercial-de-farmacia-smollan-04628f) | Barcelona |  | 1 Jan |
+| **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-spain-brooklyn-health-10a5a8) | Spain-wide or remote |  | 1 Jan |
+| **Actual Talent** | [Delegado/a Comercial Hospitalario](https://joinippo.com/listing/delegado-a-comercial-hospitalario-actual-talent-22ed22) | Madrid, Barcelona |  | 30 Dec |
+| **Actual Talent** | [Product Manager Pharma / Temporary](https://joinippo.com/listing/product-manager-pharma-temporary-actual-talent-d803e4) | Barcelona |  | 30 Dec |
+| **TFS HealthScience** | [Drug Safety Officer](https://joinippo.com/listing/drug-safety-officer-tfs-healthscience-1f4763) | Barcelona, Madrid | €38k/yr | 30 Dec |
+| **Linical** | [Clinical Trial Assistant](https://joinippo.com/listing/clinical-trial-assistant-linical-c1c970) | Madrid |  | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/science_research).
+Open now on ippo: [29 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/science_research).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **Aimplas** | [Material Characterization & Testing Laboratory Assistant (d/f/m)](https://joinippo.com/listing/material-characterization-and-testing-laboratory-assistant-d-aimplas-b6237c) | Valencia |  |  | 30 Dec |
+| **AIMPLAS** | [Material Characterization & Testing Laboratory Assistant (d/f/m)](https://joinippo.com/listing/material-characterization-and-testing-laboratory-assistant-d-aimplas-b6237c) | Valencia |  |  | 30 Dec |
 | **The Brattle Group** | [Research Analyst - International Arbitration - Immediate Start](https://joinippo.com/listing/research-analyst-international-arbitration-madrid-immediate-the-brattle-group-78f6f1) | Madrid | €47k/yr |  | 30 Dec |
 | **Grifols** | [Lab Assistant](https://joinippo.com/listing/lab-assistant-grifols-ab4a5b) | Parets del Vallès |  |  | 30 Dec |
 | **European Space Agency** | [Science Operations Scientist](https://joinippo.com/listing/science-operations-scientist-european-space-agency-12174c) | Villanueva de la Cañada |  | 10 Jan | 30 Dec |
 | **Ball Corporation** | [Chemical Specialist Launch Team](https://joinippo.com/listing/chemical-specialist-launch-team-ball-corporation-f7cf30) | Las Rozas | €54k–€77k/yr |  | 30 Dec |
 | **Tradebe** | [Marine Scientist](https://joinippo.com/listing/marine-scientist-tradebe-d8eebd) | Badalona |  |  | 30 Dec |
 
-### Pharma & biotech
+### Creative arts & design
 
-Open now on ippo: [30 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/pharma_biotech).
+Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Actual Talent** | [Delegado/a Comercial Hospitalario](https://joinippo.com/listing/delegado-a-comercial-hospitalario-actual-talent-22ed22) | Madrid, Barcelona |  | 30 Dec |
-| **Actual Talent** | [Product Manager Pharma / Temporary](https://joinippo.com/listing/product-manager-pharma-temporary-actual-talent-d803e4) | Barcelona |  | 30 Dec |
-| **TFS HealthScience** | [Drug Safety Officer](https://joinippo.com/listing/drug-safety-officer-tfs-healthscience-1f4763) | Barcelona, Madrid | €38k/yr | 30 Dec |
-| **Linical** | [Clinical Trial Assistant](https://joinippo.com/listing/clinical-trial-assistant-linical-c1c970) | Madrid |  | 30 Dec |
-| **Ambit Iberia** | [OT Computer & Systems Specialist – Pharma](https://joinippo.com/listing/ot-computer-and-systems-specialist-pharma-ambit-iberia-e5130b) | Girona | €35k–€45k/yr | 30 Dec |
-| **MIGx Consulting It S.l.** | [Launch Business Analyst - Biotech](https://joinippo.com/listing/launch-business-analyst-biotech-migx-consulting-it-s-l-498604) | Barcelona |  | 30 Dec |
+| **Enginy** | [Product Designer](https://joinippo.com/listing/product-designer-enginy-5f198a) | Barcelona |  | 1 Jan |
+| **Maneuver Marketing** | [Creative Strategist (TikTok Shop)](https://joinippo.com/listing/creative-strategist-tiktok-shop-maneuver-marketing-946943) | Spain-wide or remote |  | 1 Jan |
+| **Maneuver Marketing** | [Creative Strategist (AppLovin)](https://joinippo.com/listing/creative-strategist-applovin-maneuver-marketing-a87669) | Spain-wide or remote |  | 1 Jan |
+| **Advantage HQ** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-spain-advantage-hq-c8ce96) | Madrid |  | 31 Dec |
+| **knowmad mood** | [UX Research ( Tres Cantos)](https://joinippo.com/listing/ux-research-tres-cantos-knowmad-mood-6493df) | Madrid | €33k–€37k/yr | 30 Dec |
+| **Cold Culture** | [Diseñador/a de Punto (Circular)](https://joinippo.com/listing/disenador-a-de-punto-circular-cold-culture-933882) | Madrid |  | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **MDPI Spain** | [Assistant Editor - Computer Science Section](https://joinippo.com/listing/assistant-editor-computer-science-section-mdpi-spain-13e30d) | Barcelona | 1 Jan |
+| **Adsmurai** | [Paid Media Specialist - Madrid (They/She/He)](https://joinippo.com/listing/paid-media-specialist-madrid-they-she-he-adsmurai-a570d2) | Madrid | 1 Jan |
+| **Academia.edu** | [Publishing Manager (Clinical Sciences)](https://joinippo.com/listing/publishing-manager-clinical-sciences-academia-edu-27c8ba) | Madrid | 1 Jan |
+| **Adsmurai** | [Paid Media Account Manager (Social & Search Ads)](https://joinippo.com/listing/paid-media-account-manager-social-and-search-ads-barcelona-adsmurai-dd5a14) | Barcelona | 30 Dec |
+| **TransPerfect** | [Paid Media Manager](https://joinippo.com/listing/paid-media-manager-barcelona-transperfect-e6a77e) | Barcelona | 30 Dec |
+| **Cocomore AG** | [Online Editor for International Clients – Parental Leave Cover (m/f/d)](https://joinippo.com/listing/online-editor-for-international-clients-parental-leave-cover-cocomore-ag-a7651e) | Barcelona, Seville +1 more | 30 Dec |
 
 ### Construction & property
 
@@ -446,68 +464,42 @@ Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **MICAMPUS LIVING** | [Facility Manager](https://joinippo.com/listing/facility-manager-micampus-living-bb3076) | Seville |  | 1 Jan |
 | **Hilton** | [Técnico/a de mantenimiento](https://joinippo.com/listing/tecnico-a-de-mantenimiento-hilton-7ed0a7) | Madrid | 22 Jan | 31 Dec |
 | **Vertiv** | [Construction Site Coordinator](https://joinippo.com/listing/construction-site-coordinator-vertiv-89200c) | Madrid |  | 31 Dec |
 | **Deloitte** | [Corporate Real Estate Project Manager](https://joinippo.com/listing/corporate-real-estate-project-manager-deloitte-139cc0) | Madrid | 31 May | 30 Dec |
 | **Baviera** | [Responsable de Mantenimiento / Facility Manager](https://joinippo.com/listing/responsable-de-mantenimiento-facility-manager-baviera-f42ae8) | Madrid |  | 30 Dec |
 | **Deerns Groep BV** | [Ingeniero/a de Instalaciones Eléctricas](https://joinippo.com/listing/ingeniero-a-de-instalaciones-electricas-deerns-groep-bv-9d42ad) | Madrid, Barcelona |  | 30 Dec |
-| **Fastned** | [Construction Manager](https://joinippo.com/listing/construction-manager-spain-fastned-4f52a6) | Madrid |  | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Advantage HQ** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-spain-advantage-hq-c8ce96) | Madrid |  | 31 Dec |
-| **knowmad mood** | [UX Research ( Tres Cantos)](https://joinippo.com/listing/ux-research-tres-cantos-knowmad-mood-6493df) | Madrid | €33k–€37k/yr | 30 Dec |
-| **Cold Culture** | [Diseñador/a de Outerwear y Accesorios](https://joinippo.com/listing/disenador-a-de-outerwear-y-accesorios-cold-culture-dacc5a) | Madrid |  | 30 Dec |
-| **Cold Culture** | [Diseñador/a de Punto (Circular)](https://joinippo.com/listing/disenador-a-de-punto-circular-cold-culture-933882) | Madrid |  | 30 Dec |
-| **Adsmurai** | [Middle Digital Graphic Designer (They/He/She)](https://joinippo.com/listing/middle-digital-graphic-designer-they-he-she-adsmurai-c1b1fb) | Barcelona |  | 30 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-eca254) | Barcelona |  | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Adsmurai** | [Paid Media Specialist - Madrid (They/She/He)](https://joinippo.com/listing/paid-media-specialist-madrid-they-she-he-adsmurai-607a6f) | Madrid |  | 30 Dec |
-| **Adsmurai** | [Paid Media Account Manager (Social & Search Ads)](https://joinippo.com/listing/paid-media-account-manager-social-and-search-ads-barcelona-adsmurai-dd5a14) | Barcelona |  | 30 Dec |
-| **TransPerfect** | [Paid Media Manager](https://joinippo.com/listing/paid-media-manager-barcelona-transperfect-e6a77e) | Barcelona |  | 30 Dec |
-| **Cocomore AG** | [Online Editor for International Clients – Parental Leave Cover (m/f/d)](https://joinippo.com/listing/online-editor-for-international-clients-parental-leave-cover-cocomore-ag-a7651e) | Barcelona, Seville +1 more |  | 30 Dec |
-| **Veeva** | [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://joinippo.com/listing/product-expert-veeva-rim-submissions-archive-and-publishing-veeva-8e434b) | Barcelona |  | 30 Dec |
-| **WPP Media** | [Programmatic Manager](https://joinippo.com/listing/programmatic-manager-wpp-media-ed1a4b) | Madrid | €28k–€57k/yr | 30 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/energy_environment).
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/energy_environment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **ICEYE** | [Remote Pilot, Solar Stratospheric Aircraft (HAPS)](https://joinippo.com/listing/remote-pilot-solar-stratospheric-aircraft-haps-iceye-cf977f) | Valencia |  | 31 Dec |
 | **Amazon** | [Environmental Program Manager, AWS Environmental Team](https://joinippo.com/listing/environmental-program-manager-aws-environmental-team-amazon-29be4d) | Zaragoza |  | 30 Dec |
-| **Ingeteam** | [Technical Support Manager](https://joinippo.com/listing/technical-support-manager-ingeteam-00f32b) | Rest of Spain | €40k–€44k/yr | 30 Dec |
+| **Ingeteam** | [Technical Support Manager](https://joinippo.com/listing/technical-support-manager-ingeteam-00f32b) | Sarriguren | €40k–€44k/yr | 30 Dec |
 | **EAG** | [Responsable Comercial - Área Energías Renovables](https://joinippo.com/listing/responsable-comercial-area-energias-renovables-eag-5d38e0) | Madrid |  | 30 Dec |
-| **EAG** | [Ingeniero/a de Instrumentación y Control - Central Nuclear de Almaraz](https://joinippo.com/listing/ingeniero-a-de-instrumentacion-y-control-central-nuclear-de-eag-bec1c8) | Spain-wide or remote |  | 30 Dec |
-| **AIRTIFICIAL** | [Facility Manager Junior](https://joinippo.com/listing/facility-manager-junior-airtificial-0750e9) | Barcelona |  | 30 Dec |
+| **EAG** | [Ingeniero/a de Instrumentación y Control - Central Nuclear de Almaraz](https://joinippo.com/listing/ingeniero-a-de-instrumentacion-y-control-central-nuclear-de-eag-bec1c8) | Navalmoral de la Mata |  | 30 Dec |
+| **ELAWAN ENERGY SLU** | [Energy Resource Analyst](https://joinippo.com/listing/energy-resource-analyst-elawan-energy-slu-d76f45) | Madrid |  | 30 Dec |
 
 ### Healthcare
 
-Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/healthcare_nursing).
+Open now on ippo: [16 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
-| **AIRE Ancient Baths** | [Terapeuta](https://joinippo.com/listing/terapeuta-aire-ancient-baths-2067bf) | Barcelona |  |  | 30 Dec |
+| **AIRE Ancient Baths** | [Terapeuta](https://joinippo.com/listing/terapeuta-aire-ancient-baths-9c6b41) | Barcelona |  |  | 1 Jan |
+| **AIRE Ancient Baths** | [Masajista 30h semanales](https://joinippo.com/listing/masajista-30h-semanales-aire-ancient-baths-fda1e0) | Vallromanes |  |  | 1 Jan |
 | **Takeda** | [Medical Science Liaison (MSL) — Dermatology](https://joinippo.com/listing/medical-science-liaison-msl-dermatology-takeda-8e9600) | Madrid | €50k–€69k/yr |  | 30 Dec |
 | **Reckitt** | [Medical Science Associate](https://joinippo.com/listing/medical-science-associate-reckitt-fc1efc) | Barcelona |  |  | 30 Dec |
 | **Grifols** | [Especialista Comercial Healthcare Solutions para la zona de Canarias](https://joinippo.com/listing/especialista-comercial-healthcare-solutions-para-la-zona-de-grifols-12c6e2) | Santa Cruz de Tenerife |  |  | 24 Dec |
 | **Chiesi** | [Medical Sales Representative Segovia/Avila - Temporal](https://joinippo.com/listing/medical-sales-representative-segovia-avila-temporal-chiesi-00681e) | Segovia |  | 9 Feb | 24 Dec |
-| **AIRE Ancient Baths** | [Terapeuta 30h](https://joinippo.com/listing/terapeuta-30h-aire-ancient-baths-c31b4c) | Spain-wide or remote | €14k/yr |  | 24 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/insurance_actuarial).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/es/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -524,8 +516,8 @@ Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **AniCura Group** | [Veterinario de Urgencias: AniCura Indautxu](https://joinippo.com/listing/veterinario-de-urgencias-anicura-indautxu-bilbao-anicura-group-fd3793) | Bilbao |  | 1 Jan |
 | **AniCura Group** | [Veterinario Urgencias – AniCura Buenavista Hospital Veterinario](https://joinippo.com/listing/veterinario-urgencias-anicura-buenavista-hospital-veterinari-anicura-group-af153b) | Oviedo |  | 30 Dec |
-| **Igtp** | [2026\_196\_DEPUTY VETERINARIAN - ADVANCED SURGERY AREA (CMCiB)](https://joinippo.com/listing/2026-196-deputy-veterinarian-advanced-surgery-area-cmcib-igtp-3de715) | Badalona | 31 Dec | 30 Dec |
 | **Universidad Europea** | [Veterinario/a de Equinos \| Perfil Clínico y Clínico-Docente \| Sustitución por Baja Maternal](https://joinippo.com/listing/veterinario-a-de-equinos-perfil-clinico-y-clinico-docente-su-universidad-europea-35040d) | Spain-wide or remote | 23 Feb | 30 Dec |
 | **Universidad Europea** | [Veterinario/a especialista Diagnóstico por Imagen - Puesto mixto clínico y docente (20h/semana)](https://joinippo.com/listing/veterinario-a-especialista-diagnostico-por-imagen-puesto-mix-universidad-europea-3b8def) | Spain-wide or remote | 30 Jan | 30 Dec |
 | **Stolt-Nielsen** | [Encargado/a Producción Rodaballo](https://joinippo.com/listing/encargado-a-produccion-rodaballo-stolt-nielsen-b91d4a) | Cervo |  | 30 Dec |
@@ -539,8 +531,8 @@ Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/
 |---|---|---|---|---|---|
 | **Parsec Automation** | [Technical Trainer](https://joinippo.com/listing/technical-trainer-parsec-automation-873991) | Vigo | €35k–€95k/yr |  | 31 Dec |
 | **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-5fd56a) | Madrid |  |  | 31 Dec |
-| **Kids&Us** | [Academic Coordinator Kidsa&Us Arnedo](https://joinippo.com/listing/academic-coordinator-kidsa-and-us-arnedo-kids-and-us-8ceb31) | Spain-wide or remote | €22k/yr |  | 30 Dec |
-| **Kids&Us** | [Coordinador/a Académico Kids&Us Santander](https://joinippo.com/listing/coordinador-a-academico-kids-and-us-santander-kids-and-us-028f0f) | Spain-wide or remote |  |  | 30 Dec |
+| **Kids&Us** | [Academic Coordinator Kidsa&Us Arnedo](https://joinippo.com/listing/academic-coordinator-kidsa-and-us-arnedo-kids-and-us-8ceb31) | Arnedo | €22k/yr |  | 30 Dec |
+| **Kids&Us** | [Coordinador/a Académico Kids&Us Santander](https://joinippo.com/listing/coordinador-a-academico-kids-and-us-santander-kids-and-us-028f0f) | Santander |  |  | 30 Dec |
 | **Puig** | [CH Education Manager](https://joinippo.com/listing/ch-education-manager-puig-ab0e24) | Barcelona |  | 25 Feb | 30 Dec |
 | **Inspired Education** | [Camp Academic Coordinator](https://joinippo.com/listing/camp-academic-coordinator-inspired-education-58e325) | Madrid | €500–€600/mo |  | 30 Dec |
 
@@ -548,26 +540,26 @@ Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Operations & supply chain
 
-Open now on ippo: [1 summer internship](https://joinippo.com/es/fields/operations_supply_chain/summer_internship), [72 internships](https://joinippo.com/es/fields/operations_supply_chain/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/es/fields/operations_supply_chain/summer_internship), [74 internships](https://joinippo.com/es/fields/operations_supply_chain/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **TransPerfect** | [Internship in Translation Project Management](https://joinippo.com/listing/internship-in-translation-project-management-transperfect-2c882f) | Barcelona | 30 Dec |
+| **Thunes** | [Pricing Intern](https://joinippo.com/listing/pricing-intern-thunes-387575) | Barcelona | 1 Jan |
+| **Thunes** | [Go-To-Market Operations & Enablement Intern](https://joinippo.com/listing/go-to-market-operations-and-enablement-intern-thunes-14b0f5) | Barcelona | 1 Jan |
 | **Grifols** | [Internship Support Operations (Lean)](https://joinippo.com/listing/internship-support-operations-lean-grifols-32797e) | Parets del Vallès | 30 Dec |
 | **Debitos** | [Spanish working student (m/w/d)](https://joinippo.com/listing/spanish-working-student-m-w-d-debitos-2e9e5f) | Madrid | 30 Dec |
 | **Flabelus Spain SL** | [Becario/a de Operaciones y Logística](https://joinippo.com/listing/becario-a-de-operaciones-y-logistica-flabelus-spain-sl-aae77a) | Madrid | 30 Dec |
 | **Indie Campers** | [Tourism & Operations Internship - Erasmus+](https://joinippo.com/listing/tourism-and-operations-internship-erasmus-indie-campers-90fbca) | Alicante, Barcelona +6 more | 30 Dec |
-| **Veepee** | [Planner with french - Internship (M/W/X)](https://joinippo.com/listing/planner-with-french-internship-m-w-x-veepee-e05fae) | Barcelona | 28 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [45 internships](https://joinippo.com/es/fields/marketing_advertising_pr/internship), [1 placement year](https://joinippo.com/es/fields/marketing_advertising_pr/placement_year).
+Open now on ippo: [44 internships](https://joinippo.com/es/fields/marketing_advertising_pr/internship), [2 placement years](https://joinippo.com/es/fields/marketing_advertising_pr/placement_year).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Thunes** | [Customer Marketing Intern (Global)](https://joinippo.com/listing/customer-marketing-intern-global-thunes-11c315) | Barcelona |  | 1 Jan |
 | **Eterniti** | [Digital Marketing Intern (SEO & Paid Media)](https://joinippo.com/listing/digital-marketing-intern-seo-and-paid-media-eterniti-8ba876) | Barcelona | €750/mo | 31 Dec |
 | **Sprinter** | [Programa de prácticas Marketing - Comunicación de marca](https://joinippo.com/listing/programa-de-practicas-marketing-comunicacion-de-marca-sprinter-6ac209) | Alicante |  | 31 Dec |
-| **TransPerfect** | [Internship in Social Media & PR](https://joinippo.com/listing/internship-in-social-media-and-pr-transperfect-009920) | Barcelona |  | 30 Dec |
 | **Kings League** | [Internship – Global Social Media - Kings League Spain](https://joinippo.com/listing/internship-global-social-media-kings-league-spain-kings-league-e76d5e) | Barcelona |  | 30 Dec |
 | **JD España** | [Internship - Activations & Social Media](https://joinippo.com/listing/internship-activations-and-social-media-jd-espana-0100cc) | Alicante |  | 30 Dec |
 | **Cold Culture** | [Influencer Marketing Intern](https://joinippo.com/listing/influencer-marketing-intern-cold-culture-6790b0) | Madrid |  | 30 Dec |
@@ -611,9 +603,22 @@ Open now on ippo: [32 internships](https://joinippo.com/es/fields/hr_recruitment
 | **DSV** | [Trainee HR](https://joinippo.com/listing/trainee-hr-dsv-5f2582) | Rubí |  | 24 Dec |
 | **CMA CGM Group** | [HR Transformation & Projects Intern](https://joinippo.com/listing/hr-transformation-and-projects-intern-cma-cgm-group-7d1bc2) | Madrid |  | 24 Dec |
 
+### Sales
+
+Open now on ippo: [1 summer internship](https://joinippo.com/es/fields/sales_business_development/summer_internship), [30 internships](https://joinippo.com/es/fields/sales_business_development/internship).
+
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Hilton** | [Hilton Worldwide Sales Internship](https://joinippo.com/listing/hilton-worldwide-sales-internship-madrid-hilton-df18e3) | Madrid | No visa sponsorship | €500/mo | 10 Jan | 30 Dec |
+| **Dcycle** | [SDR Intern (Spanish Market)](https://joinippo.com/listing/sdr-intern-spanish-market-dcycle-390822) | Madrid |  | €800/mo |  | 30 Dec |
+| **Kintai Digital S.L.** | [Sales Development Representative - Prácticas](https://joinippo.com/listing/sales-development-representative-practicas-kintai-digital-s-l-912299) | Barcelona |  |  |  | 30 Dec |
+| **Fives** | [Stagiaire Assistant Commercial (H/F)](https://joinippo.com/listing/stagiaire-assistant-commercial-h-f-fives-357ad4) | Valladolid |  |  |  | 24 Dec |
+| **Nestlé** | [Spain Youth \| Internship Sales - February/March 2027](https://joinippo.com/listing/spain-youth-internship-sales-february-march-2027-nestle-d2ec74) | Esplugues de Llobregat |  |  |  | 24 Dec |
+| **Meliá Hotels International** | [Sales Trainee South Spain](https://joinippo.com/listing/sales-trainee-south-spain-melia-hotels-international-26b27a) | Marbella |  |  | 1 Jan | 24 Dec |
+
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [32 internships](https://joinippo.com/es/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [31 internships](https://joinippo.com/es/fields/retail_fmcg_hospitality/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -624,29 +629,16 @@ Open now on ippo: [32 internships](https://joinippo.com/es/fields/retail_fmcg_ho
 | **Belmond** | [Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca)](https://joinippo.com/listing/spa-receptionist-and-quality-intern-la-residencia-a-belmond-belmond-6ef5cd) | Deià | 21 Dec |
 | **Belmond** | [Receptionist Intern - La Residencia, a Belmond Hotel (Mallorca)](https://joinippo.com/listing/receptionist-intern-la-residencia-a-belmond-hotel-mallorca-belmond-60695f) | Deià | 21 Dec |
 
-### Sales
-
-Open now on ippo: [1 summer internship](https://joinippo.com/es/fields/sales_business_development/summer_internship), [30 internships](https://joinippo.com/es/fields/sales_business_development/internship).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Hilton** | [Hilton Worldwide Sales Internship](https://joinippo.com/listing/hilton-worldwide-sales-internship-madrid-hilton-df18e3) | Madrid | €500/mo | 10 Jan | 30 Dec |
-| **Dcycle** | [SDR Intern (Spanish Market)](https://joinippo.com/listing/sdr-intern-spanish-market-dcycle-390822) | Madrid | €800/mo |  | 30 Dec |
-| **Kintai Digital S.L.** | [Sales Development Representative - Prácticas](https://joinippo.com/listing/sales-development-representative-practicas-kintai-digital-s-l-912299) | Barcelona |  |  | 30 Dec |
-| **Fives** | [Stagiaire Assistant Commercial (H/F)](https://joinippo.com/listing/stagiaire-assistant-commercial-h-f-fives-357ad4) | Valladolid |  |  | 24 Dec |
-| **Nestlé** | [Spain Youth \| Internship Sales - February/March 2027](https://joinippo.com/listing/spain-youth-internship-sales-february-march-2027-nestle-d2ec74) | Esplugues de Llobregat |  |  | 24 Dec |
-| **Meliá Hotels International** | [Sales Trainee South Spain](https://joinippo.com/listing/sales-trainee-south-spain-melia-hotels-international-26b27a) | Marbella |  | 1 Jan | 24 Dec |
-
 ### Accounting & finance
 
-Open now on ippo: [25 internships](https://joinippo.com/es/fields/accounting_finance/internship), [1 placement year](https://joinippo.com/es/fields/accounting_finance/placement_year).
+Open now on ippo: [22 internships](https://joinippo.com/es/fields/accounting_finance/internship), [1 placement year](https://joinippo.com/es/fields/accounting_finance/placement_year).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Sprinter** | [Programa de prácticas - Finances](https://joinippo.com/listing/programa-de-practicas-finances-sprinter-3d1527) | Alicante |  | 31 Dec |
-| **Idealista** | [Administrative Accountant (internship)](https://joinippo.com/listing/administrative-accountant-internship-idealista-4ebbf3) | Madrid |  | 30 Dec |
+| **idealista** | [Administrative Accountant (internship)](https://joinippo.com/listing/administrative-accountant-internship-idealista-4ebbf3) | Madrid |  | 30 Dec |
 | **Deloitte** | [Glow Up \| Prácticas Audit&Assurance San Sebastián 2027](https://joinippo.com/listing/glow-up-practicas-audit-and-assurance-san-sebastian-2027-deloitte-675d3f) | San Sebastian | 1 Mar | 24 Dec |
-| **Deloitte** | [Glow Up \| Prácticas Audit&Assurance Las Palmas Enero 2027](https://joinippo.com/listing/glow-up-practicas-audit-and-assurance-las-palmas-enero-2027-deloitte-effa6a) | Las Palmas | 31 Dec | 24 Dec |
+| **Deloitte** | [Glow Up \| Prácticas HR & Payroll (BPS)](https://joinippo.com/listing/glow-up-practicas-hr-and-payroll-bps-oviedo-deloitte-55624b) | Oviedo | 31 May | 24 Dec |
 | **KPMG** | [Prácticas Graduate Program Corporate Tax Services Palma - Septiembre 2027](https://joinippo.com/listing/practicas-graduate-program-corporate-tax-services-palma-sept-kpmg-82fa99) | Palma de Mallorca | 31 Mar | 24 Dec |
 | **bioMérieux** | [VIE - Junior Controller 12 Months](https://joinippo.com/listing/vie-junior-controller-12-months-madrid-spain-biomerieux-ab1099) | Madrid |  | 24 Dec |
 
@@ -708,8 +700,8 @@ Open now on ippo: [11 internships](https://joinippo.com/es/fields/media_journali
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **TransPerfect** | [Video Editing & Production Internship](https://joinippo.com/listing/video-editing-and-production-internship-transperfect-e4afa7) | Barcelona | 30 Dec |
 | **INNOCV Solutions S.L.U.** | [Video Strategist Internship](https://joinippo.com/listing/video-strategist-internship-madrid-innocv-solutions-s-l-u-82d0ab) | Madrid | 30 Dec |
+| **TransPerfect** | [Video Editing & Production Internship](https://joinippo.com/listing/video-editing-and-production-internship-transperfect-dee143) | Barcelona | 21 Dec |
 
 ### Banking & investment
 
@@ -752,8 +744,8 @@ Open now on ippo: [4 internships](https://joinippo.com/es/fields/creative_arts_d
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **TransPerfect** | [Internship in Motion Design](https://joinippo.com/listing/internship-in-motion-design-transperfect-ebf00c) | Barcelona | 30 Dec |
 | **Amazon** | [UX Researcher Intern](https://joinippo.com/listing/ux-researcher-intern-amazon-82fee3) | Madrid | 21 Dec |
+| **TransPerfect** | [Internship in Motion Design](https://joinippo.com/listing/internship-in-motion-design-transperfect-dd0362) | Barcelona | 21 Dec |
 
 ### Cyber security
 

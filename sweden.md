@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Sweden 2027, in most fields
 
-**788 jobs for the first few years of a career are open in Sweden on [ippo](https://joinippo.com/se)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**826 jobs for the first few years of a career are open in Sweden on [ippo](https://joinippo.com/se)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
@@ -8,43 +8,42 @@
 
 ## Good to know
 
-- [Remote entry-level jobs in Sweden](https://joinippo.com/se/remote-jobs): 42 remote jobs for the first years of a career are open in Sweden on ippo, at 23 employers. 3 are for students and graduates, and 39 are for people with 1 to 5 years of experience. 1 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 28% are hybrid.
-- [First jobs and internships in Sweden where English is enough](https://joinippo.com/se/jobs-for-english-speakers): English is enough for 293 of the 788 first jobs and internships open in Sweden on ippo (37%), at 126 employers. That means the ad is in English and doesn't ask for Swedish. Most of them are in Stockholm (161), Gothenburg (27) and Malmö (22).
-- [First jobs and internships in Stockholm where English is enough](https://joinippo.com/se/jobs-for-english-speakers/stockholm): English is enough for 161 of the 401 first jobs and internships open in Stockholm on ippo (40%), at 75 employers. That means the ad is in English and doesn't ask for Swedish. Across Sweden it is 37%.
+- [Remote entry-level jobs in Sweden](https://joinippo.com/se/remote-jobs): 48 remote jobs for the first years of a career are open in Sweden on ippo, at 28 employers. 3 are for students and graduates, and 45 are for people with 1 to 5 years of experience. 1 of those ask for one year at most. That is 6% of all first jobs and internships there, and another 28% are hybrid.
+- [First jobs and internships in Sweden where English is enough](https://joinippo.com/se/jobs-for-english-speakers): English is enough for 317 of the 826 first jobs and internships open in Sweden on ippo (38%), at 144 employers. That means the ad is in English and doesn't ask for Swedish. Most of them are in Stockholm (179), Gothenburg (27) and Malmö (25).
+- [First jobs and internships in Stockholm where English is enough](https://joinippo.com/se/jobs-for-english-speakers/stockholm): English is enough for 179 of the 433 first jobs and internships open in Stockholm on ippo (41%), at 87 employers. That means the ad is in English and doesn't ask for Swedish. Across Sweden it is 38%.
 
 ## Graduate and entry-level jobs
 
 ### Software & IT
 
-Open now on ippo: [24 entry-level jobs](https://joinippo.com/se/fields/technology_software/entry_level), [2 graduate programmes](https://joinippo.com/se/fields/technology_software/graduate_scheme).
+Open now on ippo: [23 entry-level jobs](https://joinippo.com/se/fields/technology_software/entry_level), [2 graduate programmes](https://joinippo.com/se/fields/technology_software/graduate_scheme).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Arm** | [Graduate Software Engineer – System Test Graphics](https://joinippo.com/listing/graduate-software-engineer-system-test-graphics-arm-e00401) | Lund | SEK 555k/yr |  | 31 Dec |
-| **Seb** | [SEB Tech Trainee Programme 2027-28: Solution Developer - Payments](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-solution-developer-paymen-seb-c4b707) | Stockholm |  | 10 Jan | 31 Dec |
-| **Seb** | [SEB Tech Trainee Programme 2027-28: Solution Developer - IT Asset Management](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-solution-developer-it-ass-seb-610bec) | Stockholm |  | 10 Jan | 31 Dec |
-| **Nexi** | [Nexi Graduate Program - IT Engineering](https://joinippo.com/listing/nexi-graduate-program-it-engineering-sweden-nexi-9cebaa) | Across Sweden |  |  | 30 Dec |
-| **Nexer Group** | [Junior Onsite-Support](https://joinippo.com/listing/junior-onsite-support-nexer-group-2c435f) | Linköping |  |  | 30 Dec |
-| **Incluso** | [Junior Chemical Engineer](https://joinippo.com/listing/junior-chemical-engineer-incluso-739bc7) | Lund |  |  | 30 Dec |
-| **GKN Aerospace** | [Global Graduate Program IT](https://joinippo.com/listing/global-graduate-program-it-gkn-aerospace-f7ba4c) | Trollhättan |  | 18 Feb | 30 Dec |
-| **Scania** | [Young Potential Trainee Program - Engineer The Future Of Transport](https://joinippo.com/listing/young-potential-trainee-program-engineer-the-future-of-trans-scania-cc019f) | Södertälje |  | 6 Jan | 30 Dec |
-| **Scania** | [Young Potential Trainee Program - IT, TECH and Digitalisation](https://joinippo.com/listing/young-potential-trainee-program-it-tech-and-digitalisation-scania-b24c53) | Södertälje |  | 6 Jan | 30 Dec |
-| **Metria** | [Är du IT-student? Connecta med oss!](https://joinippo.com/listing/ar-du-it-student-connecta-med-oss-metria-e8baeb) | Luleå, Umeå |  |  | 30 Dec |
-| **BankID** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-bankid-78b5ab) | Malmö |  |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Arm** | [Graduate Software Engineer – System Test Graphics](https://joinippo.com/listing/graduate-software-engineer-system-test-graphics-arm-e00401) | Lund | Sponsors visas | SEK 555k/yr |  | 31 Dec |
+| **SEB** | [SEB Tech Trainee Programme 2027-28: Solution Developer - Payments](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-solution-developer-paymen-seb-c4b707) | Stockholm |  |  | 10 Jan | 31 Dec |
+| **SEB** | [SEB Tech Trainee Programme 2027-28: Solution Developer - IT Asset Management](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-solution-developer-it-ass-seb-610bec) | Stockholm |  |  | 10 Jan | 31 Dec |
+| **Nexi** | [Nexi Graduate Program - IT Engineering](https://joinippo.com/listing/nexi-graduate-program-it-engineering-sweden-nexi-9cebaa) | Across Sweden |  |  |  | 30 Dec |
+| **Nexer Group** | [Junior Onsite-Support](https://joinippo.com/listing/junior-onsite-support-nexer-group-2c435f) | Linköping |  |  |  | 30 Dec |
+| **GKN Aerospace** | [Global Graduate Program IT](https://joinippo.com/listing/global-graduate-program-it-gkn-aerospace-f7ba4c) | Trollhättan |  |  | 18 Feb | 30 Dec |
+| **Scania** | [Young Potential Trainee Program - Engineer The Future Of Transport](https://joinippo.com/listing/young-potential-trainee-program-engineer-the-future-of-trans-scania-cc019f) | Södertälje |  |  | 6 Jan | 30 Dec |
+| **Scania** | [Young Potential Trainee Program - IT, TECH and Digitalisation](https://joinippo.com/listing/young-potential-trainee-program-it-tech-and-digitalisation-scania-b24c53) | Södertälje |  |  | 6 Jan | 30 Dec |
+| **Metria** | [Är du IT-student? Connecta med oss!](https://joinippo.com/listing/ar-du-it-student-connecta-med-oss-metria-e8baeb) | Luleå, Umeå |  |  |  | 30 Dec |
+| **BankID** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-bankid-78b5ab) | Malmö |  |  |  | 30 Dec |
 
 ### Data & AI
 
 Open now on ippo: [15 entry-level jobs](https://joinippo.com/se/fields/data_analytics_ai/entry_level).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Arm** | [Graduate ML Software Engineer](https://joinippo.com/listing/graduate-ml-software-engineer-arm-3ae6d0) | Lund | SEK 555k/yr |  | 31 Dec |
-| **Arm** | [Graduate Machine Learning Engineer - Central Technology](https://joinippo.com/listing/graduate-machine-learning-engineer-central-technology-arm-8de3e3) | Lund | SEK 555k/yr |  | 31 Dec |
-| **Seb** | [SEB Tech Trainee Programme 2027-28: Site Reliability Engineer – Data & AI Platform](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-site-reliability-engineer-seb-72610c) | Stockholm |  | 10 Jan | 31 Dec |
-| **Seb** | [SEB Tech Trainee Programme 2027-28: Platform Engineer – AI](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-platform-engineer-ai-seb-seb-cf10c4) | Stockholm |  | 10 Jan | 31 Dec |
-| **Combine** | [Junior analytisk ingenjör elektro/ data/ mekatronik/ fysik](https://joinippo.com/listing/junior-analytisk-ingenjor-elektro-data-mekatronik-fysik-combine-b57836) | Gothenburg |  |  | 30 Dec |
-| **Justera Group** | [Junior Creative AI Operator / Developer](https://joinippo.com/listing/junior-creative-ai-operator-developer-justera-group-c54943) | Gothenburg |  |  | 30 Dec |
-| **Welo Global** | [Entry-Level AI Data Rater - Swedish](https://joinippo.com/listing/entry-level-ai-data-rater-swedish-sweden-welo-global-ffe4b5) | Across Sweden | US$10/hr |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Arm** | [Graduate ML Software Engineer](https://joinippo.com/listing/graduate-ml-software-engineer-arm-3ae6d0) | Lund | Sponsors visas | SEK 555k/yr |  | 31 Dec |
+| **Arm** | [Graduate Machine Learning Engineer - Central Technology](https://joinippo.com/listing/graduate-machine-learning-engineer-central-technology-arm-8de3e3) | Lund | Sponsors visas | SEK 555k/yr |  | 31 Dec |
+| **SEB** | [SEB Tech Trainee Programme 2027-28: Site Reliability Engineer – Data & AI Platform](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-site-reliability-engineer-seb-72610c) | Stockholm |  |  | 10 Jan | 31 Dec |
+| **SEB** | [SEB Tech Trainee Programme 2027-28: Platform Engineer – AI](https://joinippo.com/listing/seb-tech-trainee-programme-2027-28-platform-engineer-ai-seb-seb-cf10c4) | Stockholm |  |  | 10 Jan | 31 Dec |
+| **Combine** | [Junior analytisk ingenjör elektro/ data/ mekatronik/ fysik](https://joinippo.com/listing/junior-analytisk-ingenjor-elektro-data-mekatronik-fysik-combine-b57836) | Gothenburg |  |  |  | 30 Dec |
+| **Justera Group** | [Junior Creative AI Operator / Developer](https://joinippo.com/listing/junior-creative-ai-operator-developer-justera-group-c54943) | Gothenburg |  |  |  | 30 Dec |
+| **Welo Global** | [Entry-Level AI Data Rater - Swedish](https://joinippo.com/listing/entry-level-ai-data-rater-swedish-sweden-welo-global-ffe4b5) | Across Sweden |  | US$10/hr |  | 30 Dec |
 
 ### Sales
 
@@ -64,16 +63,16 @@ Open now on ippo: [11 entry-level jobs](https://joinippo.com/se/fields/sales_bus
 
 ### Engineering
 
-Open now on ippo: [8 entry-level jobs](https://joinippo.com/se/fields/engineering/entry_level).
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/se/fields/engineering/entry_level).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Arm** | [Graduate GPU Hardware Verification Engineer](https://joinippo.com/listing/graduate-gpu-hardware-verification-engineer-arm-5f7116) | Lund | SEK 545k–SEK 555k/yr |  | 31 Dec |
-| **Knightec Group Sweden** | [Junior Mekanikkonstruktör](https://joinippo.com/listing/junior-mekanikkonstruktor-knightec-group-sweden-e3e19f) | Across Sweden |  |  | 30 Dec |
-| **Silex** | [Junior MEMS Test Engineer – Photonics](https://joinippo.com/listing/junior-mems-test-engineer-photonics-silex-884249) | Järfälla |  |  | 30 Dec |
-| **Oak Consulting** | [Junior Test Engineer - Stoneridge](https://joinippo.com/listing/junior-test-engineer-stoneridge-oak-consulting-651853) | Örebro |  |  | 30 Dec |
-| **ManoMotion** | [Junior Embedded System Engineer](https://joinippo.com/listing/junior-embedded-system-engineer-manomotion-f275a3) | Stockholm |  |  | 30 Dec |
-| **Chalmers Industriteknik** | [Junior Robotics & Automation Engineer](https://joinippo.com/listing/junior-robotics-and-automation-engineer-chalmers-industriteknik-5e7893) | Gothenburg |  | 3 Jan | 30 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Arm** | [Graduate GPU Hardware Verification Engineer](https://joinippo.com/listing/graduate-gpu-hardware-verification-engineer-arm-5f7116) | Lund | Sponsors visas | SEK 545k–SEK 555k/yr |  | 31 Dec |
+| **Knightec Group Sweden** | [Junior Mekanikkonstruktör](https://joinippo.com/listing/junior-mekanikkonstruktor-knightec-group-sweden-e3e19f) | Örnsköldsvik |  |  |  | 30 Dec |
+| **Silex** | [Junior MEMS Test Engineer – Photonics](https://joinippo.com/listing/junior-mems-test-engineer-photonics-silex-884249) | Järfälla |  |  |  | 30 Dec |
+| **Oak Consulting** | [Junior Test Engineer - Stoneridge](https://joinippo.com/listing/junior-test-engineer-stoneridge-oak-consulting-651853) | Örebro |  |  |  | 30 Dec |
+| **ManoMotion** | [Junior Embedded System Engineer](https://joinippo.com/listing/junior-embedded-system-engineer-manomotion-f275a3) | Stockholm |  |  |  | 30 Dec |
+| **Chalmers Industriteknik** | [Junior Robotics & Automation Engineer](https://joinippo.com/listing/junior-robotics-and-automation-engineer-chalmers-industriteknik-5e7893) | Gothenburg |  |  | 3 Jan | 30 Dec |
 
 ### Operations & supply chain
 
@@ -88,14 +87,13 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/se/fields/operations
 
 ### Banking & investment
 
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/se/fields/banking_investment/entry_level), [2 graduate programmes](https://joinippo.com/se/fields/banking_investment/graduate_scheme).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/se/fields/banking_investment/entry_level), [2 graduate programmes](https://joinippo.com/se/fields/banking_investment/graduate_scheme).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Seb** | [Junior Commodity Sales, FICC Markets](https://joinippo.com/listing/junior-commodity-sales-ficc-markets-seb-stockholm-seb-a347d8) | Stockholm |  |  | 31 Dec |
-| **Citi** | [Banking, Commercial Banking, Full Time Analyst, Stockholm - Sweden 2027](https://joinippo.com/listing/banking-commercial-banking-full-time-analyst-stockholm-swede-citi-6effbe) | Stockholm | SEK 700k–SEK 900k/yr |  | 30 Dec |
-| **Citi** | [Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027](https://joinippo.com/listing/banking-investment-banking-full-time-analyst-stockholm-swede-citi-256a39) | Stockholm | SEK 940k–SEK 1.2M/yr |  | 30 Dec |
-| **Nordea** | [Associate Credit Analyst](https://joinippo.com/listing/associate-credit-analyst-nordea-7c796d) | Malmö |  | 31 Dec | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **SEB** | [Junior Commodity Sales, FICC Markets](https://joinippo.com/listing/junior-commodity-sales-ficc-markets-seb-stockholm-seb-a347d8) | Stockholm |  | 31 Dec |
+| **Citi** | [Banking, Commercial Banking, Full Time Analyst, Stockholm - Sweden 2027](https://joinippo.com/listing/banking-commercial-banking-full-time-analyst-stockholm-swede-citi-6effbe) | Stockholm | SEK 700k–SEK 900k/yr | 30 Dec |
+| **Citi** | [Banking, Investment Banking, Full Time Analyst, Stockholm – Sweden 2027](https://joinippo.com/listing/banking-investment-banking-full-time-analyst-stockholm-swede-citi-256a39) | Stockholm | SEK 940k–SEK 1.2M/yr | 30 Dec |
 
 ### Accounting & finance
 
@@ -106,15 +104,6 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/se/fields/accounting
 | **Nordic Investin Group** | [Junior Accountant Vendor Ledger](https://joinippo.com/listing/junior-accountant-vendor-ledger-nordic-investin-group-1c21b0) | Gothenburg | 30 Dec |
 | **Delita Advise** | [Junior Accountant till växande bolag i Malmö](https://joinippo.com/listing/junior-accountant-till-vaxande-bolag-i-malmo-delita-advise-7f8fd7) | Malmö | 30 Dec |
 
-### HR & recruitment
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/se/fields/hr_recruitment/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Bonliva** | [Säljorienterad Junior Bemanningsansvarig till Bonliva](https://joinippo.com/listing/saljorienterad-junior-bemanningsansvarig-till-bonliva-bonliva-c4d5ca) | Stockholm | 30 Dec |
-| **Frödinge Mejeri AB** | [Junior HR-generalist till Frödinge Mejeri](https://joinippo.com/listing/junior-hr-generalist-till-frodinge-mejeri-frodinge-mejeri-ab-9c9cbf) | Across Sweden | 30 Dec |
-
 ### Marketing & PR
 
 Open now on ippo: [2 entry-level jobs](https://joinippo.com/se/fields/marketing_advertising_pr/entry_level).
@@ -124,13 +113,21 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/se/fields/marketing_
 | **Mecenat** | [Extrajobb för student \| Content Creator till Mecenat 🎬](https://joinippo.com/listing/extrajobb-for-student-content-creator-till-mecenat-mecenat-f6656f) | Gothenburg | 30 Dec |
 | **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-90a959) | Stockholm, Gothenburg +1 more | 30 Dec |
 
+### HR & recruitment
+
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/se/fields/hr_recruitment/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Frödinge Mejeri AB** | [Junior HR-generalist till Frödinge Mejeri](https://joinippo.com/listing/junior-hr-generalist-till-frodinge-mejeri-frodinge-mejeri-ab-9c9cbf) | Vimmerby | 30 Dec |
+
 ### Construction & property
 
 Open now on ippo: [2 entry-level jobs](https://joinippo.com/se/fields/construction_property/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Svevia** | [Trainee Platschef](https://joinippo.com/listing/trainee-platschef-svevia-aa92ed) | Across Sweden | 30 Dec |
+| **Svevia** | [Trainee Platschef](https://joinippo.com/listing/trainee-platschef-svevia-aa92ed) | Aneby | 30 Dec |
 
 ### Law
 
@@ -155,7 +152,7 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/se/fields/science_res
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Svevia** | [Trainee Laboratorie-ingenjör](https://joinippo.com/listing/trainee-laboratorie-ingenjor-svevia-a237a0) | Across Sweden | 30 Dec |
+| **Svevia** | [Trainee Laboratorie-ingenjör](https://joinippo.com/listing/trainee-laboratorie-ingenjor-svevia-a237a0) | Hässleholm | 30 Dec |
 
 ### Consulting
 
@@ -177,81 +174,94 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/se/fields/insurance_a
 
 ### Software & IT
 
-Open now on ippo: [197 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/technology_software).
+Open now on ippo: [211 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/technology_software).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Amazon** | [Data Center Technician, DCC Communities](https://joinippo.com/listing/data-center-technician-dcc-communities-amazon-53a973) | Västerås, Eskilstuna +1 more |  | 31 Dec |
-| **Amazon** | [Elektromekanisk Tekniker, DCEO](https://joinippo.com/listing/elektromekanisk-tekniker-dceo-amazon-ec0431) | Västerås |  | 31 Dec |
-| **Nynas** | [Inspection Engineer](https://joinippo.com/listing/inspection-engineer-nynas-cc5785) | Nynäshamn | 5 Jan | 31 Dec |
-| **WSP** | [Projektörer och Teknikansvariga inom Gata/Mark](https://joinippo.com/listing/projektorer-och-teknikansvariga-inom-gata-mark-wsp-fe632c) | Skelleftea, Umeå |  | 31 Dec |
-| **Seb** | [Data Engineer to Customer & Offering Insights team](https://joinippo.com/listing/data-engineer-to-customer-and-offering-insights-team-seb-sol-seb-66437b) | Solna |  | 31 Dec |
-| **Seb** | [Cloud developer to Customer & Offering Insights team](https://joinippo.com/listing/cloud-developer-to-customer-and-offering-insights-team-seb-s-seb-ad789a) | Solna |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Nordnet** | [Cloud Engineer](https://joinippo.com/listing/cloud-engineer-nordnet-43e412) | Stockholm | 1 Jan |
+| **Nordic Air Defence** | [Software Industrialisation Engineer - Production Test & Software](https://joinippo.com/listing/software-industrialisation-engineer-production-test-and-soft-nordic-air-defence-4b5b95) | Stockholm | 1 Jan |
+| **Nobina Group** | [Security Operations Engineer](https://joinippo.com/listing/security-operations-engineer-nobina-group-4c114b) | Stockholm | 1 Jan |
+| **Newground** | [Managementkonsult med fokus på förändringsledning inom affärs-, tech- och HR-transformation](https://joinippo.com/listing/managementkonsult-med-fokus-pa-forandringsledning-inom-affar-newground-8501a1) | Stockholm | 1 Jan |
+| **Mynt** | [DevOps Engineer](https://joinippo.com/listing/devops-engineer-mynt-b424e4) | Stockholm | 1 Jan |
+| **Mynt** | [Commercial Manager - Platform](https://joinippo.com/listing/commercial-manager-platform-mynt-ec411c) | Stockholm | 1 Jan |
 
 ### Sales
 
-Open now on ippo: [110 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/sales_business_development).
+Open now on ippo: [126 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/sales_business_development).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Uber** | [Account Executive, SMB, Uber Eats](https://joinippo.com/listing/account-executive-smb-uber-eats-sweden-uber-80d60f) | Stockholm |  | 31 Dec |
-| **Yubico** | [BDR (German speaking)](https://joinippo.com/listing/bdr-german-speaking-yubico-996221) | Stockholm |  | 31 Dec |
-| **Chainguard** | [Business Development Representative - Nordics](https://joinippo.com/listing/business-development-representative-nordics-chainguard-c84616) | Across Sweden |  | 31 Dec |
-| **Cisco** | [Virtual Sales Account Executive (Danish speaker) - Stockolm Based - Splunk](https://joinippo.com/listing/virtual-sales-account-executive-danish-speaker-stockolm-base-cisco-694027) | Stockholm |  | 31 Dec |
-| **American Express** | [Customer Care Professional - Finnish & Swedish speaking](https://joinippo.com/listing/customer-care-professional-finnish-and-swedish-speaking-american-express-615a5c) | Stockholm | 6 Jan | 31 Dec |
-| **The Shelf** | [Account Manager (EU)](https://joinippo.com/listing/account-manager-eu-the-shelf-e165dd) | Across Sweden |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Nordnet** | [Sales Manager](https://joinippo.com/listing/sales-manager-nordnet-918f18) | Stockholm | 1 Jan |
+| **Mynt** | [Enterprise Account Executive](https://joinippo.com/listing/enterprise-account-executive-sweden-mynt-455a78) | Stockholm | 1 Jan |
+| **Mynt** | [Sales Engineer](https://joinippo.com/listing/sales-engineer-mynt-a2e516) | Stockholm | 1 Jan |
+| **Telnyx** | [Founding Account Executive, Nordics](https://joinippo.com/listing/founding-account-executive-nordics-telnyx-689788) | Stockholm | 1 Jan |
+| **Referral Board** | [Partner Account Manager](https://joinippo.com/listing/partner-account-manager-referral-board-65a361) | Stockholm | 1 Jan |
+| **Payhawk** | [Founding Partnerships Manager](https://joinippo.com/listing/founding-partnerships-manager-payhawk-ef68a9) | Stockholm | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [109 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/operations_supply_chain).
+Open now on ippo: [110 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Nordnet** | [Credit Operations Manager](https://joinippo.com/listing/credit-operations-manager-nordnet-bb254c) | Stockholm |  | 1 Jan |
 | **WSP** | [Uppdragsingenjör VA Process](https://joinippo.com/listing/uppdragsingenjor-va-process-wsp-4a709f) | Stockholm, Gothenburg +4 more |  | 31 Dec |
 | **EdgeConneX** | [Datacenter Customer Project Manager - Nordics](https://joinippo.com/listing/datacenter-customer-project-manager-nordics-edgeconnex-21e750) | Stockholm |  | 31 Dec |
 | **Cummins** | [People Support Administrator](https://joinippo.com/listing/people-support-administrator-cummins-6ed356) | Stockholm |  | 31 Dec |
 | **WSP** | [MTO-specialist till WSP](https://joinippo.com/listing/mto-specialist-till-wsp-wsp-7add33) | Stockholm |  | 31 Dec |
 | **Sherwin-Williams** | [Inköpare (m/f/d)](https://joinippo.com/listing/inkopare-m-f-d-sherwin-williams-f0ccd1) | Jönköping | SEK 32k–SEK 39k/mo | 31 Dec |
-| **Seb** | [Shape the Future as a Business Analyst at SEB Life & Pension \| Stockholm](https://joinippo.com/listing/shape-the-future-as-a-business-analyst-at-seb-life-and-pensi-seb-ce3184) | Solna |  | 31 Dec |
 
 ### Engineering
 
-Open now on ippo: [79 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/engineering).
+Open now on ippo: [80 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/engineering).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Nobina Group** | [Ta nästa steg som mekaniker hos Nobina i Malmö](https://joinippo.com/listing/ta-nasta-steg-som-mekaniker-hos-nobina-i-malmo-nobina-group-b76ee7) | Malmö |  | 1 Jan |
+| **Nordic Air Defence** | [Electronics & Embedded Systems Engineer](https://joinippo.com/listing/electronics-and-embedded-systems-engineer-nordic-air-defence-b257e5) | Stockholm |  | 1 Jan |
 | **Amazon** | [Data Center Engineering Technician, DCEO](https://joinippo.com/listing/data-center-engineering-technician-dceo-amazon-64c885) | Katrineholm, Västerås |  | 31 Dec |
 | **Amazon** | [Engineering Operations Technician , Data Center](https://joinippo.com/listing/engineering-operations-technician-data-center-amazon-02a418) | Eskilstuna |  | 31 Dec |
 | **Nynas** | [Maintenance Reliability Manager](https://joinippo.com/listing/maintenance-reliability-manager-nynas-8536c4) | Nynäshamn | 2 Jan | 31 Dec |
 | **Fortive** | [Field Service Engineer](https://joinippo.com/listing/field-service-engineer-fortive-ee8fb4) | Across Sweden |  | 31 Dec |
-| **Vertiv** | [Cooling Technician / kyltekniker / Customer Engineer - Thermal](https://joinippo.com/listing/cooling-technician-kyltekniker-customer-engineer-thermal-vertiv-358955) | Stockholm |  | 31 Dec |
-| **McDermott** | [Structural Field Engineer](https://joinippo.com/listing/structural-field-engineer-mcdermott-70b209) | Boden |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [63 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/data_analytics_ai).
+Open now on ippo: [67 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Newground** | [Management Consultant - AI Strategy & Transformation](https://joinippo.com/listing/management-consultant-ai-strategy-and-transformation-newground-c844ce) | Stockholm | 1 Jan |
+| **Betsson Group** | [AI Engineer](https://joinippo.com/listing/ai-engineer-betsson-group-a52227) | Stockholm | 1 Jan |
+| **Redpine** | [Applied AI Engineer](https://joinippo.com/listing/applied-ai-engineer-redpine-4e3327) | Stockholm | 1 Jan |
+| **LeoVegas Group** | [BI Engineer](https://joinippo.com/listing/bi-engineer-leovegas-group-88f716) | Stockholm | 1 Jan |
 | **Amazon** | [Specialist Solutions Architect Databases, AGS-EMEA-Europe North](https://joinippo.com/listing/specialist-solutions-architect-databases-ags-emea-europe-nor-amazon-bd0696) | Stockholm | 31 Dec |
 | **WSP** | [Digital projekthanterare / Datasamordnare inom förvaltning – För Trafikverksuppdrag Stockholm](https://joinippo.com/listing/digital-projekthanterare-datasamordnare-inom-forvaltning-for-wsp-36e3c5) | Stockholm | 31 Dec |
-| **OpenAI** | [Applied AI Architect, Cyber](https://joinippo.com/listing/applied-ai-architect-cyber-openai-498650) | Stockholm | 31 Dec |
-| **Wonderful** | [AI Enablement Engineer](https://joinippo.com/listing/ai-enablement-engineer-wonderful-c9b5c5) | Stockholm | 31 Dec |
-| **TechSeed** | [Data Engineer på det medarbetarägda konsultbolaget!](https://joinippo.com/listing/data-engineer-pa-det-medarbetaragda-konsultbolaget-techseed-b6bb37) | Karlstad | 30 Dec |
-| **TechSeed** | [Data Engineer](https://joinippo.com/listing/data-engineer-techseed-4ab9b8) | Gothenburg | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/marketing_advertising_pr).
+Open now on ippo: [41 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **NOOS Sweden AB** | [Performance Marketing Consultant](https://joinippo.com/listing/performance-marketing-consultant-noos-sweden-ab-78205f) | Helsingborg, Borås +1 more | 1 Jan |
+| **Grafana Labs** | [Product Marketing Operations Manager \| Remote](https://joinippo.com/listing/product-marketing-operations-manager-sweden-remote-grafana-labs-70bded) | Across Sweden | 1 Jan |
 | **EdgeConneX** | [Community Engagement & Marketing Manager Nordics](https://joinippo.com/listing/community-engagement-and-marketing-manager-nordics-edgeconnex-576b36) | Stockholm | 31 Dec |
 | **Sweed Beauty** | [Performance Marketing Specialist](https://joinippo.com/listing/performance-marketing-specialist-sweed-beauty-47d81e) | Stockholm | 30 Dec |
 | **Sweed Beauty** | [Social Media & Content Manager](https://joinippo.com/listing/social-media-and-content-manager-sweed-beauty-043f7b) | Stockholm | 30 Dec |
 | **Movestic** | [Marketing manager till Movestic (föräldravikariat)](https://joinippo.com/listing/marketing-manager-till-movestic-foraldravikariat-movestic-ab797c) | Stockholm | 30 Dec |
-| **MM Sports** | [Performance Marketing Specialist](https://joinippo.com/listing/performance-marketing-specialist-mm-sports-9114fb) | Across Sweden | 30 Dec |
-| **Minnovation International AB** | [Marketing Specialist](https://joinippo.com/listing/marketing-specialist-minnovation-international-ab-79e70d) | Stockholm | 30 Dec |
+
+### Law
+
+Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/law).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Nordic Netmedia & Sales AB** | [Familjejurist inom familjerätt och arvsrätt sökes!](https://joinippo.com/listing/familjejurist-inom-familjeratt-och-arvsratt-sokes-nordic-netmedia-and-sales-ab-c1e50e) | Across Sweden |  | 1 Jan |
+| **Epidemic Sound** | [Legal Counsel - Privacy & Product](https://joinippo.com/listing/legal-counsel-privacy-and-product-epidemic-sound-64bec7) | Stockholm | No visa sponsorship | 1 Jan |
+| **Epidemic Sound** | [Legal Counsel - Corporate](https://joinippo.com/listing/legal-counsel-corporate-epidemic-sound-b09ea3) | Stockholm | No visa sponsorship | 1 Jan |
+| **Amazon** | [Legal Counsel, AWS Legal](https://joinippo.com/listing/legal-counsel-aws-legal-amazon-db60ea) | Stockholm |  | 31 Dec |
+| **Harvey** | [Legal Engineer](https://joinippo.com/listing/legal-engineer-harvey-99eee3) | Stockholm | No visa sponsorship | 31 Dec |
+| **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-5b9652) | Stockholm |  | 31 Dec |
 
 ### Accounting & finance
 
@@ -259,64 +269,51 @@ Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Nordnet** | [Customer Due Diligence Analyst](https://joinippo.com/listing/customer-due-diligence-analyst-nordnet-4edf24) | Stockholm |  | 1 Jan |
+| **LeoVegas Group** | [Finance Systems Manager](https://joinippo.com/listing/finance-systems-manager-leovegas-group-fd53b4) | Stockholm |  | 1 Jan |
 | **Dun & Bradstreet** | [Commercial Finance Analyst (R-20367)](https://joinippo.com/listing/commercial-finance-analyst-r-20367-dun-and-bradstreet-cbf49b) | Stockholm |  | 31 Dec |
 | **Electrolux Professional** | [Group Financial Analyst](https://joinippo.com/listing/group-financial-analyst-electrolux-professional-d4b4c6) | Stockholm | 6 Jan | 31 Dec |
 | **Validio** | [Finance Operations Manager](https://joinippo.com/listing/finance-operations-manager-validio-e78e6c) | Stockholm |  | 31 Dec |
 | **Polestar** | [Controller \| Procurement & Design](https://joinippo.com/listing/controller-procurement-and-design-polestar-f56288) | Gothenburg |  | 30 Dec |
-| **Intertek** | [Revisionsledare / CBAM-verifierare (underleverantör) till Intertek](https://joinippo.com/listing/revisionsledare-cbam-verifierare-underleverantor-till-intert-intertek-54838d) | Kista |  | 30 Dec |
-| **Intertek** | [Revisionsledare Skog, FSC och PEFC till Intertek](https://joinippo.com/listing/revisionsledare-skog-fsc-och-pefc-till-intertek-intertek-6a555b) | Kista |  | 30 Dec |
 
-### Law
+### Consulting
 
-Open now on ippo: [30 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/law).
+Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Legal Counsel, AWS Legal](https://joinippo.com/listing/legal-counsel-aws-legal-amazon-db60ea) | Stockholm | 31 Dec |
-| **Harvey** | [Legal Engineer](https://joinippo.com/listing/legal-engineer-harvey-99eee3) | Stockholm | 31 Dec |
-| **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-5b9652) | Stockholm | 31 Dec |
-| **TFS HealthScience** | [Junior Legal Officer](https://joinippo.com/listing/junior-legal-officer-tfs-healthscience-d4ca43) | Lund | 30 Dec |
-| **TechSeed** | [Digital Compliance Consultant](https://joinippo.com/listing/digital-compliance-consultant-techseed-1bb983) | Gothenburg | 30 Dec |
-| **MKB Fastighets AB** | [Bolagsjurist](https://joinippo.com/listing/bolagsjurist-mkb-fastighets-ab-793ae8) | Malmö | 30 Dec |
+| **NOOS Sweden AB** | [Paid Performance Consultant](https://joinippo.com/listing/paid-performance-consultant-noos-sweden-ab-d775bb) | Borås | 1 Jan |
+| **Newground** | [Management Consultant](https://joinippo.com/listing/management-consultant-newground-b25e71) | Stockholm | 1 Jan |
+| **Newground** | [Management Consultant - Transformation Management](https://joinippo.com/listing/management-consultant-transformation-management-newground-40d495) | Stockholm | 1 Jan |
+| **Payhawk** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-payhawk-8eea54) | Stockholm | 1 Jan |
+| **Planhat** | [Manager, Deployment Strategy and Growth](https://joinippo.com/listing/manager-deployment-strategy-and-growth-planhat-6606f7) | Stockholm | 1 Jan |
+| **Planhat** | [Manager, Deployment Strategy and Growth (French-Speaking)](https://joinippo.com/listing/manager-deployment-strategy-and-growth-french-speaking-planhat-21fb01) | Stockholm | 1 Jan |
 
 ### Creative arts & design
 
-Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/creative_arts_design).
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Redpine** | [Brand & Product Designer](https://joinippo.com/listing/brand-and-product-designer-redpine-0695d3) | Stockholm | 1 Jan |
 | **Peak Performance** | [Design Specialist](https://joinippo.com/listing/design-specialist-peak-performance-490dbd) | Stockholm | 30 Dec |
 | **Kurppa Hosk** | [Creative Team](https://joinippo.com/listing/creative-team-kurppa-hosk-74e411) | Stockholm | 30 Dec |
 | **Justera Group** | [CMF Designer](https://joinippo.com/listing/cmf-designer-justera-group-8eb18f) | Gothenburg | 30 Dec |
 | **Hitta Jobbet** | [Företagssäljare B2B till NordDesign – Skåne eller Göteborg](https://joinippo.com/listing/foretagssaljare-b2b-till-norddesign-skane-eller-goteborg-hitta-jobbet-97ea25) | Gothenburg + Malmö and Skåne | 30 Dec |
 | **Infinity IT Consulting** | [UX Designer till globalt företag](https://joinippo.com/listing/ux-designer-till-globalt-foretag-infinity-it-consulting-61bc7d) | Örebro | 30 Dec |
-| **Framna** | [Product Designer](https://joinippo.com/listing/product-designer-framna-6cfb8f) | Gothenburg | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-57c506) | Across Sweden | 31 Dec |
-| **WTW** | [Rewards Solutions Consultant](https://joinippo.com/listing/rewards-solutions-consultant-wtw-1981d7) | Stockholm | 31 Dec |
-| **Seb** | [FICC Strategist to Strategy & Economic Research](https://joinippo.com/listing/ficc-strategist-to-strategy-and-economic-research-seb-stockh-seb-2acff4) | Stockholm | 31 Dec |
-| **Medius** | [Functional Consultant](https://joinippo.com/listing/functional-consultant-medius-710c68) | Gothenburg, Linköping +1 more | 30 Dec |
-| **Leyton** | [Technical Consultant((R&D Tax Credits)](https://joinippo.com/listing/technical-consultant-r-and-d-tax-credits-leyton-9ddf2f) | Stockholm | 30 Dec |
-| **KFX HR-partner** | [Lösningsarkitekt till Brejn Consulting](https://joinippo.com/listing/losningsarkitekt-till-brejn-consulting-kfx-hr-partner-131ed1) | Sundsvall | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/hr_recruitment).
+Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Amazon** | [HR Partner, AWS Builder Experience Team](https://joinippo.com/listing/hr-partner-aws-builder-experience-team-amazon-6337b5) | Stockholm | 31 Dec |
-| **Mindler** | [Psykolog Malmö](https://joinippo.com/listing/psykolog-malmo-mindler-ed6fe5) | Malmö, Stockholm | 30 Dec |
-| **Mälarhamnar** | [Junior HR Business Partner](https://joinippo.com/listing/junior-hr-business-partner-malarhamnar-a28fd2) | Västerås | 30 Dec |
-| **IPTOR** | [HR Business Partner Nordics](https://joinippo.com/listing/hr-business-partner-nordics-iptor-457b91) | Stockholm | 30 Dec |
+| **Mälarhamnar** | [Junior HR Business Partner](https://joinippo.com/listing/junior-hr-business-partner-malarhamnar-a28fd2) | Köping, Västerås | 30 Dec |
 | **Infinity IT Consulting** | [HR-konsult - Rekrytering](https://joinippo.com/listing/hr-konsult-rekrytering-infinity-it-consulting-3b1120) | Gävle | 30 Dec |
 | **FläktGroup** | [HR-Generalist](https://joinippo.com/listing/hr-generalist-flaktgroup-2d2661) | Jönköping | 30 Dec |
+| **Nordic Investin Group** | [Junior Talent Operations Coordinator](https://joinippo.com/listing/junior-talent-operations-coordinator-nordic-investin-group-0b35e0) | Stockholm | 30 Dec |
+| **Aviator Sverige** | [HR Partner sökes till Aviator (Landvetter eller Sturup)✈️](https://joinippo.com/listing/hr-partner-sokes-till-aviator-landvetter-eller-sturup-aviator-sverige-783546) | Malmö, Gothenburg | 30 Dec |
 
 ### Cyber security
 
@@ -324,11 +321,11 @@ Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Seb** | [Penetration Test Coordinator – Operational Security Center](https://joinippo.com/listing/penetration-test-coordinator-operational-security-center-seb-seb-a6854d) | Solna | 31 Dec |
+| **SEB** | [Penetration Test Coordinator – Operational Security Center](https://joinippo.com/listing/penetration-test-coordinator-operational-security-center-seb-seb-a6854d) | Solna | 31 Dec |
 | **Yubico** | [Solutions Engineer Dubai](https://joinippo.com/listing/solutions-engineer-dubai-yubico-c01e95) | Stockholm | 31 Dec |
 | **Lovable** | [Security Engineer, Corporate](https://joinippo.com/listing/security-engineer-corporate-lovable-cae815) | Stockholm | 31 Dec |
 | **TechSeed** | [Konsult inom Produktcybersäkerhet till TechSeed](https://joinippo.com/listing/konsult-inom-produktcybersakerhet-till-techseed-techseed-8a8cd8) | Gothenburg | 30 Dec |
-| **Nexer Group** | [IT Cybersecurity Engineer](https://joinippo.com/listing/it-cybersecurity-engineer-nexer-group-7b3bb7) | Across Sweden | 30 Dec |
+| **Nexer Group** | [IT Cybersecurity Engineer](https://joinippo.com/listing/it-cybersecurity-engineer-nexer-group-7b3bb7) | Ludvika | 30 Dec |
 | **Innofactor** | [SOC Security Analyst](https://joinippo.com/listing/soc-security-analyst-innofactor-39e0b2) | Stockholm | 30 Dec |
 
 ### Retail, FMCG & hospitality
@@ -340,7 +337,7 @@ Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Liseberg** | [Servis/Servitör Grand Curiosa Hotel](https://joinippo.com/listing/servis-servitor-grand-curiosa-hotel-liseberg-81e312) | Gothenburg | 30 Dec |
 | **Liseberg** | [Produktionssamordnare](https://joinippo.com/listing/produktionssamordnare-liseberg-625dbc) | Gothenburg | 30 Dec |
 | **Indiska** | [Visual Merchandiser & Concept Designer](https://joinippo.com/listing/visual-merchandiser-and-concept-designer-indiska-514fb2) | Stockholm | 30 Dec |
-| **Grand Hotel Saltsjöbaden** | [Sous chefs](https://joinippo.com/listing/sous-chefs-grand-hotel-saltsjobaden-573829) | Across Sweden | 30 Dec |
+| **Grand Hotel Saltsjöbaden** | [Sous chefs](https://joinippo.com/listing/sous-chefs-grand-hotel-saltsjobaden-573829) | Saltsjöbaden | 30 Dec |
 | **Elite Hotels** | [Kock extra vid behov, Elite Stora hotellet i Jönköping & The Bishops Arms](https://joinippo.com/listing/kock-extra-vid-behov-elite-stora-hotellet-i-jonkoping-and-th-elite-hotels-a91aab) | Jönköping | 30 Dec |
 | **Elite Hotels** | [Inhouse sales agent - Vikariat till Elite Hotel Academia](https://joinippo.com/listing/inhouse-sales-agent-vikariat-till-elite-hotel-academia-elite-hotels-c63e59) | Uppsala | 30 Dec |
 
@@ -357,10 +354,11 @@ Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Pharma & biotech
 
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/pharma_biotech).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-sweden-brooklyn-health-38bc2b) | Across Sweden |  | 1 Jan |
 | **TFS HealthScience** | [Drug Safety Officer](https://joinippo.com/listing/drug-safety-officer-tfs-healthscience-054be2) | Stockholm |  | 30 Dec |
 | **Knightec Group Sweden** | [Valideringsingenjör, Medtech](https://joinippo.com/listing/valideringsingenjor-medtech-knightec-group-sweden-d827d4) | Gothenburg |  | 30 Dec |
 | **Knightec Group Sweden** | [Valideringsingenjör Life Science](https://joinippo.com/listing/valideringsingenjor-life-science-knightec-group-sweden-14868c) | Malmö |  | 30 Dec |
@@ -368,10 +366,11 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/s
 
 ### Banking & investment
 
-Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/banking_investment).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/banking_investment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Frösunda Personlig assistans** | [Personlig assistent sökes till uppdrag i Bankeryd](https://joinippo.com/listing/personlig-assistent-sokes-till-uppdrag-i-bankeryd-frosunda-personlig-assistans-871eea) | Nässjö |  | 1 Jan |
 | **JPMorgan Chase** | [Investment Banking – Nordics IB – Analyst / Associate](https://joinippo.com/listing/investment-banking-nordics-ib-analyst-associate-stockholm-jpmorgan-chase-9acef2) | Stockholm |  | 31 Dec |
 | **Citi** | [Relationship Analyst](https://joinippo.com/listing/relationship-analyst-stockholm-citi-5571ec) | Stockholm | SEK 615k–SEK 985k/yr | 30 Dec |
 | **Nordic Investin Group** | [PMO Analyst Portfolio Insights](https://joinippo.com/listing/pmo-analyst-portfolio-insights-nordic-investin-group-822f60) | Gothenburg |  | 30 Dec |
@@ -379,10 +378,11 @@ Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/s
 
 ### Media & journalism
 
-Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/media_journalism_publishing).
+Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Mojang Studios** | [Publishing Editor – Consumer Products](https://joinippo.com/listing/publishing-editor-consumer-products-mojang-studios-07ee6b) | Stockholm |  | 1 Jan |
 | **Puig** | [Digital Media & Advocacy Manager](https://joinippo.com/listing/digital-media-and-advocacy-manager-puig-aca0fd) | Stockholm | 27 Jan | 30 Dec |
 
 ### Construction & property
@@ -392,7 +392,7 @@ Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/s
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Vertiv** | [EHS Construction Specialist](https://joinippo.com/listing/ehs-construction-specialist-vertiv-a02d4c) | Stockholm | 31 Dec |
-| **Grand Hotel Saltsjöbaden** | [Facility Manager](https://joinippo.com/listing/facility-manager-grand-hotel-saltsjobaden-9d1c50) | Across Sweden | 30 Dec |
+| **Grand Hotel Saltsjöbaden** | [Facility Manager](https://joinippo.com/listing/facility-manager-grand-hotel-saltsjobaden-9d1c50) | Saltsjöbaden | 30 Dec |
 | **Four FM AB** | [Facility Coordinator \| Fokus på kontorsservice](https://joinippo.com/listing/facility-coordinator-fokus-pa-kontorsservice-four-fm-ab-031678) | Stockholm | 30 Dec |
 | **Rider Levett Bucknall** | [Associate (Construction Scheduler)](https://joinippo.com/listing/associate-construction-scheduler-rider-levett-bucknall-1722b3) | Stockholm | 30 Dec |
 
@@ -408,10 +408,10 @@ Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/s
 
 Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/se/early-careers/insurance_actuarial).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Hästens** | [Quality & Claims Specialist - Quality Management](https://joinippo.com/listing/quality-and-claims-specialist-quality-management-hastens-16be0c) | Across Sweden | 30 Dec |
-| **SiriusPoint** | [Insurance Program Manager](https://joinippo.com/listing/insurance-program-manager-siriuspoint-198930) | Stockholm | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Hästens** | [Quality & Claims Specialist - Quality Management](https://joinippo.com/listing/quality-and-claims-specialist-quality-management-hastens-16be0c) | Köping |  | 30 Dec |
+| **SiriusPoint** | [Insurance Program Manager](https://joinippo.com/listing/insurance-program-manager-siriuspoint-198930) | Stockholm | No visa sponsorship | 30 Dec |
 
 ### Energy & environment
 
@@ -429,7 +429,7 @@ Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/s
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Haeger & Carlsson \| Executive Search & Interim AB** | [Medical Science Liaison (MSL), Sweden - Idorsia](https://joinippo.com/listing/medical-science-liaison-msl-sweden-idorsia-haeger-and-carlsson-executive-search-and-interi-fb9cda) | Stockholm | 30 Dec |
-| **Aleris Sverige** | [Patientsäkerhetssjuksköterska till Basal hemsjukvård](https://joinippo.com/listing/patientsakerhetssjukskoterska-till-basal-hemsjukvard-aleris-sverige-7046c6) | Across Sweden | 30 Dec |
+| **Aleris Sverige** | [Patientsäkerhetssjuksköterska till Basal hemsjukvård](https://joinippo.com/listing/patientsakerhetssjukskoterska-till-basal-hemsjukvard-aleris-sverige-7046c6) | Bromma | 30 Dec |
 
 ### Agriculture & veterinary
 
@@ -457,40 +457,40 @@ Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/se
 
 ## Internships and placements
 
-Open now on ippo: [8 summer internships](https://joinippo.com/se/types/summer_internship), [40 internships](https://joinippo.com/se/types/internship), [3 placement years](https://joinippo.com/se/types/placement_year), [3 research internships](https://joinippo.com/se/types/research_internship).
+Open now on ippo: [9 summer internships](https://joinippo.com/se/types/summer_internship), [39 internships](https://joinippo.com/se/types/internship), [2 placement years](https://joinippo.com/se/types/placement_year), [3 research internships](https://joinippo.com/se/types/research_internship).
 
-| Employer | Job | Field | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|---|
-| **Arm** | [ML Software Engineering Intern](https://joinippo.com/listing/ml-software-engineering-intern-arm-f184f3) | Data & AI | Lund | SEK 193/hr |  | 31 Dec |
-| **Arm** | [GPU Hardware Intern](https://joinippo.com/listing/gpu-hardware-intern-arm-eea80e) | Engineering | Lund | SEK 193/hr |  | 31 Dec |
-| **Amazon** | [AWS Commercial Sales Internship (Swedish, Finnish, Norwegian or Dutch)](https://joinippo.com/listing/aws-commercial-sales-internship-swedish-finnish-norwegian-or-amazon-774b44) | Sales | Stockholm |  |  | 31 Dec |
-| **Amazon** | [Data Center Engineering Operations - 2027 Internship](https://joinippo.com/listing/data-center-engineering-operations-2027-internship-amazon-7bf62c) | Engineering | Västerås |  |  | 31 Dec |
-| **Allianz** | [Working Student - Assistant Underwriter Liability](https://joinippo.com/listing/working-student-assistant-underwriter-liability-allianz-7c7311) | Insurance & actuarial | Stockholm | SEK 185–SEK 215/hr |  | 31 Dec |
-| **Verdane Advisors AB** | [Accounting Intern](https://joinippo.com/listing/accounting-intern-verdane-advisors-ab-89249a) | Accounting & finance | Stockholm |  |  | 30 Dec |
-| **Dolby Laboratories** | [PhD Research Intern](https://joinippo.com/listing/phd-research-intern-dolby-laboratories-b59428) | Science & research | Stockholm |  |  | 30 Dec |
-| **Dolby Laboratories** | [Master Thesis Student, Efficient media delivery with Media over QUIC (MoQ)](https://joinippo.com/listing/master-thesis-student-efficient-media-delivery-with-media-ov-dolby-laboratories-5085b7) | Media & journalism | Stockholm |  |  | 30 Dec |
-| **Texas Instruments** | [Technical Sales Engineering Intern](https://joinippo.com/listing/technical-sales-engineering-intern-texas-instruments-20049b) | Sales | Kista |  |  | 30 Dec |
-| **Collective Minds** | [Intern/ Part-time Finance](https://joinippo.com/listing/intern-part-time-finance-collective-minds-4e6f27) | Accounting & finance | Stockholm |  |  | 30 Dec |
-| **CatalystOne** | [Tech Summer Internship](https://joinippo.com/listing/tech-summer-internship-catalystone-822803) | Software & IT | Stockholm |  |  | 30 Dec |
-| **Calluna AB** | [Praktikant inom HR och sälj – vår 2027](https://joinippo.com/listing/praktikant-inom-hr-och-salj-var-2027-calluna-ab-64da01) | HR & recruitment | Stockholm |  |  | 30 Dec |
-| **Fenix Outdoor** | [Marketing Internships at Fjällräven](https://joinippo.com/listing/marketing-internships-at-fjallraven-fenix-outdoor-46c102) | Marketing & PR | Solna |  |  | 30 Dec |
-| **NORD** | [Praktikant till NORD ECHO](https://joinippo.com/listing/praktikant-till-nord-echo-nord-839cd2) | Marketing & PR | Stockholm |  |  | 30 Dec |
-| **Four FM AB** | [Rekryterare – Omsätt dina HR-studier i praktiken!](https://joinippo.com/listing/rekryterare-omsatt-dina-hr-studier-i-praktiken-four-fm-ab-236fdf) | HR & recruitment | Stockholm |  |  | 30 Dec |
-| **Puig** | [Creative Design Intern](https://joinippo.com/listing/creative-design-intern-puig-83bda3) | Creative arts & design | Stockholm |  | 10 Jan | 30 Dec |
-| **Puig** | [Retail Operations Intern](https://joinippo.com/listing/retail-operations-intern-puig-685f5b) | Operations & supply chain | Stockholm |  | 31 Dec | 30 Dec |
-| **SKF** | [UX Intern](https://joinippo.com/listing/ux-intern-skf-4d53fa) | Creative arts & design | Gothenburg |  | 3 Jan | 30 Dec |
-| **Carlsberg** | [Laboratorietekniker - Sommarjobb 2027](https://joinippo.com/listing/laboratorietekniker-sommarjobb-2027-carlsberg-7918c3) | Science & research | Falkenberg |  | 28 Feb | 30 Dec |
-| **ASSA ABLOY** | [Praktikplats inom Supply Chain hos ASSA ABLOY Opening Solutions](https://joinippo.com/listing/praktikplats-inom-supply-chain-hos-assa-abloy-opening-soluti-assa-abloy-df04aa) | Operations & supply chain | Mölnlycke |  | 3 Feb | 30 Dec |
-| **Agil Arbetskraft** | [Två IT-praktikanter – Systemutveckling, AI & DevOps](https://joinippo.com/listing/tva-it-praktikanter-systemutveckling-ai-and-devops-agil-arbetskraft-249af0) | Data & AI | Stockholm |  |  | 30 Dec |
-| **Mecenat** | [Praktik inom Social Media & Content Creation på Mecenat](https://joinippo.com/listing/praktik-inom-social-media-and-content-creation-pa-mecenat-mecenat-73e8a0) | Marketing & PR | Gothenburg |  |  | 30 Dec |
-| **ManoMotion** | [Internship/Master thesis project in Computer Vision/Machine Learning](https://joinippo.com/listing/internship-master-thesis-project-in-computer-vision-machine-manomotion-77c3cc) | Data & AI | Stockholm |  |  | 30 Dec |
-| **ManoMotion** | [AI Marketing & Sales Automation Internship](https://joinippo.com/listing/ai-marketing-and-sales-automation-internship-manomotion-1173ac) | Data & AI | Stockholm |  |  | 30 Dec |
-| **Huawei Sweden R&D** | [High-Performance Cloud Computing Internship](https://joinippo.com/listing/high-performance-cloud-computing-internship-huawei-sweden-r-and-d-879587) | Software & IT | Stockholm |  |  | 30 Dec |
-| **Boxflow** | [LIA-praktik inom HR & Rekrytering – hösten 2026](https://joinippo.com/listing/lia-praktik-inom-hr-and-rekrytering-hosten-2026-boxflow-1a4162) | HR & recruitment | Halmstad, Kristianstad |  |  | 30 Dec |
-| **AVOLT** | [Product Design & Technical Intern at AVOLT](https://joinippo.com/listing/product-design-and-technical-intern-at-avolt-avolt-c6ce3d) | Creative arts & design | Stockholm |  |  | 30 Dec |
-| **Omexom Sverige** | [Exjobb: Utveckling av AI-stött kalkylverktyg för BoP- och EPC-projekt inom energilagring (BESS)](https://joinippo.com/listing/exjobb-utveckling-av-ai-stott-kalkylverktyg-for-bop-och-epc-omexom-sverige-9cfef9) | Data & AI | Gothenburg |  |  | 30 Dec |
-| **Omexom Sverige** | [Exjobb: AI assistent för riskhantering vid farligt arbete](https://joinippo.com/listing/exjobb-ai-assistent-for-riskhantering-vid-farligt-arbete-omexom-sverige-da5245) | Data & AI | Stockholm |  |  | 30 Dec |
-| **Combine** | [Examensarbete: Autonoma drönarsvärmar – från AI-fabrik till verklig flygning](https://joinippo.com/listing/examensarbete-autonoma-dronarsvarmar-fran-ai-fabrik-till-ver-combine-e99204) | Data & AI | Lund, Gothenburg |  |  | 30 Dec |
+| Employer | Job | Field | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|---|
+| **Neo4j** | [Summer Internship - Customer Support Operations & Supportability](https://joinippo.com/listing/summer-internship-customer-support-operations-and-supportabi-neo4j-4a66d8) | Operations & supply chain | Malmö |  |  |  | 1 Jan |
+| **Redpine** | [GTM Internship (paid, full-time)](https://joinippo.com/listing/gtm-internship-paid-full-time-redpine-5b4537) | Software & IT | Stockholm | No visa sponsorship |  |  | 1 Jan |
+| **Arm** | [ML Software Engineering Intern](https://joinippo.com/listing/ml-software-engineering-intern-arm-f184f3) | Data & AI | Lund | No visa sponsorship | SEK 193/hr |  | 31 Dec |
+| **Arm** | [GPU Hardware Intern](https://joinippo.com/listing/gpu-hardware-intern-arm-eea80e) | Engineering | Lund | No visa sponsorship | SEK 193/hr |  | 31 Dec |
+| **Amazon** | [AWS Commercial Sales Internship (Swedish, Finnish, Norwegian or Dutch)](https://joinippo.com/listing/aws-commercial-sales-internship-swedish-finnish-norwegian-or-amazon-774b44) | Sales | Stockholm |  |  |  | 31 Dec |
+| **Amazon** | [Data Center Engineering Operations - 2027 Internship](https://joinippo.com/listing/data-center-engineering-operations-2027-internship-amazon-7bf62c) | Engineering | Västerås |  |  |  | 31 Dec |
+| **Allianz** | [Working Student - Assistant Underwriter Liability](https://joinippo.com/listing/working-student-assistant-underwriter-liability-allianz-7c7311) | Insurance & actuarial | Stockholm |  | SEK 185–SEK 215/hr |  | 31 Dec |
+| **Verdane Advisors AB** | [Accounting Intern](https://joinippo.com/listing/accounting-intern-verdane-advisors-ab-89249a) | Accounting & finance | Stockholm |  |  |  | 30 Dec |
+| **Dolby Laboratories** | [PhD Research Intern](https://joinippo.com/listing/phd-research-intern-dolby-laboratories-b59428) | Science & research | Stockholm |  |  |  | 30 Dec |
+| **Dolby Laboratories** | [Master Thesis Student, Efficient media delivery with Media over QUIC (MoQ)](https://joinippo.com/listing/master-thesis-student-efficient-media-delivery-with-media-ov-dolby-laboratories-5085b7) | Media & journalism | Stockholm |  |  |  | 30 Dec |
+| **Texas Instruments** | [Technical Sales Engineering Intern](https://joinippo.com/listing/technical-sales-engineering-intern-texas-instruments-20049b) | Sales | Kista | No visa sponsorship |  |  | 30 Dec |
+| **Collective Minds** | [Intern/ Part-time Finance](https://joinippo.com/listing/intern-part-time-finance-collective-minds-4e6f27) | Accounting & finance | Stockholm |  |  |  | 30 Dec |
+| **CatalystOne** | [Tech Summer Internship](https://joinippo.com/listing/tech-summer-internship-catalystone-822803) | Software & IT | Stockholm |  |  |  | 30 Dec |
+| **Calluna AB** | [Praktikant inom HR och sälj – vår 2027](https://joinippo.com/listing/praktikant-inom-hr-och-salj-var-2027-calluna-ab-64da01) | HR & recruitment | Stockholm |  |  |  | 30 Dec |
+| **Fenix Outdoor** | [Marketing Internships at Fjällräven](https://joinippo.com/listing/marketing-internships-at-fjallraven-fenix-outdoor-46c102) | Marketing & PR | Solna |  |  |  | 30 Dec |
+| **NORD** | [Praktikant till NORD ECHO](https://joinippo.com/listing/praktikant-till-nord-echo-nord-839cd2) | Marketing & PR | Stockholm |  |  |  | 30 Dec |
+| **Four FM AB** | [Rekryterare – Omsätt dina HR-studier i praktiken!](https://joinippo.com/listing/rekryterare-omsatt-dina-hr-studier-i-praktiken-four-fm-ab-236fdf) | HR & recruitment | Stockholm |  |  |  | 30 Dec |
+| **Puig** | [Creative Design Intern](https://joinippo.com/listing/creative-design-intern-puig-83bda3) | Creative arts & design | Stockholm |  |  | 10 Jan | 30 Dec |
+| **SKF** | [UX Intern](https://joinippo.com/listing/ux-intern-skf-4d53fa) | Creative arts & design | Gothenburg |  |  | 3 Jan | 30 Dec |
+| **Carlsberg** | [Laboratorietekniker - Sommarjobb 2027](https://joinippo.com/listing/laboratorietekniker-sommarjobb-2027-carlsberg-7918c3) | Science & research | Falkenberg |  |  | 28 Feb | 30 Dec |
+| **ASSA ABLOY** | [Praktikplats inom Supply Chain hos ASSA ABLOY Opening Solutions](https://joinippo.com/listing/praktikplats-inom-supply-chain-hos-assa-abloy-opening-soluti-assa-abloy-df04aa) | Operations & supply chain | Mölnlycke |  |  | 3 Feb | 30 Dec |
+| **Agil Arbetskraft** | [Två IT-praktikanter – Systemutveckling, AI & DevOps](https://joinippo.com/listing/tva-it-praktikanter-systemutveckling-ai-and-devops-agil-arbetskraft-249af0) | Data & AI | Stockholm |  |  |  | 30 Dec |
+| **Mecenat** | [Praktik inom Social Media & Content Creation på Mecenat](https://joinippo.com/listing/praktik-inom-social-media-and-content-creation-pa-mecenat-mecenat-73e8a0) | Marketing & PR | Gothenburg |  |  |  | 30 Dec |
+| **ManoMotion** | [Internship/Master thesis project in Computer Vision/Machine Learning](https://joinippo.com/listing/internship-master-thesis-project-in-computer-vision-machine-manomotion-77c3cc) | Data & AI | Stockholm |  |  |  | 30 Dec |
+| **ManoMotion** | [AI Marketing & Sales Automation Internship](https://joinippo.com/listing/ai-marketing-and-sales-automation-internship-manomotion-1173ac) | Data & AI | Stockholm |  |  |  | 30 Dec |
+| **Huawei Sweden R&D** | [High-Performance Cloud Computing Internship](https://joinippo.com/listing/high-performance-cloud-computing-internship-huawei-sweden-r-and-d-879587) | Software & IT | Stockholm |  |  |  | 30 Dec |
+| **AVOLT** | [Product Design & Technical Intern at AVOLT](https://joinippo.com/listing/product-design-and-technical-intern-at-avolt-avolt-c6ce3d) | Creative arts & design | Stockholm |  |  |  | 30 Dec |
+| **Omexom Sverige** | [Exjobb: Utveckling av AI-stött kalkylverktyg för BoP- och EPC-projekt inom energilagring (BESS)](https://joinippo.com/listing/exjobb-utveckling-av-ai-stott-kalkylverktyg-for-bop-och-epc-omexom-sverige-9cfef9) | Data & AI | Gothenburg |  |  |  | 30 Dec |
+| **Omexom Sverige** | [Exjobb: AI assistent för riskhantering vid farligt arbete](https://joinippo.com/listing/exjobb-ai-assistent-for-riskhantering-vid-farligt-arbete-omexom-sverige-da5245) | Data & AI | Stockholm |  |  |  | 30 Dec |
+| **Combine** | [Examensarbete: Autonoma drönarsvärmar – från AI-fabrik till verklig flygning](https://joinippo.com/listing/examensarbete-autonoma-dronarsvarmar-fran-ai-fabrik-till-ver-combine-e99204) | Data & AI | Lund, Gothenburg |  |  |  | 30 Dec |
 
 ## How this list is made
 

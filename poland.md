@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Poland 2027, in most fields
 
-**1,694 jobs for the first few years of a career are open in Poland on [ippo](https://joinippo.com/pl)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,730 jobs for the first few years of a career are open in Poland on [ippo](https://joinippo.com/pl)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,9 +9,9 @@
 ## Good to know
 
 - [New graduate jobs and internships in Poland: last 14 days](https://joinippo.com/pl/just-opened)
-- [Remote entry-level jobs in Poland](https://joinippo.com/pl/remote-jobs): 247 remote jobs for the first years of a career are open in Poland on ippo, at 107 employers. 23 are for students and graduates, and 224 are for people with 1 to 5 years of experience. 17 of those ask for one year at most. That is 15% of all first jobs and internships there, and another 23% are hybrid.
-- [First jobs and internships in Poland where English is enough](https://joinippo.com/pl/jobs-for-english-speakers): English is enough for 901 of the 1,691 first jobs and internships open in Poland on ippo (53%), at 299 employers. That means the ad is in English and doesn't ask for Polish. Most of them are in Warsaw (402), Kraków (158) and Wrocław (74).
-- [First jobs and internships in Warsaw where English is enough](https://joinippo.com/pl/jobs-for-english-speakers/warsaw): English is enough for 402 of the 810 first jobs and internships open in Warsaw on ippo (50%), at 148 employers. That means the ad is in English and doesn't ask for Polish. Across Poland it is 53%.
+- [Remote entry-level jobs in Poland](https://joinippo.com/pl/remote-jobs): 276 remote jobs for the first years of a career are open in Poland on ippo, at 126 employers. 23 are for students and graduates, and 253 are for people with 1 to 5 years of experience. 17 of those ask for one year at most. That is 16% of all first jobs and internships there, and another 23% are hybrid.
+- [First jobs and internships in Poland where English is enough](https://joinippo.com/pl/jobs-for-english-speakers): English is enough for 933 of the 1,727 first jobs and internships open in Poland on ippo (54%), at 322 employers. That means the ad is in English and doesn't ask for Polish. Most of them are in Warsaw (410), Kraków (160) and Wrocław (74).
+- [First jobs and internships in Warsaw where English is enough](https://joinippo.com/pl/jobs-for-english-speakers/warsaw): English is enough for 410 of the 821 first jobs and internships open in Warsaw on ippo (50%), at 156 employers. That means the ad is in English and doesn't ask for Polish. Across Poland it is 54%.
 
 ## Graduate and entry-level jobs
 
@@ -22,7 +22,7 @@ Open now on ippo: [33 entry-level jobs](https://joinippo.com/pl/fields/technolog
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Camlin Energy** | [Junior Node.js Engineer](https://joinippo.com/listing/junior-node-js-engineer-camlin-energy-834627) | Kraków |  | 31 Dec |
-| **CodeTwo** | [Junior Server Systems Administrator / Młodszy/-a Administrator/-ka Systemów Serwerowych](https://joinippo.com/listing/junior-server-systems-administrator-m-odszy-a-administrator-codetwo-1b4a2b) | Wrocław | PLN 6k–PLN 9k/mo | 30 Dec |
+| **CodeTwo** | [Junior Server Systems Administrator / Młodszy/-a Administrator/-ka Systemów Serwerowych](https://joinippo.com/listing/junior-server-systems-administrator-m-odszy-a-administrator-codetwo-1b4a2b) | Jelenia Góra | PLN 6k–PLN 9k/mo | 30 Dec |
 | **Huuuge Games** | [Junior IT Support](https://joinippo.com/listing/junior-it-support-huuuge-games-d189f8) | Szczecin |  | 30 Dec |
 | **B3 Consulting Poland** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-b3-consulting-poland-0e74e4) | Warsaw |  | 30 Dec |
 | **Greenfield Technology AG** | [(Junior) Softwareentwickler (m/w/d) - Einstieg in Pega](https://joinippo.com/listing/junior-softwareentwickler-m-w-d-einstieg-in-pega-greenfield-technology-ag-20bde2) | Poland-wide or remote |  | 30 Dec |
@@ -57,16 +57,16 @@ Open now on ippo: [31 entry-level jobs](https://joinippo.com/pl/fields/accountin
 
 Open now on ippo: [13 entry-level jobs](https://joinippo.com/pl/fields/consulting_strategy/entry_level), [1 graduate programme](https://joinippo.com/pl/fields/consulting_strategy/graduate_scheme).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Capco** | [Junior Test Analyst - KYC](https://joinippo.com/listing/junior-test-analyst-kyc-capco-24ebf7) | Kraków |  | 27 Dec |
-| **NTT DATA Business Solutions** | [Junior Service Desk Consultant](https://joinippo.com/listing/junior-service-desk-consultant-ntt-data-business-solutions-2af766) | Poznań |  | 24 Dec |
-| **ISS** | [Junior Atlassian Consultant](https://joinippo.com/listing/junior-atlassian-consultant-iss-6fa0c5) | Warsaw | 18 Jan | 24 Dec |
-| **EY** | [Junior Consultant in Project Management with French in Katowice](https://joinippo.com/listing/junior-consultant-in-project-management-with-french-in-katow-ey-230212) | Katowice | 28 Feb | 21 Dec |
-| **SD Worx** | [Junior SAP HCM Consultant](https://joinippo.com/listing/junior-sap-hcm-consultant-sd-worx-5484dd) | Katowice |  | 21 Dec |
-| **GONG** | [Junior Strateg / Strateg](https://joinippo.com/listing/junior-strateg-strateg-gong-1f0955) | Warsaw |  | 21 Dec |
-| **Veeva** | [Junior Tech Consultant - Graduate Program](https://joinippo.com/listing/junior-tech-consultant-graduate-program-veeva-d5aa39) | Warsaw |  | 21 Dec |
-| **Veeva** | [Associate Technical Consultant - Entry-Level Consulting](https://joinippo.com/listing/associate-technical-consultant-entry-level-consulting-veeva-b73c5c) | Warsaw |  | 21 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Capco** | [Junior Test Analyst - KYC](https://joinippo.com/listing/junior-test-analyst-kyc-capco-24ebf7) | Kraków |  |  | 27 Dec |
+| **NTT DATA Business Solutions** | [Junior Service Desk Consultant](https://joinippo.com/listing/junior-service-desk-consultant-ntt-data-business-solutions-2af766) | Poznań |  |  | 24 Dec |
+| **ISS** | [Junior Atlassian Consultant](https://joinippo.com/listing/junior-atlassian-consultant-iss-6fa0c5) | Warsaw |  | 18 Jan | 24 Dec |
+| **EY** | [Junior Consultant in Project Management with French in Katowice](https://joinippo.com/listing/junior-consultant-in-project-management-with-french-in-katow-ey-230212) | Katowice |  | 28 Feb | 21 Dec |
+| **SD Worx** | [Junior SAP HCM Consultant](https://joinippo.com/listing/junior-sap-hcm-consultant-sd-worx-5484dd) | Katowice |  |  | 21 Dec |
+| **GONG** | [Junior Strateg / Strateg](https://joinippo.com/listing/junior-strateg-strateg-gong-1f0955) | Warsaw |  |  | 21 Dec |
+| **Veeva** | [Junior Tech Consultant - Graduate Program](https://joinippo.com/listing/junior-tech-consultant-graduate-program-veeva-d5aa39) | Warsaw | No visa sponsorship |  | 21 Dec |
+| **Veeva** | [Associate Technical Consultant - Entry-Level Consulting](https://joinippo.com/listing/associate-technical-consultant-entry-level-consulting-veeva-b73c5c) | Warsaw | No visa sponsorship |  | 21 Dec |
 
 ### Data & AI
 
@@ -111,7 +111,7 @@ Open now on ippo: [10 entry-level jobs](https://joinippo.com/pl/fields/operation
 | **Nestlé** | [Junior Transport Specialist](https://joinippo.com/listing/junior-transport-specialist-nestle-8e57be) | Warsaw |  | 30 Dec |
 | **Reckitt** | [Supply Customer Operations Junior Specialist with additional languages](https://joinippo.com/listing/supply-customer-operations-junior-specialist-with-additional-reckitt-05c6d0) | Warsaw |  | 30 Dec |
 | **Omnicom Media** | [Junior Ad Operations Specialist](https://joinippo.com/listing/junior-ad-operations-specialist-omnicom-media-55fd66) | Warsaw |  | 26 Dec |
-| **Xtb** | [Junior Specialist in Operations and Support Team](https://joinippo.com/listing/junior-specialist-in-operations-and-support-team-xtb-adda3b) | Warsaw |  | 25 Dec |
+| **XTB** | [Junior Specialist in Operations and Support Team](https://joinippo.com/listing/junior-specialist-in-operations-and-support-team-xtb-adda3b) | Warsaw |  | 25 Dec |
 | **Westinghouse** | [Junior Operational Buyer with Spanish/French](https://joinippo.com/listing/junior-operational-buyer-with-spanish-french-westinghouse-1a3147) | Kraków | PLN 5.2k–PLN 6.5k/mo | 24 Dec |
 | **Getinge** | [Junior Operational Buyer](https://joinippo.com/listing/junior-operational-buyer-getinge-3b26d5) | Kraków |  | 24 Dec |
 | **CXG** | [Freelance Operations and Community Associate - German Speaker](https://joinippo.com/listing/freelance-operations-and-community-associate-german-speaker-cxg-5a9ad7) | Poland-wide or remote |  | 21 Dec |
@@ -171,10 +171,10 @@ Open now on ippo: [4 entry-level jobs](https://joinippo.com/pl/fields/hr_recruit
 
 Open now on ippo: [2 entry-level jobs](https://joinippo.com/pl/fields/cyber_security/entry_level), [1 graduate programme](https://joinippo.com/pl/fields/cyber_security/graduate_scheme).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **CodeTwo** | [Junior Information Security Officer / Młodszy/-a Ekspert/-ka ds. Bezpieczeństwa Informacji](https://joinippo.com/listing/junior-information-security-officer-m-odszy-a-ekspert-ka-ds-codetwo-615f96) | Wrocław |  | 30 Dec |
-| **Citi** | [Technology - Cyber Security, Full Time Analyst, Warsaw 2027](https://joinippo.com/listing/technology-cyber-security-full-time-analyst-warsaw-2027-citi-81e471) | Warsaw | PLN 58k/yr | 23 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **CodeTwo** | [Junior Information Security Officer / Młodszy/-a Ekspert/-ka ds. Bezpieczeństwa Informacji](https://joinippo.com/listing/junior-information-security-officer-m-odszy-a-ekspert-ka-ds-codetwo-615f96) | Jelenia Góra |  |  | 30 Dec |
+| **Citi** | [Technology - Cyber Security, Full Time Analyst, Warsaw 2027](https://joinippo.com/listing/technology-cyber-security-full-time-analyst-warsaw-2027-citi-81e471) | Warsaw | No visa sponsorship | PLN 58k/yr | 23 Dec |
 
 ### Law
 
@@ -190,7 +190,7 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/pl/fields/science_re
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Normec Sustainability PL** | [Junior Laboratory Analyst/Młodszy Analityk Laboratoryjny](https://joinippo.com/listing/junior-laboratory-analyst-m-odszy-analityk-laboratoryjny-normec-sustainability-pl-ef5d3f) | Rest of Poland |  | 30 Dec |
+| **Normec Sustainability PL** | [Junior Laboratory Analyst/Młodszy Analityk Laboratoryjny](https://joinippo.com/listing/junior-laboratory-analyst-m-odszy-analityk-laboratoryjny-normec-sustainability-pl-ef5d3f) | Ruda Śląska |  | 30 Dec |
 | **Surfshark** | [Junior/Mid Researcher](https://joinippo.com/listing/junior-mid-researcher-surfshark-aa2d32) | Warsaw | PLN 11k–PLN 20k/mo | 24 Dec |
 
 ### Energy & environment
@@ -214,98 +214,98 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/pl/fields/engineerin
 
 ### Software & IT
 
-Open now on ippo: [404 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/technology_software).
+Open now on ippo: [424 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/technology_software).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **EY** | [Drupal Developer](https://joinippo.com/listing/drupal-developer-ey-e28b3a) | Katowice, Wrocław +1 more |  | 31 Dec |
-| **EY** | [Security Technology - Cloud Security Engineer](https://joinippo.com/listing/security-technology-cloud-security-engineer-ey-baafd4) | Katowice, Wrocław |  | 31 Dec |
-| **Surfshark** | [Front-End Engineer (Incogni)](https://joinippo.com/listing/front-end-engineer-incogni-surfshark-2dc63c) | Warsaw | PLN 16k–PLN 22k/mo | 31 Dec |
-| **Solidgate** | [HelpDesk Engineer](https://joinippo.com/listing/helpdesk-engineer-solidgate-af9e51) | Warsaw |  | 31 Dec |
-| **MMDSmart** | [Scrum Master](https://joinippo.com/listing/scrum-master-mmdsmart-8f2421) | Poland-wide or remote |  | 31 Dec |
-| **Nerdio** | [Internal Support Engineer](https://joinippo.com/listing/internal-support-engineer-nerdio-4ab555) | Poland-wide or remote |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Westernacher** | [Konsultant / Konsultantka Wsparcia SAP PP/QM](https://joinippo.com/listing/konsultant-konsultantka-wsparcia-sap-pp-qm-westernacher-72fc15) | Warsaw, Poznań +3 more | 1 Jan |
+| **Westernacher** | [Konsultant / Konsultantka wsparcia SAP EWM](https://joinippo.com/listing/konsultant-konsultantka-wsparcia-sap-ewm-westernacher-1670d1) | Poznań | 1 Jan |
+| **Logz.io** | [Full-Stack Engineer (Mid-Level): Product Application Team](https://joinippo.com/listing/full-stack-engineer-mid-level-product-application-team-logz-io-3fd767) | Poland-wide or remote | 1 Jan |
+| **Logz.io** | [Backend Engineer- Infrastructure Team](https://joinippo.com/listing/backend-engineer-infrastructure-team-logz-io-1c4559) | Poland-wide or remote | 1 Jan |
+| **Bee Talents** | [Automation Test Engineer \| TaxCalc \| \[2.3-2.6K GBP, B2B\]](https://joinippo.com/listing/automation-test-engineer-taxcalc-2-3-2-6k-gbp-b2b-bee-talents-744d03) | Warsaw | 1 Jan |
+| **Ajax Systems** | [Middle DevOps Engineer (Core Team)](https://joinippo.com/listing/middle-devops-engineer-core-team-ajax-systems-6173cc) | Warsaw | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [278 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/operations_supply_chain).
+Open now on ippo: [276 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/operations_supply_chain).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **EY** | [Procurement Transformation Consultant - Supply Chain and Operations Team](https://joinippo.com/listing/procurement-transformation-consultant-supply-chain-and-opera-ey-cec975) | Warsaw |  | 31 Dec |
-| **Emerson** | [Logistics Specialist](https://joinippo.com/listing/logistics-specialist-emerson-484f0a) | Łódź |  | 31 Dec |
-| **Vertiv** | [Global VOS Deployment Specialist](https://joinippo.com/listing/global-vos-deployment-specialist-vertiv-228b21) | Warsaw |  | 31 Dec |
-| **Dun & Bradstreet** | [Business Analyst (R-20198)](https://joinippo.com/listing/business-analyst-r-20198-dun-and-bradstreet-5f3515) | Warsaw | PLN 153k–PLN 256k/yr | 31 Dec |
-| **WSI** | [Project Manager](https://joinippo.com/listing/project-manager-wsi-6fe5b1) | Radom |  | 31 Dec |
-| **Bamboo Works** | [Junior Logistics Specialist](https://joinippo.com/listing/junior-logistics-specialist-bamboo-works-6fc7ea) | Warsaw |  | 31 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **SpotOn** | [Business Operations Analyst - Afternoon Shift](https://joinippo.com/listing/business-operations-analyst-afternoon-shift-spoton-8c545a) | Kraków | No visa sponsorship | PLN 9.8k–PLN 14k/mo | 1 Jan |
+| **EY** | [Procurement Transformation Consultant - Supply Chain and Operations Team](https://joinippo.com/listing/procurement-transformation-consultant-supply-chain-and-opera-ey-cec975) | Warsaw |  |  | 31 Dec |
+| **Emerson** | [Logistics Specialist](https://joinippo.com/listing/logistics-specialist-emerson-484f0a) | Łódź |  |  | 31 Dec |
+| **Vertiv** | [Global VOS Deployment Specialist](https://joinippo.com/listing/global-vos-deployment-specialist-vertiv-228b21) | Warsaw |  |  | 31 Dec |
+| **Dun & Bradstreet** | [Business Analyst (R-20198)](https://joinippo.com/listing/business-analyst-r-20198-dun-and-bradstreet-5f3515) | Warsaw |  | PLN 153k–PLN 256k/yr | 31 Dec |
+| **WSI** | [Project Manager](https://joinippo.com/listing/project-manager-wsi-6fe5b1) | Radom |  |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [193 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/data_analytics_ai).
+Open now on ippo: [200 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **ControlUp** | [AI Security Product Engineer](https://joinippo.com/listing/ai-security-product-engineer-controlup-3a0007) | Poland-wide or remote | 1 Jan |
+| **Capital.com** | [SOC Engineer (SOC AI)](https://joinippo.com/listing/soc-engineer-soc-ai-capital-com-b4fc5a) | Warsaw | 1 Jan |
+| **Tripledot Studios** | [Data Analyst](https://joinippo.com/listing/data-analyst-tripledot-studios-d0fab8) | Warsaw | 1 Jan |
+| **Pragmatike** | [ML Ops Engineer (EMEA Remote)](https://joinippo.com/listing/ml-ops-engineer-emea-remote-pragmatike-51e21f) | Poland-wide or remote | 1 Jan |
+| **Pragmatike** | [AI Infrastructure Engineer (GPU) - Remote EMEA](https://joinippo.com/listing/ai-infrastructure-engineer-gpu-remote-emea-pragmatike-a355a9) | Poland-wide or remote | 1 Jan |
 | **EY** | [Murex Technical Business Analyst - Reporting & Datamart](https://joinippo.com/listing/murex-technical-business-analyst-reporting-and-datamart-ey-f93e27) | Katowice | 31 Dec |
-| **MMDSmart** | [AI-Native UI/UX Designer](https://joinippo.com/listing/ai-native-ui-ux-designer-mmdsmart-ba2e56) | Poland-wide or remote | 31 Dec |
-| **MMDSmart** | [Middle Data Engineer](https://joinippo.com/listing/middle-data-engineer-mmdsmart-b99742) | Poland-wide or remote | 31 Dec |
-| **Dun & Bradstreet** | [AI Data Engineer (R-20104)](https://joinippo.com/listing/ai-data-engineer-r-20104-dun-and-bradstreet-dbe4ab) | Warsaw | 31 Dec |
-| **Xebia** | [Databricks Solution Architect (German-speaking)](https://joinippo.com/listing/databricks-solution-architect-german-speaking-xebia-687135) | Poland-wide or remote | 31 Dec |
-| **Xebia** | [Data Quality Analyst / Data Tester (Bulgaria/Romania)](https://joinippo.com/listing/data-quality-analyst-data-tester-bulgaria-romania-xebia-ff506f) | Poland-wide or remote | 31 Dec |
 
 ### Sales
 
-Open now on ippo: [165 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/sales_business_development).
+Open now on ippo: [171 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Okendo** | [Customer Success Manager - Remote](https://joinippo.com/listing/customer-success-manager-remote-poland-okendo-fc8a2b) | Poland-wide or remote | 31 Dec |
-| **SQUAD** | [Business Development Manager (Internal Products)](https://joinippo.com/listing/business-development-manager-internal-products-squad-d9a9d8) | Wrocław | 31 Dec |
-| **Elastic** | [Enterprise Account Executive (FSI)](https://joinippo.com/listing/enterprise-account-executive-fsi-elastic-4ed1f3) | Poland-wide or remote | 31 Dec |
-| **Convera** | [Customer Support Specialist (Fluent Polish, English and German languages)](https://joinippo.com/listing/customer-support-specialist-fluent-polish-english-and-german-convera-20dd7b) | Warsaw | 31 Dec |
-| **SplitMetrics** | [Account Executive](https://joinippo.com/listing/account-executive-splitmetrics-1a9127) | Warsaw | 31 Dec |
-| **EY** | [CRM and Sales Operations Coordinator](https://joinippo.com/listing/crm-and-sales-operations-coordinator-ey-26ea90) | Warsaw | 30 Dec |
+| **AppSamurai** | [Customer Success Manager - EMEA](https://joinippo.com/listing/customer-success-manager-emea-appsamurai-26eb38) | Warsaw | 1 Jan |
+| **AppSamurai** | [Sales Account Executive (Remote)](https://joinippo.com/listing/sales-account-executive-remote-appsamurai-f976b6) | Warsaw | 1 Jan |
+| **Payhawk** | [Founding Partnerships Manager](https://joinippo.com/listing/founding-partnerships-manager-payhawk-52174e) | Warsaw | 1 Jan |
+| **Payhawk** | [Founding Account Executive](https://joinippo.com/listing/founding-account-executive-payhawk-26048e) | Warsaw | 1 Jan |
+| **Banyan Software** | [Manager, Business Development](https://joinippo.com/listing/manager-business-development-poland-banyan-software-68f7cd) | Poland-wide or remote | 1 Jan |
+| **Atlas HXM** | [Account Executive](https://joinippo.com/listing/account-executive-atlas-hxm-39d3b9) | Poland-wide or remote | 1 Jan |
 
 ### Accounting & finance
 
-Open now on ippo: [152 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/accounting_finance).
+Open now on ippo: [155 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/accounting_finance).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **EY** | [Specjalista\_ka\_Starszy\_a Specjalista\_ka ds implementacji systemów kadrowo-płacowych](https://joinippo.com/listing/specjalista-ka-starszy-a-specjalista-ka-ds-implementacji-sys-ey-27f1fc) | Wrocław, Kraków +2 more |  | 31 Dec |
-| **JPMorgan Chase** | [External Regulatory Reporting Controller – Associate](https://joinippo.com/listing/external-regulatory-reporting-controller-associate-jpmorgan-chase-22bcd0) | Warsaw |  | 31 Dec |
-| **JPMorgan Chase** | [Treasury Regional Analytics - Associate](https://joinippo.com/listing/treasury-regional-analytics-associate-jpmorgan-chase-e42315) | Warsaw |  | 31 Dec |
-| **Diebold Nixdorf** | [Advanced Accountant (k/m/d)](https://joinippo.com/listing/advanced-accountant-k-m-d-diebold-nixdorf-7f4274) | Warsaw | PLN 14k–PLN 20k/mo | 31 Dec |
-| **Sony Music Entertainment Poland** | [PTP Supervisor](https://joinippo.com/listing/ptp-supervisor-sony-music-entertainment-poland-ca747d) | Warsaw |  | 31 Dec |
-| **Oyster** | [Payroll Specialist (France)](https://joinippo.com/listing/payroll-specialist-france-oyster-7b47d8) | Warsaw |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Capital.com** | [Java Engineer - Financial Crime](https://joinippo.com/listing/java-engineer-financial-crime-capital-com-3fc823) | Warsaw | 1 Jan |
+| **Flora Food Group** | [Accounts Receivable Analyst - Collections (French)](https://joinippo.com/listing/accounts-receivable-analyst-collections-french-flora-food-group-8325a5) | Katowice | 1 Jan |
+| **OnHires** | [Internal Auditor](https://joinippo.com/listing/internal-auditor-onhires-bbb9b2) | Poland-wide or remote | 1 Jan |
+| **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote EU](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-eu-oktober-58f7f6) | Poland-wide or remote | 1 Jan |
+| **Arrive** | [Accountant](https://joinippo.com/listing/accountant-arrive-0abed1) | Warsaw, Łódź | 1 Jan |
+| **EY** | [Specjalista\_ka\_Starszy\_a Specjalista\_ka ds implementacji systemów kadrowo-płacowych](https://joinippo.com/listing/specjalista-ka-starszy-a-specjalista-ka-ds-implementacji-sys-ey-27f1fc) | Wrocław, Kraków +2 more | 31 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [117 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/banking_investment).
+Open now on ippo: [116 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/banking_investment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **EY** | [Banking Business Analyst with German](https://joinippo.com/listing/banking-business-analyst-with-german-ey-c8c26b) | Katowice |  | 31 Dec |
 | **JPMorgan Chase** | [Business Management - Associate](https://joinippo.com/listing/business-management-associate-jpmorgan-chase-34ba6a) | Warsaw |  | 31 Dec |
 | **Goldman Sachs** | [Internal Audit, Global Banking and Markets Operations Engineering, Associate](https://joinippo.com/listing/internal-audit-global-banking-and-markets-operations-enginee-goldman-sachs-db76b1) | Warsaw |  | 31 Dec |
-| **Seb** | [Global Process Expert](https://joinippo.com/listing/global-process-expert-seb-806716) | Warsaw |  | 31 Dec |
+| **SEB** | [Global Process Expert](https://joinippo.com/listing/global-process-expert-seb-806716) | Warsaw |  | 31 Dec |
 | **Citi** | [Wealth Credit Services Intermediate Analyst](https://joinippo.com/listing/wealth-credit-services-intermediate-analyst-citi-c0c124) | Warsaw |  | 30 Dec |
 | **Citi** | [Client Onboarding Analyst (Fixed-term contract)](https://joinippo.com/listing/client-onboarding-analyst-fixed-term-contract-citi-163868) | Warsaw | PLN 90k–PLN 143k/yr | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [85 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/marketing_advertising_pr).
+Open now on ippo: [90 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/marketing_advertising_pr).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Aperture** | [Paid Media / Performance Marketing Manager (apps)](https://joinippo.com/listing/paid-media-performance-marketing-manager-apps-aperture-fa010c) | Poland-wide or remote | 31 Dec |
-| **FreeBalance** | [Product Marketing Manager](https://joinippo.com/listing/product-marketing-manager-freebalance-0cb9da) | Kraków | 31 Dec |
-| **Spektrum** | [Collaboration Technician](https://joinippo.com/listing/collaboration-technician-spektrum-dfec83) | Bydgoszcz | 31 Dec |
-| **Spektrum** | [Network Technician](https://joinippo.com/listing/network-technician-spektrum-4db450) | Bydgoszcz | 31 Dec |
-| **EY** | [PR & Communication Specialist](https://joinippo.com/listing/pr-and-communication-specialist-ey-4fd26d) | Katowice | 30 Dec |
-| **Huzzle** | [PPC Manager - Remote](https://joinippo.com/listing/ppc-manager-remote-huzzle-aae084) | Poland-wide or remote | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **OKX** | [Community Manager](https://joinippo.com/listing/community-manager-okx-cbf7ff) | Poland-wide or remote |  | 1 Jan |
+| **BOLD** | [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://joinippo.com/listing/outreach-marketing-specialist-with-german-maternity-leave-co-bold-1f5505) | Poland-wide or remote | PLN 10k–PLN 11k/mo | 1 Jan |
+| **Salmon Group** | [Growth Manager (Credit Line)](https://joinippo.com/listing/growth-manager-credit-line-salmon-group-eab89f) | Poland-wide or remote |  | 1 Jan |
+| **Optery** | [Performance Marketing Manager](https://joinippo.com/listing/performance-marketing-manager-optery-34ae15) | Poland-wide or remote |  | 1 Jan |
+| **Optery** | [Lifecycle Marketing Manager](https://joinippo.com/listing/lifecycle-marketing-manager-optery-88f5b9) | Poland-wide or remote |  | 1 Jan |
+| **Foxelli Group** | [Marketing & Brand Assistant \| DTC E-commerce \| 100% Remote EU](https://joinippo.com/listing/marketing-and-brand-assistant-dtc-e-commerce-100-remote-eu-foxelli-group-c02698) | Warsaw |  | 1 Jan |
 
 ### Engineering
 
-Open now on ippo: [79 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/engineering).
+Open now on ippo: [78 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/engineering).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -322,16 +322,29 @@ Open now on ippo: [77 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Payhawk** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-payhawk-4e9c1b) | Warsaw | 1 Jan |
+| **Atlas HXM** | [Employee Relationship Consultant](https://joinippo.com/listing/employee-relationship-consultant-atlas-hxm-373245) | Poland-wide or remote | 1 Jan |
 | **EY** | [SAP SuccessFactors Consultant - Time Management](https://joinippo.com/listing/sap-successfactors-consultant-time-management-ey-c31721) | Katowice, Wrocław | 31 Dec |
 | **Rallyware** | [Business Solution Consultant](https://joinippo.com/listing/business-solution-consultant-rallyware-2f3b2f) | Poland-wide or remote | 31 Dec |
 | **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-f12872) | Poland-wide or remote | 31 Dec |
 | **PredictX** | [BIA - Client Analyst](https://joinippo.com/listing/bia-client-analyst-predictx-94697c) | Gdańsk | 31 Dec |
-| **Spektrum** | [Event Management Specialist](https://joinippo.com/listing/event-management-specialist-spektrum-b8471e) | Bydgoszcz | 31 Dec |
-| **EY** | [HR Transactions Consultant](https://joinippo.com/listing/hr-transactions-consultant-ey-4ad2d7) | Katowice | 30 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [53 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **RM Staffing** | [Technical Recruiter - Internal & External Hiring](https://joinippo.com/listing/technical-recruiter-internal-and-external-hiring-rm-staffing-e8e64e) | Warsaw | 1 Jan |
+| **EY** | [Talent Procurement Supervising Associate](https://joinippo.com/listing/talent-procurement-supervising-associate-ey-81be0d) | Wrocław, Katowice | 31 Dec |
+| **Xebia** | [HR Business Partner with Spanish (Remote)](https://joinippo.com/listing/hr-business-partner-with-spanish-remote-xebia-2a2215) | Poland-wide or remote | 31 Dec |
+| **EY** | [Talent Intelligence Supervising Associate](https://joinippo.com/listing/talent-intelligence-supervising-associate-ey-64363e) | Wrocław, Katowice | 30 Dec |
+| **SD Worx** | [HR Operations Specialist with German](https://joinippo.com/listing/hr-operations-specialist-with-german-sd-worx-c282df) | Katowice | 30 Dec |
+| **Leroy Merlin Polska** | [HR Biznes Partner / Partnerka](https://joinippo.com/listing/hr-biznes-partner-partnerka-leroy-merlin-polska-57039c) | Chojnice | 30 Dec |
 
 ### Cyber security
 
-Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/cyber_security).
+Open now on ippo: [52 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/cyber_security).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -342,83 +355,70 @@ Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **ARQ** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-arq-247b43) | Kraków | 31 Dec |
 | **ARQ** | [Security Engineer \| Generalist](https://joinippo.com/listing/security-engineer-generalist-arq-5cb421) | Kraków | 31 Dec |
 
-### HR & recruitment
-
-Open now on ippo: [51 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **EY** | [Talent Procurement Supervising Associate](https://joinippo.com/listing/talent-procurement-supervising-associate-ey-81be0d) | Wrocław, Katowice | 31 Dec |
-| **Xebia** | [HR Business Partner with Spanish (Remote)](https://joinippo.com/listing/hr-business-partner-with-spanish-remote-xebia-2a2215) | Poland-wide or remote | 31 Dec |
-| **EY** | [Talent Intelligence Supervising Associate](https://joinippo.com/listing/talent-intelligence-supervising-associate-ey-64363e) | Wrocław, Katowice | 30 Dec |
-| **SD Worx** | [HR Operations Specialist with German](https://joinippo.com/listing/hr-operations-specialist-with-german-sd-worx-c282df) | Katowice | 30 Dec |
-| **Leroy Merlin Polska** | [HR Biznes Partner / Partnerka](https://joinippo.com/listing/hr-biznes-partner-partnerka-leroy-merlin-polska-57039c) | Poland-wide or remote | 30 Dec |
-| **TechBiz Global** | [Middle Recruiter](https://joinippo.com/listing/middle-recruiter-techbiz-global-2cfe3e) | Kraków +2 more | 30 Dec |
-
 ### Law
 
-Open now on ippo: [35 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/law).
+Open now on ippo: [38 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Nomia** | [Supplier Onboarding & Compliance Specialist (FTC)](https://joinippo.com/listing/supplier-onboarding-and-compliance-specialist-ftc-nomia-9ff108) | Kraków | 1 Jan |
+| **OnHires** | [Compliance Officer (Regulatory Focus), E-Money & Payments](https://joinippo.com/listing/compliance-officer-regulatory-focus-e-money-and-payments-onhires-2eca0b) | Poland-wide or remote | 1 Jan |
 | **Cisco** | [Customer Contract Manager](https://joinippo.com/listing/customer-contract-manager-cisco-e6eae3) | Kraków | 31 Dec |
 | **MailerLite** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-mailerlite-5cf3bc) | Warsaw | 30 Dec |
 | **Eternis** | [Legalization Specialist](https://joinippo.com/listing/legalization-specialist-eternis-088b4b) | Warsaw | 30 Dec |
 | **Customs Support Group** | [Corporate Lawyer PL](https://joinippo.com/listing/corporate-lawyer-pl-customs-support-group-c6d3c4) | Warsaw | 30 Dec |
-| **UniCredit** | [Transaction Monitoring Analyst](https://joinippo.com/listing/transaction-monitoring-analyst-unicredit-s-p-a-spo-ka-akcyjna-ii-oddzia-w-polsce-c5dc27) | Warsaw | 30 Dec |
-| **Goldman Sachs** | [Compliance-Warsaw-Associate-Regional Compliance](https://joinippo.com/listing/compliance-warsaw-associate-regional-compliance-goldman-sachs-8f9843) | Warsaw | 30 Dec |
 
 ### Pharma & biotech
 
-Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/pharma_biotech).
+Open now on ippo: [27 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Viseven** | [Technical Success Manager (with Life Sciences & SaaS experience)](https://joinippo.com/listing/technical-success-manager-with-life-sciences-and-saas-experi-viseven-5d3604) | Poznań |  | 1 Jan |
+| **Viseven** | [Product Manager (with pharma/life sciences background)](https://joinippo.com/listing/product-manager-with-pharma-life-sciences-background-viseven-c8fd5a) | Poznań, Warsaw |  | 1 Jan |
+| **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-poland-brooklyn-health-665856) | Poland-wide or remote |  | 1 Jan |
 | **TFS HealthScience** | [Drug Safety Officer](https://joinippo.com/listing/drug-safety-officer-tfs-healthscience-4b609d) | Warsaw |  | 30 Dec |
 | **Welo Global** | [English to Polish Linguist for Life Sciences](https://joinippo.com/listing/english-to-polish-linguist-for-life-sciences-welo-global-9a99ff) | Poland-wide or remote |  | 30 Dec |
 | **Takeda** | [Clinical Study Manager](https://joinippo.com/listing/clinical-study-manager-takeda-d34d24) | Warsaw | PLN 213k–PLN 293k/yr | 30 Dec |
-| **Sanofi** | [Customer Experience Partner (Field Sales Representative) Drug Program - Praluent](https://joinippo.com/listing/customer-experience-partner-field-sales-representative-drug-sanofi-b4129d) | Warsaw |  | 30 Dec |
-| **Ambu** | [Clinical Sales Specialist, Respiratory](https://joinippo.com/listing/clinical-sales-specialist-respiratory-ambu-5e20e2) | Poland-wide or remote |  | 30 Dec |
-| **Ambu** | [Clinical Sales Specialist, Urology](https://joinippo.com/listing/clinical-sales-specialist-urology-ambu-9eacfe) | Poland-wide or remote |  | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/science_research).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **ElevenLabs** | [Research Engineer](https://joinippo.com/listing/research-engineer-elevenlabs-695d59) | Poland-wide or remote |  | 31 Dec |
-| **Infotree Global Solutions** | [Functional Expert- R&D (FMCG)](https://joinippo.com/listing/functional-expert-r-and-d-fmcg-infotree-global-solutions-a600b5) | Warsaw |  | 30 Dec |
-| **Normec Sustainability PL** | [Młodszy Analityk Laboratoryjny (K/M)](https://joinippo.com/listing/m-odszy-analityk-laboratoryjny-k-m-normec-sustainability-pl-5d51f1) | Rest of Poland |  | 30 Dec |
-| **SFORS** | [Research Analyst (Ukrainian Speaker)](https://joinippo.com/listing/research-analyst-ukrainian-speaker-sfors-d4b87d) | Warsaw |  | 30 Dec |
-| **Kerakoll** | [R&D Specialist](https://joinippo.com/listing/r-and-d-specialist-kerakoll-096389) | Rzgów | 8 Jan | 30 Dec |
-| **ASSA ABLOY** | [Młodszy Konstruktor / Konstruktorka R&D](https://joinippo.com/listing/m-odszy-konstruktor-konstruktorka-r-and-d-assa-abloy-0cedcb) | Warsaw | 30 Apr | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Spektrum** | [Graphic Design Specialist](https://joinippo.com/listing/graphic-design-specialist-spektrum-34a9cf) | Bydgoszcz |  |  | 31 Dec |
-| **Flying Bisons** | [UI / Brand Designer](https://joinippo.com/listing/ui-brand-designer-flying-bisons-70a8c3) | Warsaw | PLN 12k–PLN 19k/mo |  | 30 Dec |
-| **Digital Forms** | [UX/UI Designer (Mid)](https://joinippo.com/listing/ux-ui-designer-mid-digital-forms-db0420) | Warsaw |  |  | 30 Dec |
-| **11 bit studios** | [Expert 3D Technical Animator (Unannounced Project)](https://joinippo.com/listing/expert-3d-technical-animator-unannounced-project-11-bit-studios-3a606f) | Warsaw |  |  | 30 Dec |
-| **11 bit studios** | [Expert Technical Artist (Unannounced Project)](https://joinippo.com/listing/expert-technical-artist-unannounced-project-11-bit-studios-1c53e6) | Warsaw |  |  | 30 Dec |
-| **Sumitomo SHI FW** | [Electrification designer](https://joinippo.com/listing/electrification-designer-sumitomo-shi-fw-e6f2a6) | Sosnowiec |  | 21 Jan | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/media_journalism_publishing).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **LATAM** | [Technical Project Manager - Pharma R&D](https://joinippo.com/listing/technical-project-manager-pharma-r-and-d-latam-6e17b2) | Poland-wide or remote | 1 Jan |
+| **Starburst** | [HR Manager, EMEA R&D](https://joinippo.com/listing/hr-manager-emea-r-and-d-starburst-76df85) | Warsaw | 1 Jan |
+| **Cognism** | [Applied Scientist III](https://joinippo.com/listing/applied-scientist-iii-cognism-7c05b4) | Warsaw | 1 Jan |
+| **ElevenLabs** | [Research Engineer](https://joinippo.com/listing/research-engineer-elevenlabs-695d59) | Poland-wide or remote | 31 Dec |
+| **Infotree Global Solutions** | [Functional Expert- R&D (FMCG)](https://joinippo.com/listing/functional-expert-r-and-d-fmcg-infotree-global-solutions-a600b5) | Warsaw | 30 Dec |
+| **Normec Sustainability PL** | [Młodszy Analityk Laboratoryjny (K/M)](https://joinippo.com/listing/m-odszy-analityk-laboratoryjny-k-m-normec-sustainability-pl-5d51f1) | Ruda Śląska | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Flo Health** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-flo-health-ded6ad) | Poland-wide or remote |  | 1 Jan |
+| **Spektrum** | [Graphic Design Specialist](https://joinippo.com/listing/graphic-design-specialist-spektrum-34a9cf) | Bydgoszcz |  | 31 Dec |
+| **Flying Bisons** | [UI / Brand Designer](https://joinippo.com/listing/ui-brand-designer-flying-bisons-70a8c3) | Warsaw | PLN 12k–PLN 19k/mo | 30 Dec |
+| **Digital Forms** | [UX/UI Designer (Mid)](https://joinippo.com/listing/ux-ui-designer-mid-digital-forms-db0420) | Warsaw |  | 30 Dec |
+| **11 bit studios** | [Expert 3D Technical Animator (Unannounced Project)](https://joinippo.com/listing/expert-3d-technical-animator-unannounced-project-11-bit-studios-3a606f) | Warsaw |  | 30 Dec |
+| **11 bit studios** | [Expert Technical Artist (Unannounced Project)](https://joinippo.com/listing/expert-technical-artist-unannounced-project-11-bit-studios-1c53e6) | Warsaw |  | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Flo Health** | [Video Editor](https://joinippo.com/listing/video-editor-flo-health-08610e) | Poland-wide or remote | 1 Jan |
+| **Academia.edu** | [Publishing Manager (Clinical Sciences)](https://joinippo.com/listing/publishing-manager-clinical-sciences-academia-edu-b0ae7c) | Poland-wide or remote | 1 Jan |
 | **Huzzle** | [Media Buyer - Remote](https://joinippo.com/listing/media-buyer-remote-huzzle-e1afc2) | Poland-wide or remote | 30 Dec |
 | **SpeedlineHub** | [Media Buyer TG](https://joinippo.com/listing/media-buyer-tg-speedlinehub-55de47) | Warsaw | 30 Dec |
 | **SpeedlineHub** | [Media Buyer FB](https://joinippo.com/listing/media-buyer-fb-speedlinehub-76793c) | Warsaw | 30 Dec |
 | **Cocomore AG** | [Online Editor for International Clients – Parental Leave Cover (m/f/d)](https://joinippo.com/listing/online-editor-for-international-clients-parental-leave-cover-cocomore-ag-caaddf) | Wrocław, Łódź +4 more | 30 Dec |
-| **WPP Media** | [GOC \| Associate, Media Planning](https://joinippo.com/listing/goc-associate-media-planning-wpp-media-5a919e) | Kraków, Poznań +2 more | 30 Dec |
-| **WPP Media** | [GOC \| Programmatic Manager](https://joinippo.com/listing/goc-programmatic-manager-wpp-media-34248f) | Kraków, Poznań +2 more | 30 Dec |
 
 ### Energy & environment
 
@@ -446,6 +446,19 @@ Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Amcor** | [Category Manager, Travel](https://joinippo.com/listing/category-manager-travel-amcor-4456a9) | Łódź | 30 Dec |
 | **JTI** | [Koordynator/-ka Punktów Own Retail](https://joinippo.com/listing/koordynator-ka-punktow-own-retail-jti-4a12f8) | Warsaw | 24 Dec |
 
+### Healthcare
+
+Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Bee Talents** | [Przedstawiciel/ka Handlowy/a \| Hebu-Medical \[7000-1300 PLN brutto UoP/B2B\]](https://joinippo.com/listing/przedstawiciel-ka-handlowy-a-hebu-medical-7000-1300-pln-brut-bee-talents-e6fa71) | Kraków | PLN 7k–PLN 13k/mo | 1 Jan |
+| **Takeda** | [Global Medical Contracts Coordinator Manager](https://joinippo.com/listing/global-medical-contracts-coordinator-manager-takeda-1708c0) | Łódź | PLN 170k–PLN 233k/yr | 30 Dec |
+| **Takeda** | [Global Medical Contracts Coordinator](https://joinippo.com/listing/global-medical-contracts-coordinator-takeda-cd8279) | Łódź | PLN 118k–PLN 162k/yr | 30 Dec |
+| **Sanofi** | [Medical Engagement Manager Launches](https://joinippo.com/listing/medical-engagement-manager-launches-sanofi-ab7806) | Warsaw |  | 30 Dec |
+| **Coloplast** | [Junior Medical Billing Specialist](https://joinippo.com/listing/junior-medical-billing-specialist-coloplast-3b58b7) | Szczecin |  | 30 Dec |
+| **AstraZeneca** | [Product Manager - Prescription Medicines (CVRM)](https://joinippo.com/listing/product-manager-prescription-medicines-cvrm-astrazeneca-5c4b26) | Warsaw |  | 30 Dec |
+
 ### Insurance & actuarial
 
 Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/insurance_actuarial).
@@ -458,19 +471,6 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/p
 | **Zurich** | [Property & Engineering Lines Underwriter](https://joinippo.com/listing/property-and-engineering-lines-underwriter-zurich-e21921) | Warsaw | 30 Dec |
 | **Marsh McLennan** | [Cash Collection Specialist with French](https://joinippo.com/listing/cash-collection-specialist-with-french-marsh-mclennan-23f208) | Warsaw | 24 Dec |
 | **Chubb** | [PI Underwriter/Specjalista ds. oceny ryzyka ubezpieczeń odpowiedzialności cywilnej zawodowej](https://joinippo.com/listing/pi-underwriter-specjalista-ds-oceny-ryzyka-ubezpieczen-odpow-chubb-8ff0f7) | Warsaw | 24 Dec |
-
-### Healthcare
-
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/pl/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Takeda** | [Global Medical Contracts Coordinator Manager](https://joinippo.com/listing/global-medical-contracts-coordinator-manager-takeda-1708c0) | Łódź | PLN 170k–PLN 233k/yr | 30 Dec |
-| **Takeda** | [Global Medical Contracts Coordinator](https://joinippo.com/listing/global-medical-contracts-coordinator-takeda-cd8279) | Łódź | PLN 118k–PLN 162k/yr | 30 Dec |
-| **Sanofi** | [Medical Engagement Manager Launches](https://joinippo.com/listing/medical-engagement-manager-launches-sanofi-ab7806) | Warsaw |  | 30 Dec |
-| **Coloplast** | [Junior Medical Billing Specialist](https://joinippo.com/listing/junior-medical-billing-specialist-coloplast-3b58b7) | Szczecin |  | 30 Dec |
-| **AstraZeneca** | [Product Manager - Prescription Medicines (CVRM)](https://joinippo.com/listing/product-manager-prescription-medicines-cvrm-astrazeneca-5c4b26) | Warsaw |  | 30 Dec |
-| **Roche** | [Near Patient Care Partner](https://joinippo.com/listing/near-patient-care-partner-roche-12506c) | Warsaw |  | 24 Dec |
 
 ### Teaching & education
 
@@ -490,8 +490,8 @@ Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/p
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Normec Sustainability PL** | [Facility Technician/ Pracownik Gospodarczy (k/m)](https://joinippo.com/listing/facility-technician-pracownik-gospodarczy-k-m-normec-sustainability-pl-13c8da) | Rest of Poland | 30 Dec |
-| **Olx** | [Regional Social and Community Manager (Real Estate)](https://joinippo.com/listing/regional-social-and-community-manager-real-estate-olx-180b21) | Warsaw, Poznań | 30 Dec |
+| **Normec Sustainability PL** | [Facility Technician/ Pracownik Gospodarczy (k/m)](https://joinippo.com/listing/facility-technician-pracownik-gospodarczy-k-m-normec-sustainability-pl-13c8da) | Ruda Śląska | 30 Dec |
+| **OLX** | [Regional Social and Community Manager (Real Estate)](https://joinippo.com/listing/regional-social-and-community-manager-real-estate-olx-180b21) | Warsaw, Poznań | 30 Dec |
 
 ### Public sector & policy
 
@@ -579,16 +579,15 @@ Open now on ippo: [1 summer internship](https://joinippo.com/pl/fields/data_anal
 
 ### Sales
 
-Open now on ippo: [4 internships](https://joinippo.com/pl/fields/sales_business_development/internship), [2 placement years](https://joinippo.com/pl/fields/sales_business_development/placement_year).
+Open now on ippo: [3 internships](https://joinippo.com/pl/fields/sales_business_development/internship), [2 placement years](https://joinippo.com/pl/fields/sales_business_development/placement_year).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Bolton** | [Sales Intern](https://joinippo.com/listing/sales-intern-bolton-7e6c35) | Poland-wide or remote |  | 24 Dec |
-| **Nestlé** | [Stażysta w dziale Commercial Excellence](https://joinippo.com/listing/stazysta-w-dziale-commercial-excellence-nestle-86becf) | Warsaw |  | 24 Dec |
-| **JTI** | [Staż w Dziale Sales Cycles](https://joinippo.com/listing/staz-w-dziale-sales-cycles-jti-2ee9cd) | Warsaw | 31 Dec | 24 Dec |
-| **adidas** | [Fashion Sales Working Student EE](https://joinippo.com/listing/fashion-sales-working-student-ee-adidas-af40e5) | Warsaw |  | 24 Dec |
-| **Reckitt** | [Sales Systems & Reporting Intern](https://joinippo.com/listing/sales-systems-and-reporting-intern-reckitt-cab8ce) | Warsaw |  | 24 Dec |
-| **ZURU** | [Sales Specialist - Internship](https://joinippo.com/listing/sales-specialist-internship-zuru-5e95d9) | Warsaw |  | 21 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Bolton** | [Sales Intern](https://joinippo.com/listing/sales-intern-bolton-7e6c35) | Poland-wide or remote | 24 Dec |
+| **Nestlé** | [Stażysta w dziale Commercial Excellence](https://joinippo.com/listing/stazysta-w-dziale-commercial-excellence-nestle-86becf) | Warsaw | 24 Dec |
+| **adidas** | [Fashion Sales Working Student EE](https://joinippo.com/listing/fashion-sales-working-student-ee-adidas-af40e5) | Warsaw | 24 Dec |
+| **Reckitt** | [Sales Systems & Reporting Intern](https://joinippo.com/listing/sales-systems-and-reporting-intern-reckitt-cab8ce) | Warsaw | 24 Dec |
+| **ZURU** | [Sales Specialist - Internship](https://joinippo.com/listing/sales-specialist-internship-zuru-5e95d9) | Warsaw | 21 Dec |
 
 ### Consulting
 

@@ -1,6 +1,6 @@
 # Fresher and graduate jobs in India 2027, in most fields
 
-**7,419 jobs for the first few years of a career are open in India on [ippo](https://joinippo.com/in)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**7,306 jobs for the first few years of a career are open in India on [ippo](https://joinippo.com/in)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Fresher and graduate jobs](#fresher-and-graduate-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,32 +9,13 @@
 ## Good to know
 
 - [New fresher jobs, internships and apprenticeships in India this week](https://joinippo.com/in/just-opened)
-- [Jobs by degree in India](https://joinippo.com/in/degrees): 3,294 of the 7,356 first jobs and internships open in India on ippo name the degree they want. Named most often: computer science (1,097), business (931), engineering (842), information systems (499), finance (430).
-- [Remote and work-from-home jobs for freshers in India](https://joinippo.com/in/remote-jobs): 291 remote jobs for the first years of a career are open in India on ippo, at 148 employers. 35 are for students and graduates, and 256 are for people with 1 to 5 years of experience. 41 of those ask for one year at most. That is 4% of all first jobs and internships there, and another 9% are hybrid.
-- [Which companies in India are hiring freshers?](https://joinippo.com/in/companies-hiring-freshers): 174 employers with jobs open now in India say in the ad that freshers can apply. They include EY, Amazon, Deloitte, Goldman Sachs, HSBC, Tata Capital, IGSSL, Lokal App, AddWeb Solution, Alpha Plus Technologies, Cynosure Corporate Solutions, Flattrade Broking, Greendzine Technologies, The Brand Look Book. Most of these jobs are in sales, banking and investment, software and IT and retail and hospitality. Of the 360 ads for first jobs that ippo has read to the end, 40% say so. 30% ask for no experience or start at 0 years, and 6% ask for a year or more. 25 of the 4,865 ads for 1 to 5 years of experience say it too.
-- [Which internships in India can lead to a job?](https://joinippo.com/in/internships-with-ppo): 41 employers with internships open now in India say in the ad that a job can follow. 11 of them speak of a PPO, or say that those who do well get an offer: CityGreens, Enterpret, Harmony United Psychiatric Care, NuageCX Consulting, Symbroj Media, AshPro Technologies, Fresh Prints, Jansoft Global, Lokal App, One Impression, Vivusoft Technologies. Of the 200 internship ads that ippo has read to the end, 21% say so.
-- [Which internships in India are paid?](https://joinippo.com/in/paid-internships): 32 employers with internships open now in India say in the ad that they pay interns. 18 of them name the sum. It goes from ₹5,000 to ₹40,000 a month, and the one in the middle pays ₹11,000. The highest are Honeywell (₹40,000), Prodigal (₹20,000 to ₹30,000), Instawork (₹20,000), Spikewell India (₹20,000). Of the 200 internship ads that ippo has read to the end, 14% say that they pay. 7 say that they pay nothing, at least at the start. The others say neither.
+- [Jobs by degree in India](https://joinippo.com/in/degrees): 3,197 of the 7,245 first jobs and internships open in India on ippo name the degree they want. Named most often: computer science (1,087), business (895), engineering (816), information systems (493), finance (414).
+- [Remote and work-from-home jobs for freshers in India](https://joinippo.com/in/remote-jobs): 342 remote jobs for the first years of a career are open in India on ippo, at 162 employers. 35 are for students and graduates, and 307 are for people with 1 to 5 years of experience. 41 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 10% are hybrid.
+- [Which companies in India are hiring freshers?](https://joinippo.com/in/companies-hiring-freshers): 173 employers with jobs open now in India say in the ad that freshers can apply. They include EY, Amazon, Goldman Sachs, HSBC, Tata Capital, IGSSL, Lokal App, AddWeb Solution, Alpha Plus Technologies, Cynosure Corporate Solutions, Flattrade Broking, Greendzine Technologies, The Brand Look Book, Chaosology Technologies. Most of these jobs are in sales, software and IT, banking and investment and retail and hospitality. Of the 360 ads for first jobs that ippo has read to the end, 40% say so. 31% ask for no experience or start at 0 years, and 6% ask for a year or more. 24 of the 4,764 ads for 1 to 5 years of experience say it too.
+- [Which internships in India can lead to a job?](https://joinippo.com/in/internships-with-ppo): 41 employers with internships open now in India say in the ad that a job can follow. 11 of them speak of a PPO, or say that those who do well get an offer: CityGreens, Enterpret, Harmony United Psychiatric Care, NuageCX Consulting, Symbroj Media, AshPro Technologies, Fresh Prints, Jansoft Global, Lokal App, One Impression, Vivusoft Technologies. Of the 201 internship ads that ippo has read to the end, 21% say so.
+- [Which internships in India are paid?](https://joinippo.com/in/paid-internships): 32 employers with internships open now in India say in the ad that they pay interns. 18 of them name the sum. It goes from ₹5,000 to ₹40,000 a month, and the one in the middle pays ₹11,000. The highest are Honeywell (₹40,000), Prodigal (₹20,000 to ₹30,000), Instawork (₹20,000), Spikewell India (₹20,000). Of the 201 internship ads that ippo has read to the end, 13% say that they pay. 7 say that they pay nothing, at least at the start. The others say neither.
 
 ## Fresher and graduate jobs
-
-### Sales
-
-Open now on ippo: [123 fresher jobs](https://joinippo.com/in/fields/sales_business_development/entry_level), [2 graduate trainee programmes](https://joinippo.com/in/fields/sales_business_development/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Tata Capital** | [Loan Officer - Retail MFB - Sales - Panki Road - J Grades](https://joinippo.com/listing/loan-officer-retail-mfb-sales-daltonganj-panki-road-j-grades-tata-capital-ec3fe3) | Daltonganj | 31 Dec | 31 Dec |
-| **Tata Capital** | [Loan Officer - Retail MFB - Sales - Koraput - J Grades](https://joinippo.com/listing/loan-officer-retail-mfb-sales-koraput-kotpad-j-grades-tata-capital-025846) | Kotpad | 31 Mar | 31 Dec |
-| **Study Group** | [Sales & Student Advisor – Arabic Speaker](https://joinippo.com/listing/sales-and-student-advisor-arabic-speaker-study-group-dcd1a3) | Noida |  | 31 Dec |
-| **Marcus Evans** | [Junior Sales Executive, Conferences Sponsorship](https://joinippo.com/listing/junior-sales-executive-conferences-sponsorship-marcus-evans-e70391) | Mumbai |  | 30 Dec |
-| **Marcus Evans** | [Junior Sales Executive – APAC Market](https://joinippo.com/listing/junior-sales-executive-apac-market-marcus-evans-ef544a) | Mumbai |  | 30 Dec |
-| **Make Your Own Perfume (MYOP)** | [Sales executive - Floating](https://joinippo.com/listing/sales-executive-floating-make-your-own-perfume-myop-896bf6) | Mumbai |  | 30 Dec |
-| **Third Bridge** | [Associate, Client Service - JAN 2027 Start](https://joinippo.com/listing/associate-client-service-jan-2027-start-third-bridge-310af4) | Mumbai |  | 30 Dec |
-| **Etraveli Group** | [Analyst - WFM](https://joinippo.com/listing/analyst-wfm-etraveli-group-d8aa1c) | Mumbai, Pune |  | 30 Dec |
-| **Firstsource** | [Customer Service Associate](https://joinippo.com/listing/customer-service-associate-firstsource-7eeabd) | Mumbai, Bengaluru | 6 Feb | 30 Dec |
-| **VNC Group** | [Associate - Sales (Bangalore)](https://joinippo.com/listing/associate-sales-bangalore-vnc-group-ba9b8e) | Bengaluru |  | 30 Dec |
-| **Dozee** | [Associate- Customer Success](https://joinippo.com/listing/associate-customer-success-dozee-08caf4) | Hyderabad |  | 25 Dec |
-| **Power Within Psychological Services** | [Sales & Support Associate](https://joinippo.com/listing/sales-and-support-associate-power-within-psychological-services-9fa863) | Rest of India |  | 24 Dec |
 
 ### Software & IT
 
@@ -49,15 +30,53 @@ Open now on ippo: [117 fresher jobs](https://joinippo.com/in/fields/technology_s
 | **Asite** | [Junior IT Support Technician](https://joinippo.com/listing/junior-it-support-technician-asite-7217d1) | Ahmedabad | 31 Dec |
 | **Decisions** | [Junior QA Analyst](https://joinippo.com/listing/junior-qa-analyst-decisions-6c2391) | Mumbai | 31 Dec |
 | **Amazon** | [Software Dev Engineer I, Amazon University Talent Acquisition](https://joinippo.com/listing/software-dev-engineer-i-amazon-university-talent-acquisition-amazon-6d4185) | Bengaluru | 30 Dec |
-| **TransPerfect** | [Trainee Solutions Engineer](https://joinippo.com/listing/trainee-solutions-engineer-transperfect-cc2f8b) | Chennai | 30 Dec |
 | **Chaosology Technologies** | [Junior Process Analyst](https://joinippo.com/listing/junior-process-analyst-chaosology-technologies-93b4e4) | India-wide or remote | 30 Dec |
 | **Wipro** | [Junior Java Developer](https://joinippo.com/listing/junior-java-developer-wipro-246f66) | Mumbai | 30 Dec |
 | **Wipro** | [Junior .NET Software Engineer Channels](https://joinippo.com/listing/junior-net-software-engineer-channels-wipro-472889) | Mumbai | 30 Dec |
 | **AiPrise** | [Software Engineer I, Frontend (Bangalore, India)](https://joinippo.com/listing/software-engineer-i-frontend-bangalore-india-aiprise-f898b2) | Bengaluru | 28 Dec |
+| **AiPrise** | [Software Engineer I (Bangalore, India)](https://joinippo.com/listing/software-engineer-i-bangalore-india-aiprise-c1b4da) | Bengaluru | 28 Dec |
+
+### Sales
+
+Open now on ippo: [115 fresher jobs](https://joinippo.com/in/fields/sales_business_development/entry_level), [2 graduate trainee programmes](https://joinippo.com/in/fields/sales_business_development/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Z1 Tech** | [Associate - Publisher Success](https://joinippo.com/listing/associate-publisher-success-z1-tech-533336) | Gurugram |  | 1 Jan |
+| **Tata Capital** | [Loan Officer - Retail MFB - Sales - Panki Road - J Grades](https://joinippo.com/listing/loan-officer-retail-mfb-sales-daltonganj-panki-road-j-grades-tata-capital-ec3fe3) | Daltonganj | 31 Dec | 31 Dec |
+| **Tata Capital** | [Loan Officer - Retail MFB - Sales - Koraput - J Grades](https://joinippo.com/listing/loan-officer-retail-mfb-sales-koraput-kotpad-j-grades-tata-capital-025846) | Kotpad | 31 Mar | 31 Dec |
+| **Study Group** | [Sales & Student Advisor – Arabic Speaker](https://joinippo.com/listing/sales-and-student-advisor-arabic-speaker-study-group-dcd1a3) | Noida |  | 31 Dec |
+| **Marcus Evans** | [Junior Sales Executive, Conferences Sponsorship](https://joinippo.com/listing/junior-sales-executive-conferences-sponsorship-marcus-evans-e70391) | Mumbai |  | 30 Dec |
+| **Marcus Evans** | [Junior Sales Executive – APAC Market](https://joinippo.com/listing/junior-sales-executive-apac-market-marcus-evans-ef544a) | Mumbai |  | 30 Dec |
+| **Make Your Own Perfume (MYOP)** | [Sales executive - Floating](https://joinippo.com/listing/sales-executive-floating-make-your-own-perfume-myop-896bf6) | Mumbai |  | 30 Dec |
+| **Third Bridge** | [Associate, Client Service - JAN 2027 Start](https://joinippo.com/listing/associate-client-service-jan-2027-start-third-bridge-310af4) | Mumbai |  | 30 Dec |
+| **Etraveli Group** | [Analyst - WFM](https://joinippo.com/listing/analyst-wfm-etraveli-group-d8aa1c) | Mumbai, Pune |  | 30 Dec |
+| **Firstsource** | [Customer Service Associate](https://joinippo.com/listing/customer-service-associate-firstsource-7eeabd) | Mumbai, Bengaluru | 6 Feb | 30 Dec |
+| **VNC Group** | [Associate - Sales (Bangalore)](https://joinippo.com/listing/associate-sales-bangalore-vnc-group-ba9b8e) | Bengaluru |  | 30 Dec |
+| **Dozee** | [Associate- Customer Success](https://joinippo.com/listing/associate-customer-success-dozee-08caf4) | Hyderabad |  | 25 Dec |
+
+### Engineering
+
+Open now on ippo: [55 fresher jobs](https://joinippo.com/in/fields/engineering/entry_level), [5 graduate trainee programmes](https://joinippo.com/in/fields/engineering/graduate_scheme).
+
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Optel Group** | [Manufacturing Trainee](https://joinippo.com/listing/manufacturing-trainee-optel-group-4180f1) | Goa |  |  | 31 Dec |
+| **Skyroot Aerospace** | [Space Engineer I - Design](https://joinippo.com/listing/space-engineer-i-design-skyroot-aerospace-9da086) | Hyderabad |  |  | 30 Dec |
+| **GE HealthCare** | [Graduate Engineer Trainee](https://joinippo.com/listing/graduate-engineer-trainee-ge-healthcare-660b20) | Bengaluru |  |  | 30 Dec |
+| **HARTING** | [Junior Design Engineer](https://joinippo.com/listing/junior-design-engineer-harting-1028f0) | Chennai |  |  | 30 Dec |
+| **Nivoda** | [Junior CAD Designer (Export Market)](https://joinippo.com/listing/junior-cad-designer-export-market-nivoda-49c1e9) | Mumbai |  |  | 30 Dec |
+| **Submer** | [Junior Electrical Engineer ( Data Centre)](https://joinippo.com/listing/junior-electrical-engineer-data-centre-submer-0bca02) | India-wide or remote |  |  | 25 Dec |
+| **RINA** | [Junior Electrical System Engineer](https://joinippo.com/listing/junior-electrical-system-engineer-rina-a2476c) | India-wide or remote |  | 18 Jan | 24 Dec |
+| **Black & Veatch** | [Graduate Engineer-Mechanical Systems Engineer - APG](https://joinippo.com/listing/graduate-engineer-mechanical-systems-engineer-apg-black-and-veatch-ad60e1) | Pune | No visa sponsorship |  | 24 Dec |
+| **Black & Veatch** | [Junior Engineering Technician - Civil(Water projects)](https://joinippo.com/listing/junior-engineering-technician-civil-water-projects-black-and-veatch-3ba5c6) | Mumbai | No visa sponsorship |  | 24 Dec |
+| **HyPrix** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-hyprix-a3bb9d) | Bengaluru |  |  | 24 Dec |
+| **Cyncly** | [Trainee 3D Design Engineer](https://joinippo.com/listing/trainee-3d-design-engineer-cyncly-f2b39f) | Pune |  |  | 23 Dec |
+| **Shubhashray Housing India** | [Site Engineer - Planning](https://joinippo.com/listing/site-engineer-planning-shubhashray-housing-india-0e188a) | Gurugram |  |  | 23 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [65 fresher jobs](https://joinippo.com/in/fields/banking_investment/entry_level), [1 graduate trainee programme](https://joinippo.com/in/fields/banking_investment/graduate_scheme).
+Open now on ippo: [56 fresher jobs](https://joinippo.com/in/fields/banking_investment/entry_level), [1 graduate trainee programme](https://joinippo.com/in/fields/banking_investment/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -74,28 +93,28 @@ Open now on ippo: [65 fresher jobs](https://joinippo.com/in/fields/banking_inves
 | **Squarepoint Capital** | [Junior Quant Researcher](https://joinippo.com/listing/junior-quant-researcher-squarepoint-capital-605424) | Bengaluru |  |  | 21 Dec |
 | **Goldman Sachs** | [Asset & Wealth Management - Ayco WSS - Analyst : CA Fresher](https://joinippo.com/listing/asset-and-wealth-management-ayco-wss-analyst-ca-fresher-beng-goldman-sachs-c20823) | Bengaluru |  |  | 20 Dec |
 
-### Engineering
+### Marketing & PR
 
-Open now on ippo: [55 fresher jobs](https://joinippo.com/in/fields/engineering/entry_level), [5 graduate trainee programmes](https://joinippo.com/in/fields/engineering/graduate_scheme).
+Open now on ippo: [53 fresher jobs](https://joinippo.com/in/fields/marketing_advertising_pr/entry_level), [1 graduate trainee programme](https://joinippo.com/in/fields/marketing_advertising_pr/graduate_scheme).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Optel Group** | [Manufacturing Trainee](https://joinippo.com/listing/manufacturing-trainee-optel-group-4180f1) | Goa |  | 31 Dec |
-| **Skyroot Aerospace** | [Space Engineer I - Design](https://joinippo.com/listing/space-engineer-i-design-skyroot-aerospace-9da086) | Hyderabad |  | 30 Dec |
-| **GE HealthCare** | [Graduate Engineer Trainee](https://joinippo.com/listing/graduate-engineer-trainee-ge-healthcare-660b20) | Bengaluru |  | 30 Dec |
-| **HARTING** | [Junior Design Engineer](https://joinippo.com/listing/junior-design-engineer-harting-1028f0) | Chennai |  | 30 Dec |
-| **Nivoda** | [Junior CAD Designer (Export Market)](https://joinippo.com/listing/junior-cad-designer-export-market-nivoda-49c1e9) | Mumbai |  | 30 Dec |
-| **SUBMER** | [Junior Electrical Engineer ( Data Centre)](https://joinippo.com/listing/junior-electrical-engineer-data-centre-submer-0bca02) | India-wide or remote |  | 25 Dec |
-| **RINA** | [Junior Electrical System Engineer](https://joinippo.com/listing/junior-electrical-system-engineer-rina-a2476c) | India-wide or remote | 18 Jan | 24 Dec |
-| **Black & Veatch** | [Graduate Engineer-Mechanical Systems Engineer - APG](https://joinippo.com/listing/graduate-engineer-mechanical-systems-engineer-apg-black-and-veatch-ad60e1) | Pune |  | 24 Dec |
-| **Black & Veatch** | [Junior Engineering Technician - Civil(Water projects)](https://joinippo.com/listing/junior-engineering-technician-civil-water-projects-black-and-veatch-3ba5c6) | Mumbai |  | 24 Dec |
-| **HyPrix** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-hyprix-a3bb9d) | Bengaluru |  | 24 Dec |
-| **Cyncly** | [Trainee 3D Design Engineer](https://joinippo.com/listing/trainee-3d-design-engineer-cyncly-f2b39f) | Pune |  | 23 Dec |
-| **Shubhashray Housing India** | [Site Engineer - Planning](https://joinippo.com/listing/site-engineer-planning-shubhashray-housing-india-0e188a) | Gurugram |  | 23 Dec |
+| **Harmony United Psychiatric Care** | [Media Relations & Communications Associate –Fresher](https://joinippo.com/listing/media-relations-and-communications-associate-fresher-harmony-united-psychiatric-care-27b7d2) | Hyderabad |  | 31 Dec |
+| **EbizON** | [Fresher Content Writer II Noida](https://joinippo.com/listing/ebizon-fresher-content-writer-ii-noida-ebizon-82bb20) | Noida |  | 31 Dec |
+| **Nvron Life science** | [Digital Marketing Executive – Web & Digital Operations](https://joinippo.com/listing/digital-marketing-executive-web-and-digital-operations-nvron-life-science-a064ba) | Coimbatore |  | 30 Dec |
+| **Sprinto** | [Performance Marketing Analyst](https://joinippo.com/listing/performance-marketing-analyst-sprinto-faede8) | Bengaluru |  | 30 Dec |
+| **Greendzine Technologies** | [Branding, Social Media & Experience Design - Product development Trainee Program (PTP)](https://joinippo.com/listing/branding-social-media-and-experience-design-product-developm-greendzine-technologies-b79f1b) | Bengaluru | ₹25k–₹40k/mo | 30 Dec |
+| **Mahindra** | [Trade Marketing Officer -MEAL](https://joinippo.com/listing/trade-marketing-officer-meal-mahindra-d4e2d1) | Mumbai |  | 30 Dec |
+| **CUBE** | [Content Capture Automation Junior Analyst](https://joinippo.com/listing/content-capture-automation-junior-analyst-cube-d5f238) | Pondicherry, Puducherry |  | 29 Dec |
+| **Virtual Binz** | [Sales/Growth Coordinator](https://joinippo.com/listing/sales-growth-coordinator-virtual-binz-1ba4c6) | Udaipur |  | 24 Dec |
+| **JNB Bearings** | [Digital Content & Brand Executive – J&B Bearings](https://joinippo.com/listing/digital-content-and-brand-executive-j-and-b-bearings-chennai-jnb-bearings-1a9a0c) | Chennai | ₹20k–₹40k/mo | 24 Dec |
+| **Lokal App** | [Video Content Creator & Content Strategist -Matrimony](https://joinippo.com/listing/video-content-creator-and-content-strategist-matrimony-lokal-app-a0ae60) | Bengaluru |  | 24 Dec |
+| **Lokal App** | [Performance Marketing Executive - Content (Telugu) \| Dostt (M)](https://joinippo.com/listing/performance-marketing-executive-content-telugu-dostt-m-lokal-app-7a7bd9) | Bengaluru |  | 24 Dec |
+| **Drivetrain** | [Associate - Growth Marketing](https://joinippo.com/listing/associate-growth-marketing-drivetrain-9ff24e) | India-wide or remote |  | 23 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [56 fresher jobs](https://joinippo.com/in/fields/retail_fmcg_hospitality/entry_level).
+Open now on ippo: [47 fresher jobs](https://joinippo.com/in/fields/retail_fmcg_hospitality/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -106,44 +125,6 @@ Open now on ippo: [56 fresher jobs](https://joinippo.com/in/fields/retail_fmcg_h
 | **Levelx Micro Systemes** | [Customer Support Associate](https://joinippo.com/listing/customer-support-associate-levelx-micro-systemes-4c5510) | India-wide or remote |  | 22 Dec |
 | **Chemist Box** | [LP Executive](https://joinippo.com/listing/lp-executive-chemist-box-4c72f7) | Patna | ₹14k–₹20k/mo | 22 Dec |
 | **Trip Cracker** | [Travel Consultant](https://joinippo.com/listing/travel-consultant-trip-cracker-38078d) | Rest of India |  | 22 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [53 fresher jobs](https://joinippo.com/in/fields/marketing_advertising_pr/entry_level), [1 graduate trainee programme](https://joinippo.com/in/fields/marketing_advertising_pr/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Harmony United Psychiatric Care** | [Media Relations & Communications Associate –Fresher](https://joinippo.com/listing/media-relations-and-communications-associate-fresher-harmony-united-psychiatric-care-27b7d2) | Hyderabad |  | 31 Dec |
-| **Ebizon** | [Fresher Content Writer II Noida](https://joinippo.com/listing/ebizon-fresher-content-writer-ii-noida-ebizon-82bb20) | Noida |  | 31 Dec |
-| **Nvron Life science** | [Digital Marketing Executive – Web & Digital Operations](https://joinippo.com/listing/digital-marketing-executive-web-and-digital-operations-nvron-life-science-a064ba) | Coimbatore |  | 30 Dec |
-| **Sprinto** | [Performance Marketing Analyst](https://joinippo.com/listing/performance-marketing-analyst-sprinto-faede8) | Bengaluru |  | 30 Dec |
-| **Greendzine Technologies** | [Branding, Social Media & Experience Design - Product development Trainee Program (PTP)](https://joinippo.com/listing/branding-social-media-and-experience-design-product-developm-greendzine-technologies-b79f1b) | Bengaluru | ₹25k–₹40k/mo | 30 Dec |
-| **Mahindra** | [Trade Marketing Officer -MEAL](https://joinippo.com/listing/trade-marketing-officer-meal-mahindra-d4e2d1) | Mumbai |  | 30 Dec |
-| **CUBE** | [Content Capture Automation Junior Analyst](https://joinippo.com/listing/content-capture-automation-junior-analyst-cube-d5f238) | Pondicherry, Puducherry |  | 29 Dec |
-| **Virtual Binz** | [Sales/Growth Coordinator](https://joinippo.com/listing/sales-growth-coordinator-virtual-binz-1ba4c6) | Udaipur |  | 24 Dec |
-| **Jnb Bearings** | [Digital Content & Brand Executive – J&B Bearings](https://joinippo.com/listing/digital-content-and-brand-executive-j-and-b-bearings-chennai-jnb-bearings-1a9a0c) | Chennai | ₹20k–₹40k/mo | 24 Dec |
-| **Lokal App** | [Video Content Creator & Content Strategist -Matrimony](https://joinippo.com/listing/video-content-creator-and-content-strategist-matrimony-lokal-app-a0ae60) | Bengaluru |  | 24 Dec |
-| **Lokal App** | [Performance Marketing Executive - Content (Telugu) \| Dostt (M)](https://joinippo.com/listing/performance-marketing-executive-content-telugu-dostt-m-lokal-app-7a7bd9) | Bengaluru |  | 24 Dec |
-| **Drivetrain** | [Associate - Growth Marketing](https://joinippo.com/listing/associate-growth-marketing-drivetrain-9ff24e) | India-wide or remote |  | 23 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [46 fresher jobs](https://joinippo.com/in/fields/accounting_finance/entry_level).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Citi** | [Fund Accounting Analyst](https://joinippo.com/listing/fund-accounting-analyst-citi-9ee6e9) | Pune |  | 30 Dec |
-| **Deloitte** | [A&A \| Associate \| Ext Audit - CEC \| Mumbai-IThink \| External Audit](https://joinippo.com/listing/a-and-a-associate-ext-audit-cec-mumbai-ithink-external-audit-deloitte-f4a46c) | Mumbai | 31 Dec | 30 Dec |
-| **EY** | [Analyst - Assurance - National - ASU - Audit - Standards and Methodologies](https://joinippo.com/listing/analyst-assurance-national-asu-audit-standards-and-methodolo-ey-900fbf) | Pune | 31 Dec | 30 Dec |
-| **EY** | [Consultant - TAX - TMT - TAX - ITTS - Transfer Pricing](https://joinippo.com/listing/consultant-tax-tmt-tax-itts-transfer-pricing-mumbai-ey-3fc3cc) | Mumbai, Hyderabad | 30 Jun | 30 Dec |
-| **Oceaneering** | [Junior Associate, Accounts payable](https://joinippo.com/listing/junior-associate-accounts-payable-oceaneering-9e26fc) | Chandigarh |  | 30 Dec |
-| **TransPerfect** | [Trainee Payroll Specialist](https://joinippo.com/listing/trainee-payroll-specialist-transperfect-b4be4c) | Bengaluru |  | 30 Dec |
-| **Nivoda** | [Finance Associate – Accounts Receivable](https://joinippo.com/listing/finance-associate-accounts-receivable-nivoda-536317) | Mumbai |  | 30 Dec |
-| **Civica** | [COGS Requisition & Controls Assistant](https://joinippo.com/listing/cogs-requisition-and-controls-assistant-civica-eaed16) | Vadodara |  | 30 Dec |
-| **Civica** | [Junior Group Accountant](https://joinippo.com/listing/junior-group-accountant-civica-ab5a5b) | Vadodara |  | 29 Dec |
-| **FORVIA Faurecia** | [Executive - Finance](https://joinippo.com/listing/executive-finance-forvia-faurecia-762c26) | Pune |  | 24 Dec |
-| **Celeros Flow Technology** | [Management Trainee - Finance (M.COM/MBA Finance freshers)](https://joinippo.com/listing/management-trainee-finance-m-com-mba-finance-freshers-celeros-flow-technology-9226f5) | Bengaluru |  | 24 Dec |
-| **SKF** | [Junior Accountant GCAS (Travel & Expense)](https://joinippo.com/listing/junior-accountant-gcas-travel-and-expense-skf-a822d9) | Pune |  | 24 Dec |
 
 ### Operations & supply chain
 
@@ -164,6 +145,25 @@ Open now on ippo: [41 fresher jobs](https://joinippo.com/in/fields/operations_su
 | **Cantor Fitzgerald/BGC** | [Escrow Assistant – Title Services](https://joinippo.com/listing/escrow-assistant-title-services-cantor-fitzgerald-bgc-93aa49) | Hyderabad |  |  | 30 Dec |
 | **AddWeb Solution** | [Technical Project Coordinator \[Fresher\]](https://joinippo.com/listing/technical-project-coordinator-fresher-addweb-solution-5efe9f) | Ahmedabad | ₹2.5L/yr |  | 30 Dec |
 
+### Accounting & finance
+
+Open now on ippo: [44 fresher jobs](https://joinippo.com/in/fields/accounting_finance/entry_level).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Citi** | [Fund Accounting Analyst](https://joinippo.com/listing/fund-accounting-analyst-citi-9ee6e9) | Pune |  | 30 Dec |
+| **EY** | [Consultant - TAX - TMT - TAX - ITTS - Transfer Pricing](https://joinippo.com/listing/consultant-tax-tmt-tax-itts-transfer-pricing-mumbai-ey-3fc3cc) | Mumbai, Hyderabad | 30 Jun | 30 Dec |
+| **Oceaneering** | [Junior Associate, Accounts payable](https://joinippo.com/listing/junior-associate-accounts-payable-oceaneering-9e26fc) | Chandigarh |  | 30 Dec |
+| **Nivoda** | [Finance Associate – Accounts Receivable](https://joinippo.com/listing/finance-associate-accounts-receivable-nivoda-536317) | Mumbai |  | 30 Dec |
+| **Civica** | [COGS Requisition & Controls Assistant](https://joinippo.com/listing/cogs-requisition-and-controls-assistant-civica-eaed16) | Vadodara |  | 30 Dec |
+| **Civica** | [Junior Group Accountant](https://joinippo.com/listing/junior-group-accountant-civica-ab5a5b) | Vadodara |  | 29 Dec |
+| **FORVIA Faurecia** | [Executive - Finance](https://joinippo.com/listing/executive-finance-forvia-faurecia-762c26) | Pune |  | 24 Dec |
+| **Celeros Flow Technology** | [Management Trainee - Finance (M.COM/MBA Finance freshers)](https://joinippo.com/listing/management-trainee-finance-m-com-mba-finance-freshers-celeros-flow-technology-9226f5) | Bengaluru |  | 24 Dec |
+| **SKF** | [Junior Accountant GCAS (Travel & Expense)](https://joinippo.com/listing/junior-accountant-gcas-travel-and-expense-skf-a822d9) | Pune |  | 24 Dec |
+| **KPMG Global Services** | [Associate](https://joinippo.com/listing/associate-kpmg-global-services-71c44a) | Bengaluru |  | 24 Dec |
+| **Amazon** | [Financial Analyst, GFS FP&A](https://joinippo.com/listing/financial-analyst-gfs-fp-and-a-amazon-f666e4) | Bengaluru |  | 23 Dec |
+| **Nextgen Business Support Services** | [CA Articleship](https://joinippo.com/listing/ca-articleship-nextgen-business-support-services-a2c245) | Kolkata |  | 23 Dec |
+
 ### Data & AI
 
 Open now on ippo: [33 fresher jobs](https://joinippo.com/in/fields/data_analytics_ai/entry_level), [2 graduate trainee programmes](https://joinippo.com/in/fields/data_analytics_ai/graduate_scheme).
@@ -177,7 +177,7 @@ Open now on ippo: [33 fresher jobs](https://joinippo.com/in/fields/data_analytic
 | **Instawork** | [Data Collector & Annotator - Night Shift](https://joinippo.com/listing/data-collector-and-annotator-night-shift-instawork-25d9c5) | Bengaluru | ₹27k/mo | 23 Dec |
 | **Instawork** | [Data Collector & Annotator — Morning / Evening Shift](https://joinippo.com/listing/data-collector-and-annotator-morning-evening-shift-instawork-a97362) | Bengaluru | ₹25k/mo | 23 Dec |
 | **SupportFly Technologies** | [AI Automation Engineer](https://joinippo.com/listing/ai-automation-engineer-supportfly-technologies-8bbd6a) | Jaipur |  | 22 Dec |
-| **Phantom Fx** | [Junior Data I/O Support](https://joinippo.com/listing/junior-data-i-o-support-phantom-fx-a1aa6c) | Mumbai |  | 22 Dec |
+| **PhantomFX** | [Junior Data I/O Support](https://joinippo.com/listing/junior-data-i-o-support-phantom-fx-a1aa6c) | Mumbai |  | 22 Dec |
 | **Farmers for Forests (F4F)** | [Data Science Associate - AI/ML](https://joinippo.com/listing/data-science-associate-ai-ml-farmers-for-forests-f4f-d64868) | Pune | ₹2.5L–₹3L/yr | 22 Dec |
 | **CivicDataLab** | [Junior AI Developer](https://joinippo.com/listing/junior-ai-developer-civicdatalab-02d92e) | New Delhi | ₹6.5L–₹7.5L/yr | 22 Dec |
 | **Agivant Technologies India** | [AI Product Engineer](https://joinippo.com/listing/ai-product-engineer-agivant-technologies-india-92cc27) | Pune |  | 22 Dec |
@@ -244,7 +244,7 @@ Open now on ippo: [16 fresher jobs](https://joinippo.com/in/fields/hr_recruitmen
 | **Cynosure Corporate Solutions** | [HR Executive](https://joinippo.com/listing/hr-executive-cynosure-corporate-solutions-e7d298) | Chennai |  | 22 Dec |
 | **Cynosure Corporate Solutions** | [HR Executive – Fresher](https://joinippo.com/listing/hr-executive-fresher-cynosure-corporate-solutions-496db5) | Chennai | ₹15k/mo | 22 Dec |
 | **Cyber Square Professional** | [HR Executive](https://joinippo.com/listing/hr-executive-cyber-square-professional-ebc2ea) | Kozhikode |  | 22 Dec |
-| **Bot Consulting** | [People Operations CADET](https://joinippo.com/listing/people-operations-cadet-bot-consulting-b23c53) | Jaipur |  | 22 Dec |
+| **BOT Consulting** | [People Operations CADET](https://joinippo.com/listing/people-operations-cadet-bot-consulting-b23c53) | Jaipur |  | 22 Dec |
 | **Phensa** | [Management Trainee - HR](https://joinippo.com/listing/management-trainee-hr-phensa-4d831c) | Rest of India |  | 22 Dec |
 | **IntelliSource Technologies** | [Junior HR Executive](https://joinippo.com/listing/junior-hr-executive-intellisource-technologies-5f8857) | Pune |  | 22 Dec |
 | **Inkcast Innovations** | [Human Resource Executive](https://joinippo.com/listing/human-resource-executive-inkcast-innovations-0095ac) | Indore |  | 22 Dec |
@@ -274,9 +274,9 @@ Open now on ippo: [11 fresher jobs](https://joinippo.com/in/fields/media_journal
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Aatmia Digital Marketing And Security** | [VIDEO EDITOR](https://joinippo.com/listing/video-editor-aatmia-digital-marketing-and-security-cfa2a4) | Chennai | 22 Dec |
+| **Aatmia** | [VIDEO EDITOR](https://joinippo.com/listing/video-editor-aatmia-digital-marketing-and-security-cfa2a4) | Chennai | 22 Dec |
 | **Make Your Own Perfume (MYOP)** | [Video Editor](https://joinippo.com/listing/video-editor-make-your-own-perfume-myop-ebe079) | Calicut | 22 Dec |
-| **Fireblaze** | [Video Editor and Graphics Designer](https://joinippo.com/listing/video-editor-and-graphics-designer-fireblaze-eea1e6) | Nagpur | 22 Dec |
+| **Fireblaze Technologies** | [Video Editor and Graphics Designer](https://joinippo.com/listing/video-editor-and-graphics-designer-fireblaze-eea1e6) | Nagpur | 22 Dec |
 
 ### Teaching & education
 
@@ -284,12 +284,12 @@ Open now on ippo: [10 fresher jobs](https://joinippo.com/in/fields/education_tea
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **TransPerfect** | [Junior Instructional Designer](https://joinippo.com/listing/junior-instructional-designer-transperfect-f786f5) | Bengaluru | 30 Dec |
 | **Cynosure Corporate Solutions** | [Accounts Assistant](https://joinippo.com/listing/accounts-assistant-cynosure-corporate-solutions-60e8c3) | Hyderabad | 22 Dec |
 | **NIIT Foundation** | [Executive- Community Engagement](https://joinippo.com/listing/executive-community-engagement-niit-foundation-2b97e1) | Mumbai | 22 Dec |
 | **Cargill** | [Learning Designer & Early Career Programs](https://joinippo.com/listing/learning-designer-and-early-career-programs-cargill-e96587) | Bengaluru | 22 Dec |
-| **SVKM Central Office** | [Junior Assistant- Examinations](https://joinippo.com/listing/junior-assistant-examinations-svkm-central-office-b446ca) | Mumbai | 20 Dec |
+| **SVKM** | [Junior Assistant- Examinations](https://joinippo.com/listing/junior-assistant-examinations-svkm-central-office-b446ca) | Mumbai | 20 Dec |
 | **NMIMS** | [Placement Executive](https://joinippo.com/listing/placement-executive-nmims-e3a83b) | Ahmedabad | 20 Dec |
+| **TransPerfect** | [Junior Instructional Designer](https://joinippo.com/listing/junior-instructional-designer-transperfect-3c8934) | Bengaluru, Job | 19 Dec |
 
 ### Cyber security
 
@@ -378,7 +378,7 @@ Open now on ippo: [2 fresher jobs](https://joinippo.com/in/fields/charity_ngo/en
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Rocket Learning** | [Process Executive](https://joinippo.com/listing/process-executive-rocket-learning-8bada3) | Bengaluru | 22 Dec |
-| **Nsrcel** | [Program Associate- Women Startup Program](https://joinippo.com/listing/program-associate-women-startup-program-nsrcel-8d41e2) | Bengaluru | 22 Dec |
+| **NSRCEL** | [Program Associate- Women Startup Program](https://joinippo.com/listing/program-associate-women-startup-program-nsrcel-8d41e2) | Bengaluru | 22 Dec |
 
 ### Public sector & policy
 
@@ -392,111 +392,111 @@ Open now on ippo: [1 fresher job](https://joinippo.com/in/fields/public_sector_p
 
 ### Software & IT
 
-Open now on ippo: [1,770 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/technology_software).
+Open now on ippo: [1,803 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/technology_software).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Amazon** | [Data Engineer I, SCOT BizOps Infrastructure](https://joinippo.com/listing/data-engineer-i-scot-bizops-infrastructure-amazon-78e329) | Bengaluru |  | 31 Dec |
-| **Amazon** | [BIE II, GCOI](https://joinippo.com/listing/bie-ii-gcoi-amazon-b9971f) | Hyderabad |  | 31 Dec |
-| **Citi** | [Python ETL Developer](https://joinippo.com/listing/python-etl-developer-citi-4f082c) | Chennai, Pune |  | 31 Dec |
-| **EY** | [DE-Cloud Data Platform Engineer-GDSN02](https://joinippo.com/listing/de-cloud-data-platform-engineer-gdsn02-ey-93d22e) | Chennai | 31 Dec | 31 Dec |
-| **PDI Technologies** | [DevOps Engineer II](https://joinippo.com/listing/devops-engineer-ii-pdi-technologies-eee527) | Hyderabad, Chennai |  | 31 Dec |
-| **Abnormal.ai** | [Software Engineer 2 - ADEX](https://joinippo.com/listing/software-engineer-2-adex-abnormal-ai-018b67) | Bengaluru |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Kuoni Tumlare** | [Application Developer - JAVA & Web Technologies](https://joinippo.com/listing/application-developer-java-and-web-technologies-kuoni-tumlare-387148) | New Delhi | 1 Jan |
+| **FlexTrade** | [Associate Software Engineer](https://joinippo.com/listing/associate-software-engineer-flextrade-d89533) | Pune | 1 Jan |
+| **InvoiceCloud** | [Application Support L2 (.NET)](https://joinippo.com/listing/application-support-l2-net-invoicecloud-cf1466) | Hyderabad | 1 Jan |
+| **TransPerfect** | [DevOps Engineer](https://joinippo.com/listing/devops-engineer-pune-transperfect-b0d0d0) | Pune | 1 Jan |
+| **Turvo** | [Software Engineer](https://joinippo.com/listing/software-engineer-turvo-c555ea) | Hyderabad | 1 Jan |
+| **Megaport** | [Systems Integration Engineer (OSS/BSS)](https://joinippo.com/listing/systems-integration-engineer-oss-bss-megaport-3bfec2) | Gurugram, Mumbai +1 more | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [980 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/operations_supply_chain).
+Open now on ippo: [962 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Advocacy Operations Associate](https://joinippo.com/listing/advocacy-operations-associate-amazon-0c76a4) | Hyderabad | 31 Dec |
-| **Wipro** | [Production Specialist](https://joinippo.com/listing/production-specialist-wipro-eb0f62) | Hyderabad, Chennai +6 more | 31 Dec |
-| **Wipro** | [Risk Comp and Governance Analyst](https://joinippo.com/listing/risk-comp-and-governance-analyst-wipro-0dca69) | Bengaluru | 31 Dec |
-| **WSP** | [Experienced Professional, Supply Chain Management](https://joinippo.com/listing/experienced-professional-supply-chain-management-wsp-b104ad) | Noida | 31 Dec |
-| **Neolytix** | [Business Analyst - RCM](https://joinippo.com/listing/business-analyst-rcm-neolytix-4451d6) | Gurugram | 31 Dec |
-| **NCheng** | [Receptionist (India)](https://joinippo.com/listing/receptionist-india-ncheng-b5b1ac) | Gurugram | 31 Dec |
+| **RM Staffing** | [Operations Coordinator — Datacenter Services (APAC Timezone)](https://joinippo.com/listing/operations-coordinator-datacenter-services-apac-timezone-rm-staffing-e24b57) | Bengaluru, New Delhi | 1 Jan |
+| **Pico** | [Network Operation Engineer - AMRS Based Shift](https://joinippo.com/listing/network-operation-engineer-amrs-based-shift-pico-92cb48) | Pune | 1 Jan |
+| **Pico** | [Network Operations Engineer](https://joinippo.com/listing/network-operations-engineer-pico-7d3c19) | Pune | 1 Jan |
+| **Newsweek** | [Technical Project Manager](https://joinippo.com/listing/technical-project-manager-newsweek-c2a5bc) | India-wide or remote | 1 Jan |
+| **Globalli** | [Integrations Specialist](https://joinippo.com/listing/integrations-specialist-globalli-800216) | India-wide or remote | 1 Jan |
+| **British Asian Trust** | [Associate - SF - Livelihood](https://joinippo.com/listing/associate-sf-livelihood-british-asian-trust-f2525e) | Gurugram | 1 Jan |
 
 ### Sales
 
-Open now on ippo: [773 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/sales_business_development).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Associate - SaT - GOV - SaT - TCF - Infrastructure Advisory](https://joinippo.com/listing/associate-sat-gov-sat-tcf-infrastructure-advisory-kolkata-ey-71c2e0) | Kolkata, New Delhi | 30 Jun | 31 Dec |
-| **Rippling** | [Customer Support Specialist - Device Management](https://joinippo.com/listing/customer-support-specialist-device-management-rippling-0877b4) | Bengaluru |  | 31 Dec |
-| **Rippling** | [Customer Support Specialist- Enrollments](https://joinippo.com/listing/customer-support-specialist-enrollments-rippling-bc960e) | Bengaluru |  | 31 Dec |
-| **Study Group** | [Customer Service Executive - Telephony](https://joinippo.com/listing/customer-service-executive-telephony-study-group-91d8ea) | Noida |  | 31 Dec |
-| **DealerOn** | [Implementation Specialist](https://joinippo.com/listing/implementation-specialist-dealeron-2caaa0) | Pune |  | 31 Dec |
-| **ChargePoint** | [Deployment Engineer](https://joinippo.com/listing/deployment-engineer-chargepoint-7420a0) | Bengaluru |  | 31 Dec |
-
-### Data & AI
-
-Open now on ippo: [665 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [TechOps-CloudOps-Data Governance and Data Modelling Support Engineer](https://joinippo.com/listing/techops-cloudops-data-governance-and-data-modelling-support-ey-3b6a13) | Kochi, Coimbatore +1 more | 10 Jan | 31 Dec |
-| **EY** | [DE-ET-Full Stack Developer with AI - Microsoft](https://joinippo.com/listing/de-et-full-stack-developer-with-ai-microsoft-ey-ac79b5) | Bengaluru | 7 Feb | 31 Dec |
-| **Citi** | [Data/Information Management Analyst](https://joinippo.com/listing/data-information-management-analyst-citi-a37aec) | Bengaluru, Rest of India +2 more |  | 31 Dec |
-| **Citi** | [Machine Learning Data Scientist - Apache Spark and Python](https://joinippo.com/listing/machine-learning-data-scientist-apache-spark-and-python-citi-de8144) | Pune, Chennai |  | 31 Dec |
-| **Amazon** | [Associate, ML Data Operations, GO-AI Operations](https://joinippo.com/listing/associate-ml-data-operations-go-ai-operations-amazon-060b5f) | Hyderabad, Mumbai |  | 31 Dec |
-| **Five9** | [AI Engineer, Agent Tuning](https://joinippo.com/listing/ai-engineer-agent-tuning-five9-b1d557) | Chennai, Bengaluru |  | 31 Dec |
-
-### Engineering
-
-Open now on ippo: [585 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/engineering).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Amneal Pharmaceuticals** | [Associate, Manufacturing Injectables](https://joinippo.com/listing/associate-manufacturing-injectables-amneal-pharmaceuticals-315a6c) | Ahmedabad, Hyderabad | 8 Jan | 31 Dec |
-| **Adani** | [Budget Control Operation & Maintenance](https://joinippo.com/listing/budget-control-operation-and-maintenance-adani-ffb322) | Bhuj | 31 Jan | 31 Dec |
-| **Sun Pharma** | [Technician](https://joinippo.com/listing/technician-sun-pharma-7509cf) | Halol | 30 Jan | 31 Dec |
-| **Ayr Energy** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-ayr-energy-9ee35f) | Hyderabad |  | 31 Dec |
-| **Cummins** | [Skilled Technician - Level II - SHOP](https://joinippo.com/listing/skilled-technician-level-ii-shop-cummins-86348a) | Pune |  | 31 Dec |
-| **WSP** | [BIM Technician - Structures](https://joinippo.com/listing/bim-technician-structures-wsp-ecb4ff) | Noida, Mumbai +1 more |  | 31 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [554 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/accounting_finance).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Associate - SaT - TMT - SaT - TCF - Financial Diligence](https://joinippo.com/listing/associate-sat-tmt-sat-tcf-financial-diligence-kolkata-ey-4d2cdd) | Kolkata, Chennai +1 more | 30 Jun | 31 Dec |
-| **EY** | [Consultant - TAX - National - TAX - PAS - Mobility Core](https://joinippo.com/listing/consultant-tax-national-tax-pas-mobility-core-mumbai-ey-8275eb) | Mumbai, Pune | 30 Jun | 31 Dec |
-| **Citi** | [Tax Specialist (Tax reporting FATCA)](https://joinippo.com/listing/tax-specialist-tax-reporting-fatca-citi-5424d1) | Mumbai |  | 31 Dec |
-| **SYSCORT MENA FZCO** | [Inside Sales Executive - Finance Technology](https://joinippo.com/listing/inside-sales-executive-finance-technology-syscort-mena-fzco-950ca8) | India-wide or remote |  | 31 Dec |
-| **WSP** | [Intermediate Professional, Financial Planning and Analysis](https://joinippo.com/listing/intermediate-professional-financial-planning-and-analysis-wsp-412bf4) | Noida, Mumbai +1 more |  | 31 Dec |
-| **Rippling** | [Customer Support Specialist - Payroll Core](https://joinippo.com/listing/customer-support-specialist-payroll-core-rippling-5b8c14) | Bengaluru |  | 31 Dec |
-
-### Consulting
-
-Open now on ippo: [448 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Amazon** | [Vendor Consultant, Vendor Consultant](https://joinippo.com/listing/vendor-consultant-vendor-consultant-amazon-50f205) | Bengaluru |  | 31 Dec |
-| **EY** | [Associate Consultant - Risk Consulting - Internal Audit](https://joinippo.com/listing/associate-consultant-risk-consulting-internal-audit-mumbai-ey-345b99) | Mumbai | 21 Jan | 31 Dec |
-| **EY** | [Consultant - Business Consulting Risk - TMT - CNS - Risk - Process & Controls](https://joinippo.com/listing/consultant-business-consulting-risk-tmt-cns-risk-process-and-ey-0ff91c) | Mumbai | 30 Jun | 31 Dec |
-| **Goldman Sachs** | [GBM Private - BAP : Deal Solutions - Ratings Advisory : Analyst : Bengaluru](https://joinippo.com/listing/gbm-private-bap-deal-solutions-ratings-advisory-analyst-beng-goldman-sachs-757dd4) | Bengaluru |  | 31 Dec |
-| **WSP** | [Assistant Consultant – Land Services](https://joinippo.com/listing/assistant-consultant-land-services-wsp-d50a10) | Noida |  | 31 Dec |
-| **Evotix** | [Managed Application Services Consultant](https://joinippo.com/listing/managed-application-services-consultant-evotix-5f69ae) | Hyderabad, Bengaluru |  | 31 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [377 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/marketing_advertising_pr).
+Open now on ippo: [746 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Rights Reviewer - Books Risk](https://joinippo.com/listing/rights-reviewer-books-risk-amazon-amazon-470b18) | Chennai | 31 Dec |
-| **Razorpay** | [Associate, Performance Marketing](https://joinippo.com/listing/associate-performance-marketing-razorpay-de0529) | Bengaluru | 31 Dec |
-| **Harmony United Psychiatric Care** | [PR & Communications Executive – Healthcare](https://joinippo.com/listing/pr-and-communications-executive-healthcare-harmony-united-psychiatric-care-f06786) | Hyderabad | 31 Dec |
-| **Ebizon** | [Marketing Analyst – Amazon Global Account Management](https://joinippo.com/listing/marketing-analyst-amazon-global-account-management-ebizon-b0903f) | Noida | 31 Dec |
-| **AnyMind Group** | [Executive - Influencer Marketing](https://joinippo.com/listing/executive-influencer-marketing-anymind-group-ee9f98) | Delhi | 31 Dec |
-| **OneOrigin** | [SEO Specialist](https://joinippo.com/listing/seo-specialist-oneorigin-cee23a) | Bengaluru | 31 Dec |
+| **Z1 Tech** | [Associate Manager - Demand Partnership & Operations (ORTB-Mandatory)](https://joinippo.com/listing/associate-manager-demand-partnership-and-operations-ortb-man-z1-tech-ec1943) | Gurugram | 1 Jan |
+| **JumpCloud** | [Account Executive, SMB, North America Region](https://joinippo.com/listing/account-executive-smb-north-america-region-india-jumpcloud-8f30fd) | Bengaluru | 1 Jan |
+| **Pico** | [Sales Operations Associate](https://joinippo.com/listing/sales-operations-associate-pico-bf3561) | Hyderabad, Mumbai +1 more | 1 Jan |
+| **Orca Security** | [Account Executive](https://joinippo.com/listing/account-executive-orca-security-ef0037) | India-wide or remote | 1 Jan |
+| **DISCO** | [Review Associate](https://joinippo.com/listing/review-associate-india-disco-0b6128) | Gurugram | 1 Jan |
+| **Vultr** | [Strategic Technical Account Manager GPU](https://joinippo.com/listing/strategic-technical-account-manager-gpu-vultr-d762b0) | India-wide or remote | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [656 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Chalhoub Group** | [Data Engineer (Data Intelligence)](https://joinippo.com/listing/data-engineer-data-intelligence-chalhoub-group-32afa9) | Bengaluru | 1 Jan |
+| **AHEAD** | [Technical Consultant - ServiceNow AI](https://joinippo.com/listing/technical-consultant-servicenow-ai-ahead-7d6146) | Gurugram | 1 Jan |
+| **Safe Security** | [SDE III - AI Platform](https://joinippo.com/listing/sde-iii-ai-platform-safe-security-1a16f7) | Bengaluru | 1 Jan |
+| **Onit** | [Data Engineer (Databricks)](https://joinippo.com/listing/data-engineer-databricks-onit-2c279f) | Pune | 1 Jan |
+| **HighLevel** | [Software Development Engineer III (CRM - Opportunities - AI)](https://joinippo.com/listing/software-development-engineer-iii-crm-opportunities-ai-highlevel-50b17b) | India-wide or remote | 1 Jan |
+| **WEKA** | [Data Platform Administrator (Hybrid, Bangalore)](https://joinippo.com/listing/data-platform-administrator-hybrid-bangalore-weka-1171df) | Bengaluru | 1 Jan |
+
+### Engineering
+
+Open now on ippo: [559 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/engineering).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Zeeco** | [Structural Design Engineer – Oil & Gas / EPC \| STAAD.Pro \| Steel & RCC Structures](https://joinippo.com/listing/structural-design-engineer-oil-and-gas-epc-staad-pro-steel-a-zeeco-44efea) | Mumbai | 1 Jan |
+| **Pearce Services Global (PSG)** | [Telecom Planning & Design Engineers](https://joinippo.com/listing/telecom-planning-and-design-engineers-pearce-services-global-psg-bf4bb7) | Gurugram, Mohali | 1 Jan |
+| **Vultr** | [RMA Systems Engineer](https://joinippo.com/listing/rma-systems-engineer-india-vultr-1f2f64) | Chennai | 1 Jan |
+| **UptimeAI** | [Implementation Engineer - Renewable Energy (Solar & Wind)](https://joinippo.com/listing/implementation-engineer-renewable-energy-solar-and-wind-uptimeai-9d2cb3) | Bengaluru | 1 Jan |
+| **FinAgra** | [Irrigation Engineer](https://joinippo.com/listing/irrigation-engineer-finagra-a887bd) | Bengaluru | 1 Jan |
+| **FinAgra** | [Mechanisation Engineer](https://joinippo.com/listing/mechanisation-engineer-finagra-571c5e) | Bengaluru | 1 Jan |
+
+### Accounting & finance
+
+Open now on ippo: [537 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/accounting_finance).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Highstreet IT** | [Oracle Cloud Consultant - Financial (AR & CM)](https://joinippo.com/listing/oracle-cloud-consultant-financial-ar-and-cm-highstreet-it-fb52a6) | India-wide or remote | 1 Jan |
+| **Globalli** | [Payroll Integrations Specialist](https://joinippo.com/listing/payroll-integrations-specialist-globalli-d7f23d) | India-wide or remote | 1 Jan |
+| **Globalli** | [Payroll Specialist](https://joinippo.com/listing/payroll-specialist-globalli-a753d1) | India-wide or remote | 1 Jan |
+| **InvoiceCloud** | [Reconciliation Specialist](https://joinippo.com/listing/reconciliation-specialist-invoicecloud-6a7398) | Hyderabad | 1 Jan |
+| **Diagrid** | [Business Operations & Finance Manager](https://joinippo.com/listing/business-operations-and-finance-manager-diagrid-7c9fda) | Bengaluru | 1 Jan |
+| **e.l.f. Beauty** | [Analyst, Deductions](https://joinippo.com/listing/analyst-deductions-e-l-f-beauty-b76de5) | Ahmedabad | 1 Jan |
+
+### Consulting
+
+Open now on ippo: [429 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **AHEAD** | [Technical Consultant, ServiceNow - ITSM](https://joinippo.com/listing/technical-consultant-servicenow-itsm-ahead-c81ec5) | Gurugram | 1 Jan |
+| **AHEAD** | [Technical Consultant, ServiceNow - ITAM](https://joinippo.com/listing/technical-consultant-servicenow-itam-ahead-023d32) | Gurugram | 1 Jan |
+| **Highstreet IT** | [Oracle Fusion Technical Consultant - HCM](https://joinippo.com/listing/oracle-fusion-technical-consultant-hcm-highstreet-it-80ef80) | India-wide or remote | 1 Jan |
+| **Westernacher** | [Value Advisor/Consulting - SAP Supply Chain Execution](https://joinippo.com/listing/value-advisor-consulting-sap-supply-chain-execution-westernacher-8e6fa4) | Bengaluru | 1 Jan |
+| **Highstreet IT** | [Oracle Fusion Functional Consultant - EPM](https://joinippo.com/listing/oracle-fusion-functional-consultant-epm-highstreet-it-dfe87a) | India-wide or remote | 1 Jan |
+| **Jellyfish** | [Creative Strategy & Optimisation Manager](https://joinippo.com/listing/creative-strategy-and-optimisation-manager-jellyfish-5247d4) | Mumbai | 1 Jan |
+
+### Marketing & PR
+
+Open now on ippo: [379 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Wiz** | [Marketing Operations Manager](https://joinippo.com/listing/marketing-operations-manager-wiz-6218cf) | Bengaluru | No visa sponsorship | 1 Jan |
+| **Sauce Labs** | [Technical Product Marketing Manager](https://joinippo.com/listing/technical-product-marketing-manager-sauce-labs-742218) | Gurugram |  | 1 Jan |
+| **Mitsogo** | [Program Manager](https://joinippo.com/listing/program-manager-mitsogo-c8b9f3) | Kochi |  | 1 Jan |
+| **ELSA** | [Global Performance Marketing Manager](https://joinippo.com/listing/global-performance-marketing-manager-elsa-ae0107) | India-wide or remote |  | 1 Jan |
+| **e.l.f. Beauty** | [Associate, Community Manager](https://joinippo.com/listing/associate-community-manager-e-l-f-beauty-6f96b9) | Ahmedabad |  | 1 Jan |
+| **Arrive** | [SEO Specialist](https://joinippo.com/listing/seo-specialist-arrive-27f4f2) | Bengaluru |  | 1 Jan |
 
 ### Banking & investment
 
-Open now on ippo: [298 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/banking_investment).
+Open now on ippo: [285 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/banking_investment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -509,55 +509,55 @@ Open now on ippo: [298 jobs for 1 to 5 years of experience](https://joinippo.com
 
 ### HR & recruitment
 
-Open now on ippo: [212 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/hr_recruitment).
+Open now on ippo: [213 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **KnowBe4** | [Global Talent Admin (Located in Bangalore, India)](https://joinippo.com/listing/global-talent-admin-located-in-bangalore-india-knowbe4-0291f1) | Bengaluru |  | 1 Jan |
+| **Freehand** | [Associate People Partner](https://joinippo.com/listing/associate-people-partner-india-freehand-0f8b37) | Chennai |  | 1 Jan |
+| **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-469abd) | Ahmedabad, Alappuzha +1 more |  | 1 Jan |
+| **Jeeves (business banking)** | [Contract Recruiter, Engineering (3–6 month engagement · Immediate start)](https://joinippo.com/listing/contract-recruiter-engineering-3-6-month-engagement-immediat-jeeves-business-banking-405b2d) | India-wide or remote |  | 1 Jan |
+| **HighLevel** | [Talent Management Partner](https://joinippo.com/listing/talent-management-partner-highlevel-60d619) | India-wide or remote |  | 1 Jan |
 | **EY** | [Project Analyst - PAS WKFA - National - CNS - PC - TALENT - Bangalore](https://joinippo.com/listing/project-analyst-pas-wkfa-national-cns-pc-talent-bangalore-ey-03afa4) | Bengaluru | 30 Jun | 31 Dec |
-| **WIN Home Inspection** | [Human Resources Business Partner](https://joinippo.com/listing/human-resources-business-partner-win-home-inspection-5b0221) | Noida |  | 31 Dec |
-| **EXL** | [Associate](https://joinippo.com/listing/associate-exl-af93f6) | Noida |  | 31 Dec |
-| **Bright Vision Technologies** | [US IT Recruiter](https://joinippo.com/listing/us-it-recruiter-bright-vision-technologies-e41e57) | Mohali |  | 31 Dec |
-| **6Sense** | [People Operations Specialist](https://joinippo.com/listing/people-operations-specialist-6sense-88e369) | Bengaluru |  | 31 Dec |
-| **myKaarma** | [Talent Acquisition Manager](https://joinippo.com/listing/talent-acquisition-manager-mykaarma-f22a4f) | Noida |  | 31 Dec |
 
 ### Cyber security
 
-Open now on ippo: [164 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/cyber_security).
+Open now on ippo: [165 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/cyber_security).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **EY** | [Security Engineer](https://joinippo.com/listing/security-engineer-ey-69fdf2) | Bengaluru, Kochi | 31 Dec | 31 Dec |
-| **Rediminds** | [Security Analyst - IND](https://joinippo.com/listing/security-analyst-ind-rediminds-6a67c1) | India-wide or remote |  | 31 Dec |
-| **Wipro** | [Cyber Security Analyst](https://joinippo.com/listing/cyber-security-analyst-wipro-16410b) | Ahmedabad, Bengaluru +1 more |  | 31 Dec |
-| **Aera Technology** | [Security Operations Engineer II](https://joinippo.com/listing/security-operations-engineer-ii-aera-technology-e9a41c) | Pune |  | 31 Dec |
-| **Qube Cinema** | [Network Security Engineer – Palo Alto Firewall](https://joinippo.com/listing/network-security-engineer-palo-alto-firewall-qube-cinema-86802e) | Chennai |  | 31 Dec |
-| **Payoneer** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-payoneer-08acf1) | Gurugram |  | 31 Dec |
+| **SonicWall** | [Test Engineer - Network Security](https://joinippo.com/listing/test-engineer-network-security-sonicwall-bf72df) | Pune |  | 1 Jan |
+| **New Era Technology** | [DevSecOps Architect – Software Supply Chain Security](https://joinippo.com/listing/devsecops-architect-software-supply-chain-security-new-era-technology-a1482b) | Hyderabad, Bengaluru |  | 1 Jan |
+| **Zimperium** | [Technical Product Support Engineer - Mobile Apps & Cybersecurity](https://joinippo.com/listing/technical-product-support-engineer-mobile-apps-and-cybersecu-zimperium-a31304) | India-wide or remote |  | 1 Jan |
+| **ABACUS** | [GRC Analyst](https://joinippo.com/listing/grc-analyst-abacus-10463e) | Chennai | No visa sponsorship | 1 Jan |
+| **Zimperium** | [Technical Product Support Engineer - Endpoint/AppSec (Device) & Cybersecurity](https://joinippo.com/listing/technical-product-support-engineer-endpoint-appsec-device-an-zimperium-d2574d) | Bengaluru |  | 1 Jan |
+| **Level AI** | [Information Security Engineer](https://joinippo.com/listing/information-security-engineer-level-ai-e425a4) | India-wide or remote |  | 1 Jan |
 
 ### Science & research
 
-Open now on ippo: [160 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/science_research).
+Open now on ippo: [158 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Anuvaya Labs** | [Member of Research Staff](https://joinippo.com/listing/member-of-research-staff-anuvaya-labs-e34221) | New Delhi | 1 Jan |
+| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-c0e787) | India-wide or remote | 1 Jan |
 | **JPMorgan Chase** | [Research Analyst](https://joinippo.com/listing/research-analyst-jpmorgan-chase-b932d6) | Mumbai | 31 Dec |
 | **EXL** | [Manager - Market Research](https://joinippo.com/listing/manager-market-research-exl-3b9bcd) | Gurugram | 31 Dec |
 | **Emerson** | [Lab Technician](https://joinippo.com/listing/lab-technician-emerson-ba69f5) | Pune | 31 Dec |
 | **Turing** | [Research Engineer](https://joinippo.com/listing/research-engineer-turing-d5d18f) | Bengaluru | 31 Dec |
-| **Navan** | [Fraud Decision Scientist](https://joinippo.com/listing/fraud-decision-scientist-navan-f61874) | Bengaluru | 31 Dec |
-| **Amazon** | [Applied Scientist II, Prime Video X-Ray](https://joinippo.com/listing/applied-scientist-ii-prime-video-x-ray-amazon-4245ac) | Bengaluru | 30 Dec |
 
 ### Law
 
-Open now on ippo: [141 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/law).
+Open now on ippo: [140 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/law).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Associate - Personal Independence Compliance Testing](https://joinippo.com/listing/associate-personal-independence-compliance-testing-ey-3b3152) | Bengaluru, Kochi +1 more | 30 Jan | 31 Dec |
-| **EY** | [Project Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Bangalore](https://joinippo.com/listing/project-associate-consultant-forensics-national-asu-forensic-ey-0ab337) | Bengaluru | 30 Jun | 31 Dec |
-| **Dozee** | [Manager - Legal Counsel](https://joinippo.com/listing/manager-legal-counsel-dozee-742d23) | Bengaluru |  | 31 Dec |
-| **JPMorgan Chase** | [Compliance and Ops Risk Test Specialist](https://joinippo.com/listing/compliance-and-ops-risk-test-specialist-jpmorgan-chase-f3f41c) | Bengaluru |  | 31 Dec |
-| **DESRI** | [Manager – Legal Operations & Strategic Initiatives](https://joinippo.com/listing/manager-legal-operations-and-strategic-initiatives-desri-50b2fd) | Hyderabad |  | 31 Dec |
-| **CSB** | [Officer - AML compliance](https://joinippo.com/listing/officer-aml-compliance-thrissur-csb-327f92) | Thrissur |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Zinnia** | [Compliance Specialist](https://joinippo.com/listing/compliance-specialist-zinnia-177b0b) | Pune | 1 Jan |
+| **Groww** | [Legal Consultant](https://joinippo.com/listing/legal-consultant-groww-fb0a53) | Bengaluru | 1 Jan |
+| **Tilt** | [Compliance Officer, NIRA](https://joinippo.com/listing/compliance-officer-nira-tilt-a45732) | Bengaluru | 1 Jan |
+| **EBANX** | [Compliance/MLRO Specialist India](https://joinippo.com/listing/compliance-mlro-specialist-india-ebanx-7690b0) | Mumbai | 1 Jan |
+| **Groww** | [Manager - NBFC Compliance](https://joinippo.com/listing/manager-nbfc-compliance-groww-091187) | Bengaluru | 1 Jan |
+| **BitGo** | [Compliance Manager - FIU](https://joinippo.com/listing/compliance-manager-fiu-bitgo-a25487) | India-wide or remote | 1 Jan |
 
 ### Creative arts & design
 
@@ -565,16 +565,16 @@ Open now on ippo: [129 jobs for 1 to 5 years of experience](https://joinippo.com
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Davies** | [Associate- Graphic Designer](https://joinippo.com/listing/associate-graphic-designer-davies-b9c888) | Pune | 1 Jan |
+| **StarRez** | [Product Designer](https://joinippo.com/listing/product-designer-starrez-a44f29) | Hyderabad | 1 Jan |
+| **Brandtech+** | [Integrated Designer (with Motion)](https://joinippo.com/listing/integrated-designer-with-motion-brandtech-fe49ff) | Mumbai | 1 Jan |
+| **Arrive** | [Digital Graphic Designer](https://joinippo.com/listing/digital-graphic-designer-arrive-48b52d) | Bengaluru | 1 Jan |
 | **Amazon** | [Visual Design Associate, Global Shared Services - Prime Video](https://joinippo.com/listing/visual-design-associate-global-shared-services-prime-video-amazon-87f062) | Bengaluru | 31 Dec |
 | **Amazon** | [Visual Design Associate, GSS - Design Production](https://joinippo.com/listing/visual-design-associate-gss-design-production-amazon-f97baf) | Chennai | 31 Dec |
-| **Genios AI** | [Customer Facing Design Technologist](https://joinippo.com/listing/customer-facing-design-technologist-genios-ai-7a16d6) | Bengaluru | 31 Dec |
-| **OLIVER Agency** | [Designer](https://joinippo.com/listing/designer-oliver-agency-5072a0) | Mumbai | 31 Dec |
-| **Different** | [UX Designer](https://joinippo.com/listing/ux-designer-different-fa0106) | Bengaluru | 31 Dec |
-| **Benchmark Construction Technology** | [UI/UX Designer](https://joinippo.com/listing/ui-ux-designer-benchmark-construction-technology-b580a0) | India-wide or remote | 31 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [124 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [114 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -583,20 +583,7 @@ Open now on ippo: [124 jobs for 1 to 5 years of experience](https://joinippo.com
 | **IHG** | [Cluster Front Office Manager-Crowne Plaza & Holiday Inn](https://joinippo.com/listing/cluster-front-office-manager-crowne-plaza-and-holiday-inn-zi-ihg-20796a) | Zirakpur | 27 Jan | 31 Dec |
 | **Hilton** | [Events Manager \| Conrad Bengaluru](https://joinippo.com/listing/events-manager-conrad-bengaluru-hilton-83a564) | Bengaluru | 31 Jan | 31 Dec |
 | **Hilton** | [Revenue Analyst](https://joinippo.com/listing/revenue-analyst-hilton-bc828a) | Pune | 20 Jan | 31 Dec |
-| **Navan** | [Business Travel Consultant II (Mumbai - Remote)](https://joinippo.com/listing/business-travel-consultant-ii-mumbai-remote-navan-e68fdd) | Mumbai, Bengaluru +1 more |  | 31 Dec |
-
-### Construction & property
-
-Open now on ippo: [94 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/construction_property).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Arcadis** | [BIM Modeler](https://joinippo.com/listing/bim-modeler-arcadis-554d94) | Bengaluru | 31 Dec |
-| **GHX** | [Facilities and Transportation Associate](https://joinippo.com/listing/facilities-and-transportation-associate-ghx-acf71d) | Hyderabad | 31 Dec |
-| **CannonDesign** | [Architect II](https://joinippo.com/listing/architect-ii-cannondesign-154bf9) | Pune, Mumbai | 31 Dec |
-| **Amazon** | [Manager Real Estate, GOES team](https://joinippo.com/listing/manager-real-estate-goes-team-amazon-e86c23) | Gurugram | 30 Dec |
-| **SA Technologies** | [SME - SAP BTP Admin](https://joinippo.com/listing/sme-sap-btp-admin-sa-technologies-b63c95) | Bengaluru | 30 Dec |
-| **Right Advisors** | [Planning Engineer](https://joinippo.com/listing/planning-engineer-right-advisors-92ee37) | Kanpur | 30 Dec |
+| **Navan** | [Business Travel Consultant II (Mumbai - Remote)](https://joinippo.com/listing/business-travel-consultant-ii-mumbai-remote-navan-e68fdd) | Mumbai, Delhi +1 more |  | 31 Dec |
 
 ### Energy & environment
 
@@ -613,7 +600,7 @@ Open now on ippo: [91 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Media & journalism
 
-Open now on ippo: [88 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/media_journalism_publishing).
+Open now on ippo: [87 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -624,31 +611,44 @@ Open now on ippo: [88 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Third Bridge** | [Proofreader, Editorial (Day Shift) - 2027](https://joinippo.com/listing/proofreader-editorial-day-shift-2027-third-bridge-0cbeb0) | Mumbai | 30 Dec |
 | **KC Overseas Education** | [Video/Reel Editor](https://joinippo.com/listing/video-reel-editor-kc-overseas-education-ddd3a4) | Nagpur | 30 Dec |
 
+### Construction & property
+
+Open now on ippo: [87 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Doxel** | [Construction Schedule Analyst](https://joinippo.com/listing/construction-schedule-analyst-doxel-1952ef) | Bengaluru | 1 Jan |
+| **Arcadis** | [BIM Modeler](https://joinippo.com/listing/bim-modeler-arcadis-554d94) | Bengaluru | 31 Dec |
+| **GHX** | [Facilities and Transportation Associate](https://joinippo.com/listing/facilities-and-transportation-associate-ghx-acf71d) | Hyderabad | 31 Dec |
+| **Amazon** | [Manager Real Estate, GOES team](https://joinippo.com/listing/manager-real-estate-goes-team-amazon-e86c23) | Gurugram | 30 Dec |
+| **SA Technologies** | [SME - SAP BTP Admin](https://joinippo.com/listing/sme-sap-btp-admin-sa-technologies-b63c95) | Bengaluru | 30 Dec |
+| **Right Advisors** | [Planning Engineer](https://joinippo.com/listing/planning-engineer-right-advisors-92ee37) | Kanpur | 30 Dec |
+
 ### Teaching & education
 
-Open now on ippo: [85 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/education_teaching).
+Open now on ippo: [86 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/education_teaching).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **British Asian Trust** | [Consultant - Education](https://joinippo.com/listing/consultant-education-british-asian-trust-3f46a6) | Gurugram |  | 1 Jan |
 | **Hilton** | [Learning & Development Manager](https://joinippo.com/listing/learning-and-development-manager-hilton-18848d) | Chennai | 29 Jan | 31 Dec |
 | **Learnlight** | [Virtual Hindi Teacher](https://joinippo.com/listing/virtual-hindi-teacher-learnlight-a82a99) | Lucknow |  | 31 Dec |
 | **WIN Home Inspection** | [Instructional Designer](https://joinippo.com/listing/instructional-designer-win-home-inspection-b41fe7) | Noida |  | 31 Dec |
 | **Wadhwani AI LEHS** | [Pedagogy and Language Expert](https://joinippo.com/listing/pedagogy-and-language-expert-wadhwani-ai-lehs-44edc5) | Delhi |  | 30 Dec |
 | **Wadhwani AI LEHS** | [MEL Officer (Education)](https://joinippo.com/listing/mel-officer-education-wadhwani-ai-lehs-2c7f87) | New Delhi |  | 30 Dec |
-| **NIIT Foundation** | [Trainer - Soft Skills](https://joinippo.com/listing/trainer-soft-skills-niit-foundation-89593f) | Mumbai, Bengaluru |  | 30 Dec |
 
 ### Healthcare
 
-Open now on ippo: [48 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/healthcare_nursing).
+Open now on ippo: [47 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/healthcare_nursing).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **XO Health** | [Healthcare Call Centre Advocate](https://joinippo.com/listing/healthcare-call-centre-advocate-xo-health-ad16da) | India-wide or remote | ₹5L–₹15L/yr |  | 31 Dec |
-| **EXL** | [Executive - Clinical Auditor](https://joinippo.com/listing/executive-clinical-auditor-exl-fd2474) | Chennai |  |  | 31 Dec |
-| **Study.com** | [Healthcare Informatics - College Lesson Editor (Contract)](https://joinippo.com/listing/healthcare-informatics-college-lesson-editor-contract-study-com-c-1fe036) | India-wide or remote |  |  | 31 Dec |
-| **Mahindra** | [Customer Care Manager - Tractor](https://joinippo.com/listing/customer-care-manager-tractor-mahindra-df28e8) | Bareilly |  | 31 Dec | 31 Dec |
-| **Neolytix** | [AR Follow-up - RCM (US Healthcare)](https://joinippo.com/listing/ar-follow-up-rcm-us-healthcare-neolytix-ab1f9d) | Gurugram |  |  | 31 Dec |
-| **WSP** | [Associate - Public Health](https://joinippo.com/listing/associate-public-health-wsp-86ef27) | Gurugram, Noida +2 more |  |  | 30 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **XO Health** | [Healthcare Call Centre Advocate](https://joinippo.com/listing/healthcare-call-centre-advocate-xo-health-ad16da) | India-wide or remote | ₹5L–₹15L/yr | 31 Dec |
+| **EXL** | [Executive - Clinical Auditor](https://joinippo.com/listing/executive-clinical-auditor-exl-fd2474) | Chennai |  | 31 Dec |
+| **Study.com** | [Healthcare Informatics - College Lesson Editor (Contract)](https://joinippo.com/listing/healthcare-informatics-college-lesson-editor-contract-study-com-c-1fe036) | India-wide or remote |  | 31 Dec |
+| **Neolytix** | [AR Follow-up - RCM (US Healthcare)](https://joinippo.com/listing/ar-follow-up-rcm-us-healthcare-neolytix-ab1f9d) | Gurugram |  | 31 Dec |
+| **WSP** | [Associate - Public Health](https://joinippo.com/listing/associate-public-health-wsp-86ef27) | Gurugram, Noida +2 more |  | 30 Dec |
+| **Takeda** | [Global Medical Information Manager](https://joinippo.com/listing/global-medical-information-manager-takeda-da83bc) | Bengaluru |  | 30 Dec |
 
 ### Insurance & actuarial
 
@@ -656,25 +656,25 @@ Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Cowbell Cyber** | [Cyber Claims Specialist](https://joinippo.com/listing/cyber-claims-specialist-cowbell-cyber-ab060c) | Pune |  | 1 Jan |
 | **EY** | [Assistant Manager/Manager - Assurance - FAAS -General Ledger/Sub-Ledger Implementation- Gur/Blr/Mum](https://joinippo.com/listing/assistant-manager-manager-assurance-faas-general-ledger-sub-ey-848773) | Bengaluru | 30 Jun | 31 Dec |
 | **EXL** | [Manager - Claims Audit](https://joinippo.com/listing/manager-claims-audit-exl-f198b7) | Chennai |  | 31 Dec |
 | **EXL** | [Assistant Manager - Claims](https://joinippo.com/listing/assistant-manager-claims-exl-1f23ca) | Kochi |  | 31 Dec |
 | **EY** | [Executive - Assurance - National - ASU - Other - Resource Scheduling - Gurgaon](https://joinippo.com/listing/executive-assurance-national-asu-other-resource-scheduling-g-ey-21b8fc) | Gurugram | 30 Jun | 30 Dec |
 | **Virtual Binz** | [Manager – Insurance Operations](https://joinippo.com/listing/manager-insurance-operations-virtual-binz-f22b2c) | Udaipur |  | 30 Dec |
-| **Nova Benefits** | [Claims Associate](https://joinippo.com/listing/claims-associate-nova-benefits-894a7c) | Bengaluru |  | 30 Dec |
 
 ### Pharma & biotech
 
-Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/pharma_biotech).
+Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/in/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Viseven** | [Product Manager (with pharma/life sciences background)](https://joinippo.com/listing/product-manager-with-pharma-life-sciences-background-viseven-79e35e) | Jaipur |  | 1 Jan |
 | **Rhydburg** | [JB-1701 - Assistant Manager - Regulatory Affairs](https://joinippo.com/listing/jb-1701-assistant-manager-regulatory-affairs-rhydburg-c83391) | Dehradun |  | 30 Dec |
 | **Sun Pharma** | [Project Manager (Clinical Trials)](https://joinippo.com/listing/project-manager-clinical-trials-sun-pharma-952564) | Mumbai | 31 Jan | 30 Dec |
 | **Arjo** | [Clinical Specialist for Ludhiana](https://joinippo.com/listing/clinical-specialist-for-ludhiana-arjo-9bb554) | Ludhiana | 30 Apr | 30 Dec |
 | **Arjo** | [Clinical Specialist - Hyderabad](https://joinippo.com/listing/clinical-specialist-hyderabad-arjo-35058b) | Secunderabad | 28 Feb | 30 Dec |
 | **HealthMinds Consulting** | [Medical Writer, Pharma Promotional Content (US Shift)](https://joinippo.com/listing/medical-writer-pharma-promotional-content-us-shift-healthminds-consulting-b2af7a) | Bengaluru |  | 30 Dec |
-| **Sun Pharma** | [Executive - Biotechnology](https://joinippo.com/listing/executive-biotechnology-sun-pharma-074967) | Baroda |  | 30 Dec |
 
 ### Charity & NGO
 
@@ -684,10 +684,10 @@ Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/
 |---|---|---|---|---|
 | **Rocket Learning** | [District Coordinator Barabanki](https://joinippo.com/listing/district-coordinator-barabanki-rocket-learning-e316da) | Rest of India | ₹25k/mo | 30 Dec |
 | **Rocket Learning** | [District Coordinator- Gurdaspur](https://joinippo.com/listing/district-coordinator-gurdaspur-rocket-learning-953c49) | Rest of India |  | 30 Dec |
-| **Nsrcel** | [Assistant Manager](https://joinippo.com/listing/assistant-manager-nsrcel-28e8d4) | Bengaluru |  | 30 Dec |
+| **NSRCEL** | [Assistant Manager](https://joinippo.com/listing/assistant-manager-nsrcel-28e8d4) | Bengaluru |  | 30 Dec |
 | **CanKids KidsCan** | [Executive Assistant](https://joinippo.com/listing/executive-assistant-cankids-kidscan-91ab30) | New Delhi |  | 30 Dec |
 | **WWF** | [Donor Relationship Associate](https://joinippo.com/listing/donor-relationship-associate-wwf-25db77) | Delhi |  | 24 Dec |
-| **Nsrcel** | [Program Associate](https://joinippo.com/listing/program-associate-nsrcel-95c37e) | Bengaluru |  | 24 Dec |
+| **NSRCEL** | [Program Associate](https://joinippo.com/listing/program-associate-nsrcel-95c37e) | Bengaluru |  | 24 Dec |
 
 ### Public sector & policy
 
@@ -708,11 +708,11 @@ Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Yrgcare** | [Counsellor – Opioid Substitution Therapy (OST)](https://joinippo.com/listing/counsellor-opioid-substitution-therapy-ost-yrgcare-59155a) | India-wide or remote | 30 Dec |
-| **Yrgcare** | [Study Counsellor](https://joinippo.com/listing/study-counsellor-yrgcare-ef1ced) | Pune | 30 Dec |
+| **YRGCARE** | [Counsellor – Opioid Substitution Therapy (OST)](https://joinippo.com/listing/counsellor-opioid-substitution-therapy-ost-yrgcare-59155a) | India-wide or remote | 30 Dec |
+| **YRGCARE** | [Study Counsellor](https://joinippo.com/listing/study-counsellor-yrgcare-ef1ced) | Pune | 30 Dec |
 | **Rishihood University** | [Resident Psychologist](https://joinippo.com/listing/resident-psychologist-rishihood-university-b09a1a) | India-wide or remote | 30 Dec |
 | **Princess Cruises** | [Youth Staff - CSSI](https://joinippo.com/listing/youth-staff-cssi-princess-cruises-f2beac) | Mumbai | 30 Dec |
-| **SVKM Central Office** | [Counsellor](https://joinippo.com/listing/counsellor-svkm-central-office-033e1f) | Mumbai | 30 Dec |
+| **SVKM** | [Counsellor](https://joinippo.com/listing/counsellor-svkm-central-office-033e1f) | Mumbai | 30 Dec |
 | **Amazon** | [DLS Case Manager (L4), DLS](https://joinippo.com/listing/dls-case-manager-l4-dls-amazon-4df2ff) | Mumbai | 24 Dec |
 
 ### Agriculture & veterinary
@@ -730,26 +730,25 @@ Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/i
 
 ## Apprenticeships
 
-Open now on ippo: [4 degree apprenticeships](https://joinippo.com/in/types/degree_apprenticeship), [19 apprenticeships](https://joinippo.com/in/types/apprenticeship).
+Open now on ippo: [4 degree apprenticeships](https://joinippo.com/in/types/degree_apprenticeship), [17 apprenticeships](https://joinippo.com/in/types/apprenticeship).
 
-| Employer | Job | Field | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|---|
-| **Tessolve** | [Fresher Requirement - Apprentice - Program Management](https://joinippo.com/listing/fresher-requirement-apprentice-program-management-tessolve-4a99e3) | Operations & supply chain | Bengaluru |  |  | 30 Dec |
-| **Startek** | [Apprentice - Operations](https://joinippo.com/listing/apprentice-operations-startek-4e96c6) | Operations & supply chain | Noida |  |  | 30 Dec |
-| **Citi** | [India Apprenticeship Program - Commercial Banking](https://joinippo.com/listing/india-apprenticeship-program-commercial-banking-citi-890575) | Banking & investment | India-wide or remote |  |  | 26 Dec |
-| **Crowe** | [Data Engineer Apprentice](https://joinippo.com/listing/data-engineer-apprentice-crowe-88e2a4) | Data & AI | Hyderabad |  |  | 26 Dec |
-| **Getinge** | [Apprenticeship - Commercial](https://joinippo.com/listing/apprenticeship-commercial-getinge-81e211) | Sales | Mumbai |  | 31 Dec | 24 Dec |
-| **Swiss Re** | [Apprentice](https://joinippo.com/listing/apprentice-swiss-re-9cf2eb) | Insurance & actuarial | Bengaluru |  |  | 23 Dec |
-| **Rhydburg** | [JB-1203 NATS Apprentice – AI and Automation](https://joinippo.com/listing/jb-1203-nats-apprentice-ai-and-automation-rhydburg-22ca44) | Data & AI | Dehradun | ₹15k–₹20k/mo |  | 22 Dec |
-| **Rhydburg** | [JB-907 NATS Apprentice – Regulatory Affairs – Dossier and Dispatch Follow-up](https://joinippo.com/listing/jb-907-nats-apprentice-regulatory-affairs-dossier-and-dispat-rhydburg-a5f08d) | Pharma & biotech | Dehradun | ₹15k–₹20k/mo |  | 22 Dec |
-| **Swiss Re** | [Apprentice](https://joinippo.com/listing/apprentice-swiss-re-bbe7f1) | Insurance & actuarial | Bengaluru |  |  | 21 Dec |
-| **Pearson** | [Apprentice, Portfolio Management](https://joinippo.com/listing/apprentice-portfolio-management-pearson-8994c2) | Banking & investment | Bengaluru |  |  | 20 Dec |
-| **USGI** | [Apprentice - Emerging Markets](https://joinippo.com/listing/apprentice-emerging-markets-usgi-6f5750) | Banking & investment | Chandigarh |  |  | 20 Dec |
-| **USGI** | [Apprentice - Emerging Markets](https://joinippo.com/listing/apprentice-emerging-markets-usgi-8c00e1) | Banking & investment | Moradabad |  |  | 20 Dec |
-| **MUFG Pension & Market Services** | [Apprentice, Operations](https://joinippo.com/listing/apprentice-operations-mufg-pension-and-market-services-420622) | Operations & supply chain | Mumbai |  |  | 20 Dec |
-| **Oceaneering** | [Apprentice- Purchasing](https://joinippo.com/listing/apprentice-purchasing-oceaneering-5ca10c) | Operations & supply chain | Chandigarh |  |  | 20 Dec |
-| **Oceaneering** | [Apprentice - Design Engineering](https://joinippo.com/listing/apprentice-design-engineering-oceaneering-c33e33) | Engineering | Pune |  |  | 20 Dec |
-| **Eptura** | [Commercial Operations Apprentice](https://joinippo.com/listing/commercial-operations-apprentice-eptura-95a427) | Operations & supply chain | Gurugram | ₹21k/mo |  | 19 Dec |
+| Employer | Job | Field | Where | Pay | Added |
+|---|---|---|---|---|---|
+| **Tessolve** | [Fresher Requirement - Apprentice - Program Management](https://joinippo.com/listing/fresher-requirement-apprentice-program-management-tessolve-4a99e3) | Operations & supply chain | Bengaluru |  | 30 Dec |
+| **Startek** | [Apprentice - Operations](https://joinippo.com/listing/apprentice-operations-startek-4e96c6) | Operations & supply chain | Noida |  | 30 Dec |
+| **Citi** | [India Apprenticeship Program - Commercial Banking](https://joinippo.com/listing/india-apprenticeship-program-commercial-banking-citi-890575) | Banking & investment | India-wide or remote |  | 26 Dec |
+| **Crowe** | [Data Engineer Apprentice](https://joinippo.com/listing/data-engineer-apprentice-crowe-88e2a4) | Data & AI | Hyderabad |  | 26 Dec |
+| **Swiss Re** | [Apprentice](https://joinippo.com/listing/apprentice-swiss-re-9cf2eb) | Insurance & actuarial | Bengaluru |  | 23 Dec |
+| **Rhydburg** | [JB-1203 NATS Apprentice – AI and Automation](https://joinippo.com/listing/jb-1203-nats-apprentice-ai-and-automation-rhydburg-22ca44) | Data & AI | Dehradun | ₹15k–₹20k/mo | 22 Dec |
+| **Rhydburg** | [JB-907 NATS Apprentice – Regulatory Affairs – Dossier and Dispatch Follow-up](https://joinippo.com/listing/jb-907-nats-apprentice-regulatory-affairs-dossier-and-dispat-rhydburg-a5f08d) | Pharma & biotech | Dehradun | ₹15k–₹20k/mo | 22 Dec |
+| **Swiss Re** | [Apprentice](https://joinippo.com/listing/apprentice-swiss-re-bbe7f1) | Insurance & actuarial | Bengaluru |  | 21 Dec |
+| **Pearson** | [Apprentice, Portfolio Management](https://joinippo.com/listing/apprentice-portfolio-management-pearson-8994c2) | Banking & investment | Bengaluru |  | 20 Dec |
+| **USGI** | [Apprentice - Emerging Markets](https://joinippo.com/listing/apprentice-emerging-markets-usgi-6f5750) | Banking & investment | Chandigarh |  | 20 Dec |
+| **USGI** | [Apprentice - Emerging Markets](https://joinippo.com/listing/apprentice-emerging-markets-usgi-8c00e1) | Banking & investment | Moradabad |  | 20 Dec |
+| **MUFG Pension & Market Services** | [Apprentice, Operations](https://joinippo.com/listing/apprentice-operations-mufg-pension-and-market-services-420622) | Operations & supply chain | Mumbai |  | 20 Dec |
+| **Oceaneering** | [Apprentice- Purchasing](https://joinippo.com/listing/apprentice-purchasing-oceaneering-5ca10c) | Operations & supply chain | Chandigarh |  | 20 Dec |
+| **Oceaneering** | [Apprentice - Design Engineering](https://joinippo.com/listing/apprentice-design-engineering-oceaneering-c33e33) | Engineering | Pune |  | 20 Dec |
+| **Eptura** | [Commercial Operations Apprentice](https://joinippo.com/listing/commercial-operations-apprentice-eptura-95a427) | Operations & supply chain | Gurugram | ₹21k/mo | 19 Dec |
 
 ## Internships and placements
 
@@ -772,9 +771,9 @@ Open now on ippo: [1 summer internship](https://joinippo.com/in/fields/technolog
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Rediminds** | [Quality Tester Intern](https://joinippo.com/listing/quality-tester-intern-rediminds-20fb6c) | Gurugram |  | 31 Dec |
+| **RediMinds** | [Quality Tester Intern](https://joinippo.com/listing/quality-tester-intern-rediminds-20fb6c) | Gurugram |  | 31 Dec |
 | **Botmakers** | [Flutter Developer Intern (Android Developer)](https://joinippo.com/listing/flutter-developer-intern-android-developer-botmakers-616046) | Pune |  | 30 Dec |
-| **Fireblaze** | [Full Stack Development Intern](https://joinippo.com/listing/full-stack-development-intern-fireblaze-c0bb02) | Nagpur |  | 30 Dec |
+| **Fireblaze Technologies** | [Full Stack Development Intern](https://joinippo.com/listing/full-stack-development-intern-fireblaze-c0bb02) | Nagpur |  | 30 Dec |
 | **Wayground** | [Software Engineer, Intern](https://joinippo.com/listing/software-engineer-intern-wayground-6d9ea4) | Bengaluru |  | 23 Dec |
 | **Om Ak Solutions** | [B.Tech Intern — Computer Operations & Reporting](https://joinippo.com/listing/b-tech-intern-computer-operations-and-reporting-om-ak-solutions-72481b) | Rest of India | ₹10k–₹12k/mo | 22 Dec |
 | **ID Tech Solutions** | [RF Engineer Intern](https://joinippo.com/listing/rf-engineer-intern-id-tech-solutions-a5d072) | Gurugram |  | 22 Dec |
@@ -787,23 +786,23 @@ Open now on ippo: [1 summer internship](https://joinippo.com/in/fields/hr_recrui
 |---|---|---|---|---|
 | **Harmony United Psychiatric Care** | [Internship Program – Human Resources (HR)](https://joinippo.com/listing/internship-program-human-resources-hr-harmony-united-psychiatric-care-f0946c) | Hyderabad |  | 31 Dec |
 | **Franklin Templeton** | [Intern - HR](https://joinippo.com/listing/intern-hr-franklin-templeton-46a014) | Mumbai |  | 30 Dec |
-| **Fireblaze** | [HR Intern](https://joinippo.com/listing/hr-intern-fireblaze-9ad2c9) | Nagpur |  | 30 Dec |
+| **Fireblaze Technologies** | [HR Intern](https://joinippo.com/listing/hr-intern-fireblaze-9ad2c9) | Nagpur |  | 30 Dec |
 | **Prodigal** | [People Ops Intern](https://joinippo.com/listing/people-ops-intern-prodigal-da9fd7) | Mumbai | ₹20k–₹25k/mo | 28 Dec |
 | **Prodigal** | [Founder's Office Intern (Talent)](https://joinippo.com/listing/founder-s-office-intern-talent-prodigal-0c5c9b) | Mumbai | ₹30k/mo | 28 Dec |
 | **Weekday** | [Talent Operations Associate (Intern)](https://joinippo.com/listing/talent-operations-associate-intern-weekday-df9281) | India-wide or remote |  | 26 Dec |
 
 ### Sales
 
-Open now on ippo: [26 internships](https://joinippo.com/in/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/in/fields/sales_business_development/placement_year).
+Open now on ippo: [27 internships](https://joinippo.com/in/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/in/fields/sales_business_development/placement_year).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Binance** | [Binance Accelerator Program - VIP & Institutional Sales Intern](https://joinippo.com/listing/binance-accelerator-program-vip-and-institutional-sales-inte-binance-5f91ae) | India-wide or remote | 1 Jan |
 | **The Brand Look Book** | [Inside Sales Executive - Internship](https://joinippo.com/listing/inside-sales-executive-internship-the-brand-look-book-c1afb8) | Bengaluru | 22 Dec |
 | **Symbroj Media** | [Sales Intern](https://joinippo.com/listing/sales-intern-symbroj-media-8ca339) | Delhi | 22 Dec |
 | **Botmakers** | [Sales Intern](https://joinippo.com/listing/sales-intern-botmakers-0fc700) | Pune | 22 Dec |
 | **Arivu Educational Consultants** | [Sales Intern](https://joinippo.com/listing/sales-intern-arivu-educational-consultants-ecb748) | Bengaluru | 22 Dec |
-| **Fireblaze** | [Sales Representative Intern](https://joinippo.com/listing/sales-representative-intern-fireblaze-41666f) | Nagpur | 22 Dec |
-| **AshPro Technologies** | [Business Development Executive Intern](https://joinippo.com/listing/business-development-executive-intern-ashpro-technologies-dcb4cc) | India-wide or remote | 22 Dec |
+| **Fireblaze Technologies** | [Sales Representative Intern](https://joinippo.com/listing/sales-representative-intern-fireblaze-41666f) | Nagpur | 22 Dec |
 
 ### Operations & supply chain
 
@@ -815,7 +814,7 @@ Open now on ippo: [25 internships](https://joinippo.com/in/fields/operations_sup
 | **The Brand Look Book** | [Business Operations Executive - Internship](https://joinippo.com/listing/business-operations-executive-internship-the-brand-look-book-87693f) | Bengaluru | 22 Dec |
 | **The Brand Look Book** | [Accounts Executive - Intern](https://joinippo.com/listing/accounts-executive-intern-the-brand-look-book-a77bad) | Bengaluru | 22 Dec |
 | **Network of Creative Thinkers** | [Operations & Project Management Intern](https://joinippo.com/listing/operations-and-project-management-intern-network-of-creative-thinkers-f723b2) | India-wide or remote | 22 Dec |
-| **Fireblaze** | [Operations Intern](https://joinippo.com/listing/operations-intern-fireblaze-db21e2) | Nagpur | 22 Dec |
+| **Fireblaze Technologies** | [Operations Intern](https://joinippo.com/listing/operations-intern-fireblaze-db21e2) | Nagpur | 22 Dec |
 | **LezDo TechMed** | [Data entry Intern ( Intern cum employment )](https://joinippo.com/listing/data-entry-intern-intern-cum-employment-lezdo-techmed-809498) | Chennai | 22 Dec |
 
 ### Data & AI
@@ -826,8 +825,8 @@ Open now on ippo: [22 internships](https://joinippo.com/in/fields/data_analytics
 |---|---|---|---|
 | **Jar** | [AI Video Editor Intern](https://joinippo.com/listing/ai-video-editor-intern-jar-80d930) | Bengaluru | 31 Dec |
 | **Qube Cinema** | [AI Video Creator Intern (Generative Media & Brand Storytelling)](https://joinippo.com/listing/ai-video-creator-intern-generative-media-and-brand-storytell-qube-cinema-c409fe) | Chennai | 31 Dec |
-| **Video SDK** | [AI Agent & Automation Engineer (Intern / Fresher)](https://joinippo.com/listing/ai-agent-and-automation-engineer-intern-fresher-video-sdk-f08eeb) | Surat | 30 Dec |
-| **Bot Consulting** | [TA Operations & Analytics Intern](https://joinippo.com/listing/ta-operations-and-analytics-intern-bot-consulting-1fe482) | Jaipur | 30 Dec |
+| **VideoSDK** | [AI Agent & Automation Engineer (Intern / Fresher)](https://joinippo.com/listing/ai-agent-and-automation-engineer-intern-fresher-video-sdk-f08eeb) | Surat | 30 Dec |
+| **BOT Consulting** | [TA Operations & Analytics Intern](https://joinippo.com/listing/ta-operations-and-analytics-intern-bot-consulting-1fe482) | Jaipur | 30 Dec |
 | **Galaxeye Space Solutions** | [AI Research Intern - DIL](https://joinippo.com/listing/ai-research-intern-dil-galaxeye-space-solutions-b33d7a) | Bengaluru | 22 Dec |
 | **Pakka** | [AI Expertise Intern – HR Automation Projects](https://joinippo.com/listing/ai-expertise-intern-hr-automation-projects-pakka-b83cd2) | India-wide or remote | 22 Dec |
 
@@ -846,16 +845,16 @@ Open now on ippo: [24 internships](https://joinippo.com/in/fields/engineering/in
 
 ### Accounting & finance
 
-Open now on ippo: [6 summer internships](https://joinippo.com/in/fields/accounting_finance/summer_internship), [9 internships](https://joinippo.com/in/fields/accounting_finance/internship), [9 placement years](https://joinippo.com/in/fields/accounting_finance/placement_year).
+Open now on ippo: [6 summer internships](https://joinippo.com/in/fields/accounting_finance/summer_internship), [8 internships](https://joinippo.com/in/fields/accounting_finance/internship), [9 placement years](https://joinippo.com/in/fields/accounting_finance/placement_year).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
 | **Deloitte** | [Intern \| Income Tax Laws \| Business Tax](https://joinippo.com/listing/intern-income-tax-laws-mumbai-business-tax-deloitte-ccb1c1) | Mumbai |  | 9 Jan | 30 Dec |
 | **OakNorth** | [Intern - Internal Audit](https://joinippo.com/listing/intern-internal-audit-oaknorth-061f9f) | Gurugram |  |  | 30 Dec |
 | **Glean** | [CA Industrial Trainee](https://joinippo.com/listing/ca-industrial-trainee-glean-0075c8) | Bengaluru |  |  | 30 Dec |
+| **Deloitte** | [Tax \| Intern \| Income Tax Laws \| Business Tax](https://joinippo.com/listing/tax-intern-income-tax-laws-hyderabad-business-tax-deloitte-be61f4) | Hyderabad |  |  | 24 Dec |
 | **OakNorth** | [Intern - Finance (Regulatory Reporting)](https://joinippo.com/listing/intern-finance-regulatory-reporting-oaknorth-0dee64) | Gurugram |  |  | 24 Dec |
 | **Offineeds** | [Intern - Accounts & Finance](https://joinippo.com/listing/intern-accounts-and-finance-offineeds-com-4f19e6) | Bengaluru | ₹10k–₹15k/mo |  | 22 Dec |
-| **Nexus Power** | [Intern - Accounts & Finance](https://joinippo.com/listing/intern-accounts-and-finance-nexus-power-dc5d67) | Bhubaneswar |  |  | 22 Dec |
 
 ### Creative arts & design
 
@@ -863,7 +862,7 @@ Open now on ippo: [20 internships](https://joinippo.com/in/fields/creative_arts_
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Fireblaze** | [UI UX Intern](https://joinippo.com/listing/ui-ux-intern-fireblaze-c9846d) | Nagpur | 23 Dec |
+| **Fireblaze Technologies** | [UI UX Intern](https://joinippo.com/listing/ui-ux-intern-fireblaze-c9846d) | Nagpur | 23 Dec |
 | **Galaxeye Space Solutions** | [UI/UX Design Intern — Product Design](https://joinippo.com/listing/ui-ux-design-intern-product-design-galaxeye-space-solutions-3e4711) | Bengaluru | 22 Dec |
 | **Botmakers** | [Graphics Design Intern](https://joinippo.com/listing/graphics-design-intern-botmakers-f9173e) | Pune | 22 Dec |
 | **Wadhwani AI LEHS** | [UX/UI Intern](https://joinippo.com/listing/ux-ui-intern-wadhwani-ai-lehs-864e4e) | New Delhi | 22 Dec |
@@ -916,7 +915,7 @@ Open now on ippo: [10 internships](https://joinippo.com/in/fields/media_journali
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Symbroj Media** | [Editorial Intern](https://joinippo.com/listing/editorial-intern-symbroj-media-ce67d0) | Delhi | ₹10k–₹15k/mo | 22 Dec |
-| **Fireblaze** | [Video Editor Intern](https://joinippo.com/listing/video-editor-intern-fireblaze-5f6fbd) | Nagpur |  | 22 Dec |
+| **Fireblaze Technologies** | [Video Editor Intern](https://joinippo.com/listing/video-editor-intern-fireblaze-5f6fbd) | Nagpur |  | 22 Dec |
 | **Career Brain** | [Video Editor Intern](https://joinippo.com/listing/video-editor-intern-career-brain-411457) | India-wide or remote |  | 22 Dec |
 
 ### Construction & property
@@ -989,7 +988,7 @@ Open now on ippo: [1 internship](https://joinippo.com/in/fields/charity_ngo/inte
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Nsrcel** | [Program Intern](https://joinippo.com/listing/program-intern-nsrcel-dbd342) | Bengaluru | ₹15k/mo | 22 Dec |
+| **NSRCEL** | [Program Intern](https://joinippo.com/listing/program-intern-nsrcel-dbd342) | Bengaluru | ₹15k/mo | 22 Dec |
 
 ## How this list is made
 

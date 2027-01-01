@@ -1,17 +1,24 @@
 # Graduate and entry-level jobs in Japan 2027, in most fields
 
-**972 jobs for the first few years of a career are open in Japan on [ippo](https://joinippo.com/jp)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,033 jobs for the first few years of a career are open in Japan on [ippo](https://joinippo.com/jp)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
 **Well-known employers with student and graduate jobs open now:** JPMorgan, Amazon, Goldman Sachs, BlackRock, Barclays, Point72, Citi, Oliver Wyman.
 
+## Good to know
+
+- [Remote entry-level jobs in Japan](https://joinippo.com/jp/remote-jobs): 45 remote jobs for the first years of a career are open in Japan on ippo, at 33 employers. 1 are for students and graduates, and 44 are for people with 1 to 5 years of experience. 2 of those ask for one year at most. That is 4% of all first jobs and internships there, and another 19% are hybrid.
+
 ## Graduate and entry-level jobs
 
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/jp/types/entry_level), [6 graduate programs](https://joinippo.com/jp/types/graduate_scheme).
+Open now on ippo: [16 entry-level jobs](https://joinippo.com/jp/types/entry_level), [7 graduate programs](https://joinippo.com/jp/types/graduate_scheme).
 
 | Employer | Job | Field | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|---|
+| **B2C2** | [IT - Junior Technology Support](https://joinippo.com/listing/it-junior-technology-support-tokyo-b2c2-298bdc) | Software & IT | Tokyo |  |  | 1 Jan |
+| **AlphaSights** | [Associate, Client Service, Japanese Speaker, 2028](https://joinippo.com/listing/associate-client-service-japanese-speaker-2028-alphasights-c08641) | Sales | Tokyo | ¥7M/yr |  | 1 Jan |
+| **Mujin** | [Manufacturing Operations Trainee](https://joinippo.com/listing/manufacturing-operations-trainee-mujin-ae6195) | Engineering | Tokyo |  |  | 1 Jan |
 | **Oliver Wyman** | [Entry-level Consultant (2027)](https://joinippo.com/listing/oliver-wyman-entry-level-consultant-2027-tokyo-oliver-wyman-784a43) | Consulting | Tokyo |  |  | 31 Dec |
 | **Citi** | [国内新卒採用本選考 オペレーション部門（沖縄） フルタイム アナリスト (28卒) / Operations, Full-Time Analyst, Okinawa - Japan (Class of 2028)](https://joinippo.com/listing/28-operations-full-time-analyst-okinawa-japan-class-of-2028-citi-c95753) | Operations & supply chain | Naha |  |  | 31 Dec |
 | **BlackRock** | [2028 Full-Time Analyst Program - APAC](https://joinippo.com/listing/2028-full-time-analyst-program-apac-blackrock-be583a) | Banking & investment | Tokyo |  | 30 Jun | 31 Dec |
@@ -37,72 +44,85 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/jp/types/entry_leve
 
 ### Sales
 
-Open now on ippo: [224 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/sales_business_development).
+Open now on ippo: [246 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/sales_business_development).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **JPMorgan Chase** | [Client Documentation Services - Associate](https://joinippo.com/listing/client-documentation-services-associate-jpmorgan-chase-00f7fa) | Tokyo | 31 Dec |
-| **JPMorgan Chase** | [Corporate Payments Sales - Associate](https://joinippo.com/listing/corporate-payments-sales-associate-jpmorgan-chase-8cde22) | Tokyo | 31 Dec |
-| **JFrog** | [Account Executive](https://joinippo.com/listing/account-executive-jfrog-87745a) | Tokyo | 31 Dec |
-| **Uber** | [Associate Account Executive](https://joinippo.com/listing/associate-account-executive-uber-1a6904) | Across Japan | 31 Dec |
-| **Sysdig** | [Business Development Representative 1](https://joinippo.com/listing/business-development-representative-1-sysdig-c97848) | Across Japan | 31 Dec |
-| **Hilton** | [【ヒルトン広島】C＆E Sales Coordinator](https://joinippo.com/listing/c-and-e-sales-coordinator-hilton-d3b39d) | Hiroshima | 31 Dec |
-
-### Operations & supply chain
-
-Open now on ippo: [167 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Amazon** | [Site WHS Coordinator / サイトWHSコーディネーター , Workplace Health and Safety (WHS), Workplace Health and Safety (WHS)](https://joinippo.com/listing/site-whs-coordinator-whs-workplace-health-and-safety-whs-wor-amazon-c22aba) | Nagoya-Shi |  | 31 Dec |
-| **Amazon** | [EasyShip プログラムサポートスペシャリスト, Easy Ship, AMZL](https://joinippo.com/listing/easyship-easy-ship-amzl-amazon-149a76) | Tokyo |  | 31 Dec |
-| **Citi** | [外国為替事務(外為バックオフィス)/ FX & FX Option Operations Analyst](https://joinippo.com/listing/fx-and-fx-option-operations-analyst-citi-88251a) | Chiyoda |  | 31 Dec |
-| **Hilton** | [\[ヒルトンリージョナルオフィス\] 関西クラスターバイヤー シニアバイヤー / バイヤー Buyer Kanasai Procurement Cluster](https://joinippo.com/listing/buyer-kanasai-procurement-cluster-hilton-360e8e) | Osaka |  | 31 Dec |
-| **CSC** | [Associate Corporate Board Secretarial Specialist](https://joinippo.com/listing/associate-corporate-board-secretarial-specialist-csc-ad2ac1) | Across Japan |  | 31 Dec |
-| **IHG** | [オペレーションズコーディネーター（東京コーポレートオフィス）Operations Coordinator (Tokyo Corporate Office)](https://joinippo.com/listing/operations-coordinator-tokyo-corporate-office-ihg-cf23f2) | Tokyo | 13 May | 31 Dec |
+| **Cohere** | [Business Development Representative Japan](https://joinippo.com/listing/business-development-representative-japan-cohere-cfb367) | Tokyo |  | 1 Jan |
+| **WalkMe** | [Partner Solution Advisor](https://joinippo.com/listing/partner-solution-advisor-walkme-7cff5f) | Tokyo |  | 1 Jan |
+| **WalkMe** | [Account Executive (Osaka)](https://joinippo.com/listing/account-executive-osaka-walkme-ea919c) | Tokyo |  | 1 Jan |
+| **Mujin** | [営業戦略担当](https://joinippo.com/listing/-mujin-c741fd) | Tokyo, Okazaki |  | 1 Jan |
+| **Megaport** | [Sales Executive](https://joinippo.com/listing/sales-executive-megaport-1b39e9) | Osaka, Tokyo |  | 1 Jan |
+| **Wiz** | [Technical Account Manager](https://joinippo.com/listing/technical-account-manager-wiz-96aa2f) | Across Japan | No visa sponsorship | 1 Jan |
 
 ### Software & IT
 
-Open now on ippo: [158 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/technology_software).
+Open now on ippo: [176 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/technology_software).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [Live Streaming Engineer, Event Productions](https://joinippo.com/listing/live-streaming-engineer-event-productions-amazon-63f1b0) | Tokyo | 31 Dec |
-| **Amazon** | [IT Support Engineer II, Ops Tech Solutions (OTS) - Fixed Field](https://joinippo.com/listing/it-support-engineer-ii-ops-tech-solutions-ots-fixed-field-amazon-b416c1) | Amagasaki-shi, Tokyo +4 more | 31 Dec |
-| **Goldman Sachs** | [Global Banking & Markets, Inventory Management Engineering Software Engineer, Analyst/ Associate](https://joinippo.com/listing/global-banking-and-markets-inventory-management-engineering-goldman-sachs-23b314) | Tokyo | 31 Dec |
-| **Cisco** | [Forward Deployed Software Engineer](https://joinippo.com/listing/forward-deployed-software-engineer-cisco-aeb245) | Tokyo | 31 Dec |
-| **Cisco** | [Partner Solutions Engineer - Splunk](https://joinippo.com/listing/partner-solutions-engineer-splunk-cisco-86af73) | Tokyo | 31 Dec |
-| **Skyports** | [Vertiport Planner](https://joinippo.com/listing/vertiport-planner-tokyo-japan-skyports-fb938b) | Tokyo | 31 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Empiric Earth** | [QA Test Engineer(Software)](https://joinippo.com/listing/qa-test-engineer-software-empiric-earth-665116) | Across Japan |  | 1 Jan |
+| **Empiric Earth** | [Technical Support Specialist（Customer Support）](https://joinippo.com/listing/technical-support-specialist-customer-support-empiric-earth-967216) | Across Japan |  | 1 Jan |
+| **Mujin** | [Platform Engineer](https://joinippo.com/listing/platform-engineer-mujin-46fac4) | Tokyo | Sponsors visas | 1 Jan |
+| **Technology & Product** | [Security Engineer](https://joinippo.com/listing/security-engineer-technology-and-product-20c5e2) | Tokyo | Sponsors visas | 1 Jan |
+| **Twilio** | [Forward Deployed Engineer](https://joinippo.com/listing/forward-deployed-engineer-twilio-3aed26) | Across Japan |  | 1 Jan |
+| **Twilio** | [Technical Support engineer 2](https://joinippo.com/listing/technical-support-engineer-2-twilio-15cdf3) | Across Japan |  | 1 Jan |
+
+### Operations & supply chain
+
+Open now on ippo: [165 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/operations_supply_chain).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Career Page** | [Project Management eVTOL](https://joinippo.com/listing/project-management-evtol-career-page-d78c45) | Toyoyama | ¥8.64M–¥13M/yr | 1 Jan |
+| **Career Page** | [Procurement Buyer](https://joinippo.com/listing/procurement-buyer-career-page-a53de3) | Toyoyama |  | 1 Jan |
+| **Coupang Internal** | [Process Innovation Specialist](https://joinippo.com/listing/process-innovation-specialist-coupang-internal-6bd50a) | Tokyo |  | 1 Jan |
+| **Binance** | [Office Administrator/ Manager](https://joinippo.com/listing/office-administrator-manager-japan-binance-59deb7) | Across Japan |  | 1 Jan |
+| **Amazon** | [Site WHS Coordinator / サイトWHSコーディネーター , Workplace Health and Safety (WHS), Workplace Health and Safety (WHS)](https://joinippo.com/listing/site-whs-coordinator-whs-workplace-health-and-safety-whs-wor-amazon-c22aba) | Nagoya-Shi |  | 31 Dec |
+| **Amazon** | [EasyShip プログラムサポートスペシャリスト, Easy Ship, AMZL](https://joinippo.com/listing/easyship-easy-ship-amzl-amazon-149a76) | Tokyo |  | 31 Dec |
 
 ### Engineering
 
-Open now on ippo: [82 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/engineering).
+Open now on ippo: [88 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/engineering).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [JP Process Engineer, Process Engineering](https://joinippo.com/listing/jp-process-engineer-process-engineering-amazon-da780e) | Tokyo | 31 Dec |
-| **Amazon** | [Construction Cost Engineer, Cost Control](https://joinippo.com/listing/construction-cost-engineer-cost-control-amazon-b2c53f) | Tokyo | 31 Dec |
-| **Dell** | [Field Service Engineer 1](https://joinippo.com/listing/field-service-engineer-1-dell-d7adde) | Across Japan | 31 Dec |
-| **Goken** | [Circuit Design Engineer — Automotive Electronics](https://joinippo.com/listing/circuit-design-engineer-automotive-electronics-goken-ae2975) | Utsunomiya | 31 Dec |
-| **Cherokee Federal** | [Engineering Technician - Structural](https://joinippo.com/listing/engineering-technician-structural-cherokee-federal-5a9225) | Across Japan | 31 Dec |
-| **Cherokee Federal** | [Electrical Engineer](https://joinippo.com/listing/electrical-engineer-cherokee-federal-eae95a) | Across Japan | 31 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Empiric Earth** | [Technical Support (Hardware)](https://joinippo.com/listing/technical-support-hardware-empiric-earth-e0e8b1) | Across Japan |  |  | 1 Jan |
+| **Mujin** | [Robotics Algorithm Engineer (Packing Algorithm & Optimization)](https://joinippo.com/listing/robotics-algorithm-engineer-packing-algorithm-and-optimizati-mujin-1abc72) | Tokyo | Sponsors visas |  | 1 Jan |
+| **Tenstorrent Unlisted/Referral Jobs** | [Project Administrator, Architecture](https://joinippo.com/listing/project-administrator-architecture-tenstorrent-unlisted-referral-jobs-be24b1) | Tokyo |  |  | 1 Jan |
+| **Career Page** | [Iron Bird Test Engineer](https://joinippo.com/listing/iron-bird-test-engineer-career-page-043622) | Nagoya and Aichi |  | ¥6.85M–¥13M/yr | 1 Jan |
+| **Amazon** | [JP Process Engineer, Process Engineering](https://joinippo.com/listing/jp-process-engineer-process-engineering-amazon-da780e) | Tokyo |  |  | 31 Dec |
+| **Amazon** | [Construction Cost Engineer, Cost Control](https://joinippo.com/listing/construction-cost-engineer-cost-control-amazon-b2c53f) | Tokyo |  |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [63 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/data_analytics_ai).
+Open now on ippo: [68 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Wiz** | [Solutions Support Engineer, (Cloud Security & AI)](https://joinippo.com/listing/solutions-support-engineer-cloud-security-and-ai-wiz-7f3b4e) | Across Japan | No visa sponsorship | 1 Jan |
+| **Coupang Internal** | [Data Analyst – Business Intelligence & AI Automation](https://joinippo.com/listing/data-analyst-business-intelligence-and-ai-automation-coupang-internal-6e2ced) | Tokyo |  | 1 Jan |
+| **Binance** | [AI Innovation Associate-Remote](https://joinippo.com/listing/ai-innovation-associate-remote-binance-549cba) | Across Japan |  | 1 Jan |
+| **Binance** | [AI Intrusion Detection Engineer](https://joinippo.com/listing/ai-intrusion-detection-engineer-binance-9c6b0a) | Across Japan |  | 1 Jan |
+| **Amazon** | [Business Intelligence Engineer, JP OPS STAR](https://joinippo.com/listing/business-intelligence-engineer-jp-ops-star-amazon-317bf9) | Tokyo |  | 31 Dec |
+| **Amazon** | [【障がい者採用/契約社員】 AWS AI Academy Program, アマゾンウェブサービスジャパン](https://joinippo.com/listing/aws-ai-academy-program-amazon-11b693) | Tokyo |  | 31 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [60 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Business Intelligence Engineer, JP OPS STAR](https://joinippo.com/listing/business-intelligence-engineer-jp-ops-star-amazon-317bf9) | Tokyo | 31 Dec |
-| **Amazon** | [【障がい者採用/契約社員】 AWS AI Academy Program, アマゾンウェブサービスジャパン](https://joinippo.com/listing/aws-ai-academy-program-amazon-11b693) | Tokyo | 31 Dec |
-| **UL Solutions** | [Sales Product Specialist - Cybersecurity and AI](https://joinippo.com/listing/sales-product-specialist-cybersecurity-and-ai-ul-solutions-66e8cf) | Tokyo | 31 Dec |
-| **Fortinet** | [Systems Engineer (AI Security) - Tokyo/Osaka/Nagoya](https://joinippo.com/listing/systems-engineer-ai-security-tokyo-osaka-nagoya-fortinet-0e4bd4) | Tokyo, Nagoya-Shi +1 more | 31 Dec |
-| **Channel** | [AI BPO セールス（AI BPO Solution Sales）](https://joinippo.com/listing/ai-bpo-ai-bpo-solution-sales-channel-9b4408) | Tokyo | 31 Dec |
-| **Apple** | [Measurement Strategist (Data Analyst) - Apple Ads, APAC](https://joinippo.com/listing/measurement-strategist-data-analyst-apple-ads-apac-apple-517490) | Minato | 31 Dec |
+| **SpaceX** | [Field Marketing Manager](https://joinippo.com/listing/field-marketing-manager-spacex-cad828) | Tokyo | 1 Jan |
+| **Fender** | [Digital Marketing Manager](https://joinippo.com/listing/digital-marketing-manager-fender-8426ab) | Tokyo | 1 Jan |
+| **Coupang Internal** | [Performance Marketing Specialist](https://joinippo.com/listing/performance-marketing-specialist-coupang-internal-5b5e84) | Tokyo | 1 Jan |
+| **Coupang Internal** | [Marketing Specialist](https://joinippo.com/listing/marketing-specialist-coupang-internal-d6de83) | Tokyo | 1 Jan |
+| **Binance** | [Marketing Manager – Events & Community (Tokyo based)](https://joinippo.com/listing/marketing-manager-events-and-community-tokyo-based-binance-d7cd0b) | Across Japan | 1 Jan |
+| **Ideals** | [Integrated Campaign Manager](https://joinippo.com/listing/integrated-campaign-manager-japan-ideals-8272fd) | Tokyo | 1 Jan |
 
 ### Banking & investment
 
-Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/banking_investment).
+Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/banking_investment).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
@@ -112,19 +132,6 @@ Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Goldman Sachs** | [Global Banking & Markets, Operations – Securities Settlements, Analyst/ Associate, Tokyo](https://joinippo.com/listing/global-banking-and-markets-operations-securities-settlements-goldman-sachs-c70038) | Minato-Ku |  | 31 Dec |
 | **American Express** | [Member Service Professional](https://joinippo.com/listing/member-service-professional-american-express-837da7) | Tokyo | 17 Jan | 31 Dec |
 | **EdgeConneX** | [Manager, Asset Management](https://joinippo.com/listing/manager-asset-management-edgeconnex-d1dd89) | Chiyoda |  | 31 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [50 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Amazon** | [Brand Specialist, Hardlines, Hardlines事業本部](https://joinippo.com/listing/brand-specialist-hardlines-hardlines-amazon-49da7c) | Tokyo |  | 31 Dec |
-| **Amazon** | [Brand Specialist, Beauty, Consumables Beauty Amazon Vendor Service](https://joinippo.com/listing/brand-specialist-beauty-consumables-beauty-amazon-vendor-ser-amazon-96f8d4) | Tokyo |  | 31 Dec |
-| **AnyMind Group** | [Brand Marketing Consultant - Korea Team（ブランドマーケティングコンサルタント ）](https://joinippo.com/listing/brand-marketing-consultant-korea-team-anymind-group-c5cbd3) | Tokyo | ¥300k/mo | 31 Dec |
-| **AnyMind Group** | [Digital Marketing Consultant（マーケティングコンサルタント）](https://joinippo.com/listing/digital-marketing-consultant-anymind-group-6b7bdc) | Tokyo |  | 31 Dec |
-| **Uber** | [Partner Manager Enterprise (Restaurant) Advertising Japan](https://joinippo.com/listing/partner-manager-enterprise-restaurant-advertising-japan-uber-1b0db3) | Tokyo |  | 31 Dec |
-| **Hilton Grand Vacations** | [Specialist Direct Marketing (Call Transfer)](https://joinippo.com/listing/specialist-direct-marketing-call-transfer-hilton-grand-vacations-e4084b) | Across Japan |  | 31 Dec |
 
 ### Accounting & finance
 
@@ -141,42 +148,42 @@ Open now on ippo: [49 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### HR & recruitment
 
-Open now on ippo: [41 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/hr_recruitment).
+Open now on ippo: [42 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/hr_recruitment).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Goldman Sachs** | [Human Capital Management, Japan Campus Recruiter, Associate](https://joinippo.com/listing/human-capital-management-japan-campus-recruiter-associate-to-goldman-sachs-d5558d) | Tokyo |  | 31 Dec |
-| **Amazon** | [HR Business Partner, AMZL HR](https://joinippo.com/listing/hr-business-partner-amzl-hr-amazon-3b273e) | Saitama |  | 31 Dec |
-| **Amazon** | [ラーニングコーディネーター, Learning and Talent Development (L&TD)](https://joinippo.com/listing/learning-and-talent-development-l-and-td-amazon-dce728) | Hiratsuka-shi |  | 31 Dec |
-| **onsemi** | [Talent Acquisition Specialist (Future HRBP Path)](https://joinippo.com/listing/talent-acquisition-specialist-future-hrbp-path-onsemi-766c24) | Fukushima | 17 Feb | 31 Dec |
-| **Akamai** | [Human Resources Business Partner](https://joinippo.com/listing/human-resources-business-partner-akamai-a42234) | Across Japan |  | 31 Dec |
-| **American Express** | [Talent Acquisition Partner](https://joinippo.com/listing/talent-acquisition-partner-american-express-b3c77a) | Minato-Ku |  | 31 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Netskope** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-netskope-2930a8) | Across Japan |  |  | 1 Jan |
+| **Goldman Sachs** | [Human Capital Management, Japan Campus Recruiter, Associate](https://joinippo.com/listing/human-capital-management-japan-campus-recruiter-associate-to-goldman-sachs-d5558d) | Tokyo |  |  | 31 Dec |
+| **Amazon** | [HR Business Partner, AMZL HR](https://joinippo.com/listing/hr-business-partner-amzl-hr-amazon-3b273e) | Saitama |  |  | 31 Dec |
+| **Amazon** | [ラーニングコーディネーター, Learning and Talent Development (L&TD)](https://joinippo.com/listing/learning-and-talent-development-l-and-td-amazon-dce728) | Hiratsuka-shi |  |  | 31 Dec |
+| **onsemi** | [Talent Acquisition Specialist (Future HRBP Path)](https://joinippo.com/listing/talent-acquisition-specialist-future-hrbp-path-onsemi-766c24) | Fukushima | No visa sponsorship | 17 Feb | 31 Dec |
+| **Akamai** | [Human Resources Business Partner](https://joinippo.com/listing/human-resources-business-partner-akamai-a42234) | Across Japan |  |  | 31 Dec |
 
 ### Consulting
 
-Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/consulting_strategy).
+Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **impact.com** | [Creator Consulting & Relations Manager](https://joinippo.com/listing/creator-consulting-and-relations-manager-japan-impact-com-c41ec9) | Tokyo | 1 Jan |
 | **Amazon** | [Merchant Consultant (EITS), Amazon Marketplace Paid Services](https://joinippo.com/listing/merchant-consultant-eits-amazon-marketplace-paid-services-amazon-f1bcd0) | Tokyo | 31 Dec |
 | **Amazon** | [Merchant Consultant, Life & Leisure, Paid Service](https://joinippo.com/listing/merchant-consultant-life-and-leisure-paid-service-amazon-5a9e6a) | Tokyo | 31 Dec |
 | **Channel** | [AXコンサルタント（AX Consultant）](https://joinippo.com/listing/ax-ax-consultant-channel-d0afeb) | Tokyo | 31 Dec |
 | **Channel** | [ストラテジー・スペシャリスト（Strategy Specialist)](https://joinippo.com/listing/strategy-specialist-channel-b30e3c) | Tokyo | 31 Dec |
 | **AKQA** | [Strategist](https://joinippo.com/listing/strategist-akqa-622152) | Tokyo | 31 Dec |
-| **BlackRock** | [APAC Corporate Strategy and Development, Associate](https://joinippo.com/listing/apac-corporate-strategy-and-development-associate-japan-blackrock-35d0ec) | Tokyo | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Arc'teryx** | [Merchandising Manager](https://joinippo.com/listing/merchandising-manager-japan-arc-teryx-6d02f6) | Tokyo |  | 1 Jan |
 | **Amazon** | [Business Strategy & Merchandising Manager, PC, PC](https://joinippo.com/listing/business-strategy-and-merchandising-manager-pc-pc-amazon-3b0356) | Tokyo |  | 31 Dec |
 | **Hilton** | [【ダブルツリーbyヒルトン大阪城 / DoubleTree by Hilton Osaka Castle】 ゲストサービスエージェント / Guest Service Agent](https://joinippo.com/listing/by-doubletree-by-hilton-osaka-castle-guest-service-agent-hilton-260318) | Osaka |  | 31 Dec |
 | **IHG** | [Concierge/コンシェルジュ-InterContinental Sapporo](https://joinippo.com/listing/concierge-intercontinental-sapporo-ihg-755fd5) | Sapporo | 29 Jan | 31 Dec |
 | **Jefferies** | [Travel & Expense Processor (6-month contract)](https://joinippo.com/listing/travel-and-expense-processor-6-month-contract-jefferies-0cee57) | Tokyo |  | 31 Dec |
 | **IHG** | [経理責任者 Finace Manager/ANAホリデイ・イン リゾート信濃大町くろよん](https://joinippo.com/listing/finace-manager-ana-ihg-4892bf) | Omachi | 27 Feb | 31 Dec |
-| **Tiffany** | [Instore Support Center - Assistant Manager](https://joinippo.com/listing/instore-support-center-assistant-manager-tiffany-bc2e5c) | Tokyo |  | 31 Dec |
 
 ### Science & research
 
@@ -206,7 +213,7 @@ Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Construction & property
 
-Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/construction_property).
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/construction_property).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -219,41 +226,41 @@ Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Creative arts & design
 
-Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/creative_arts_design).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **R/GA Careers Page** | [Visual Designer / Japan](https://joinippo.com/listing/visual-designer-japan-r-ga-careers-page-5c4891) | Tokyo | 1 Jan |
 | **Amazon** | [Program Manager, Amazon Music Japan](https://joinippo.com/listing/program-manager-amazon-music-japan-amazon-5cd6b7) | Tokyo | 31 Dec |
 | **Hilton** | [【Waldorf Astoria Tokyo Nihonbashi】Graphic Designer](https://joinippo.com/listing/waldorf-astoria-tokyo-nihonbashi-graphic-designer-hilton-ac3ad7) | Tokyo | 31 Dec |
 | **Cambly** | [Product Designer (China Team) \| Japan (Remote)](https://joinippo.com/listing/product-designer-china-team-japan-remote-cambly-7a76e1) | Tokyo | 31 Dec |
 | **BJAK** | [Mobile UI Designer](https://joinippo.com/listing/mobile-ui-designer-bjak-ad9b36) | Tokyo | 30 Dec |
 | **Woven by Toyota** | [UX/UIデザイナー・Mobility City Development](https://joinippo.com/listing/ux-ui-mobility-city-development-woven-by-toyota-ed1d9b) | Tokyo | 30 Dec |
-| **Woven by Toyota** | [UX/UI Designer, Mobility City Development](https://joinippo.com/listing/ux-ui-designer-mobility-city-development-woven-by-toyota-274518) | Tokyo | 30 Dec |
 
 ### Law
 
-Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/law).
+Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Mesh** | [Compliance Officer](https://joinippo.com/listing/compliance-officer-japan-mesh-05bc8c) | Tokyo | 1 Jan |
 | **Kroll** | [Associate, Investigations Diligence and Compliance - Specialist](https://joinippo.com/listing/associate-investigations-diligence-and-compliance-specialist-kroll-23330c) | Tokyo | 31 Dec |
 | **American Express** | [Analyst-Compliance](https://joinippo.com/listing/analyst-compliance-american-express-6ec5d4) | Minato-Ku | 31 Dec |
 | **Alpaca** | [Japan Broker-Dealer Compliance Associate](https://joinippo.com/listing/japan-broker-dealer-compliance-associate-alpaca-5301fa) | Across Japan | 31 Dec |
 | **Aksia** | [Legal & Compliance Professional](https://joinippo.com/listing/legal-and-compliance-professional-aksia-45821a) | Tokyo | 31 Dec |
 | **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-005fab) | Tokyo | 31 Dec |
-| **Harvey** | [Legal Engineer](https://joinippo.com/listing/legal-engineer-harvey-ddeaa0) | Tokyo | 31 Dec |
 
 ### Cyber security
 
-Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/cyber_security).
+Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/cyber_security).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Cisco** | [Security Deployment Engineer](https://joinippo.com/listing/security-deployment-engineer-cisco-f282a8) | Tokyo | 31 Dec |
-| **Nexus** | [Cyber Security Business Analyst](https://joinippo.com/listing/cyber-security-business-analyst-nexus-5aa213) | Tokyo | 30 Dec |
-| **OPSWAT** | [Channel Sales Manager (チャネルセールスマネージャー) – Cybersecurity/Networking/SaaS](https://joinippo.com/listing/channel-sales-manager-cybersecurity-networking-saas-opswat-66653c) | Tokyo | 30 Dec |
-| **Anthropic** | [Cybersecurity Sales Specialist](https://joinippo.com/listing/cybersecurity-sales-specialist-anthropic-b30274) | Tokyo | 30 Dec |
-| **Notion** | [Security Engineer, Detection and Response](https://joinippo.com/listing/security-engineer-detection-and-response-notion-f4b92d) | Tokyo | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Cisco** | [Security Deployment Engineer](https://joinippo.com/listing/security-deployment-engineer-cisco-f282a8) | Tokyo |  | 31 Dec |
+| **Nexus** | [Cyber Security Business Analyst](https://joinippo.com/listing/cyber-security-business-analyst-nexus-5aa213) | Tokyo |  | 30 Dec |
+| **OPSWAT** | [Channel Sales Manager (チャネルセールスマネージャー) – Cybersecurity/Networking/SaaS](https://joinippo.com/listing/channel-sales-manager-cybersecurity-networking-saas-opswat-66653c) | Tokyo |  | 30 Dec |
+| **Anthropic** | [Cybersecurity Sales Specialist](https://joinippo.com/listing/cybersecurity-sales-specialist-anthropic-b30274) | Tokyo | Sponsors visas | 30 Dec |
+| **Notion** | [Security Engineer, Detection and Response](https://joinippo.com/listing/security-engineer-detection-and-response-notion-f4b92d) | Tokyo |  | 30 Dec |
 
 ### Teaching & education
 
@@ -283,16 +290,16 @@ Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/j
 
 ### Pharma & biotech
 
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/pharma_biotech).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/jp/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **SQA Services** | [Quality Auditor - Pharmaceutical/Cosmetics](https://joinippo.com/listing/quality-auditor-pharmaceutical-cosmetics-sqa-services-bc56d5) | Tokyo, Nagoya +9 more | 1 Jan |
 | **Fortrea** | [Clinical Research Associate I](https://joinippo.com/listing/clinical-research-associate-i-fortrea-5eb315) | Tokyo | 30 Dec |
 | **Fortrea** | [Clinical Research Associate II](https://joinippo.com/listing/clinical-research-associate-ii-fortrea-f63c3e) | Tokyo | 30 Dec |
 | **Nexus** | [Pharmacovigilance Specialist（医薬品安全性監視スペシャリスト）](https://joinippo.com/listing/pharmacovigilance-specialist-nexus-d313c5) | Osaka, Tokyo | 30 Dec |
 | **HealthMinds Consulting** | [Medical Writer, Pharma Promotional Content](https://joinippo.com/listing/medical-writer-pharma-promotional-content-japan-healthminds-consulting-b9fb53) | Tokyo | 30 Dec |
 | **Takeda** | [Technical Analyst, QC EM, Injection Drug, Osaka Site Quality / 大阪工場 注射剤のEM(環境モニタリング) 技術分析者 （契約社員）](https://joinippo.com/listing/technical-analyst-qc-em-injection-drug-osaka-site-quality-em-takeda-285b2f) | Osaka | 30 Dec |
-| **Takeda** | [Associate Scientist, Analytical Development, Pharmaceutical Sciences](https://joinippo.com/listing/associate-scientist-analytical-development-pharmaceutical-sc-takeda-85b6b9) | Fujisawa | 30 Dec |
 
 ### Energy & environment
 
@@ -323,8 +330,8 @@ Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/j
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **RTS** | [Event Producer, APAC](https://joinippo.com/listing/event-producer-apac-rts-b82bac) | Across Japan | 31 Dec |
-| **WPP** | [WPP Media, Planning Manager](https://joinippo.com/listing/wpp-media-planning-manager-japan-wpp-b77b19) | Tokyo | 30 Dec |
 | **adidas** | [Assistant Manager Media Activation](https://joinippo.com/listing/assistant-manager-media-activation-adidas-178ee0) | Tokyo | 30 Dec |
+| **WPP** | [WPP Media, Planning Manager](https://joinippo.com/listing/wpp-media-planning-manager-japan-wpp-0f8ff2) | Tokyo | 30 Dec |
 | **Pinterest** | [Editor](https://joinippo.com/listing/editor-pinterest-a41b84) | Tokyo | 30 Dec |
 | **Crunchyroll** | [Associate Producer I](https://joinippo.com/listing/associate-producer-i-crunchyroll-de022a) | Tokyo | 30 Dec |
 
@@ -346,27 +353,28 @@ Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/jp
 
 ## Internships and placements
 
-Open now on ippo: [9 summer internships](https://joinippo.com/jp/types/summer_internship), [41 internships](https://joinippo.com/jp/types/internship).
+Open now on ippo: [9 summer internships](https://joinippo.com/jp/types/summer_internship), [42 internships](https://joinippo.com/jp/types/internship).
 
-| Employer | Job | Field | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|---|
-| **Amazon** | [【Class of 2028 & 2029 \| Internship】Software Development Engineer, Amazon International Stores](https://joinippo.com/listing/class-of-2028-and-2029-internship-software-development-engin-amazon-272182) | Software & IT | Tokyo |  |  | 31 Dec |
-| **Amazon** | [【Class of 2029／Internship】Applied Scientists , Amazon International Stores, Amazon Japan Store Tech](https://joinippo.com/listing/class-of-2029-internship-applied-scientists-amazon-internati-amazon-0caa11) | Retail, FMCG & hospitality | Tokyo |  |  | 31 Dec |
-| **AnyMind Group** | [Sales Internship（セールスインターン）](https://joinippo.com/listing/sales-internship-anymind-group-da3b19) | Sales | Tokyo |  |  | 31 Dec |
-| **Goldman Sachs** | [2027 \| Global Investment Research, Equity Research \| Seasonal/Off Cycle Internship](https://joinippo.com/listing/2027-japan-tokyo-global-investment-research-equity-research-goldman-sachs-3d0a70) | Banking & investment | Tokyo |  | 28 Feb | 30 Dec |
-| **Goldman Sachs** | [2027 \| Investment Banking \| Summer Associate](https://joinippo.com/listing/2027-japan-tokyo-investment-banking-summer-associate-goldman-sachs-82559a) | Banking & investment | Tokyo |  | 9 Jan | 30 Dec |
-| **Point72** | [Quantitative Researcher - Intern](https://joinippo.com/listing/quantitative-researcher-intern-point72-5ff090) | Banking & investment | Across Japan | US$120k–US$180k/yr |  | 30 Dec |
-| **Point72** | [2027 Trader Intern (12-week program)](https://joinippo.com/listing/2027-trader-intern-12-week-program-point72-f8f394) | Banking & investment | Across Japan |  |  | 30 Dec |
-| **Woven by Toyota** | [ロボティクスオペレーションズエンジニア・Robot PF Software (FY27 インターンシップ)](https://joinippo.com/listing/robot-pf-software-fy27-woven-by-toyota-904ee2) | Software & IT | Tokyo |  |  | 30 Dec |
-| **Woven by Toyota** | [ロボティクス電気システム設計エンジニア ・Robot PF Hardware (FY27 インターンシップ)](https://joinippo.com/listing/robot-pf-hardware-fy27-woven-by-toyota-141cc8) | Engineering | Tokyo |  |  | 30 Dec |
-| **Capula** | [2027 Trading and Research Summer Internship](https://joinippo.com/listing/2027-trading-and-research-summer-internship-tokyo-capula-79d21f) | Banking & investment | Tokyo |  |  | 30 Dec |
-| **Mott MacDonald** | [Renewable Energy Intern](https://joinippo.com/listing/renewable-energy-intern-mott-macdonald-30d8d2) | Energy & environment | Tokyo |  | 28 Feb | 30 Dec |
-| **Texas Instruments** | [2028 Technical Sales Engineering Intern](https://joinippo.com/listing/2028-technical-sales-engineering-intern-texas-instruments-a7fa04) | Sales | Tokyo, Osaka +1 more |  | 30 Mar | 30 Dec |
-| **Major League Baseball** | [2027 Internship - Sponsorship Sales](https://joinippo.com/listing/2027-internship-sponsorship-sales-japan-major-league-baseball-287345) | Sales | Tokyo |  |  | 30 Dec |
-| **Major League Baseball** | [2027 Internship - Events & Marketing](https://joinippo.com/listing/2027-internship-events-and-marketing-japan-major-league-baseball-2b0b91) | Marketing & PR | Tokyo |  |  | 30 Dec |
-| **Tailor** | [Consultant \[就業型インターンシップ\]](https://joinippo.com/listing/consultant-tailor-aefe67) | Consulting | Tokyo | ¥1.5k/hr |  | 30 Dec |
-| **Tailor** | [Software Engineer \[就業型インターンシップ\]](https://joinippo.com/listing/software-engineer-tailor-4cb895) | Software & IT | Tokyo | ¥2.5k/hr |  | 30 Dec |
-| **Alta Ares** | [Business Development Representative Japan — Internship](https://joinippo.com/listing/business-development-representative-japan-internship-alta-ares-7c5975) | Sales | Tokyo, Nagoya |  |  | 30 Dec |
+| Employer | Job | Field | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|---|
+| **Tenstorrent Unlisted/Referral Jobs** | [METI Internship Program - AI Accelerator Course](https://joinippo.com/listing/meti-internship-program-ai-accelerator-course-tenstorrent-unlisted-referral-jobs-d7e5d1) | Data & AI | Across Japan |  |  |  | 1 Jan |
+| **Amazon** | [【Class of 2028 & 2029 \| Internship】Software Development Engineer, Amazon International Stores](https://joinippo.com/listing/class-of-2028-and-2029-internship-software-development-engin-amazon-272182) | Software & IT | Tokyo |  |  |  | 31 Dec |
+| **Amazon** | [【Class of 2029／Internship】Applied Scientists , Amazon International Stores, Amazon Japan Store Tech](https://joinippo.com/listing/class-of-2029-internship-applied-scientists-amazon-internati-amazon-0caa11) | Retail, FMCG & hospitality | Tokyo |  |  |  | 31 Dec |
+| **AnyMind Group** | [Sales Internship（セールスインターン）](https://joinippo.com/listing/sales-internship-anymind-group-da3b19) | Sales | Tokyo |  |  |  | 31 Dec |
+| **Goldman Sachs** | [2027 \| Global Investment Research, Equity Research \| Seasonal/Off Cycle Internship](https://joinippo.com/listing/2027-japan-tokyo-global-investment-research-equity-research-goldman-sachs-3d0a70) | Banking & investment | Tokyo |  |  | 28 Feb | 30 Dec |
+| **Goldman Sachs** | [2027 \| Investment Banking \| Summer Associate](https://joinippo.com/listing/2027-japan-tokyo-investment-banking-summer-associate-goldman-sachs-82559a) | Banking & investment | Tokyo |  |  | 9 Jan | 30 Dec |
+| **Point72** | [Quantitative Researcher - Intern](https://joinippo.com/listing/quantitative-researcher-intern-point72-5ff090) | Banking & investment | Across Japan |  | US$120k–US$180k/yr |  | 30 Dec |
+| **Point72** | [2027 Trader Intern (12-week program)](https://joinippo.com/listing/2027-trader-intern-12-week-program-point72-f8f394) | Banking & investment | Across Japan |  |  |  | 30 Dec |
+| **Woven by Toyota** | [ロボティクスオペレーションズエンジニア・Robot PF Software (FY27 インターンシップ)](https://joinippo.com/listing/robot-pf-software-fy27-woven-by-toyota-904ee2) | Software & IT | Tokyo |  |  |  | 30 Dec |
+| **Woven by Toyota** | [ロボティクス電気システム設計エンジニア ・Robot PF Hardware (FY27 インターンシップ)](https://joinippo.com/listing/robot-pf-hardware-fy27-woven-by-toyota-141cc8) | Engineering | Tokyo |  |  |  | 30 Dec |
+| **Capula** | [2027 Trading and Research Summer Internship](https://joinippo.com/listing/2027-trading-and-research-summer-internship-tokyo-capula-79d21f) | Banking & investment | Tokyo |  |  |  | 30 Dec |
+| **Mott MacDonald** | [Renewable Energy Intern](https://joinippo.com/listing/renewable-energy-intern-mott-macdonald-30d8d2) | Energy & environment | Tokyo |  |  | 28 Feb | 30 Dec |
+| **Texas Instruments** | [2028 Technical Sales Engineering Intern](https://joinippo.com/listing/2028-technical-sales-engineering-intern-texas-instruments-a7fa04) | Sales | Tokyo, Osaka +1 more | No visa sponsorship |  | 30 Mar | 30 Dec |
+| **Major League Baseball** | [2027 Internship - Sponsorship Sales](https://joinippo.com/listing/2027-internship-sponsorship-sales-japan-major-league-baseball-287345) | Sales | Tokyo |  |  |  | 30 Dec |
+| **Major League Baseball** | [2027 Internship - Events & Marketing](https://joinippo.com/listing/2027-internship-events-and-marketing-japan-major-league-baseball-2b0b91) | Marketing & PR | Tokyo |  |  |  | 30 Dec |
+| **Tailor** | [Consultant \[就業型インターンシップ\]](https://joinippo.com/listing/consultant-tailor-aefe67) | Consulting | Tokyo |  | ¥1.5k/hr |  | 30 Dec |
+| **Tailor** | [Software Engineer \[就業型インターンシップ\]](https://joinippo.com/listing/software-engineer-tailor-4cb895) | Software & IT | Tokyo |  | ¥2.5k/hr |  | 30 Dec |
+| **Alta Ares** | [Business Development Representative Japan — Internship](https://joinippo.com/listing/business-development-representative-japan-internship-alta-ares-7c5975) | Sales | Tokyo, Nagoya |  |  |  | 30 Dec |
 
 ## How this list is made
 

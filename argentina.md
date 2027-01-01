@@ -1,19 +1,20 @@
 # Graduate and entry-level jobs in Argentina 2027, in most fields
 
-**488 jobs for the first few years of a career are open in Argentina on [ippo](https://joinippo.com/ar)**, 31 December 2026. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**554 jobs for the first few years of a career are open in Argentina on [ippo](https://joinippo.com/ar)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
 ## Good to know
 
-- [Remote entry-level jobs in Argentina](https://joinippo.com/ar/remote-jobs): 177 remote jobs for the first years of a career are open in Argentina on ippo, at 59 employers. 4 are for students and graduates, and 173 are for people with 1 to 5 years of experience. 12 of those ask for one year at most. That is 36% of all first jobs and internships there, and another 17% are hybrid.
+- [Remote entry-level jobs in Argentina](https://joinippo.com/ar/remote-jobs): 215 remote jobs for the first years of a career are open in Argentina on ippo, at 78 employers. 4 are for students and graduates, and 211 are for people with 1 to 5 years of experience. 13 of those ask for one year at most. That is 39% of all first jobs and internships there, and another 16% are hybrid.
 
 ## Graduate and entry-level jobs
 
-Open now on ippo: [23 entry-level jobs](https://joinippo.com/ar/types/entry_level).
+Open now on ippo: [24 entry-level jobs](https://joinippo.com/ar/types/entry_level).
 
 | Employer | Job | Field | Where | Added |
 |---|---|---|---|---|
+| **Celero Communications** | [Junior Physical Design Engineer](https://joinippo.com/listing/junior-physical-design-engineer-celero-communications-0a738c) | Engineering | Córdoba | 1 Jan |
 | **EY** | [Junior para Auditoría Externa - Base de Talentos](https://joinippo.com/listing/ey-junior-para-auditoria-externa-base-de-talentos-ey-06e7bc) | Accounting & finance | Buenos Aires | 31 Dec |
 | **EY** | [ACR: Accounting, Compliance & Reporting - Junior - EY GDS](https://joinippo.com/listing/acr-accounting-compliance-and-reporting-junior-ey-gds-ey-f13cd5) | Accounting & finance | Buenos Aires | 31 Dec |
 | **Aleph** | [Continuous Improvement Analyst](https://joinippo.com/listing/continuous-improvement-analyst-aleph-d91426) | Software & IT | Buenos Aires | 31 Dec |
@@ -36,149 +37,150 @@ Open now on ippo: [23 entry-level jobs](https://joinippo.com/ar/types/entry_leve
 
 ### Software & IT
 
-Open now on ippo: [124 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/technology_software).
+Open now on ippo: [142 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/technology_software).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Amazon** | [Infrastructure Migration and Modernization GTM, Worldwide Specialists Organization](https://joinippo.com/listing/infrastructure-migration-and-modernization-gtm-worldwide-spe-amazon-726991) | Buenos Aires |  | 31 Dec |
-| **CommandLink** | [Service Desk Incident Coordinator](https://joinippo.com/listing/service-desk-incident-coordinator-commandlink-d2fce6) | Across Argentina |  | 31 Dec |
-| **Onfleet** | [Full-Stack Engineer](https://joinippo.com/listing/full-stack-engineer-onfleet-4e28ba) | Across Argentina |  | 31 Dec |
-| **OneClick Data** | [Platform Product Owner](https://joinippo.com/listing/platform-product-owner-oneclick-data-e743be) | Across Argentina | US$3.5k–US$4.1k/mo | 31 Dec |
-| **InAir** | [Implementation Engineer](https://joinippo.com/listing/implementation-engineer-inair-ceed1d) | Across Argentina |  | 31 Dec |
-| **HEXAWARE** | [Microsoft Full Stack Engineer - Professional](https://joinippo.com/listing/microsoft-full-stack-engineer-professional-hexaware-8bae7d) | Across Argentina |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Jeeves (business banking)** | [DevOps Engineer](https://joinippo.com/listing/devops-engineer-jeeves-business-banking-72f7c6) | Across Argentina | 1 Jan |
+| **Jeeves (business banking)** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-jeeves-business-banking-7104cb) | Across Argentina | 1 Jan |
+| **Newsweek** | [QA Engineer](https://joinippo.com/listing/qa-engineer-newsweek-1adb6e) | Across Argentina | 1 Jan |
+| **Medsien** | [Back-End Developer](https://joinippo.com/listing/back-end-developer-medsien-51e01b) | Buenos Aires | 1 Jan |
+| **MediaLab.AI** | [Backend Engineer, Kik (Contractor)](https://joinippo.com/listing/backend-engineer-kik-contractor-medialab-ai-d2740e) | Across Argentina | 1 Jan |
+| **Interview Engineering** | [Interview Engineer](https://joinippo.com/listing/interview-engineer-argentina-interview-engineering-ce7e1e) | Across Argentina | 1 Jan |
 
 ### Marketing & PR
 
-Open now on ippo: [67 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/marketing_advertising_pr).
+Open now on ippo: [76 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/marketing_advertising_pr).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Harbor Compliance** | [Growth Marketing Manager (Contractor)](https://joinippo.com/listing/growth-marketing-manager-contractor-harbor-compliance-269fd5) | Across Argentina | US$55k–US$75k/yr | 31 Dec |
-| **CrucialPoint** | [Argentina Email Marketing Manager](https://joinippo.com/listing/argentina-email-marketing-manager-crucialpoint-b9a446) | Buenos Aires |  | 31 Dec |
-| **INFUSE** | [B2B Content Writer (Remote, Contract)](https://joinippo.com/listing/b2b-content-writer-remote-contract-infuse-350bae) | Across Argentina |  | 31 Dec |
-| **INFUSE** | [Proofreader (Remote, Contract)](https://joinippo.com/listing/proofreader-remote-contract-infuse-3160c6) | Across Argentina |  | 31 Dec |
-| **iRESTORE** | [Influencer Marketing Assistant](https://joinippo.com/listing/influencer-marketing-assistant-irestore-0ace5d) | Across Argentina |  | 31 Dec |
-| **iRESTORE** | [Amazon eCommerce Associate](https://joinippo.com/listing/amazon-ecommerce-associate-irestore-655849) | Across Argentina |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Western Union** | [Manager, Marketing](https://joinippo.com/listing/manager-marketing-western-union-4d7183) | Buenos Aires | 1 Jan |
+| **Binance** | [Campaign Manager, LATAM](https://joinippo.com/listing/campaign-manager-latam-binance-498f65) | Across Argentina | 1 Jan |
+| **Pragmatike** | [Brand & Marketing Manager](https://joinippo.com/listing/brand-and-marketing-manager-pragmatike-adda74) | Across Argentina | 1 Jan |
+| **Pragmatike** | [Social Media Specialist](https://joinippo.com/listing/social-media-specialist-pragmatike-98f625) | Across Argentina | 1 Jan |
+| **Optery** | [Lifecycle Marketing Manager](https://joinippo.com/listing/lifecycle-marketing-manager-optery-ab3fe1) | Across Argentina | 1 Jan |
+| **Optery** | [Performance Marketing Manager](https://joinippo.com/listing/performance-marketing-manager-optery-05bb38) | Across Argentina | 1 Jan |
 
 ### Sales
 
-Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/sales_business_development).
+Open now on ippo: [70 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/sales_business_development).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **RYZ Labs** | [Sales Development Representative](https://joinippo.com/listing/sales-development-representative-ryz-labs-7721f0) | Across Argentina |  | 31 Dec |
-| **MM Coaching** | [Inbound Appointment Setter \| Full-Time \| Remote](https://joinippo.com/listing/inbound-appointment-setter-full-time-remote-mm-coaching-62bce3) | Across Argentina |  | 31 Dec |
-| **Payoneer** | [Sales Development Representative](https://joinippo.com/listing/sales-development-representative-payoneer-b8d20e) | Buenos Aires |  | 31 Dec |
-| **Codekeeper** | [Sales Executive](https://joinippo.com/listing/sales-executive-codekeeper-2a0f3c) | Buenos Aires |  | 31 Dec |
-| **SuiteOp** | [Sales Development Representative, Latin America (Spanish Speaking)](https://joinippo.com/listing/sales-development-representative-latin-america-spanish-speak-suiteop-072267) | Across Argentina | US$1.8k–US$2.5k/mo | 31 Dec |
-| **Psomagen** | [LATAM Sales Manager](https://joinippo.com/listing/latam-sales-manager-psomagen-54e991) | Across Argentina |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Muttdata** | [\#18 Product Sales Development Representative](https://joinippo.com/listing/18-product-sales-development-representative-muttdata-c325d7) | Across Argentina | 1 Jan |
+| **Bluelight Consulting** | [Account Executive, Technology Consulting – Remote, Latin America](https://joinippo.com/listing/account-executive-technology-consulting-remote-latin-america-bluelight-consulting-fe2735) | Rosario, La Plata +5 more | 1 Jan |
+| **Newsweek** | [Digital Account Manager](https://joinippo.com/listing/digital-account-manager-newsweek-f32981) | Across Argentina | 1 Jan |
+| **Incode Technologies** | [Business Development Representative LATAM](https://joinippo.com/listing/business-development-representative-latam-incode-technologies-c1c85d) | Across Argentina | 1 Jan |
+| **Binance** | [Customer Service Representative ( Spanish / English)](https://joinippo.com/listing/customer-service-representative-spanish-english-binance-95dc10) | Across Argentina | 1 Jan |
+| **Rehire** | [Asistente de Administración de Ventas – Pedidos y Picking](https://joinippo.com/listing/asistente-de-administracion-de-ventas-pedidos-y-picking-rehire-b79cef) | Buenos Aires | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [57 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/operations_supply_chain).
+Open now on ippo: [69 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **CommandLink** | [Circuit Delivery Coordinator](https://joinippo.com/listing/circuit-delivery-coordinator-commandlink-0b93f6) | Across Argentina | 31 Dec |
-| **JPMorgan Chase** | [Wholesale Lending Services: Risk Operations Analyst](https://joinippo.com/listing/wholesale-lending-services-risk-operations-analyst-jpmorgan-chase-9cdbef) | Buenos Aires | 31 Dec |
-| **Venn** | [Revenue Operations Engineer](https://joinippo.com/listing/revenue-operations-engineer-venn-bbe007) | Across Argentina | 31 Dec |
-| **Avicado Construction Technology Services** | [Business Operations Coordinator](https://joinippo.com/listing/business-operations-coordinator-avicado-construction-technology-services-10f60b) | Across Argentina | 31 Dec |
-| **JPMorgan Chase** | [Wholesale Lending Services: Risk Operations Associate](https://joinippo.com/listing/wholesale-lending-services-risk-operations-associate-jpmorgan-chase-0d82bf) | Buenos Aires | 31 Dec |
-| **Weatherford** | [Field Operador 2 - Tubular Running Services](https://joinippo.com/listing/field-operador-2-tubular-running-services-weatherford-c11d85) | Neuquen | 31 Dec |
+| **Binance** | [Wallet Operations Specialist (LATAM Remote)](https://joinippo.com/listing/wallet-operations-specialist-latam-remote-binance-610e8c) | Across Argentina | 1 Jan |
+| **Rehire** | [Especialista de Línea – Revestimientos](https://joinippo.com/listing/especialista-de-linea-revestimientos-rehire-9cd938) | Buenos Aires | 1 Jan |
+| **Rehire** | [Especialista de Línea – Construcción](https://joinippo.com/listing/especialista-de-linea-construccion-rehire-66156f) | Buenos Aires | 1 Jan |
+| **RM Staffing** | [Technical Project Manager - Data Center (Remote)](https://joinippo.com/listing/technical-project-manager-data-center-remote-rm-staffing-cca435) | Bahía Blanca, Chos Malal +25 more | 1 Jan |
+| **Jeeves (business banking)** | [Operations Analyst](https://joinippo.com/listing/operations-analyst-jeeves-business-banking-955620) | Across Argentina | 1 Jan |
+| **Hkr** | [Product Catalog Associate](https://joinippo.com/listing/product-catalog-associate-hkr-284343) | Across Argentina | 1 Jan |
 
 ### Accounting & finance
 
-Open now on ippo: [35 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/accounting_finance).
+Open now on ippo: [39 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/accounting_finance).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [Vulnerability Analyst - EY GDS](https://joinippo.com/listing/vulnerability-analyst-ey-gds-ey-74545e) | Buenos Aires | 26 Mar | 31 Dec |
-| **EY** | [Managed Services - PRC Support Specialist - Supervising Associates - EY GDS](https://joinippo.com/listing/managed-services-prc-support-specialist-supervising-associat-ey-90b961) | Buenos Aires |  | 31 Dec |
-| **Cargill** | [CTC Ag & T NA Collections & Disputes Specialist](https://joinippo.com/listing/ctc-ag-and-t-na-collections-and-disputes-specialist-cargill-088f7d) | Rosario |  | 31 Dec |
-| **Uber** | [Associate, Strategic Finance](https://joinippo.com/listing/associate-strategic-finance-uber-19fb33) | Buenos Aires |  | 31 Dec |
-| **Chubb** | [Analista Contable - Caución](https://joinippo.com/listing/analista-contable-caucion-chubb-d3e4bc) | Buenos Aires |  | 31 Dec |
-| **RYZ Labs** | [Collections Coordinator](https://joinippo.com/listing/collections-coordinator-ryz-labs-bc2eb6) | Across Argentina |  | 31 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Cloud Accountant Staffing** | [Tax Accountant](https://joinippo.com/listing/tax-accountant-cloud-accountant-staffing-324cdb) | Across Argentina | US$2.1k–US$4.3k/mo |  | 1 Jan |
+| **Cloud Accountant Staffing** | [Accountant](https://joinippo.com/listing/accountant-cloud-accountant-staffing-a49052) | Across Argentina | US$1.6k–US$3.5k/mo |  | 1 Jan |
+| **LatamCent** | [Staff Accountant](https://joinippo.com/listing/staff-accountant-latamcent-a6ad70) | Across Argentina |  |  | 1 Jan |
+| **EY** | [Vulnerability Analyst - EY GDS](https://joinippo.com/listing/vulnerability-analyst-ey-gds-ey-74545e) | Buenos Aires |  | 26 Mar | 31 Dec |
+| **EY** | [Managed Services - PRC Support Specialist - Supervising Associates - EY GDS](https://joinippo.com/listing/managed-services-prc-support-specialist-supervising-associat-ey-90b961) | Buenos Aires |  |  | 31 Dec |
+| **Cargill** | [CTC Ag & T NA Collections & Disputes Specialist](https://joinippo.com/listing/ctc-ag-and-t-na-collections-and-disputes-specialist-cargill-088f7d) | Rosario |  |  | 31 Dec |
 
 ### Data & AI
 
-Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/data_analytics_ai).
+Open now on ippo: [38 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Data Architect Associate](https://joinippo.com/listing/data-architect-associate-amazon-05dc95) | Buenos Aires | 31 Dec |
-| **Tort Experts** | [Data Analyst](https://joinippo.com/listing/data-analyst-tort-experts-8410b6) | Across Argentina | 31 Dec |
-| **JPMorgan Chase** | [Digital Document Services Analyst](https://joinippo.com/listing/digital-document-services-analyst-jpmorgan-chase-76b5a1) | Buenos Aires | 31 Dec |
-| **JPMorgan Chase** | [Global Document Management Analyst](https://joinippo.com/listing/global-document-management-analyst-jpmorgan-chase-d39f85) | Buenos Aires | 31 Dec |
-| **RYZ Labs** | [Software Engineer – AI Focused](https://joinippo.com/listing/software-engineer-ai-focused-ryz-labs-ca325c) | Across Argentina | 31 Dec |
-| **RYZ Labs** | [Full Stack Software Engineer – AI Focused](https://joinippo.com/listing/full-stack-software-engineer-ai-focused-ryz-labs-1a4761) | Across Argentina | 31 Dec |
+| **LatamCent** | [AI Content Engineer](https://joinippo.com/listing/ai-content-engineer-latamcent-f07d1d) | Across Argentina | 1 Jan |
+| **FYG \| For Your Growth** | [AI Engineer \| Machine Learning & Generative AI](https://joinippo.com/listing/ai-engineer-machine-learning-and-generative-ai-fyg-for-your-growth-6d6394) | Buenos Aires | 1 Jan |
+| **Somnio Software** | [AI UX/UI Designer](https://joinippo.com/listing/ai-ux-ui-designer-somnio-software-36d2cb) | Buenos Aires | 1 Jan |
+| **Wing Assistant** | [Implementation & Customer Success Manager — AI Agents](https://joinippo.com/listing/implementation-and-customer-success-manager-ai-agents-wing-assistant-f87f00) | Across Argentina | 1 Jan |
+| **Telnyx** | [Machine Learning Engineer, Fraud & Abuse Detection](https://joinippo.com/listing/machine-learning-engineer-fraud-and-abuse-detection-telnyx-03528b) | Buenos Aires | 1 Jan |
+| **LatamCent** | [AI Marketing Specialist](https://joinippo.com/listing/ai-marketing-specialist-latamcent-a78342) | Across Argentina | 1 Jan |
 
 ### Creative arts & design
 
-Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/creative_arts_design).
+Open now on ippo: [30 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/creative_arts_design).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Nonconformist** | [UI Designer](https://joinippo.com/listing/ui-designer-nonconformist-ff8bd8) | Buenos Aires | 1 Jan |
+| **Newsweek** | [Magazine Designer](https://joinippo.com/listing/magazine-designer-newsweek-7904b8) | Across Argentina | 1 Jan |
+| **So Shall We** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-so-shall-we-510cad) | Buenos Aires | 1 Jan |
+| **Pragmatike** | [UI/UX Designer](https://joinippo.com/listing/ui-ux-designer-pragmatike-91cb64) | Across Argentina | 1 Jan |
+| **Youtooz** | [Character Modeler (1-year contract)](https://joinippo.com/listing/character-modeler-1-year-contract-youtooz-87ea19) | Buenos Aires | 31 Dec |
+| **DOOR** | [Visual Designer](https://joinippo.com/listing/visual-designer-door-bec797) | Across Argentina | 31 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Youtooz** | [Character Modeler (1-year contract)](https://joinippo.com/listing/character-modeler-1-year-contract-youtooz-87ea19) | Buenos Aires |  | 31 Dec |
-| **DOOR** | [Visual Designer](https://joinippo.com/listing/visual-designer-door-bec797) | Across Argentina |  | 31 Dec |
-| **Wood** | [Proyectista de Instrumentación y Control Ssr](https://joinippo.com/listing/proyectista-de-instrumentacion-y-control-ssr-wood-fbbf7b) | Buenos Aires |  | 31 Dec |
-| **NOV** | [Designer Jr.](https://joinippo.com/listing/designer-jr-nov-fa6674) | Buenos Aires | 22 Jan | 31 Dec |
-| **RYZ Labs** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-ryz-labs-9b7fa5) | Across Argentina |  | 31 Dec |
-| **Trafilea** | [Designer Specialist](https://joinippo.com/listing/designer-specialist-trafilea-02a175) | Buenos Aires |  | 30 Dec |
+| **Medsien** | [Training Assistant](https://joinippo.com/listing/training-assistant-medsien-930596) | Buenos Aires |  | 1 Jan |
+| **So Shall We** | [Recruiter](https://joinippo.com/listing/recruiter-so-shall-we-56ddb8) | Buenos Aires |  | 1 Jan |
+| **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-34e1a3) | Bahía Blanca, Chos Malal +25 more |  | 1 Jan |
+| **AspenView Technology Partners** | [Mid-Level Technical Recruiter](https://joinippo.com/listing/mid-level-technical-recruiter-aspenview-technology-partners-2601e0) | Buenos Aires | No visa sponsorship | 1 Jan |
+| **Martin Brûlé Studio** | [Recruiter](https://joinippo.com/listing/recruiter-martin-brule-studio-2a5bb6) | Across Argentina |  | 31 Dec |
+| **Cummins** | [Analista de Recursos Humanos](https://joinippo.com/listing/analista-de-recursos-humanos-cummins-31fba4) | Buenos Aires |  | 31 Dec |
 
 ### Cyber security
 
-Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/cyber_security).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/cyber_security).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Pragmatike** | [Security Operation Analyst (Cyber Defense Operation)](https://joinippo.com/listing/security-operation-analyst-cyber-defense-operation-pragmatike-6a20f5) | Across Argentina |  | 1 Jan |
 | **EY** | [InfoSec GRC Developer - EY GDS](https://joinippo.com/listing/infosec-grc-developer-ey-gds-ey-e4eb4e) | Buenos Aires | 1 Jun | 31 Dec |
 | **Qu Pos** | [Product Security Engineer](https://joinippo.com/listing/buenos-aires-product-security-engineer-qu-pos-362e80) | Buenos Aires |  | 31 Dec |
 | **NOV** | [Cybersecurity IAM Engineer](https://joinippo.com/listing/cybersecurity-iam-engineer-nov-cfc391) | Buenos Aires |  | 31 Dec |
 | **ARQ** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-arq-907e7d) | Buenos Aires |  | 31 Dec |
 | **ARQ** | [Security Engineer \| Generalist](https://joinippo.com/listing/security-engineer-generalist-arq-c3774c) | Buenos Aires |  | 31 Dec |
-| **EY** | [InfoSec IAM Directory Implementation Engineer - EY GDS](https://joinippo.com/listing/infosec-iam-directory-implementation-engineer-ey-gds-ey-e97bb0) | Buenos Aires |  | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Martin Brûlé Studio** | [Recruiter](https://joinippo.com/listing/recruiter-martin-brule-studio-2a5bb6) | Across Argentina | 31 Dec |
-| **Cummins** | [Analista de Recursos Humanos](https://joinippo.com/listing/analista-de-recursos-humanos-cummins-31fba4) | Buenos Aires | 31 Dec |
-| **Caylent** | [Human Resources Generalist](https://joinippo.com/listing/human-resources-generalist-caylent-d5118f) | Across Argentina | 31 Dec |
-| **Blockchain.com** | [Talent Acquisition Specialist](https://joinippo.com/listing/talent-acquisition-specialist-blockchain-com-5a642a) | Buenos Aires | 31 Dec |
-| **The Global Talent Co.** | [Talent Acquisition Partner](https://joinippo.com/listing/talent-acquisition-partner-the-global-talent-co-8a0b37) | Buenos Aires | 31 Dec |
-| **EY** | [Business Talent - Talent Consultant, Supervising Associate - EY GDS](https://joinippo.com/listing/business-talent-talent-consultant-supervising-associate-ey-g-ey-c0134b) | Buenos Aires | 30 Dec |
-
-### Law
-
-Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/law).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **EY** | [ET Risk and Compliance / Risk & Controls Governance Analyst - EY GDS](https://joinippo.com/listing/et-risk-and-compliance-risk-and-controls-governance-analyst-ey-2ad435) | Buenos Aires | 1 Feb | 31 Dec |
-| **EY** | [ET Risk and Compliance / Controls & Assurance Analyst - EY GDS](https://joinippo.com/listing/et-risk-and-compliance-controls-and-assurance-analyst-ey-gds-ey-c2b580) | Buenos Aires | 1 Feb | 31 Dec |
-| **JPMorgan Chase** | [Associate Counsel - Marketing Legal](https://joinippo.com/listing/associate-counsel-marketing-legal-jpmorgan-chase-85bedb) | Buenos Aires |  | 31 Dec |
-| **JPMorgan Chase** | [Associate Counsel – Auto Partnerships & Commercial Agreements](https://joinippo.com/listing/associate-counsel-auto-partnerships-and-commercial-agreement-jpmorgan-chase-837d68) | Buenos Aires |  | 31 Dec |
-| **Blockchain.com** | [Travel Rule Compliance Associate](https://joinippo.com/listing/travel-rule-compliance-associate-blockchain-com-d08315) | Buenos Aires |  | 31 Dec |
-| **Blockchain.com** | [Compliance Analytics Associate](https://joinippo.com/listing/compliance-analytics-associate-blockchain-com-26c984) | Buenos Aires |  | 31 Dec |
 
 ### Consulting
 
-Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/consulting_strategy).
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/consulting_strategy).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Honeywell** | [Consultor de Ventas Técnicas en Gas y Petróleo](https://joinippo.com/listing/consultor-de-ventas-tecnicas-en-gas-y-petroleo-honeywell-ff2080) | Neuquen |  | 31 Dec |
-| **UN Women - UNDP ACCESS** | [UNW: Apoyo administrativo, financiero y operativo - Buenos Aires, Argentina, Consultoría Local](https://joinippo.com/listing/unw-apoyo-administrativo-financiero-y-operativo-buenos-aires-un-women-undp-access-8d924b) | Across Argentina | 11 Jan | 31 Dec |
-| **Cloudbeds** | [Professional Services Integrations Consultant](https://joinippo.com/listing/professional-services-integrations-consultant-cloudbeds-d69f34) | Across Argentina |  | 31 Dec |
-| **COFCO International** | [Consultores SAP](https://joinippo.com/listing/consultores-sap-cofco-international-3133f3) | Buenos Aires | 1 Jan | 30 Dec |
-| **Clipboard** | [Strategic WFM Analyst](https://joinippo.com/listing/strategic-wfm-analyst-clipboard-b487c9) | Buenos Aires |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Rehire** | [Ejecutivo Comercial – Equipamiento Médico & Ventas Consultivas](https://joinippo.com/listing/ejecutivo-comercial-equipamiento-medico-and-ventas-consultiv-rehire-c7a0ef) | Buenos Aires |  |  | 1 Jan |
+| **Honeywell** | [Consultor de Ventas Técnicas en Gas y Petróleo](https://joinippo.com/listing/consultor-de-ventas-tecnicas-en-gas-y-petroleo-honeywell-ff2080) | Neuquen |  |  | 31 Dec |
+| **UN Women - UNDP ACCESS** | [UNW: Apoyo administrativo, financiero y operativo - Buenos Aires, Argentina, Consultoría Local](https://joinippo.com/listing/unw-apoyo-administrativo-financiero-y-operativo-buenos-aires-un-women-undp-access-8d924b) | Across Argentina |  | 11 Jan | 31 Dec |
+| **Cloudbeds** | [Professional Services Integrations Consultant](https://joinippo.com/listing/professional-services-integrations-consultant-cloudbeds-d69f34) | Across Argentina | No visa sponsorship |  | 31 Dec |
+| **COFCO International** | [Consultores SAP](https://joinippo.com/listing/consultores-sap-cofco-international-3133f3) | Buenos Aires |  | 1 Jan | 30 Dec |
+| **Clipboard** | [Strategic WFM Analyst](https://joinippo.com/listing/strategic-wfm-analyst-clipboard-b487c9) | Buenos Aires |  |  | 30 Dec |
+
+### Engineering
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/engineering).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Celero Communications** | [Jr. Firmware Test Engineer](https://joinippo.com/listing/jr-firmware-test-engineer-celero-communications-f041b6) | Córdoba | 1 Jan |
+| **Celero Communications** | [Analog Layout Design Engineer](https://joinippo.com/listing/analog-layout-design-engineer-celero-communications-8260b2) | Córdoba | 1 Jan |
+| **Halker Consulting** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-halker-consulting-0fbaad) | Across Argentina | 31 Dec |
+| **Halker Consulting** | [Electrical Engineer (Oil & Gas)](https://joinippo.com/listing/electrical-engineer-oil-and-gas-halker-consulting-a2ac83) | Across Argentina | 31 Dec |
+| **Emerson** | [Isolation Valves Project Engineer](https://joinippo.com/listing/isolation-valves-project-engineer-emerson-c91881) | Buenos Aires | 31 Dec |
+| **Emerson** | [Ingeniero (a) de Servicios](https://joinippo.com/listing/ingeniero-a-de-servicios-neuquen-emerson-4b110d) | Neuquen | 31 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/media_journalism_publishing).
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -188,6 +190,19 @@ Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Venue Brand Experience** | [Producers](https://joinippo.com/listing/producers-venue-brand-experience-952559) | Buenos Aires | 30 Dec |
 | **Cocomore AG** | [Online Editor for International Clients – Parental Leave Cover (m/f/d)](https://joinippo.com/listing/online-editor-for-international-clients-parental-leave-cover-cocomore-ag-7769e2) | Córdoba | 30 Dec |
 | **WPP Media** | [Planificador de Medios (para Rosario)](https://joinippo.com/listing/planificador-de-medios-para-rosario-wpp-media-26ba3e) | Buenos Aires | 30 Dec |
+
+### Law
+
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/law).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **EY** | [ET Risk and Compliance / Risk & Controls Governance Analyst - EY GDS](https://joinippo.com/listing/et-risk-and-compliance-risk-and-controls-governance-analyst-ey-2ad435) | Buenos Aires | 1 Feb | 31 Dec |
+| **EY** | [ET Risk and Compliance / Controls & Assurance Analyst - EY GDS](https://joinippo.com/listing/et-risk-and-compliance-controls-and-assurance-analyst-ey-gds-ey-c2b580) | Buenos Aires | 1 Feb | 31 Dec |
+| **JPMorgan Chase** | [Associate Counsel - Marketing Legal](https://joinippo.com/listing/associate-counsel-marketing-legal-jpmorgan-chase-85bedb) | Buenos Aires |  | 31 Dec |
+| **JPMorgan Chase** | [Associate Counsel – Auto Partnerships & Commercial Agreements](https://joinippo.com/listing/associate-counsel-auto-partnerships-and-commercial-agreement-jpmorgan-chase-837d68) | Buenos Aires |  | 31 Dec |
+| **Blockchain.com** | [Travel Rule Compliance Associate](https://joinippo.com/listing/travel-rule-compliance-associate-blockchain-com-d08315) | Buenos Aires |  | 31 Dec |
+| **Blockchain.com** | [Compliance Analytics Associate](https://joinippo.com/listing/compliance-analytics-associate-blockchain-com-26c984) | Buenos Aires |  | 31 Dec |
 
 ### Retail, FMCG & hospitality
 
@@ -201,19 +216,6 @@ Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Princess Cruises** | [Jr Asst Food Beverage Manager - SP](https://joinippo.com/listing/jr-asst-food-beverage-manager-sp-princess-cruises-b700d9) | Buenos Aires | 30 Dec |
 | **Princess Cruises** | [Asst Purser - SP](https://joinippo.com/listing/asst-purser-sp-princess-cruises-08444d) | Buenos Aires | 30 Dec |
 | **Minor Hotels Europe & Americas** | [Guest Relations Manager - NH Buenos Aires City](https://joinippo.com/listing/guest-relations-manager-nh-buenos-aires-city-buenos-aires-minor-hotels-europe-and-americas-3823f0) | Buenos Aires | 30 Dec |
-
-### Engineering
-
-Open now on ippo: [16 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/engineering).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Halker Consulting** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-halker-consulting-0fbaad) | Across Argentina | 31 Dec |
-| **Halker Consulting** | [Electrical Engineer (Oil & Gas)](https://joinippo.com/listing/electrical-engineer-oil-and-gas-halker-consulting-a2ac83) | Across Argentina | 31 Dec |
-| **Emerson** | [Isolation Valves Project Engineer](https://joinippo.com/listing/isolation-valves-project-engineer-emerson-c91881) | Buenos Aires | 31 Dec |
-| **Emerson** | [Ingeniero (a) de Servicios](https://joinippo.com/listing/ingeniero-a-de-servicios-neuquen-emerson-4b110d) | Neuquen | 31 Dec |
-| **Weatherford** | [Técnico de Reparo y Mantenimiento 3 - Drilling Services](https://joinippo.com/listing/tecnico-de-reparo-y-mantenimiento-3-drilling-services-weatherford-83daa2) | Neuquen | 31 Dec |
-| **UL Solutions** | [Field Engineer](https://joinippo.com/listing/field-engineer-ul-solutions-798b3e) | Buenos Aires | 31 Dec |
 
 ### Banking & investment
 
@@ -241,25 +243,35 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/a
 | **Zurich** | [Coordinador de Asistencia al Viajero](https://joinippo.com/listing/coordinador-de-asistencia-al-viajero-zurich-1dc342) | Buenos Aires | 28 Jan | 30 Dec |
 | **MAPFRE** | [Suscriptor/a de Contratos de Reaseguro](https://joinippo.com/listing/suscriptor-a-de-contratos-de-reaseguro-argentina-mapfre-713d5f) | Across Argentina |  | 30 Dec |
 
-### Pharma & biotech
+### Science & research
 
-Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/pharma_biotech).
+Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Burjline Builders** | [Regional Sales Manager – Pharmaceuticals (Latin America)](https://joinippo.com/listing/regional-sales-manager-pharmaceuticals-latin-america-burjline-builders-8d9038) | Buenos Aires | 30 Dec |
+| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-fefa15) | Across Argentina | 1 Jan |
+| **Umicore** | [Analista de Microbiología (Analytical Laboratory Technician) 1](https://joinippo.com/listing/analista-de-microbiologia-analytical-laboratory-technician-1-umicore-db1581) | Pilar | 30 Dec |
+| **Umicore** | [Analista de P&T (Analytical Laboratory Technician)](https://joinippo.com/listing/analista-de-p-and-t-analytical-laboratory-technician-umicore-92532b) | Pilar | 30 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/pharma_biotech).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
 | **The A Career** | [Computational Biologist, Cancer Genomics](https://joinippo.com/listing/computational-biologist-cancer-genomics-the-a-career-91f0df) | Buenos Aires | 30 Dec |
 | **TransPerfect** | [Quality Assurance Partner - Life Sciences](https://joinippo.com/listing/quality-assurance-partner-life-sciences-buenos-aires-transperfect-7f8327) | Buenos Aires | 30 Dec |
 | **TransPerfect** | [Quality Assurance Representative - Life Sciences](https://joinippo.com/listing/quality-assurance-representative-life-sciences-buenos-aires-transperfect-8be9e5) | Buenos Aires | 30 Dec |
 
-### Science & research
+### Healthcare
 
-Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/science_research).
+Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/healthcare_nursing).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Umicore** | [Analista de Microbiología (Analytical Laboratory Technician) 1](https://joinippo.com/listing/analista-de-microbiologia-analytical-laboratory-technician-1-umicore-db1581) | Pilar | 30 Dec |
-| **Umicore** | [Analista de P&T (Analytical Laboratory Technician)](https://joinippo.com/listing/analista-de-p-and-t-analytical-laboratory-technician-umicore-92532b) | Pilar | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **OurRitual** | [Couples Therapist](https://joinippo.com/listing/couples-therapist-ourritual-b63d73) | Córdoba, Buenos Aires +1 more |  | 1 Jan |
+| **Mindray** | [Marketing Specialist - Medical Imaging](https://joinippo.com/listing/marketing-specialist-medical-imaging-mindray-5a60ab) | Buenos Aires | 1 Feb | 30 Dec |
+| **Hire Hangar** | [Patient Coordinator](https://joinippo.com/listing/patient-coordinator-hire-hangar-e5fa24) | Buenos Aires |  | 30 Dec |
 
 ### Energy & environment
 
@@ -271,15 +283,6 @@ Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/a
 | **Princess Cruises** | [Utility Beverage Attendant - SP](https://joinippo.com/listing/utility-beverage-attendant-sp-princess-cruises-204e76) | Buenos Aires | 30 Dec |
 | **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-518b51) | Across Argentina | 30 Dec |
 
-### Healthcare
-
-Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/healthcare_nursing).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Mindray** | [Marketing Specialist - Medical Imaging](https://joinippo.com/listing/marketing-specialist-medical-imaging-mindray-5a60ab) | Buenos Aires | 1 Feb | 30 Dec |
-| **Hire Hangar** | [Patient Coordinator](https://joinippo.com/listing/patient-coordinator-hire-hangar-e5fa24) | Buenos Aires |  | 30 Dec |
-
 ### Public sector & policy
 
 Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/public_sector_policy).
@@ -287,6 +290,15 @@ Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/a
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **EY** | [Policy, Risk and Control (PRC) Methodology Analyst](https://joinippo.com/listing/policy-risk-and-control-prc-methodology-analyst-ey-27206e) | Buenos Aires | 1 Jun | 30 Dec |
+
+### Construction & property
+
+Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/construction_property).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Wing Assistant** | [Property Management Assistant 20974](https://joinippo.com/listing/property-management-assistant-20974-wing-assistant-cc3228) | Across Argentina | 1 Jan |
+| **Rise Collective** | [Property Onboarding Specialist (PMS & OTA Integrations)](https://joinippo.com/listing/property-onboarding-specialist-pms-and-ota-integrations-rise-collective-c68044) | Buenos Aires | 30 Dec |
 
 ### Teaching & education
 
@@ -319,14 +331,6 @@ Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/ar
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Princess Cruises** | [Youth Staff - SP](https://joinippo.com/listing/youth-staff-sp-princess-cruises-e7bca9) | Buenos Aires | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/ar/early-careers/construction_property).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Rise Collective** | [Property Onboarding Specialist (PMS & OTA Integrations)](https://joinippo.com/listing/property-onboarding-specialist-pms-and-ota-integrations-rise-collective-c68044) | Buenos Aires | 30 Dec |
 
 ## Internships and placements
 
