@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Germany 2027, in most fields
 
-**7,889 jobs for the first few years of a career are open in Germany on [ippo](https://joinippo.com/de)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**8,198 jobs for the first few years of a career are open in Germany on [ippo](https://joinippo.com/de)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,10 +9,10 @@
 ## Good to know
 
 - [New graduate jobs, internships and apprenticeships in Germany this week](https://joinippo.com/de/just-opened)
-- [Remote entry-level jobs in Germany](https://joinippo.com/de/remote-jobs): 417 remote jobs for the first years of a career are open in Germany on ippo, at 227 employers. 40 are for students and graduates, and 377 are for people with 1 to 5 years of experience. 20 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 14% are hybrid.
-- [First jobs and internships in Germany where English is enough](https://joinippo.com/de/jobs-for-english-speakers): English is enough for 1,361 of the 7,123 first jobs and internships open in Germany on ippo (19%), at 592 employers. That means the ad is in English and doesn't ask for German. Most of them are in Berlin (381), Munich (379) and Hamburg (79).
-- [Internships in Germany where English is enough](https://joinippo.com/de/jobs-for-english-speakers/internships): English is enough for 361 of the 2,648 internships and student jobs open in Germany on ippo (14%), at 185 employers. That means the ad is in English and doesn't ask for German. Most of them are in Munich (116), Berlin (83) and Hamburg (31).
-- [Which internships in Germany are paid?](https://joinippo.com/de/paid-internships): 131 internships open in Germany now name their pay, at 43 employers. The middle employer pays interns €2,083 a month, and half of them pay between €1,000 and €2,530. They include Citi (€42,000 to €90,000 a year), STIHL (€2,223 a month), Juvigo (€600 a month). The highest pay is at Citi (€56,000 to €90,000 a year), STADA (€21.75 to €24.14 an hour) and FCF Fox Corporate Finance (€3,500 a month). Another 274 say that they pay, without naming a sum. Of 940 internship ads that ippo has read to the end, 12% name the sum, 27% only say that they pay and three say that they pay nothing. The others don't mention pay.
+- [Remote entry-level jobs in Germany](https://joinippo.com/de/remote-jobs): 507 remote jobs for the first years of a career are open in Germany on ippo, at 283 employers. 45 are for students and graduates, and 462 are for people with 1 to 5 years of experience. 28 of those ask for one year at most. That is 6% of all first jobs and internships there, and another 14% are hybrid.
+- [First jobs and internships in Germany where English is enough](https://joinippo.com/de/jobs-for-english-speakers): English is enough for 1,475 of the 7,427 first jobs and internships open in Germany on ippo (20%), at 658 employers. That means the ad is in English and doesn't ask for German. Most of them are in Munich (405), Berlin (391) and Hamburg (79).
+- [Internships in Germany where English is enough](https://joinippo.com/de/jobs-for-english-speakers/internships): English is enough for 370 of the 2,667 internships and student jobs open in Germany on ippo (14%), at 193 employers. That means the ad is in English and doesn't ask for German. Most of them are in Munich (114), Berlin (78) and Hamburg (27).
+- [Which internships in Germany are paid?](https://joinippo.com/de/paid-internships): 130 internships open in Germany now name their pay, at 43 employers. The middle employer pays interns €2,120 a month, and half of them pay between €1,000 and €2,530. They include Citi (€42,000 to €90,000 a year), STIHL (€2,223 a month), Juvigo (€600 a month). The highest pay is at Citi (€56,000 to €90,000 a year), STADA (€21.75 to €24.14 an hour) and FCF Fox Corporate Finance (€3,500 a month). Another 275 say that they pay, without naming a sum. Of 953 internship ads that ippo has read to the end, 12% name the sum, 27% only say that they pay and three say that they pay nothing. The others don't mention pay.
 - [Where in Germany would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/de/living): On €50,000 a year, Frankfurt leaves the most after tax and a room, about €2,060 a month. Munich leaves the least, about €1,840.
 - [Could I live and work in Berlin? Visa, take-home pay after a room, and open jobs](https://joinippo.com/de/living/berlin): Yes, comfortably in a shared apartment. You'd take home about €2,690 a month after tax, pension and health insurance. A typical room is €650, which leaves about €2,040 for travel, food and everything else.
 - [Could I live and work in Munich? Visa, take-home pay after a room, and open jobs](https://joinippo.com/de/living/munich): Yes, comfortably in a shared apartment. You'd take home about €2,690 a month after tax, pension and health insurance. A typical room is €850, which leaves about €1,840 for travel, food and everything else.
@@ -21,10 +21,15 @@
 
 ### Software & IT
 
-Open now on ippo: [125 entry-level jobs](https://joinippo.com/de/fields/technology_software/entry_level), [3 graduate programmes](https://joinippo.com/de/fields/technology_software/graduate_scheme).
+Open now on ippo: [130 entry-level jobs](https://joinippo.com/de/fields/technology_software/entry_level), [4 graduate programmes](https://joinippo.com/de/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **SAP Fioneer** | [SAP Junior Developer (m/f/d)](https://joinippo.com/listing/sap-junior-developer-m-f-d-sap-fioneer-49d340) | Frankfurt |  | 1 Jan |
+| **Quality & Reliability S.A. (QnR)** | [Junior Support Engineer - MUC](https://joinippo.com/listing/junior-support-engineer-muc-quality-and-reliability-s-a-qnr-92de9e) | Garching |  | 1 Jan |
+| **Quality & Reliability S.A. (QnR)** | [Junior Service Desk Agent - MUC](https://joinippo.com/listing/junior-service-desk-agent-muc-quality-and-reliability-s-a-qnr-2af17e) | Garching |  | 1 Jan |
+| **D-ploy** | [Junior IT Support Technician (Munich, Windows, Onsite Support, German/English)](https://joinippo.com/listing/junior-it-support-technician-munich-windows-onsite-support-g-d-ploy-2a915e) | Munich |  | 1 Jan |
+| **Avacone** | [Junior System Engineer (m/w/d) - Windows, Active Directory & Automatisierung](https://joinippo.com/listing/junior-system-engineer-m-w-d-windows-active-directory-and-au-avacone-d9e03b) | Marburg an der Lahn |  | 1 Jan |
 | **Allane SE** | [Junior IT Security Engineer (m/f/x)](https://joinippo.com/listing/junior-it-security-engineer-m-f-x-allane-se-695c31) | Munich |  | 1 Jan |
 | **Allane SE** | [Junior Cloud Engineer (m/f/x)](https://joinippo.com/listing/junior-cloud-engineer-m-f-x-allane-se-a141d0) | Munich |  | 1 Jan |
 | **Linro** | [Junior Backend Engineer (all genders) - Berlin (hybrid)](https://joinippo.com/listing/junior-backend-engineer-all-genders-berlin-hybrid-linro-6d5afa) | Berlin |  | 31 Dec |
@@ -32,18 +37,15 @@ Open now on ippo: [125 entry-level jobs](https://joinippo.com/de/fields/technolo
 | **digitalhoneycomb** | [Junior Wirtschaftsinformatiker/-in (m/w/d)](https://joinippo.com/listing/junior-wirtschaftsinformatiker-in-m-w-d-digitalhoneycomb-c07c4f) | Willich | €4k/mo | 30 Dec |
 | **IT-Nunweiler** | [Junior Automation Specialist (m/w/d) - KI & Workflows \| Vollzeit](https://joinippo.com/listing/junior-automation-specialist-m-w-d-ki-and-workflows-vollzeit-it-nunweiler-c7a490) | Hannover |  | 30 Dec |
 | **DCF Verlag** | [Trainee Developer / Programmierer für KI-Agenten (m/w/d)](https://joinippo.com/listing/trainee-developer-programmierer-fur-ki-agenten-m-w-d-dcf-verlag-908807) | Koblenz |  | 30 Dec |
-| **Leyton** | [Junior Business Developer (m/w/d)](https://joinippo.com/listing/junior-business-developer-m-w-d-leyton-6e60b1) | Munich |  | 30 Dec |
-| **BearingPoint Germany** | [(Junior) Consultant IT Service Management (m/w/d)](https://joinippo.com/listing/junior-consultant-it-service-management-m-w-d-bearingpoint-germany-319dda) | Düsseldorf, Hamburg +6 more |  | 30 Dec |
-| **EER Poland** | [Junior Frontend Developer](https://joinippo.com/listing/junior-frontend-developer-eer-poland-f89863) | Germany-wide or remote |  | 30 Dec |
-| **Bahmann Coaching** | [Junior Wirtschaftsinformatiker/-in - Vollzeit (m/w/d)](https://joinippo.com/listing/junior-wirtschaftsinformatiker-in-vollzeit-m-w-d-bahmann-coaching-da5874) | Hannover | €3.8k/mo | 30 Dec |
-| **tech11** | [(Junior) IT Business Analyst (m/w/d)](https://joinippo.com/listing/junior-it-business-analyst-m-w-d-tech11-0d9f68) | Würzburg |  | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [119 entry-level jobs](https://joinippo.com/de/fields/consulting_strategy/entry_level), [2 graduate programmes](https://joinippo.com/de/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [120 entry-level jobs](https://joinippo.com/de/fields/consulting_strategy/entry_level), [4 graduate programmes](https://joinippo.com/de/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **SAP Fioneer** | [Business Solution Consultants Graduates (f/d/m)](https://joinippo.com/listing/business-solution-consultants-graduates-f-d-m-sap-fioneer-82052d) | Germany-wide or remote | 1 Jan |
+| **SAP Fioneer** | [IT-Consultants Graduates (f/d/m)](https://joinippo.com/listing/it-consultants-graduates-f-d-m-sap-fioneer-d442ba) | Germany-wide or remote | 1 Jan |
 | **WPP Media** | [Trainee Media Consulting (Mensch) Finance](https://joinippo.com/listing/trainee-media-consulting-mensch-finance-wpp-media-553dd3) | Frankfurt | 30 Dec |
 | **WandelWerker Consulting** | [Trainee Safety Culture Consultant - Vollzeit (m/w/d)](https://joinippo.com/listing/trainee-safety-culture-consultant-vollzeit-m-w-d-wandelwerker-consulting-4ed14c) | Wuppertal | 30 Dec |
 | **Picnic** | [Strategy - Future Leaders Graduate Program](https://joinippo.com/listing/strategy-future-leaders-graduate-program-picnic-4b64f8) | Düsseldorf | 30 Dec |
@@ -54,12 +56,10 @@ Open now on ippo: [119 entry-level jobs](https://joinippo.com/de/fields/consulti
 | **VP Verbund Pflegehilfe** | [Trainee Teamlead Consulting & B2C Sales im Gesundheitswesen (m/w/d)](https://joinippo.com/listing/trainee-teamlead-consulting-and-b2c-sales-im-gesundheitswese-vp-verbund-pflegehilfe-026ad7) | Mainz | 30 Dec |
 | **Alliantis** | [(Junior) HR Implementation Consultant (m/w/d)](https://joinippo.com/listing/junior-hr-implementation-consultant-m-w-d-alliantis-f07015) | Munich | 30 Dec |
 | **tegos** | [(Junior) Consultant - Microsoft Dynamics 365 Business Central (m/w/d)](https://joinippo.com/listing/junior-consultant-microsoft-dynamics-365-business-central-m-tegos-90eaf5) | Dortmund | 30 Dec |
-| **EVEX Deutschland** | [Trainee Strategy & Operations (w/m/d) - Founder’s Associate](https://joinippo.com/listing/trainee-strategy-and-operations-w-m-d-founder-s-associate-evex-deutschland-d6ab5c) | Stuttgart, Berlin | 30 Dec |
-| **Scalian Germany AG** | [(Junior) Consultant Prozessmanagement (m/w/d)\*](https://joinippo.com/listing/junior-consultant-prozessmanagement-m-w-d-scalian-germany-ag-af1faf) | Munich | 30 Dec |
 
 ### Sales
 
-Open now on ippo: [105 entry-level jobs](https://joinippo.com/de/fields/sales_business_development/entry_level), [7 graduate programmes](https://joinippo.com/de/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [106 entry-level jobs](https://joinippo.com/de/fields/sales_business_development/entry_level), [7 graduate programmes](https://joinippo.com/de/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -97,10 +97,11 @@ Open now on ippo: [85 entry-level jobs](https://joinippo.com/de/fields/accountin
 
 ### Marketing & PR
 
-Open now on ippo: [52 entry-level jobs](https://joinippo.com/de/fields/marketing_advertising_pr/entry_level), [1 graduate programme](https://joinippo.com/de/fields/marketing_advertising_pr/graduate_scheme).
+Open now on ippo: [54 entry-level jobs](https://joinippo.com/de/fields/marketing_advertising_pr/entry_level), [1 graduate programme](https://joinippo.com/de/fields/marketing_advertising_pr/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **We Are Social** | [Junior Content Creator:in (m/w/d)](https://joinippo.com/listing/junior-content-creator-in-m-w-d-we-are-social-9d6ba5) | Berlin |  | 1 Jan |
 | **Freiheit Media** | [Trainee: Creator Management in Vollzeit für TikTok Shop (m/w/d)](https://joinippo.com/listing/trainee-creator-management-in-vollzeit-fur-tiktok-shop-m-w-d-freiheit-media-089a59) | Hamburg |  | 1 Jan |
 | **Freiheit Media** | [Trainee: Online Marketing in Vollzeit (m/w/d)](https://joinippo.com/listing/trainee-online-marketing-in-vollzeit-m-w-d-freiheit-media-06aea1) | Hamburg |  | 1 Jan |
 | **Münchener Marketing Gruppe** | [Trainee Copywriter (m/w/d)](https://joinippo.com/listing/trainee-copywriter-m-w-d-munchener-marketing-gruppe-0c9f72) | Munich | €2.6k/mo | 30 Dec |
@@ -112,7 +113,6 @@ Open now on ippo: [52 entry-level jobs](https://joinippo.com/de/fields/marketing
 | **Bahmann Coaching** | [(Junior) Werbetexter im Bereich Online Marketing (m/w/d)](https://joinippo.com/listing/junior-werbetexter-im-bereich-online-marketing-m-w-d-bahmann-coaching-3a00b7) | Hannover |  | 30 Dec |
 | **Obsidian Group** | [(Junior) Specialist Social Media Ads (m/w/d) gesucht!](https://joinippo.com/listing/junior-specialist-social-media-ads-m-w-d-gesucht-germany-leipzig-2f51bb) | Leipzig |  | 30 Dec |
 | **add2** | [Trainee Performance Marketing Paid Media (m/w/d)](https://joinippo.com/listing/trainee-performance-marketing-paid-media-m-w-d-add2-b1f47d) | Düsseldorf |  | 30 Dec |
-| **Nexi** | [Nexi Graduate Program - Marketing](https://joinippo.com/listing/nexi-graduate-program-marketing-germany-nexi-ab24f1) | Germany-wide or remote |  | 26 Dec |
 
 ### Data & AI
 
@@ -135,10 +135,11 @@ Open now on ippo: [49 entry-level jobs](https://joinippo.com/de/fields/data_anal
 
 ### Operations & supply chain
 
-Open now on ippo: [37 entry-level jobs](https://joinippo.com/de/fields/operations_supply_chain/entry_level), [4 graduate programmes](https://joinippo.com/de/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [38 entry-level jobs](https://joinippo.com/de/fields/operations_supply_chain/entry_level), [4 graduate programmes](https://joinippo.com/de/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Pay | Added |
 |---|---|---|---|---|---|
+| **Parcelly** | [Mitarbeiter/in Operations & Partner-Onboarding (m/w/d) - Operations Associate](https://joinippo.com/listing/mitarbeiter-in-operations-and-partner-onboarding-m-w-d-opera-parcelly-f8c0e6) | Germany-wide or remote, Frankfurt |  |  | 1 Jan |
 | **iwoca** | [Junior Kreditanalyst\*in (m/w/d)](https://joinippo.com/listing/junior-kreditanalyst-in-m-w-d-iwoca-22b1ef) | Frankfurt, Berlin |  | €46k–€55k/yr | 1 Jan |
 | **ENOVA Holding GmbH & Co. KG** | [Kaufmännischer Mitarbeiter / Sachbearbeiter (m/w/d) – Schwerpunkt Beteiligungen & Verträge](https://joinippo.com/listing/kaufmannischer-mitarbeiter-sachbearbeiter-m-w-d-schwerpunkt-enova-holding-gmbh-and-co-kg-c3a542) | Bunde |  |  | 30 Dec |
 | **Texas Instruments** | [Career Acceleration Program – Customer Operations Analyst m/f/d](https://joinippo.com/listing/career-acceleration-program-customer-operations-analyst-m-f-texas-instruments-1d35cf) | Freising |  |  | 30 Dec |
@@ -150,7 +151,25 @@ Open now on ippo: [37 entry-level jobs](https://joinippo.com/de/fields/operation
 | **Nexi** | [Nexi Graduate Program - Operations](https://joinippo.com/listing/nexi-graduate-program-operations-germany-nexi-6940d7) | Germany-wide or remote |  |  | 26 Dec |
 | **Arthrex** | [(Junior) Supply Chain Analyst (m/w/d) - befristet auf ein Jahr](https://joinippo.com/listing/junior-supply-chain-analyst-m-w-d-befristet-auf-ein-jahr-arthrex-30ee6a) | Augsburg, Munich |  |  | 24 Dec |
 | **DZ BANK** | [Trainee 4.0 (m/d/w) Operations - Plattformbetreuung & Change Management](https://joinippo.com/listing/trainee-4-0-m-d-w-operations-plattformbetreuung-and-change-m-dz-bank-4cb8f7) | Frankfurt, Düsseldorf |  | €73k–€80k/yr | 24 Dec |
-| **DZ BANK** | [Trainee (d/w/m) Operations - Kapitalmarkt Services](https://joinippo.com/listing/trainee-d-w-m-operations-kapitalmarkt-services-dz-bank-ef618d) | Frankfurt, Düsseldorf |  | €73k–€80k/yr | 24 Dec |
+
+### Engineering
+
+Open now on ippo: [34 entry-level jobs](https://joinippo.com/de/fields/engineering/entry_level), [1 graduate programme](https://joinippo.com/de/fields/engineering/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **John Paul** | [Graduate Engineer](https://joinippo.com/listing/graduate-engineer-germany-john-paul-68a63e) | Frankfurt | 1 Jan |
+| **Next Job Abroad** | [Junior Customer Specialist (m/w/d) Deutsch - E-Mobilität & Automotive Services](https://joinippo.com/listing/junior-customer-specialist-m-w-d-deutsch-e-mobilitat-and-aut-next-job-abroad-4f1026) | Stuttgart | 1 Jan |
+| **Die Autobahn** | [Trainee (w/m/d) der Fachrichtung Bauingenieurwesen](https://joinippo.com/listing/trainee-w-m-d-der-fachrichtung-bauingenieurwesen-die-autobahn-f468df) | Nuremberg | 31 Dec |
+| **Schatte** | [Stellvertretender Projektleiter / Junior-Projektleiter Elektrotechnik (m/w/d)](https://joinippo.com/listing/stellvertretender-projektleiter-junior-projektleiter-elektro-schatte-9f2958) | Lübeck | 30 Dec |
+| **GFK Ingenieure** | [Junior Planungsingenieur Konstruktiver Ingenieurbau Eisenbahn (all genders)](https://joinippo.com/listing/junior-planungsingenieur-konstruktiver-ingenieurbau-eisenbah-gfk-ingenieure-3b1812) | Hannover, Düsseldorf | 30 Dec |
+| **Waldemar Link GmbH & Co. KG** | [(Junior) Supplier Quality Engineer (m/w/d)](https://joinippo.com/listing/junior-supplier-quality-engineer-m-w-d-waldemar-link-gmbh-and-co-kg-704cb1) | Hamburg | 28 Dec |
+| **Blackwave** | [Junior Quality Engineer (m/w/d) Aerospace](https://joinippo.com/listing/junior-quality-engineer-m-w-d-aerospace-blackwave-2f7b93) | Garching | 28 Dec |
+| **Kistler** | [Junior Systemingenieur (w/m/d) 100%](https://joinippo.com/listing/junior-systemingenieur-w-m-d-100-kistler-652b9b) | Sindelfingen | 24 Dec |
+| **Döhler** | [Junior Project Engineer (m/w/d) Digital Manufacturing](https://joinippo.com/listing/junior-project-engineer-m-w-d-digital-manufacturing-dohler-41a0b7) | Darmstadt | 24 Dec |
+| **Döhler** | [Junior Project Engineer (m/f/d) Digital Manufacturing](https://joinippo.com/listing/junior-project-engineer-m-f-d-digital-manufacturing-dohler-dfae35) | Darmstadt | 24 Dec |
+| **AVL** | [Junior Hardware Engineer Control Electronics (m/w/d)](https://joinippo.com/listing/junior-hardware-engineer-control-electronics-m-w-d-avl-143d99) | Regensburg | 24 Dec |
+| **AVL** | [Junior Hardware Engineer Control Electronics (m/f/d)](https://joinippo.com/listing/junior-hardware-engineer-control-electronics-m-f-d-avl-c25e3f) | Regensburg | 24 Dec |
 
 ### Banking & investment
 
@@ -170,25 +189,6 @@ Open now on ippo: [24 entry-level jobs](https://joinippo.com/de/fields/banking_i
 | **Barclays** | [Sales, Trading and Structuring Graduate Programme 2027 Frankfurt](https://joinippo.com/listing/sales-trading-and-structuring-graduate-programme-2027-frankf-barclays-386e0d) | Frankfurt |  | 20 Dec |
 | **Andercore** | [Junior Procurement Trader](https://joinippo.com/listing/junior-procurement-trader-andercore-4c8047) | Berlin |  | 20 Dec |
 | **Standard Chartered** | [Transaction Services Graduate Programme Germany 2027](https://joinippo.com/listing/transaction-services-graduate-programme-germany-2027-standard-chartered-fdee10) | Frankfurt |  | 19 Dec |
-
-### Engineering
-
-Open now on ippo: [32 entry-level jobs](https://joinippo.com/de/fields/engineering/entry_level), [1 graduate programme](https://joinippo.com/de/fields/engineering/graduate_scheme).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Die Autobahn** | [Trainee (w/m/d) der Fachrichtung Bauingenieurwesen](https://joinippo.com/listing/trainee-w-m-d-der-fachrichtung-bauingenieurwesen-die-autobahn-f468df) | Nuremberg | 31 Dec |
-| **Schatte** | [Stellvertretender Projektleiter / Junior-Projektleiter Elektrotechnik (m/w/d)](https://joinippo.com/listing/stellvertretender-projektleiter-junior-projektleiter-elektro-schatte-9f2958) | Lübeck | 30 Dec |
-| **GFK Ingenieure** | [Junior Planungsingenieur Konstruktiver Ingenieurbau Eisenbahn (all genders)](https://joinippo.com/listing/junior-planungsingenieur-konstruktiver-ingenieurbau-eisenbah-gfk-ingenieure-3b1812) | Hannover, Düsseldorf | 30 Dec |
-| **Waldemar Link GmbH & Co. KG** | [(Junior) Supplier Quality Engineer (m/w/d)](https://joinippo.com/listing/junior-supplier-quality-engineer-m-w-d-waldemar-link-gmbh-and-co-kg-704cb1) | Hamburg | 28 Dec |
-| **Blackwave** | [Junior Quality Engineer (m/w/d) Aerospace](https://joinippo.com/listing/junior-quality-engineer-m-w-d-aerospace-blackwave-2f7b93) | Garching | 28 Dec |
-| **Kistler** | [Junior Systemingenieur (w/m/d) 100%](https://joinippo.com/listing/junior-systemingenieur-w-m-d-100-kistler-652b9b) | Sindelfingen | 24 Dec |
-| **Döhler** | [Junior Project Engineer (m/w/d) Digital Manufacturing](https://joinippo.com/listing/junior-project-engineer-m-w-d-digital-manufacturing-dohler-41a0b7) | Darmstadt | 24 Dec |
-| **Döhler** | [Junior Project Engineer (m/f/d) Digital Manufacturing](https://joinippo.com/listing/junior-project-engineer-m-f-d-digital-manufacturing-dohler-dfae35) | Darmstadt | 24 Dec |
-| **AVL** | [Junior Hardware Engineer Control Electronics (m/w/d)](https://joinippo.com/listing/junior-hardware-engineer-control-electronics-m-w-d-avl-143d99) | Regensburg | 24 Dec |
-| **AVL** | [Junior Hardware Engineer Control Electronics (m/f/d)](https://joinippo.com/listing/junior-hardware-engineer-control-electronics-m-f-d-avl-c25e3f) | Regensburg | 24 Dec |
-| **Bertelsmann** | [Junior Projektingenieur (m/w/x)](https://joinippo.com/listing/junior-projektingenieur-m-w-x-bertelsmann-369a46) | Gütersloh | 24 Dec |
-| **Yunex Traffic** | [Absolvent (w/m/d) der Informatik / Elektrotechnik / Netzwerktechnik](https://joinippo.com/listing/absolvent-w-m-d-der-informatik-elektrotechnik-netzwerktechni-yunex-traffic-6fe373) | Hamburg | 24 Dec |
 
 ### Law
 
@@ -302,13 +302,24 @@ Open now on ippo: [9 entry-level jobs](https://joinippo.com/de/fields/cyber_secu
 
 Open now on ippo: [6 entry-level jobs](https://joinippo.com/de/fields/healthcare_nursing/entry_level).
 
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Hilo By Aktiia** | [Junior Medical Scientific Writer (m/f/d)](https://joinippo.com/listing/junior-medical-scientific-writer-m-f-d-hilo-by-aktiia-c68855) | Germany-wide or remote | No visa sponsorship | 1 Jan |
+| **Sana Klinikum Lichtenberg** | [Medizinisch-technischer Assistent / Medizinische Fachangestellte - MTA / MTR / MTRA /MFA (m/w/d)](https://joinippo.com/listing/medizinisch-technischer-assistent-medizinische-fachangestell-sana-klinikum-lichtenberg-d40c86) | Borna |  | 30 Dec |
+| **Universitätsklinikum Münster** | [PhD Student (gn\*) Neurophysiology - Neuron-Glia Networks](https://joinippo.com/listing/phd-student-gn-neurophysiology-neuron-glia-networks-universitatsklinikum-munster-807e74) | Münster |  | 24 Dec |
+| **St. Willibrord-Spital Emmerich-Rees gGmbH** | [Pflegefachkraft (w/m/d), ZNA](https://joinippo.com/listing/pflegefachkraft-w-m-d-zna-st-willibrord-spital-emmerich-rees-ggmbh-46ac41) | Emmerich am Rhein |  | 24 Dec |
+| **Elithera Gesundheitszentrum Calw** | [Physiotherapeut\*in – Berufseinsteiger willkommen \| flexible Arbeitszeiten (m/w/d)](https://joinippo.com/listing/physiotherapeut-in-berufseinsteiger-willkommen-flexible-arbe-elithera-gesundheitszentrum-c-a7276f) | Calw |  | 19 Dec |
+| **Schmittgall HEALTH** | [Junior Medical Consultant (m/w/d)](https://joinippo.com/listing/junior-medical-consultant-m-w-d-schmittgall-health-b0693f) | Stuttgart |  | 19 Dec |
+
+### Energy & environment
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/de/fields/energy_environment/entry_level), [2 graduate programmes](https://joinippo.com/de/fields/energy_environment/graduate_scheme).
+
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Sana Klinikum Lichtenberg** | [Medizinisch-technischer Assistent / Medizinische Fachangestellte - MTA / MTR / MTRA /MFA (m/w/d)](https://joinippo.com/listing/medizinisch-technischer-assistent-medizinische-fachangestell-sana-klinikum-lichtenberg-d40c86) | Borna | 30 Dec |
-| **Universitätsklinikum Münster** | [PhD Student (gn\*) Neurophysiology - Neuron-Glia Networks](https://joinippo.com/listing/phd-student-gn-neurophysiology-neuron-glia-networks-universitatsklinikum-munster-807e74) | Münster | 24 Dec |
-| **St. Willibrord-Spital Emmerich-Rees gGmbH** | [Pflegefachkraft (w/m/d), ZNA](https://joinippo.com/listing/pflegefachkraft-w-m-d-zna-st-willibrord-spital-emmerich-rees-ggmbh-46ac41) | Emmerich am Rhein | 24 Dec |
-| **Elithera Gesundheitszentrum Calw** | [Physiotherapeut\*in – Berufseinsteiger willkommen \| flexible Arbeitszeiten (m/w/d)](https://joinippo.com/listing/physiotherapeut-in-berufseinsteiger-willkommen-flexible-arbe-elithera-gesundheitszentrum-c-a7276f) | Calw | 19 Dec |
-| **Schmittgall HEALTH** | [Junior Medical Consultant (m/w/d)](https://joinippo.com/listing/junior-medical-consultant-m-w-d-schmittgall-health-b0693f) | Stuttgart | 19 Dec |
+| **Q ENERGY** | [Wind Analyst (all genders)](https://joinippo.com/listing/wind-analyst-all-genders-q-energy-08f5bf) | Berlin | 1 Jan |
+| **DLR** | [PhD Student: Experimental Aerodynamics - extreme crosswind-stability of ground vehicles](https://joinippo.com/listing/phd-student-experimental-aerodynamics-extreme-crosswind-stab-dlr-caa95d) | Göttingen | 24 Dec |
+| **VREY** | [(Junior) Energy Data Scientist – Energiedaten & Automatisierung (MSB) (m/w/d)](https://joinippo.com/listing/junior-energy-data-scientist-energiedaten-and-automatisierun-vrey-53314d) | Berlin | 20 Dec |
 
 ### Pharma & biotech
 
@@ -319,21 +330,13 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/de/fields/pharma_bio
 | **Universitätsklinikum Münster** | [PhD Student (gn\*) Biomaterials for Local Drug Delivery in Glioblastoma](https://joinippo.com/listing/phd-student-gn-biomaterials-for-local-drug-delivery-in-gliob-universitatsklinikum-munster-87f977) | Münster | 24 Dec |
 | **Kijimea** | [Leadership Trainee (Scientific Track)](https://joinippo.com/listing/leadership-trainee-scientific-track-kijimea-f16e23) | Gräfelfing, Munich | 19 Dec |
 
-### Energy & environment
-
-Open now on ippo: [4 entry-level jobs](https://joinippo.com/de/fields/energy_environment/entry_level), [1 graduate programme](https://joinippo.com/de/fields/energy_environment/graduate_scheme).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **DLR** | [PhD Student: Experimental Aerodynamics - extreme crosswind-stability of ground vehicles](https://joinippo.com/listing/phd-student-experimental-aerodynamics-extreme-crosswind-stab-dlr-caa95d) | Göttingen | 24 Dec |
-| **VREY** | [(Junior) Energy Data Scientist – Energiedaten & Automatisierung (MSB) (m/w/d)](https://joinippo.com/listing/junior-energy-data-scientist-energiedaten-and-automatisierun-vrey-53314d) | Berlin | 20 Dec |
-
 ### Construction & property
 
-Open now on ippo: [4 entry-level jobs](https://joinippo.com/de/fields/construction_property/entry_level).
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/de/fields/construction_property/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Crown Global** | [Junior Quantity Surveyor](https://joinippo.com/listing/junior-quantity-surveyor-frankfurt-crown-global-a42af2) | Frankfurt | 1 Jan |
 | **DKB** | [Trainee Immobilienbewertung - Fachliche Steuerung, Prozessgestaltung & KI](https://joinippo.com/listing/trainee-immobilienbewertung-fachliche-steuerung-prozessgesta-dkb-667ee3) | Berlin | 24 Dec |
 | **BayernLB** | [Traineeprogramm Immobilien / Real Estate (m/w/d)](https://joinippo.com/listing/traineeprogramm-immobilien-real-estate-m-w-d-bayernlb-a3614c) | Munich | 24 Dec |
 | **ahc** | [Junior Projektsteuerer Bahn/Schiene (w/m/d)](https://joinippo.com/listing/junior-projektsteuerer-bahn-schiene-w-m-d-ahc-9cd788) | Stuttgart | 19 Dec |
@@ -360,189 +363,189 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/de/fields/education_t
 
 ### Sales
 
-Open now on ippo: [844 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/sales_business_development).
+Open now on ippo: [935 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/sales_business_development).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Clera** | [Member of Commercial Staff](https://joinippo.com/listing/member-of-commercial-staff-clera-57a4a6) | Berlin | €75k–€100k/yr | 1 Jan |
-| **everdrop** | [Sales Manager - Hospitality (m/w/d)](https://joinippo.com/listing/sales-manager-hospitality-m-w-d-everdrop-e90920) | Munich |  | 1 Jan |
-| **Kempinski Hotels** | [Cluster Sales Office Coordinator (w/m/d)](https://joinippo.com/listing/cluster-sales-office-coordinator-w-m-d-kempinski-hotels-fb35af) | Munich |  | 1 Jan |
-| **Valdera** | [Customer Success Manager (Europe)](https://joinippo.com/listing/customer-success-manager-europe-valdera-cf6d9f) | Germany-wide or remote |  | 1 Jan |
-| **Crytek** | [Creator Partnerships Manager](https://joinippo.com/listing/creator-partnerships-manager-crytek-59f82b) | Frankfurt |  | 1 Jan |
-| **AppSamurai** | [Sales Account Executive](https://joinippo.com/listing/sales-account-executive-appsamurai-210c5a) | Berlin |  | 1 Jan |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Vivenu** | [RVP Sales (d/f/m) - Venues EMEA](https://joinippo.com/listing/rvp-sales-d-f-m-venues-emea-vivenu-4d62ac) | Düsseldorf | 2 Jan |
+| **Oni** | [Business Development Associate - Europe East](https://joinippo.com/listing/business-development-associate-europe-east-oni-b528f7) | Frankfurt | 2 Jan |
+| **Insider One** | [Enterprise Account Executive - DACH](https://joinippo.com/listing/enterprise-account-executive-dach-insider-one-f5ecca) | Berlin, Munich +1 more | 2 Jan |
+| **Insider One** | [Customer Implementation Manager (API & SDK)](https://joinippo.com/listing/customer-implementation-manager-api-and-sdk-germany-insider-one-a73058) | Berlin, Hamburg +1 more | 2 Jan |
+| **Wrike** | [Account Manager L4 (Italian)](https://joinippo.com/listing/account-manager-l4-italian-wrike-778df5) | Germany-wide or remote | 2 Jan |
+| **Vectra** | [Account Development Representative](https://joinippo.com/listing/account-development-representative-vectra-f7a69f) | Germany-wide or remote | 2 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [728 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/operations_supply_chain).
+Open now on ippo: [760 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/operations_supply_chain).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Zenjob** | [B2C Support Manager (f/m/d)](https://joinippo.com/listing/b2c-support-manager-f-m-d-zenjob-97a237) | Berlin | 1 Jan |
-| **RM Staffing** | [Technical Project Manager - Data Center (Remote)](https://joinippo.com/listing/technical-project-manager-data-center-remote-rm-staffing-6996d6) | Aachen | 1 Jan |
-| **Constructor** | [Technical Project Manager (AMER)](https://joinippo.com/listing/technical-project-manager-amer-constructor-7d930d) | Munich | 1 Jan |
-| **Constructor** | [Technical Project Manager (EMEA)](https://joinippo.com/listing/technical-project-manager-emea-constructor-66694a) | Munich | 1 Jan |
-| **Die Autobahn** | [Sachbearbeiter (w/m/d) für Grunderwerb](https://joinippo.com/listing/sachbearbeiter-w-m-d-fur-grunderwerb-die-autobahn-0b6c4c) | Kempten (Allgäu) | 31 Dec |
-| **REWE Group** | [Sachbearbeiter Frischezentrum Logistik (m/w/d)](https://joinippo.com/listing/sachbearbeiter-frischezentrum-logistik-m-w-d-rewe-group-8284ab) | Raunheim | 31 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Yondr Group** | [Regional HSE Manager, Operations](https://joinippo.com/listing/regional-hse-manager-operations-yondr-group-150f79) | Germany-wide or remote |  |  | 2 Jan |
+| **Clera** | [Founding GTM & Operations](https://joinippo.com/listing/founding-gtm-and-operations-clera-e1836f) | Munich | Sponsors visas | €70k–€110k/yr | 2 Jan |
+| **Skeleton Technologies** | [Mitarbeiter (m/w/d) Lagerlogistik](https://joinippo.com/listing/mitarbeiter-m-w-d-lagerlogistik-skeleton-technologies-ca19d8) | Markranstädt |  |  | 1 Jan |
+| **Walaris** | [Team Assistant](https://joinippo.com/listing/team-assistant-walaris-2f4aad) | Nuremberg |  |  | 1 Jan |
+| **Usercentrics** | [Manager, GTM Operations and Enablement](https://joinippo.com/listing/manager-gtm-operations-and-enablement-usercentrics-bdbe1b) | Munich |  |  | 1 Jan |
+| **Thorlabs** | [Commodity Manager - Optics, Photonics & Sensors (m/w/x)](https://joinippo.com/listing/commodity-manager-optics-photonics-and-sensors-m-w-x-thorlabs-dba6f0) | Bergkirchen |  |  | 1 Jan |
 
 ### Software & IT
 
-Open now on ippo: [669 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/technology_software).
+Open now on ippo: [728 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/technology_software).
 
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Clera** | [Founding Product Engineer](https://joinippo.com/listing/founding-product-engineer-clera-d38334) | Munich | No visa sponsorship | €85k–€140k/yr | 1 Jan |
-| **Information Design One AG** | [Product Manager (m/f/d) Aviation Reporting](https://joinippo.com/listing/product-manager-m-f-d-aviation-reporting-information-design-one-ag-f9fbe7) | Frankfurt |  |  | 1 Jan |
-| **Information Design One AG** | [Product Manager Go-to-Market (m/f/d)](https://joinippo.com/listing/product-manager-go-to-market-m-f-d-information-design-one-ag-8d0b77) | Frankfurt |  |  | 1 Jan |
-| **Telnyx** | [Forward Deployed Engineer, DACH](https://joinippo.com/listing/forward-deployed-engineer-dach-telnyx-29b6ac) | Munich |  |  | 1 Jan |
-| **SpaceX** | [Forward Deployed Engineer, Central Europe](https://joinippo.com/listing/forward-deployed-engineer-central-europe-spacex-57dd89) | Germany-wide or remote |  |  | 1 Jan |
-| **Interview Engineering** | [Interview Engineer](https://joinippo.com/listing/interview-engineer-germany-interview-engineering-d30dd4) | Germany-wide or remote |  |  | 1 Jan |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Vivenu** | [Professional Services Engineer (d/f/m)](https://joinippo.com/listing/professional-services-engineer-d-f-m-vivenu-8bcebd) | Düsseldorf, Frankfurt | 2 Jan |
+| **Vivenu** | [Solution Architect (d/f/m)](https://joinippo.com/listing/solution-architect-d-f-m-vivenu-cddfcb) | Frankfurt, Düsseldorf | 2 Jan |
+| **Insider One** | [Solution Architect - DACH](https://joinippo.com/listing/solution-architect-dach-insider-one-692650) | Berlin, Hamburg +1 more | 2 Jan |
+| **Insider One** | [Solutions Consultant (Sales Engineer) - DACH](https://joinippo.com/listing/solutions-consultant-sales-engineer-dach-insider-one-d909e1) | Berlin, Hamburg +1 more | 2 Jan |
+| **Flatiron Health** | [Product Manager (LLM Curated Data Products)](https://joinippo.com/listing/product-manager-llm-curated-data-products-flatiron-health-2ff3d7) | Berlin | 2 Jan |
+| **Anaplan** | [Solution Architect m/f/d](https://joinippo.com/listing/solution-architect-anaplan-m-f-d-anaplan-63c373) | Munich | 2 Jan |
 
 ### Engineering
 
-Open now on ippo: [382 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/engineering).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [Instandhaltungstechniker:in, RME](https://joinippo.com/listing/instandhaltungstechniker-in-rme-amazon-62668d) | Lampertswalde | 31 Dec |
-| **French Consulting** | [Cross-Cultural Adaptation Technician](https://joinippo.com/listing/cross-cultural-adaptation-technician-french-consulting-7a177d) | Wiesbaden | 31 Dec |
-| **Arcadis** | [Projektingenieur Siedlungswasserwirtschaft (w/m/d)](https://joinippo.com/listing/projektingenieur-siedlungswasserwirtschaft-w-m-d-arcadis-9d4437) | Berlin, Bremen +17 more | 31 Dec |
-| **Arcadis** | [Planungsingenieur (m/w/d) für unsere Infrastrukturgroßprojekte mit Schwerpunkt in der Eisenbahnplanung](https://joinippo.com/listing/planungsingenieur-m-w-d-fur-unsere-infrastrukturgro-projekte-arcadis-13bd5f) | Darmstadt, Leipzig +8 more | 31 Dec |
-| **Hypersonica** | [Electronics Hardware Design Engineer](https://joinippo.com/listing/electronics-hardware-design-engineer-hypersonica-2f13c0) | Munich | 31 Dec |
-| **Hypersonica** | [Autopilot and Guidance Design Engineer](https://joinippo.com/listing/autopilot-and-guidance-design-engineer-hypersonica-57364c) | Munich | 31 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [334 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Next Lotto** | [Influencer Marketing Manager (m/w/d) - Remote (Deutschlandweit)](https://joinippo.com/listing/influencer-marketing-manager-m-w-d-remote-deutschlandweit-next-lotto-f5a187) | Germany-wide or remote | 1 Jan |
-| **Ajax Systems** | [B2B Marketing Manager (DACH)](https://joinippo.com/listing/b2b-marketing-manager-dach-ajax-systems-f98100) | Frankfurt, Düsseldorf +1 more | 1 Jan |
-| **iFIT** | [Marketing Analyst III](https://joinippo.com/listing/marketing-analyst-iii-germany-ifit-c7d9a1) | Germany-wide or remote | 1 Jan |
-| **Workerbase** | [Digital Marketer (f/m/d)](https://joinippo.com/listing/digital-marketer-f-m-d-workerbase-27e724) | Munich | 1 Jan |
-| **REMATIQ** | [Designer, Brand & Marketing](https://joinippo.com/listing/designer-brand-and-marketing-rematiq-eb4446) | Berlin | 1 Jan |
-| **REMATIQ** | [Events & Field Marketing Manager](https://joinippo.com/listing/events-and-field-marketing-manager-rematiq-d1a0cb) | Berlin | 1 Jan |
-
-### Data & AI
-
-Open now on ippo: [313 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Inovex** | [Data Engineer\* Microsoft Fabric](https://joinippo.com/listing/data-engineer-microsoft-fabric-inovex-b8a89a) | Cologne | 1 Jan |
-| **ANGEHEUERT** | [Forward Deployed AI Engineer (m/w/d)](https://joinippo.com/listing/forward-deployed-ai-engineer-m-w-d-angeheuert-2c570d) | Cologne + Bavaria | 1 Jan |
-| **Next Lotto** | [Organic Growth Manager (m/w/d) — ASO, SEO & AI Search - Remote (Deutschlandweit)](https://joinippo.com/listing/organic-growth-manager-m-w-d-aso-seo-and-ai-search-remote-de-next-lotto-67bf2c) | Germany-wide or remote | 1 Jan |
-| **Information Design One AG** | [Project Manager Data Integration (m/f/d)](https://joinippo.com/listing/project-manager-data-integration-m-f-d-information-design-one-ag-bf603f) | Frankfurt | 1 Jan |
-| **SpaceX** | [AI Deployment Manager - Central Europe](https://joinippo.com/listing/ai-deployment-manager-central-europe-spacex-ab2858) | Germany-wide or remote | 1 Jan |
-| **Nebius** | [Growth Marketing Manager, AI Inference](https://joinippo.com/listing/growth-marketing-manager-ai-inference-nebius-3d95ae) | Berlin | 1 Jan |
-
-### Accounting & finance
-
-Open now on ippo: [288 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/accounting_finance).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Taxfix** | [Financial Analyst (d/w/m)](https://joinippo.com/listing/financial-analyst-d-w-m-taxfix-7dbc88) | Berlin |  |  | 1 Jan |
-| **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote EU](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-eu-oktober-bf88ba) | Germany-wide or remote |  |  | 1 Jan |
-| **EY** | [Junior Bilanzbuchhalter Finance (w/m/d)](https://joinippo.com/listing/junior-bilanzbuchhalter-finance-w-m-d-ey-7764d8) | Ravensburg, Heilbronn +16 more |  | 26 Nov | 31 Dec |
-| **Rippling** | [Payroll Implementation Manager (German)](https://joinippo.com/listing/payroll-implementation-manager-german-rippling-b129c1) | Berlin |  |  | 31 Dec |
-| **Hypersonica** | [Financial Controller - Commercial and R&D](https://joinippo.com/listing/financial-controller-commercial-and-r-and-d-hypersonica-87b1b3) | Munich |  |  | 31 Dec |
-| **Solaris** | [Tax Specialist](https://joinippo.com/listing/tax-specialist-solaris-33b147) | Frankfurt | €80k–€90k/yr |  | 31 Dec |
-
-### Consulting
-
-Open now on ippo: [210 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **Referral Board** | [Consulting Architect - Security (EMEA / Public Sector eligible )](https://joinippo.com/listing/consulting-architect-security-emea-public-sector-eligible-referral-board-df2238) | Germany-wide or remote |  |  | 1 Jan |
-| **ANGEHEUERT** | [Bankkaufmann (m/w/d) für Beratung & Digitalisierung](https://joinippo.com/listing/bankkaufmann-m-w-d-fur-beratung-and-digitalisierung-angeheuert-0ec9ed) | Hamburg | €51k–€75k/yr |  | 1 Jan |
-| **EY** | [EY-Parthenon Berater Enterprise Decision Intelligence - Strategy and Transactions (w/m/d)](https://joinippo.com/listing/ey-parthenon-berater-enterprise-decision-intelligence-strate-ey-7f1268) | Eschborn, Frankfurt +2 more |  | 29 Nov | 31 Dec |
-| **Rippling** | [Implementation Manager, Consultative IM (EMEA)](https://joinippo.com/listing/implementation-manager-consultative-im-emea-rippling-311531) | Berlin |  |  | 31 Dec |
-| **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-313030) | Germany-wide or remote |  |  | 31 Dec |
-| **Xometry Europe** | [Pricing Strategy Manager, EMEA](https://joinippo.com/listing/pricing-strategy-manager-emea-xometry-europe-ff9e9e) | Munich, Ottobrunn |  |  | 31 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [119 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-9a1de9) | Aachen | 1 Jan |
-| **Constructor** | [People Business Partner](https://joinippo.com/listing/people-business-partner-constructor-2ca548) | Munich | 1 Jan |
-| **Picnic** | [HR Business Partner (m/w/d)](https://joinippo.com/listing/hr-business-partner-m-w-d-picnic-09132e) | Hamburg, Bremen +3 more | 31 Dec |
-| **Alpine Eagle** | [Recruiter (m/f/d)](https://joinippo.com/listing/recruiter-m-f-d-alpine-eagle-f3fb2b) | Munich, Karlsruhe | 31 Dec |
-| **Picnic** | [Regional HR Business Partner (m/w/d)](https://joinippo.com/listing/regional-hr-business-partner-m-w-d-picnic-e19a04) | Hamburg, Bremen | 31 Dec |
-| **Munich Electrification** | [HR Generalist & People Ops Automation Specialist (f/m/d) (temporary contract for 1 year)](https://joinippo.com/listing/hr-generalist-and-people-ops-automation-specialist-f-m-d-tem-munich-electrification-b3314d) | Munich | 31 Dec |
-
-### Banking & investment
-
-Open now on ippo: [104 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/banking_investment).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Infront** | [Quant Risk and Valuation Sales Manager](https://joinippo.com/listing/quant-risk-and-valuation-sales-manager-infront-6ef29a) | Frankfurt | No visa sponsorship | 1 Jan |
-| **Enpal** | [Venture Development Manager (m/w/d)](https://joinippo.com/listing/venture-development-manager-m-w-d-enpal-18dcfd) | Berlin |  | 31 Dec |
-| **Antler** | [Investment Team](https://joinippo.com/listing/investment-team-antler-888182) | Berlin |  | 31 Dec |
-| **Fortinet** | [Partner Portfolio Manager - Deutsche Telekom](https://joinippo.com/listing/partner-portfolio-manager-deutsche-telekom-germany-fortinet-dfb5c4) | Germany-wide or remote |  | 31 Dec |
-| **Limetax** | [Founders’ Associate (m/f/d)](https://joinippo.com/listing/founders-associate-m-f-d-limetax-958fb2) | Berlin |  | 31 Dec |
-| **Pliant** | [Credit Risk Manager - LMM (m/f/d)](https://joinippo.com/listing/credit-risk-manager-lmm-m-f-d-pliant-c65889) | Berlin |  | 31 Dec |
-
-### Law
-
-Open now on ippo: [94 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/law).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Cato Networks** | [Commercial Legal Counsel](https://joinippo.com/listing/commercial-legal-counsel-cato-networks-870106) | Munich |  |  | 1 Jan |
-| **iwoca** | [Paralegal (Debt Recovery & Insolvency) (m/f/d)](https://joinippo.com/listing/paralegal-debt-recovery-and-insolvency-m-f-d-iwoca-4faf76) | Berlin, Frankfurt |  | €45k–€55k/yr | 1 Jan |
-| **Cohere** | [Counsel, Commercial Technology](https://joinippo.com/listing/counsel-commercial-technology-cohere-8791ac) | Berlin |  |  | 1 Jan |
-| **Goodman** | [Legal Counsel Asset Management (m/f/d)](https://joinippo.com/listing/legal-counsel-asset-management-m-f-d-goodman-eb85ce) | Düsseldorf |  |  | 31 Dec |
-| **Harvey** | [Legal Engineer (Transactional or In-house)](https://joinippo.com/listing/legal-engineer-transactional-or-in-house-harvey-45019b) | Germany-wide or remote, Munich | No visa sponsorship |  | 31 Dec |
-| **Harvey** | [Legal Engineer, Product Specialist](https://joinippo.com/listing/legal-engineer-product-specialist-harvey-b9eef0) | Munich |  |  | 31 Dec |
-
-### Science & research
-
-Open now on ippo: [92 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/science_research).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Hyperstone** | [Test Lab Coordinator (m/f/d)](https://joinippo.com/listing/test-lab-coordinator-m-f-d-hyperstone-137123) | Konstanz | 1 Jan |
-| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-603821) | Berlin | 1 Jan |
-| **ElevenLabs** | [Research Engineer](https://joinippo.com/listing/research-engineer-elevenlabs-59e8b8) | Germany-wide or remote | 31 Dec |
-| **Huawei Research Center Germany** | [Assistant - Contest Management (18-Month Leased Labor)](https://joinippo.com/listing/assistant-contest-management-18-month-leased-labor-huawei-research-center-germany-e51e31) | Munich | 30 Dec |
-| **Proteros Biostructures** | [Research Scientist, Protein Sciences - Mass Spectrometry (gn)](https://joinippo.com/listing/research-scientist-protein-sciences-mass-spectrometry-gn-proteros-biostructures-37b10e) | Munich | 30 Dec |
-| **Midea Europe** | [Consumer Insights Research Expert (m/f/d) for Cooking Appliances](https://joinippo.com/listing/consumer-insights-research-expert-m-f-d-for-cooking-applianc-midea-europe-cf3131) | Stuttgart | 30 Dec |
-
-### Cyber security
-
-Open now on ippo: [73 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/cyber_security).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Metaview** | [Autosar Cybersecurity Software Development (m/w/d)](https://joinippo.com/listing/autosar-cybersecurity-software-development-m-w-d-metaview-df6ae9) | Munich |  | 1 Jan |
-| **KAYAK** | [Associate Security Engineer](https://joinippo.com/listing/associate-security-engineer-kayak-550f74) | Berlin |  | 1 Jan |
-| **Baobab Insurance** | [Cyber Incident Management – Associate (m/f/d)](https://joinippo.com/listing/cyber-incident-management-associate-m-f-d-baobab-insurance-027c28) | Berlin |  | 1 Jan |
-| **Orcrist Technologies** | [Information Security Specialist](https://joinippo.com/listing/information-security-specialist-orcrist-technologies-e5ff97) | Germany-wide or remote |  | 31 Dec |
-| **BlueVoyant** | [Client Executive](https://joinippo.com/listing/client-executive-bluevoyant-429620) | Germany-wide or remote |  | 31 Dec |
-| **TYTAN Technologies** | [Cyber Security Engineer (m/f/d)](https://joinippo.com/listing/cyber-security-engineer-m-f-d-tytan-technologies-c3965c) | Berlin, Munich | No visa sponsorship | 30 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [63 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/creative_arts_design).
+Open now on ippo: [403 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/engineering).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **SpAItial** | [Design Engineer](https://joinippo.com/listing/design-engineer-spaitial-c9451e) | Munich |  | 1 Jan |
-| **Next Lotto** | [Creative Strategist (m/w/d) - Remote (Deutschlandweit)](https://joinippo.com/listing/creative-strategist-m-w-d-remote-deutschlandweit-next-lotto-3605b1) | Germany-wide or remote |  | 1 Jan |
-| **Freiheit Media** | [Creative Strategist für Paid Social (m/w/d)](https://joinippo.com/listing/creative-strategist-fur-paid-social-m-w-d-freiheit-media-d29b5e) | Hamburg |  | 1 Jan |
-| **Banyan Software** | [Forward Deployed Product Designer](https://joinippo.com/listing/forward-deployed-product-designer-banyan-software-c6ee9f) | Germany-wide or remote |  | 1 Jan |
-| **Whalar** | [Video & Visual Designer](https://joinippo.com/listing/video-and-visual-designer-whalar-413981) | Berlin |  | 31 Dec |
-| **fonio** | [Creative Strategist](https://joinippo.com/listing/creative-strategist-fonio-9d00f9) | Munich | €85k–€100k/yr | 31 Dec |
+| **We Are Social** | [Project Manager Automotive (m/w/d)](https://joinippo.com/listing/project-manager-automotive-m-w-d-we-are-social-575ad9) | Munich |  | 1 Jan |
+| **MSR-FSR** | [Field Service Engineer](https://joinippo.com/listing/field-service-engineer-msr-fsr-bbf74f) | Dresden | €19/hr | 1 Jan |
+| **Onodrim Industries** | [Hardware Engineer](https://joinippo.com/listing/hardware-engineer-onodrim-industries-85f31d) | Munich |  | 1 Jan |
+| **MSL Engineering** | [Mechanical Project Engineer](https://joinippo.com/listing/mechanical-project-engineer-msl-engineering-e77c31) | Dresden |  | 1 Jan |
+| **A2MAC1** | [Key Account Manager Non-Automotive (m/f/d)](https://joinippo.com/listing/key-account-manager-non-automotive-m-f-d-a2mac1-bd890b) | Munich |  | 1 Jan |
+| **4Chain Consulting** | [Polier Ingenieurbau (m/w/d) - Raum München/Nürnberg 75k-90k](https://joinippo.com/listing/polier-ingenieurbau-m-w-d-raum-munchen-nurnberg-75k-90k-4chain-consulting-6dbd78) | Munich, Nuremberg |  | 1 Jan |
+
+### Marketing & PR
+
+Open now on ippo: [348 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **JustPlay** | [Growth Strategist – Rewarded, CTV & New Channels (all genders)](https://joinippo.com/listing/growth-strategist-rewarded-ctv-and-new-channels-all-genders-justplay-f5e210) | Berlin |  | 2 Jan |
+| **Airwallex** | [Account Executive, SME & Growth](https://joinippo.com/listing/account-executive-sme-and-growth-airwallex-47fb20) | Berlin |  | 2 Jan |
+| **Airwallex** | [Customer Success Manager, SME & Growth, DACH](https://joinippo.com/listing/customer-success-manager-sme-and-growth-dach-airwallex-1d471b) | Berlin |  | 2 Jan |
+| **Mews** | [Regional Marketing Executive - DACH (m/f/d)](https://joinippo.com/listing/regional-marketing-executive-dach-m-f-d-mews-fc13c2) | Germany-wide or remote | €50k–€59k/yr | 2 Jan |
+| **We Are Social** | [Social Media Manager:in Automotive (m/w/d)](https://joinippo.com/listing/social-media-manager-in-automotive-m-w-d-we-are-social-353d03) | Munich |  | 1 Jan |
+| **Trade Nation** | [EU Social Media Manager](https://joinippo.com/listing/eu-social-media-manager-trade-nation-b53e40) | Germany-wide or remote |  | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [326 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **AlixPartners** | [Management Berater:in - AI & Data (m/w/d)](https://joinippo.com/listing/management-berater-in-ai-and-data-m-w-d-alixpartners-4fbaf9) | Germany-wide or remote | 2 Jan |
+| **Xenon7** | [Agentforce AI Maestro](https://joinippo.com/listing/agentforce-ai-maestro-xenon7-6f3485) | Germany-wide or remote | 1 Jan |
+| **Unit8 SA** | [Data & AI Engineer (Frankfurt or Munich, Germany)](https://joinippo.com/listing/data-and-ai-engineer-frankfurt-or-munich-germany-unit8-sa-870a3f) | Munich | 1 Jan |
+| **Sur** | [AI Product Manager](https://joinippo.com/listing/ai-product-manager-sur-9b10d0) | Germany-wide or remote | 1 Jan |
+| **Ackerherz** | [Growth Marketer (AI-first) (m/w/d)](https://joinippo.com/listing/growth-marketer-ai-first-m-w-d-ackerherz-955b08) | Mitte | 1 Jan |
+| **Volga Partners** | [AI Language Specialist \| German L2 Expertise](https://joinippo.com/listing/ai-language-specialist-german-l2-expertise-volga-partners-1c58ca) | Germany-wide or remote | 1 Jan |
+
+### Accounting & finance
+
+Open now on ippo: [301 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/accounting_finance).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Numa** | [Group Audit Manager (m/f/d)](https://joinippo.com/listing/group-audit-manager-m-f-d-numa-c1a557) | Berlin | 2 Jan |
+| **N26** | [Manager für Beschwerdeaudits](https://joinippo.com/listing/manager-fur-beschwerdeaudits-n26-5d7392) | Berlin | 2 Jan |
+| **N26** | [Business Audit Manager](https://joinippo.com/listing/business-audit-manager-n26-44f313) | Berlin | 2 Jan |
+| **Integral Group** | [Lohnbuchhalter:in / Payroll Specialist (all genders) bis zu 100% Remote](https://joinippo.com/listing/lohnbuchhalter-in-payroll-specialist-all-genders-bis-zu-100-integral-group-64e26c) | Berlin, Düsseldorf +1 more | 2 Jan |
+| **epay, a Euronet Worldwide Company** | [Controller (m/w/d)](https://joinippo.com/listing/controller-m-w-d-epay-a-euronet-worldwide-company-c80611) | Germany-wide or remote | 1 Jan |
+| **Q ENERGY** | [Spezialist Finanzbuchhaltung (all genders)](https://joinippo.com/listing/spezialist-finanzbuchhaltung-all-genders-q-energy-91b2b0) | Berlin | 1 Jan |
+
+### Consulting
+
+Open now on ippo: [231 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Leapwork** | [Enterprise Solution Consultant DACH](https://joinippo.com/listing/enterprise-solution-consultant-dach-leapwork-e52015) | Munich | 2 Jan |
+| **AlixPartners** | [Teamassistenz in int. Unternehmensberatung - auf 12 Monate befristet (m/w/d)](https://joinippo.com/listing/teamassistenz-in-int-unternehmensberatung-auf-12-monate-befr-alixpartners-e1a1cf) | Munich | 2 Jan |
+| **Docebo** | [Product Solutions Consultant - German Speaking](https://joinippo.com/listing/product-solutions-consultant-german-speaking-docebo-75af61) | Germany-wide or remote | 2 Jan |
+| **Bloomreach** | [Strategic Solutions Consultant (DACH)](https://joinippo.com/listing/strategic-solutions-consultant-dach-bloomreach-d8fd65) | Germany-wide or remote | 2 Jan |
+| **Airwallex** | [Manager, Revenue Strategy & Operations, DACH](https://joinippo.com/listing/manager-revenue-strategy-and-operations-dach-airwallex-f86ee1) | Berlin | 2 Jan |
+| **Broadpin** | [DACH Consultant Digitized Processes - HCM](https://joinippo.com/listing/dach-consultant-digitized-processes-hcm-broadpin-f6a1e7) | Münster, Hamburg +1 more | 1 Jan |
+
+### HR & recruitment
+
+Open now on ippo: [131 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **AlixPartners** | [People Operations Specialist (Payroll & Benefits) (m/w/d)](https://joinippo.com/listing/people-operations-specialist-payroll-and-benefits-m-w-d-alixpartners-1a389b) | Düsseldorf, Frankfurt +1 more |  | 2 Jan |
+| **Soulhouse** | [Recruiter/in (m/w/d) in Teil- oder Vollzeit gesucht](https://joinippo.com/listing/recruiter-in-m-w-d-in-teil-oder-vollzeit-gesucht-soulhouse-0dbf24) | Hamburg | €46k/yr | 1 Jan |
+| **1GLOBAL** | [HR Generalist](https://joinippo.com/listing/hr-generalist-1global-dfb6b7) | Berlin |  | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - People & Talent](https://joinippo.com/listing/forward-deployed-operator-people-and-talent-onodrim-industries-75c408) | Munich |  | 1 Jan |
+| **Base.com** | [HR Generalist (m/f/d)](https://joinippo.com/listing/hr-generalist-m-f-d-base-com-9138c3) | Berlin |  | 1 Jan |
+| **Ackerherz** | [HR Generalist (m/w/d)](https://joinippo.com/listing/hr-generalist-m-w-d-ackerherz-d7c399) | Mitte | €50k–€56k/yr | 1 Jan |
+
+### Banking & investment
+
+Open now on ippo: [110 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/banking_investment).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Mews** | [Credit Risk Analyst](https://joinippo.com/listing/credit-risk-analyst-mews-8553ba) | Germany-wide or remote |  | €53k–€75k/yr | 2 Jan |
+| **Moreton Capital Partners** | [Quantitative Analyst - Prediction Markets](https://joinippo.com/listing/quantitative-analyst-prediction-markets-moreton-capital-partners-9443ae) | Germany-wide or remote |  |  | 1 Jan |
+| **FE fundinfo** | [Project & Client Delivery Manager (German Speaking) \| Fund Distribution](https://joinippo.com/listing/project-and-client-delivery-manager-german-speaking-fund-dis-fe-fundinfo-1ece69) | Frankfurt |  |  | 1 Jan |
+| **aietes ag** | [Consultant Investment Operations & Data Integration (m/w/x)](https://joinippo.com/listing/consultant-investment-operations-and-data-integration-m-w-x-aietes-ag-022799) | Hamburg |  |  | 1 Jan |
+| **Infront** | [Quant Risk and Valuation Sales Manager](https://joinippo.com/listing/quant-risk-and-valuation-sales-manager-infront-6ef29a) | Frankfurt | No visa sponsorship |  | 1 Jan |
+| **Enpal** | [Venture Development Manager (m/w/d)](https://joinippo.com/listing/venture-development-manager-m-w-d-enpal-18dcfd) | Berlin |  |  | 31 Dec |
+
+### Law
+
+Open now on ippo: [101 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/law).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **N26** | [Complaints Compliance Manager](https://joinippo.com/listing/complaints-compliance-manager-n26-7506cc) | Berlin | 2 Jan |
+| **epay, a Euronet Worldwide Company** | [Legal Counsel (m/w/d)](https://joinippo.com/listing/legal-counsel-m-w-d-epay-a-euronet-worldwide-company-9f11a1) | Germany-wide or remote | 1 Jan |
+| **1GLOBAL** | [Telecom Regulatory Counsel (9-Month FTC with Potential to Extend)](https://joinippo.com/listing/telecom-regulatory-counsel-9-month-ftc-with-potential-to-ext-1global-f13132) | Germany-wide or remote | 1 Jan |
+| **Thorlabs** | [Contract Coordinator (m/w/x)](https://joinippo.com/listing/contract-coordinator-m-w-x-thorlabs-acc035) | Bergkirchen | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - Legal & Compliance](https://joinippo.com/listing/forward-deployed-operator-legal-and-compliance-onodrim-industries-d0d9de) | Munich | 1 Jan |
+| **HERO Software** | [Legal Operations Manager (w/m/d)](https://joinippo.com/listing/legal-operations-manager-w-m-d-hero-software-b47d80) | Germany-wide or remote, Berlin | 1 Jan |
+
+### Science & research
+
+Open now on ippo: [96 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/science_research).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Universal Quantum** | [Experimental Quantum Physicist (f/m/d)](https://joinippo.com/listing/experimental-quantum-physicist-f-m-d-universal-quantum-6ba0c6) | Hamburg | 1 Jan |
+| **Universal Quantum** | [Quantum Operator (f/m/d)](https://joinippo.com/listing/quantum-operator-f-m-d-universal-quantum-828111) | Hamburg | 1 Jan |
+| **D-ploy** | [Lab IT Support Specialist (Holzkirchen, Onsite, English, German)](https://joinippo.com/listing/lab-it-support-specialist-holzkirchen-onsite-english-german-d-ploy-7ed27d) | Holzkirchen | 1 Jan |
+| **Hyperstone** | [Test Lab Coordinator (m/f/d)](https://joinippo.com/listing/test-lab-coordinator-m-f-d-hyperstone-137123) | Konstanz | 1 Jan |
+| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-603821) | Berlin | 1 Jan |
+| **ElevenLabs** | [Research Engineer](https://joinippo.com/listing/research-engineer-elevenlabs-59e8b8) | Germany-wide or remote | 31 Dec |
+
+### Cyber security
+
+Open now on ippo: [80 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **NeuVerge-Tron** | [Security Operations Engineer (m/f/d)](https://joinippo.com/listing/security-operations-engineer-m-f-d-neuverge-tron-a972fb) | Munich | 2 Jan |
+| **NeuVerge-Tron** | [Penetration Tester - Europe (m/f/d)](https://joinippo.com/listing/penetration-tester-europe-m-f-d-neuverge-tron-c2157b) | Munich | 2 Jan |
+| **SAP Fioneer** | [Security GRC Specialist m/f/d](https://joinippo.com/listing/security-grc-specialist-m-f-d-sap-fioneer-cd025f) | Germany-wide or remote | 1 Jan |
+| **EUROPEAN DYNAMICS** | [System Architect](https://joinippo.com/listing/system-architect-european-dynamics-619d6f) | Germany-wide or remote | 1 Jan |
+| **EUROPEAN DYNAMICS** | [System Administrator](https://joinippo.com/listing/system-administrator-european-dynamics-30e706) | Germany-wide or remote | 1 Jan |
+| **Metaview** | [Autosar Cybersecurity Software Development (m/w/d)](https://joinippo.com/listing/autosar-cybersecurity-software-development-m-w-d-metaview-df6ae9) | Munich | 1 Jan |
+
+### Creative arts & design
+
+Open now on ippo: [67 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **AIOS** | [Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)](https://joinippo.com/listing/web-designer-at-aios-remote-100k-200k-yr-including-equity-aios-8fbb5b) | Berlin | 2 Jan |
+| **Optiplay** | [2D Animator (Spine)](https://joinippo.com/listing/2d-animator-spine-optiplay-e7325d) | Germany-wide or remote | 1 Jan |
+| **GoTymeX** | [Product Designer - UI and Design System expert - Ho Chi Minh City, Vietnam](https://joinippo.com/listing/product-designer-ui-and-design-system-expert-ho-chi-minh-cit-gotymex-4cf131) | Goslar | 1 Jan |
+| **Fuse Energy** | [Product Designer](https://joinippo.com/listing/product-designer-fuse-energy-9acc85) | Germany-wide or remote | 1 Jan |
+| **SpAItial** | [Design Engineer](https://joinippo.com/listing/design-engineer-spaitial-c9451e) | Munich | 1 Jan |
+| **Next Lotto** | [Creative Strategist (m/w/d) - Remote (Deutschlandweit)](https://joinippo.com/listing/creative-strategist-m-w-d-remote-deutschlandweit-next-lotto-3605b1) | Germany-wide or remote | 1 Jan |
 
 ### Construction & property
 
-Open now on ippo: [59 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/construction_property).
+Open now on ippo: [60 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/construction_property).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -555,16 +558,29 @@ Open now on ippo: [59 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Energy & environment
 
-Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/energy_environment).
+Open now on ippo: [48 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/energy_environment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Designer Group** | [Environmental, Health & Safety Advisor](https://joinippo.com/listing/environmental-health-and-safety-advisor-dresden-designer-group-c59a94) | Dresden | 1 Jan |
+| **Quantis** | [Sustainability Manager - Pharma - Central Europe](https://joinippo.com/listing/sustainability-manager-pharma-central-europe-quantis-3cb264) | Berlin | 1 Jan |
 | **Ballast Nedam** | [Project Engineer Wind & Marine](https://joinippo.com/listing/project-engineer-wind-and-marine-ballast-nedam-1db92a) | Brunsbüttel | 1 Jan |
 | **SpaceX** | [Solar Cell Equipment Engineer (Starlink)](https://joinippo.com/listing/solar-cell-equipment-engineer-starlink-spacex-f9de5e) | Frankfurt | 1 Jan |
 | **Fortinet** | [Named Account Manager - Utilities / KRITIS - North Germany](https://joinippo.com/listing/named-account-manager-utilities-kritis-north-germany-fortinet-2d99b8) | Germany-wide or remote | 31 Dec |
 | **Goodman** | [Energy Procurement & Commercialization Manager](https://joinippo.com/listing/energy-procurement-and-commercialization-manager-goodman-79e9b8) | Frankfurt, Düsseldorf | 31 Dec |
-| **Castrol** | [EHS Specialist - Arbeitssicherheit](https://joinippo.com/listing/ehs-specialist-arbeitssicherheit-castrol-c19104) | Hamburg | 31 Dec |
-| **Castrol** | [HSE Specialist - Hamburg Neuhof](https://joinippo.com/listing/hse-specialist-hamburg-neuhof-castrol-30f290) | Hamburg | 31 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [44 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Axon** | [Events Specialist](https://joinippo.com/listing/events-specialist-axon-29a50a) | Kassel | 1 Jan |
+| **Metycle** | [Office Manager (m/f/d) - People & Events](https://joinippo.com/listing/office-manager-m-f-d-people-and-events-metycle-561dd6) | Cologne | 1 Jan |
+| **Hilton** | [Revenue Analyst RMCC Europe](https://joinippo.com/listing/revenue-analyst-rmcc-europe-hilton-c9680e) | Frankfurt | 31 Dec |
+| **Designer Outlet Soltau** | [TEFAL Store - Sales Assistant (m/w/d)](https://joinippo.com/listing/tefal-store-sales-assistant-m-w-d-designer-outlet-soltau-6dfeca) | Soltau | 30 Dec |
+| **ANGEHEUERT** | [Produktmanagement FMCG (m/w/d) E-Commerce](https://joinippo.com/listing/produktmanagement-fmcg-m-w-d-e-commerce-angeheuert-fb5c15) | Berlin | 30 Dec |
+| **BSI Software** | [Account Executive Retail (all genders)](https://joinippo.com/listing/account-executive-retail-all-genders-bsi-software-6b9d7d) | Darmstadt, Düsseldorf +2 more | 30 Dec |
 
 ### Healthcare
 
@@ -579,31 +595,31 @@ Open now on ippo: [44 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Radiologische Allianz eGbR** | [Fachärzt:in oder Weiterbildungsassistent:in für Radiologie (m/w/d)](https://joinippo.com/listing/facharzt-in-oder-weiterbildungsassistent-in-fur-radiologie-m-radiologische-allianz-egbr-bba6fb) | Hamburg | 30 Dec |
 | **KÖ-KLINIK** | [Gesundheits- und Krankenpfleger / Pflegefachkraft (m/w/d) in Tag- und Nachtdienst](https://joinippo.com/listing/gesundheits-und-krankenpfleger-pflegefachkraft-m-w-d-in-tag-ko-klinik-27d981) | Düsseldorf | 30 Dec |
 
-### Retail, FMCG & hospitality
-
-Open now on ippo: [43 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Axon** | [Events Specialist](https://joinippo.com/listing/events-specialist-axon-29a50a) | Kassel | 1 Jan |
-| **Metycle** | [Office Manager (m/f/d) - People & Events](https://joinippo.com/listing/office-manager-m-f-d-people-and-events-metycle-561dd6) | Cologne | 1 Jan |
-| **Hilton** | [Revenue Analyst RMCC Europe](https://joinippo.com/listing/revenue-analyst-rmcc-europe-hilton-c9680e) | Frankfurt | 31 Dec |
-| **Designer Outlet Soltau** | [TEFAL Store - Sales Assistant (m/w/d)](https://joinippo.com/listing/tefal-store-sales-assistant-m-w-d-designer-outlet-soltau-6dfeca) | Soltau | 30 Dec |
-| **ANGEHEUERT** | [Produktmanagement FMCG (m/w/d) E-Commerce](https://joinippo.com/listing/produktmanagement-fmcg-m-w-d-e-commerce-angeheuert-fb5c15) | Berlin | 30 Dec |
-| **BSI Software** | [Account Executive Retail (all genders)](https://joinippo.com/listing/account-executive-retail-all-genders-bsi-software-6b9d7d) | Darmstadt, Düsseldorf +2 more | 30 Dec |
-
 ### Media & journalism
 
-Open now on ippo: [34 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/media_journalism_publishing).
+Open now on ippo: [38 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **We Are Social** | [Paid Media Manager (m/w/d)](https://joinippo.com/listing/paid-media-manager-m-w-d-we-are-social-e9e4b3) | Berlin |  | 1 Jan |
 | **Veeva** | [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://joinippo.com/listing/product-expert-veeva-rim-submissions-archive-and-publishing-veeva-57580c) | Berlin |  | 30 Dec |
 | **Fever** | [Live Event Producer - Pilots](https://joinippo.com/listing/live-event-producer-pilots-fever-eb3cb7) | Berlin |  | 30 Dec |
 | **digitalhoneycomb** | [Media Buyer (m/w/d)](https://joinippo.com/listing/media-buyer-m-w-d-digitalhoneycomb-003eea) | Willich | €3.5k/mo | 30 Dec |
 | **Companion Group** | [Video Editor](https://joinippo.com/listing/video-editor-companion-group-6c3697) | Berlin |  | 30 Dec |
 | **ahead nutrition** | [Video Producer & Editor – Paid Social (m/f/d)](https://joinippo.com/listing/video-producer-and-editor-paid-social-m-f-d-hamburg-ahead-36a505) | Hamburg |  | 30 Dec |
-| **SharkNinja** | [Manager, Media (Germany & Poland)](https://joinippo.com/listing/manager-media-germany-and-poland-sharkninja-92fb72) | Frankfurt |  | 30 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/pharma_biotech).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Avomind** | [Clinical Trial Manager](https://joinippo.com/listing/clinical-trial-manager-avomind-f7f71b) | Berlin | 1 Jan |
+| **PAION Pharma** | [Clinical Trial Associate (CTA) (m/f/d)](https://joinippo.com/listing/clinical-trial-associate-cta-m-f-d-paion-pharma-a8328d) | Aachen | 1 Jan |
+| **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-germany-brooklyn-health-9097a1) | Germany-wide or remote | 1 Jan |
+| **Tulip Interfaces** | [Solutions Engineer - Life Sciences - EMEA](https://joinippo.com/listing/solutions-engineer-life-sciences-emea-tulip-interfaces-65b92e) | Munich | 31 Dec |
+| **Universitätsklinikum Münster** | [Klinischer Monitor / Clinical Research Associate (CRA) (gn\*)](https://joinippo.com/listing/klinischer-monitor-clinical-research-associate-cra-gn-universitatsklinikum-munster-43fef6) | Münster | 30 Dec |
+| **Reckitt** | [Pharmareferent im Arztaußendienst Großraum München (all genders)](https://joinippo.com/listing/pharmareferent-im-arztau-endienst-gro-raum-munchen-all-gende-reckitt-dff17f) | Heidelberg | 30 Dec |
 
 ### Insurance & actuarial
 
@@ -618,31 +634,18 @@ Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Marsh McLennan** | [Claims Advisor Analyst im Bereich Property (m/w/d)](https://joinippo.com/listing/claims-advisor-analyst-im-bereich-property-m-w-d-marsh-mclennan-456587) | Düsseldorf, Berlin +4 more | 30 Dec |
 | **Vonovia** | [Sachbearbeiter/ Auftrags- & Schadensmanagement - Versicherungswesen \| Frankfurt (m/w/d)](https://joinippo.com/listing/sachbearbeiter-auftrags-and-schadensmanagement-versicherungs-vonovia-2b2ae6) | Maintal | 30 Dec |
 
-### Pharma & biotech
-
-Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/pharma_biotech).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **PAION Pharma** | [Clinical Trial Associate (CTA) (m/f/d)](https://joinippo.com/listing/clinical-trial-associate-cta-m-f-d-paion-pharma-a8328d) | Aachen | 1 Jan |
-| **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-germany-brooklyn-health-9097a1) | Germany-wide or remote | 1 Jan |
-| **Tulip Interfaces** | [Solutions Engineer - Life Sciences - EMEA](https://joinippo.com/listing/solutions-engineer-life-sciences-emea-tulip-interfaces-65b92e) | Munich | 31 Dec |
-| **Universitätsklinikum Münster** | [Klinischer Monitor / Clinical Research Associate (CRA) (gn\*)](https://joinippo.com/listing/klinischer-monitor-clinical-research-associate-cra-gn-universitatsklinikum-munster-43fef6) | Münster | 30 Dec |
-| **Reckitt** | [Pharmareferent im Arztaußendienst Großraum München (all genders)](https://joinippo.com/listing/pharmareferent-im-arztau-endienst-gro-raum-munchen-all-gende-reckitt-dff17f) | Heidelberg | 30 Dec |
-| **Reckitt** | [Pharmareferent im Arztaußendienst, Großraum Köln/ Düsseldorf (all genders)](https://joinippo.com/listing/pharmareferent-im-arztau-endienst-gro-raum-koln-dusseldorf-a-reckitt-a5e10d) | Cologne | 30 Dec |
-
 ### Teaching & education
 
-Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/education_teaching).
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/de/early-careers/education_teaching).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Fluentbe.com** | [English Teacher (online) / Lektor/ka języka angielskiego online dla dorosłych](https://joinippo.com/listing/english-teacher-online-lektor-ka-jezyka-angielskiego-online-fluentbe-com-6f5489) | Germany-wide or remote | 1 Jan |
 | **Learnlight** | [English Language Teacher](https://joinippo.com/listing/english-language-teacher-hamburg-germany-learnlight-419248) | Hamburg | 31 Dec |
 | **Global LT** | [English language teacher in Oberursel, near Frankfurt](https://joinippo.com/listing/english-language-teacher-in-oberursel-near-frankfurt-global-lt-9ec929) | Frankfurt | 31 Dec |
 | **Ladgov** | [Jewish Religious Education Coordinator](https://joinippo.com/listing/jewish-religious-education-coordinator-ladgov-ab3b52) | Ramstein-Miesenbach | 31 Dec |
 | **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-22f3e0) | Germany-wide or remote | 31 Dec |
 | **Karate Fachsportschule** | [DFK Kindertrainerlizenz (m/w/d)](https://joinippo.com/listing/dfk-kindertrainerlizenz-m-w-d-karate-fachsportschule-ab0a70) | Grevenbroich, Bedburg +10 more | 30 Dec |
-| **Hutton & Fazekas-Con Kampfsport** | [BJJ-Trainer/in (m/w/d) auf Minijob-Basis oder als Honorarkraft](https://joinippo.com/listing/bjj-trainer-in-m-w-d-auf-minijob-basis-oder-als-honorarkraft-hutton-and-fazekas-con-kampfs-0b820a) | Geretsried | 30 Dec |
 
 ### Psychology & social care
 
@@ -674,29 +677,29 @@ Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Software & IT
 
-Open now on ippo: [131 dual study programmes](https://joinippo.com/de/fields/technology_software/degree_apprenticeship), [115 apprenticeships](https://joinippo.com/de/fields/technology_software/apprenticeship).
+Open now on ippo: [133 dual study programmes](https://joinippo.com/de/fields/technology_software/degree_apprenticeship), [119 apprenticeships](https://joinippo.com/de/fields/technology_software/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **E.ON** | [Ausbildung zum Elektroniker-in für Betriebstechnik (w/d/m) 2027](https://joinippo.com/listing/ausbildung-zum-elektroniker-in-fur-betriebstechnik-w-d-m-202-e-on-44043e) | Laatzen | €1.5k/mo | 29 Jun | 2 Jan |
+| **Broadpin** | [DACH Apprenticeship as an IT Specialist for Application Development](https://joinippo.com/listing/dach-apprenticeship-as-an-it-specialist-for-application-deve-broadpin-71229b) | Ettlingen |  |  | 1 Jan |
+| **Broadpin** | [DACH Apprenticeship as an IT Specialist for System Integration](https://joinippo.com/listing/dach-apprenticeship-as-an-it-specialist-for-system-integrati-broadpin-aebc0b) | Ettlingen |  |  | 1 Jan |
 | **Würth** | [2027 Ausbildung zum Kaufmann IT-Systemmanagement (w/m/d)](https://joinippo.com/listing/2027-ausbildung-zum-kaufmann-it-systemmanagement-w-m-d-wurth-431fd0) | Bad Mergentheim | €1.5k/mo |  | 30 Dec |
 | **Würth** | [2027 Ausbildung zum Fachinformatiker (m/w/d) Anwendungsentwicklung](https://joinippo.com/listing/2027-ausbildung-zum-fachinformatiker-m-w-d-anwendungsentwick-wurth-0401c6) | Schorndorf | €1.5k/mo |  | 30 Dec |
 | **Hero Group** | [Duales Studium Wirtschaftsinformatik (B.Sc.) 2027](https://joinippo.com/listing/duales-studium-wirtschaftsinformatik-b-sc-2027-hero-group-c725ac) | Bad Schwartau | €1.4k/mo |  | 30 Dec |
-| **Schlösser GmbH & Co. KG** | [Duales Studium 2027: Wirtschaftsinformatik](https://joinippo.com/listing/duales-studium-2027-wirtschaftsinformatik-schlosser-gmbh-and-co-kg-5543fc) | Mengen |  |  | 30 Dec |
-| **Elia Group** | [Dual Study Program in Telematics (B.Eng.) - IT Development Team (f/m/d)](https://joinippo.com/listing/dual-study-program-in-telematics-b-eng-it-development-team-f-elia-group-7fce08) | Berlin |  |  | 30 Dec |
-| **Volkswagen Group** | [Ausbildung zum Fachinformatiker für Anwendungsentwicklung (m/w/d)](https://joinippo.com/listing/ausbildung-zum-fachinformatiker-fur-anwendungsentwicklung-m-volkswagen-group-8c0210) | Bochum | €1.3k/mo | 31 May | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [152 dual study programmes](https://joinippo.com/de/fields/engineering/degree_apprenticeship), [27 apprenticeships](https://joinippo.com/de/fields/engineering/apprenticeship).
+Open now on ippo: [153 dual study programmes](https://joinippo.com/de/fields/engineering/degree_apprenticeship), [27 apprenticeships](https://joinippo.com/de/fields/engineering/apprenticeship).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Die Autobahn** | [Duales Studium Bauingenieurwesen (B. Eng.) (w/m/d) - Hochschule Biberach](https://joinippo.com/listing/duales-studium-bauingenieurwesen-b-eng-w-m-d-hochschule-bibe-die-autobahn-afd1d8) | Kempten (Allgäu) | €1.8k/mo | 31 Dec |
-| **Die Autobahn** | [Duales Studium Bauingenieurwesen-öffentliches Bauen (B. Eng.)(w/m/d) zum 01.10.2027-DHBW Mosbach](https://joinippo.com/listing/duales-studium-bauingenieurwesen-offentliches-bauen-b-eng-w-die-autobahn-007d14) | Freiburg | €1.8k/mo | 31 Dec |
-| **Indie Campers** | [Campervan Mechanical Apprenticeship](https://joinippo.com/listing/campervan-mechanical-apprenticeship-indie-campers-linkedin-054820) | Munich |  | 31 Dec |
-| **Hydro** | [Duales Studium Bauingenieurwesen mit Schwerpunkt Fassadentechnik (m/w/d)](https://joinippo.com/listing/duales-studium-bauingenieurwesen-mit-schwerpunkt-fassadentec-hydro-1d3a8d) | Lüdenscheid |  | 30 Dec |
-| **Schlösser GmbH & Co. KG** | [Duales Studium 2027: Elektrotechnik und Informationstechnik – Automation](https://joinippo.com/listing/duales-studium-2027-elektrotechnik-und-informationstechnik-a-schlosser-gmbh-and-co-kg-e35a11) | Mengen |  | 30 Dec |
-| **Schlösser GmbH & Co. KG** | [Duales Studium 2027: Maschinenbau - Konstruktion und Entwicklung](https://joinippo.com/listing/duales-studium-2027-maschinenbau-konstruktion-und-entwicklun-schlosser-gmbh-and-co-kg-e98081) | Mengen |  | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **E.ON** | [Duales Studium Elektrotechnik – Bachelor of Engineering (2027)](https://joinippo.com/listing/duales-studium-elektrotechnik-bachelor-of-engineering-2027-e-on-5449f3) | Niederzier | €1.4k/mo | 29 Aug | 2 Jan |
+| **Die Autobahn** | [Duales Studium Bauingenieurwesen (B. Eng.) (w/m/d) - Hochschule Biberach](https://joinippo.com/listing/duales-studium-bauingenieurwesen-b-eng-w-m-d-hochschule-bibe-die-autobahn-afd1d8) | Kempten (Allgäu) | €1.8k/mo |  | 31 Dec |
+| **Die Autobahn** | [Duales Studium Bauingenieurwesen-öffentliches Bauen (B. Eng.)(w/m/d) zum 01.10.2027-DHBW Mosbach](https://joinippo.com/listing/duales-studium-bauingenieurwesen-offentliches-bauen-b-eng-w-die-autobahn-007d14) | Freiburg | €1.8k/mo |  | 31 Dec |
+| **Indie Campers** | [Campervan Mechanical Apprenticeship](https://joinippo.com/listing/campervan-mechanical-apprenticeship-indie-campers-linkedin-054820) | Munich |  |  | 31 Dec |
+| **Hydro** | [Duales Studium Bauingenieurwesen mit Schwerpunkt Fassadentechnik (m/w/d)](https://joinippo.com/listing/duales-studium-bauingenieurwesen-mit-schwerpunkt-fassadentec-hydro-1d3a8d) | Lüdenscheid |  |  | 30 Dec |
+| **Schlösser GmbH & Co. KG** | [Duales Studium 2027: Elektrotechnik und Informationstechnik – Automation](https://joinippo.com/listing/duales-studium-2027-elektrotechnik-und-informationstechnik-a-schlosser-gmbh-and-co-kg-e35a11) | Mengen |  |  | 30 Dec |
 
 ### Accounting & finance
 
@@ -713,16 +716,16 @@ Open now on ippo: [53 dual study programmes](https://joinippo.com/de/fields/acco
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [12 dual study programmes](https://joinippo.com/de/fields/retail_fmcg_hospitality/degree_apprenticeship), [60 apprenticeships](https://joinippo.com/de/fields/retail_fmcg_hospitality/apprenticeship).
+Open now on ippo: [12 dual study programmes](https://joinippo.com/de/fields/retail_fmcg_hospitality/degree_apprenticeship), [57 apprenticeships](https://joinippo.com/de/fields/retail_fmcg_hospitality/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
 | **Vorreiter Hospitality** | [Duales Studium Vorreiter Hospitality (IST Hochschule) Bremen](https://joinippo.com/listing/duales-studium-vorreiter-hospitality-ist-hochschule-bremen-vorreiter-hospitality-d3db9d) | Bremen |  |  | 30 Dec |
-| **IHG** | [Ausbildung zum/r Hotelfachmann/frau (m/w/d)](https://joinippo.com/listing/ausbildung-zum-r-hotelfachmann-frau-m-w-d-ihg-fb3283) | Frankfurt |  | 20 Jan | 30 Dec |
-| **IHG** | [Ausbildung zum/r Koch/Köchin (m/w/d)](https://joinippo.com/listing/ausbildung-zum-r-koch-kochin-m-w-d-ihg-2e18b8) | Frankfurt | €1.1k/mo | 14 Jan | 30 Dec |
 | **b'mine hotels** | [Duales Studium im Bereich Hotelmanagement oder Tourismusmanagement (m/w/d)](https://joinippo.com/listing/duales-studium-im-bereich-hotelmanagement-oder-tourismusmana-b-mine-hotels-767718) | Düsseldorf |  |  | 30 Dec |
 | **DELTA-SPORT Handelskontor** | [Duales Studium Bachelor of Arts (m/w/d) Handelsmanagement/International Retail Management](https://joinippo.com/listing/duales-studium-bachelor-of-arts-m-w-d-handelsmanagement-inte-delta-sport-handelskontor-43f898) | Hamburg |  |  | 30 Dec |
 | **TUI** | [Ausbildung Tourismuskaufleute mit Schwerpunkt Reisevermittlung (m/w/d) in Bremerhaven](https://joinippo.com/listing/ausbildung-tourismuskaufleute-mit-schwerpunkt-reisevermittlu-tui-ba3c88) | Bremerhaven | €1.1k–€1.3k/mo | 31 Jul | 24 Dec |
+| **TUI** | [Ausbildung Tourismuskaufleute mit Schwerpunkt Reisevermittlung (m/w/d) in Petershagen](https://joinippo.com/listing/ausbildung-tourismuskaufleute-mit-schwerpunkt-reisevermittlu-tui-785d96) | Hannover | €1.1k–€1.3k/mo | 31 Jul | 24 Dec |
+| **Minor Hotels Europe & Americas** | [Ausbildung als Hotelfachmann/-frau (w/m/d) ab 09/2027 - NH Collection Berlin Mitte Friedrichstrasse](https://joinippo.com/listing/ausbildung-als-hotelfachmann-frau-w-m-d-ab-09-2027-nh-collec-minor-hotels-europe-and-ameri-483038) | Berlin |  |  | 24 Dec |
 
 ### Insurance & actuarial
 
@@ -735,16 +738,16 @@ Open now on ippo: [3 dual study programmes](https://joinippo.com/de/fields/insur
 
 ### Sales
 
-Open now on ippo: [11 dual study programmes](https://joinippo.com/de/fields/sales_business_development/degree_apprenticeship), [47 apprenticeships](https://joinippo.com/de/fields/sales_business_development/apprenticeship).
+Open now on ippo: [12 dual study programmes](https://joinippo.com/de/fields/sales_business_development/degree_apprenticeship), [47 apprenticeships](https://joinippo.com/de/fields/sales_business_development/apprenticeship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Broadpin** | [DACH Commercial Apprenticeship in Office Management](https://joinippo.com/listing/dach-commercial-apprenticeship-in-office-management-broadpin-1bbc69) | Ettlingen |  | 1 Jan |
 | **SIGNAL IDUNA** | [Ausbildung zum Kaufmann für Versicherungen und Finanzanlagen - Vertrieb (m/w/d) 1](https://joinippo.com/listing/ausbildung-zum-kaufmann-fur-versicherungen-und-finanzanlagen-signal-iduna-c22190) | Wiehl | €1.2k/mo | 30 Dec |
 | **SIGNAL IDUNA** | [Ausbildung zum Kaufmann für Versicherungen und Finanzanlagen - Vertrieb (m/w/d)](https://joinippo.com/listing/ausbildung-zum-kaufmann-fur-versicherungen-und-finanzanlagen-signal-iduna-326b24) | Nortorf | €1.2k/mo | 30 Dec |
 | **Vodafone** | [Duales Studium B.A. BWL, mit Schwerpunkt Business Sales in Stuttgart (2027)](https://joinippo.com/listing/duales-studium-b-a-bwl-mit-schwerpunkt-business-sales-in-stu-vodafone-d87e64) | Stuttgart | €1.3k/mo | 24 Dec |
 | **PreZero** | [Duales Studium BWL Dienstleistungsmanagement - Consulting & Sales 2027](https://joinippo.com/listing/duales-studium-bwl-dienstleistungsmanagement-consulting-and-prezero-506272) | Heilbronn | €1.7k/mo | 24 Dec |
 | **Bauerfeind** | [Duales Studium Handel, Vertrieb und internationales Management](https://joinippo.com/listing/duales-studium-handel-vertrieb-und-internationales-managemen-bauerfeind-3b593b) | Zeulenroda-Triebes |  | 24 Dec |
-| **G. Umbreit GmbH & Co. KG** | [Duales Studium BWL-Dienstleistungsmanagement / Media, Vertrieb und Kommunikation - Beginn Oktober 2027](https://joinippo.com/listing/duales-studium-bwl-dienstleistungsmanagement-media-vertrieb-g-umbreit-gmbh-and-co-kg-7ce454) | Bietigheim-Bissingen |  | 19 Dec |
 
 ### Creative arts & design
 
@@ -774,7 +777,7 @@ Open now on ippo: [3 dual study programmes](https://joinippo.com/de/fields/opera
 
 ### Data & AI
 
-Open now on ippo: [20 dual study programmes](https://joinippo.com/de/fields/data_analytics_ai/degree_apprenticeship).
+Open now on ippo: [19 dual study programmes](https://joinippo.com/de/fields/data_analytics_ai/degree_apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -860,13 +863,14 @@ Open now on ippo: [1 dual study programme](https://joinippo.com/de/fields/hr_rec
 
 ### Healthcare
 
-Open now on ippo: [3 dual study programmes](https://joinippo.com/de/fields/healthcare_nursing/degree_apprenticeship), [2 apprenticeships](https://joinippo.com/de/fields/healthcare_nursing/apprenticeship).
+Open now on ippo: [3 dual study programmes](https://joinippo.com/de/fields/healthcare_nursing/degree_apprenticeship), [3 apprenticeships](https://joinippo.com/de/fields/healthcare_nursing/apprenticeship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
 | **Vitamed Pro** | [B.A. Ernährungsberatung – Duales Studium bei Kieser München-Schwabing](https://joinippo.com/listing/b-a-ernahrungsberatung-duales-studium-bei-kieser-munchen-sch-vitamed-pro-434fcc) | Munich |  |  | 30 Dec |
 | **Universitätsklinikum Carl Gustav Carus Dresden** | [Ausbildung zum/zur Physiotherapeuten/Physiotherapeutin (m/w/d)](https://joinippo.com/listing/ausbildung-zum-zur-physiotherapeuten-physiotherapeutin-m-w-d-universitatsklinikum-carl-gus-11e970) | Dresden | €1.1k/mo | 28 Feb | 24 Dec |
 | **Sana Klinikum Lichtenberg** | [Ausbildung zum Physiotherapeuten (m/w/d) ab 01.08.2027](https://joinippo.com/listing/ausbildung-zum-physiotherapeuten-m-w-d-ab-01-08-2027-sana-klinikum-lichtenberg-18736b) | Bergen auf Rügen |  |  | 20 Dec |
+| **Sana Klinikum Lichtenberg** | [Ausbildung zum Physiotherapeuten / Ergotherapeuten (m/w/d)](https://joinippo.com/listing/ausbildung-zum-physiotherapeuten-ergotherapeuten-m-w-d-sana-klinikum-lichtenberg-b17753) | Berlin |  |  | 20 Dec |
 | **Kieser** | [BA-Student (m/w/d) Fitnessökonomie / Sportökonomie / Gesundheitsmanagement / Ernährungsberatung](https://joinippo.com/listing/ba-student-m-w-d-fitnessokonomie-sportokonomie-gesundheitsma-kieser-c9867e) | Bonn |  |  | 19 Dec |
 
 ### Pharma & biotech
@@ -905,68 +909,68 @@ Open now on ippo: [3 dual study programmes](https://joinippo.com/de/fields/psych
 
 ### Marketing & PR
 
-Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/marketing_advertising_pr/summer_internship), [507 internships](https://joinippo.com/de/fields/marketing_advertising_pr/internship), [3 placement years](https://joinippo.com/de/fields/marketing_advertising_pr/placement_year), [2 research internships](https://joinippo.com/de/fields/marketing_advertising_pr/research_internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Freiheit Media** | [Werkstudent Content Creation & Social Media (m/w/d)](https://joinippo.com/listing/werkstudent-content-creation-and-social-media-m-w-d-freiheit-media-a1c907) | Hamburg |  | 1 Jan |
-| **Medien Bayern** | [Praktikant:in (m/w/d) Social Media & Marketing](https://joinippo.com/listing/praktikant-in-m-w-d-social-media-and-marketing-medien-bayern-566fe1) | Ansbach |  | 1 Jan |
-| **Swissbit Germany AG** | [Working Student (m/f/d)](https://joinippo.com/listing/working-student-m-f-d-swissbit-germany-ag-bc10de) | Munich |  | 1 Jan |
-| **Jameda** | [Praktikum Marketing – Schwerpunkt Content & Performance Marketing (m/w/d)](https://joinippo.com/listing/praktikum-marketing-schwerpunkt-content-and-performance-mark-jameda-26732e) | Berlin |  | 31 Dec |
-| **Clera** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-clera-c54026) | Berlin | €24k–€26k/yr | 31 Dec |
-| **SOS Software Service** | [Praktikum B2B-Marketing / LinkedIn (m/w/d)](https://joinippo.com/listing/praktikum-b2b-marketing-linkedin-m-w-d-sos-software-service-69c6dc) | Augsburg |  | 30 Dec |
-
-### Software & IT
-
-Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/technology_software/summer_internship), [351 internships](https://joinippo.com/de/fields/technology_software/internship), [1 placement year](https://joinippo.com/de/fields/technology_software/placement_year), [10 research internships](https://joinippo.com/de/fields/technology_software/research_internship).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **cuisyn** | [Werkstudent IT (m/w/d) – bis zu 20 Std./Woche](https://joinippo.com/listing/werkstudent-it-m-w-d-bis-zu-20-std-woche-cuisyn-dfa1be) | Frankfurt |  |  | 1 Jan |
-| **IONOS** | [Werkstudent (w/m/d) Sales Operations Cloud](https://joinippo.com/listing/werkstudent-w-m-d-sales-operations-cloud-ionos-de-592d3c) | Karlsruhe |  |  | 31 Dec |
-| **Clera** | [Founders Associate Intern](https://joinippo.com/listing/founders-associate-intern-clera-b46f09) | Berlin |  | €29k/yr | 31 Dec |
-| **Clera** | [Working Student GTM](https://joinippo.com/listing/working-student-gtm-clera-8dfa7a) | Berlin | No visa sponsorship | €20/hr | 31 Dec |
-| **Quantum Systems** | [Working Student - Software Engineering (m/f/d)](https://joinippo.com/listing/working-student-software-engineering-m-f-d-quantum-systems-166ed9) | Gilching |  |  | 30 Dec |
-| **Quantum Systems** | [Working Student / Intern - Product Management, Air Domain (m/f/d)](https://joinippo.com/listing/working-student-intern-product-management-air-domain-m-f-d-quantum-systems-eec7c0) | Gilching |  |  | 30 Dec |
-
-### Sales
-
-Open now on ippo: [2 summer internships](https://joinippo.com/de/fields/sales_business_development/summer_internship), [324 internships](https://joinippo.com/de/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/de/fields/sales_business_development/placement_year).
+Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/marketing_advertising_pr/summer_internship), [504 internships](https://joinippo.com/de/fields/marketing_advertising_pr/internship), [3 placement years](https://joinippo.com/de/fields/marketing_advertising_pr/placement_year), [2 research internships](https://joinippo.com/de/fields/marketing_advertising_pr/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Usercentrics** | [Working Student, Brand and Communications](https://joinippo.com/listing/working-student-brand-and-communications-usercentrics-641e9d) | Munich | 1 Jan |
+| **Degura** | [Werkstudent / Working Student - Marketing (m/f/d)](https://joinippo.com/listing/werkstudent-working-student-marketing-m-f-d-degura-f51142) | Berlin | 1 Jan |
+| **INEOS Automotive** | [Internship - Marketing Europe (m/f/d)](https://joinippo.com/listing/internship-marketing-europe-m-f-d-ineos-automotive-8bc015) | Sindelfingen | 1 Jan |
+| **Kooku Recruiting** | [Social Media Content Creator (m/w/d) als Werkstudent oder in Teilzeit](https://joinippo.com/listing/social-media-content-creator-m-w-d-als-werkstudent-oder-in-t-kooku-recruiting-b74985) | Mitte | 1 Jan |
+| **Ewigbyte** | [Working Student, Communications, Marketing and Sales (f/m/d)](https://joinippo.com/listing/working-student-communications-marketing-and-sales-f-m-d-ewigbyte-d2c332) | Munich | 1 Jan |
+| **Thorlabs** | [Werkstudent/in (m/w/d) Marketing](https://joinippo.com/listing/werkstudent-in-m-w-d-marketing-thorlabs-a2fd89) | Bergkirchen | 1 Jan |
+
+### Software & IT
+
+Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/technology_software/summer_internship), [358 internships](https://joinippo.com/de/fields/technology_software/internship), [2 placement years](https://joinippo.com/de/fields/technology_software/placement_year), [10 research internships](https://joinippo.com/de/fields/technology_software/research_internship).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **E.ON** | [Werkstudent KI-Unterstützung Domain Plan (m/w/d)](https://joinippo.com/listing/werkstudent-ki-unterstutzung-domain-plan-m-w-d-e-on-0b7163) | Essen |  | 14 Jan | 2 Jan |
+| **Titanom Group** | [Werkstudent Software Testing (all genders)](https://joinippo.com/listing/werkstudent-software-testing-all-genders-titanom-group-639b65) | Germering | €17.50–€22.50/hr |  | 1 Jan |
+| **Titanom Group** | [Werkstudent Software Engineering (all genders)](https://joinippo.com/listing/werkstudent-software-engineering-all-genders-titanom-group-f1a076) | Germering | €17.50–€22.50/hr |  | 1 Jan |
+| **John Paul** | [Student Placement Germany](https://joinippo.com/listing/student-placement-germany-john-paul-d54b10) | Frankfurt |  |  | 1 Jan |
+| **Broadpin** | [DACH Working Student Web Application Development](https://joinippo.com/listing/dach-working-student-web-application-development-broadpin-5b8924) | Ettlingen |  |  | 1 Jan |
+| **Broadpin** | [DACH Working Student Product Management](https://joinippo.com/listing/dach-working-student-product-management-broadpin-1ab8c6) | Ettlingen |  |  | 1 Jan |
+
+### Sales
+
+Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/sales_business_development/summer_internship), [328 internships](https://joinippo.com/de/fields/sales_business_development/internship), [1 placement year](https://joinippo.com/de/fields/sales_business_development/placement_year).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **The Social Hub** | [Summer Sales Intern](https://joinippo.com/listing/summer-sales-intern-the-social-hub-533bed) | Berlin | 2 Jan |
+| **BeamNG** | [Business Development Intern (Remote/Onsite)](https://joinippo.com/listing/business-development-intern-remote-onsite-beamng-b7a417) | Bremen | 1 Jan |
+| **INEOS Automotive** | [Internship - Sales Europe (m/f/d)](https://joinippo.com/listing/internship-sales-europe-m-f-d-ineos-automotive-56ef74) | Sindelfingen | 1 Jan |
+| **Envalior** | [Working Student Marketing & Sales (m/w/d)](https://joinippo.com/listing/working-student-marketing-and-sales-m-w-d-envalior-c62493) | Dormagen | 1 Jan |
 | **idealo internet** | [Werkstudent Technical Account Management (m\|w\|d)](https://joinippo.com/listing/werkstudent-technical-account-management-m-w-d-idealo-internet-f32888) | Berlin | 1 Jan |
 | **YouLend** | [FinTech Internship Sales (SDR) – German speaking (m/w/d)](https://joinippo.com/listing/fintech-internship-sales-sdr-german-speaking-m-w-d-youlend-b71156) | Berlin | 30 Dec |
-| **Starkstrom-Gerätebau** | [Praktikant Vertrieb (m/w/d)](https://joinippo.com/listing/praktikant-vertrieb-m-w-d-starkstrom-geratebau-bc81b4) | Regensburg | 30 Dec |
-| **Skovik** | [Werkstudent Vertrieb und Marketing](https://joinippo.com/listing/werkstudent-vertrieb-und-marketing-skovik-b9de9a) | Frankfurt | 30 Dec |
-| **Quantum Systems** | [Working Student - Sales Operations (m/f/d)](https://joinippo.com/listing/working-student-sales-operations-m-f-d-quantum-systems-a4a9e0) | Gilching | 30 Dec |
-| **Nomios** | [Werkstudent Business Development (m/w/d)](https://joinippo.com/listing/werkstudent-business-development-m-w-d-nomios-8c7f66) | Frankfurt | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [266 internships](https://joinippo.com/de/fields/accounting_finance/internship), [1 placement year](https://joinippo.com/de/fields/accounting_finance/placement_year), [4 research internships](https://joinippo.com/de/fields/accounting_finance/research_internship).
+Open now on ippo: [268 internships](https://joinippo.com/de/fields/accounting_finance/internship), [1 placement year](https://joinippo.com/de/fields/accounting_finance/placement_year), [4 research internships](https://joinippo.com/de/fields/accounting_finance/research_internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Dr. Kleeberg & Partner GmbH Wirtschaftsprüfungsgesellschaft- Steuerberatungsgesellschaft** | [Werkstudent (m/w/d) Steuerberatung](https://joinippo.com/listing/werkstudent-m-w-d-steuerberatung-dr-kleeberg-and-partner-gmbh-wirtschaftsprufungsgesellsch-f8c10b) | Munich |  | 1 Jan |
-| **EY** | [Praktikant Wirtschaftsprüfung (w/m/d)](https://joinippo.com/listing/praktikant-wirtschaftsprufung-w-m-d-ey-df62d8) | Essen | 9 Aug | 31 Dec |
 | **EY** | [EY-Parthenon Praktikant Corporate Real Estate, ESG (w/m/d)](https://joinippo.com/listing/ey-parthenon-praktikant-corporate-real-estate-esg-w-m-d-ey-065b6d) | Eschborn, Frankfurt | 29 Dec | 31 Dec |
 | **Rocket Factory Augsburg** | [Praktikant:in (m/w/d) Bereich Accounting](https://joinippo.com/listing/praktikant-in-m-w-d-bereich-accounting-rocket-factory-augsburg-c2aae6) | Augsburg |  | 31 Dec |
 | **YouLend** | [Working Student - Financial Services (m/f/d)](https://joinippo.com/listing/working-student-financial-services-m-f-d-youlend-cfdef9) | Berlin |  | 30 Dec |
 | **steuerberaten.de** | [Werkstudent (gn) im juristischen Bereich – Schwerpunkt Steuerrecht](https://joinippo.com/listing/werkstudent-gn-im-juristischen-bereich-schwerpunkt-steuerrec-steuerberaten-de-91a01b) | Halle |  | 30 Dec |
+| **Die Autobahn** | [Werkstudent/in Finanzen und Controlling (w/m/d)](https://joinippo.com/listing/werkstudent-in-finanzen-und-controlling-w-m-d-die-autobahn-9cb6cf) | Stuttgart |  | 30 Dec |
 
 ### Operations & supply chain
 
-Open now on ippo: [1 summer internship](https://joinippo.com/de/fields/operations_supply_chain/summer_internship), [257 internships](https://joinippo.com/de/fields/operations_supply_chain/internship), [1 research internship](https://joinippo.com/de/fields/operations_supply_chain/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/de/fields/operations_supply_chain/summer_internship), [261 internships](https://joinippo.com/de/fields/operations_supply_chain/internship), [1 research internship](https://joinippo.com/de/fields/operations_supply_chain/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **social sweethearts** | [Working Student - Operations (m/f/d)](https://joinippo.com/listing/working-student-operations-m-f-d-social-sweethearts-c08d60) | Cologne |  | 1 Jan |
+| **Ewigbyte** | [Working Student Founder’s Associate \| Finance & Operations (f/m/d)](https://joinippo.com/listing/working-student-founder-s-associate-finance-and-operations-f-ewigbyte-ed2fdb) | Munich |  | 1 Jan |
+| **Ackerherz** | [Werkstudent:in Supply Chain & Logistics Operations (m/w/d)](https://joinippo.com/listing/werkstudent-in-supply-chain-and-logistics-operations-m-w-d-ackerherz-42812c) | Mitte | €15/hr | 1 Jan |
 | **DigitalService GmbH des Bundes** | [Working Student Procurement (all genders)](https://joinippo.com/listing/working-student-procurement-all-genders-digitalservice-gmbh-des-bundes-1a1035) | Berlin | €15–€18/hr | 1 Jan |
 | **Provinzial** | [Werkstudent Business Analyst - Voice- & Chatbot sowie KI-Anwendungen (all genders)](https://joinippo.com/listing/werkstudent-business-analyst-voice-and-chatbot-sowie-ki-anwe-provinzial-998357) | Düsseldorf |  | 30 Dec |
 | **Texas Instruments** | [Working Student (m/f/d) – Customer Operations Support Automotive](https://joinippo.com/listing/working-student-m-f-d-customer-operations-support-automotive-texas-instruments-653431) | Garching |  | 30 Dec |
-| **One Mobility** | [Working Student (m/f/d) Catena-X Project Management & Implementation](https://joinippo.com/listing/working-student-m-f-d-catena-x-project-management-and-implem-one-mobility-9ccf74) | Reutlingen |  | 30 Dec |
-| **Upway** | [Operations Internship/Praktikum](https://joinippo.com/listing/operations-internship-praktikum-hannover-upway-2ecef0) | Hannover |  | 30 Dec |
-| **Upway** | [Operations Management Internship (Mandatory)](https://joinippo.com/listing/operations-management-internship-mandatory-upway-077f46) | Düsseldorf | €1k/mo | 30 Dec |
 
 ### Data & AI
 
@@ -974,38 +978,38 @@ Open now on ippo: [4 summer internships](https://joinippo.com/de/fields/data_ana
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Broadpin** | [DACH Working Student AI Engineer](https://joinippo.com/listing/dach-working-student-ai-engineer-broadpin-dcfb6f) | Ettlingen | 1 Jan |
 | **fruitcore robotics** | [Pflichtpraktikum / Werkstudent / Abschlussarbeit (m/w/d) – AI Growth & Marketing Automation](https://joinippo.com/listing/pflichtpraktikum-werkstudent-abschlussarbeit-m-w-d-ai-growth-fruitcore-robotics-f85458) | Konstanz | 1 Jan |
 | **Quantum Systems** | [Intern - Machine Learning 12 months (m/f/d)](https://joinippo.com/listing/intern-machine-learning-12-months-m-f-d-quantum-systems-5c9139) | Gilching | 30 Dec |
 | **svrn\_alpha** | [Working Student Software Engineer AI Products (m/w/d)](https://joinippo.com/listing/working-student-software-engineer-ai-products-m-w-d-svrn-alpha-262b07) | Hamburg | 30 Dec |
 | **Leadvise Reply** | [Werkstudent (m/w/d) Artificial Intelligence](https://joinippo.com/listing/werkstudent-m-w-d-artificial-intelligence-leadvise-reply-1dc637) | Frankfurt | 30 Dec |
 | **BMW Group** | [Praktikant xLAB Enabling AI Befähigung und Lernen der Zukunft (w/m/x)](https://joinippo.com/listing/praktikant-xlab-enabling-ai-befahigung-und-lernen-der-zukunf-bmw-group-c8e9d0) | Munich | 30 Dec |
-| **BMW Group** | [Intern Quantum Computing, AI Agents and Circuit Design (f/m/x)](https://joinippo.com/listing/intern-quantum-computing-ai-agents-and-circuit-design-f-m-x-bmw-group-dfcc96) | Munich | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/consulting_strategy/summer_internship), [190 internships](https://joinippo.com/de/fields/consulting_strategy/internship).
+Open now on ippo: [3 summer internships](https://joinippo.com/de/fields/consulting_strategy/summer_internship), [195 internships](https://joinippo.com/de/fields/consulting_strategy/internship), [1 placement year](https://joinippo.com/de/fields/consulting_strategy/placement_year).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Broadpin** | [DACH Thesis Placement: Agile Business-Process-Related Requirements Management](https://joinippo.com/listing/dach-thesis-placement-agile-business-process-related-require-broadpin-24a63b) | Ettlingen | 1 Jan |
+| **Broadpin** | [DACH Mandatory Internship](https://joinippo.com/listing/dach-mandatory-internship-broadpin-69208a) | Ettlingen | 1 Jan |
 | **RCKT** | [Pflichtpraktikum Consultancy / Public Sector (m/w/d)](https://joinippo.com/listing/pflichtpraktikum-consultancy-public-sector-m-w-d-rckt-47de71) | Berlin | 30 Dec |
 | **Northwave Cyber Security** | [Werkstudent:in Business Consultancy](https://joinippo.com/listing/werkstudent-in-business-consultancy-northwave-cyber-security-7dfda7) | Leipzig | 30 Dec |
 | **Kevin Kehr** | [Studentisches Praktikum Finanzberatung & Vertrieb](https://joinippo.com/listing/studentisches-praktikum-finanzberatung-and-vertrieb-kevin-kehr-57c83f) | Hamburg | 30 Dec |
 | **Kevin Kehr** | [Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)](https://joinippo.com/listing/werkstudent-m-w-d-finance-and-beratung-unternehmerisch-leist-kevin-kehr-2f3408) | Hamburg, Berlin +15 more | 30 Dec |
-| **Merantix Fund Management** | [Visiting Analyst (March 2027 and onwards)](https://joinippo.com/listing/visiting-analyst-march-2027-and-onwards-merantix-fund-management-99eb7d) | Berlin | 30 Dec |
-| **BearingPoint Germany** | [Praktikant / Werkstudent Digitalisierung und Innovation Public Services (m/w/d)](https://joinippo.com/listing/praktikant-werkstudent-digitalisierung-und-innovation-public-bearingpoint-germany-a474c0) | Leipzig, Berlin +6 more | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [191 internships](https://joinippo.com/de/fields/hr_recruitment/internship), [1 research internship](https://joinippo.com/de/fields/hr_recruitment/research_internship).
+Open now on ippo: [193 internships](https://joinippo.com/de/fields/hr_recruitment/internship), [1 research internship](https://joinippo.com/de/fields/hr_recruitment/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Envalior** | [Werkstudent - HR Services & Operations (m/w/d)](https://joinippo.com/listing/werkstudent-hr-services-and-operations-m-w-d-envalior-7ae2eb) | Dormagen | 1 Jan |
+| **Broadpin** | [DACH Working Student HR](https://joinippo.com/listing/dach-working-student-hr-broadpin-b70481) | Ettlingen | 1 Jan |
+| **Guess Europe Sagl** | [Praktikant:in Human Resources (w/m/d)](https://joinippo.com/listing/praktikant-in-human-resources-w-m-d-guess-europe-sagl-0612ac) | Düsseldorf | 1 Jan |
 | **Van der Valk Deutschland** | [Werkstudent Recruiting & Employer Branding - (m/w/d)](https://joinippo.com/listing/werkstudent-recruiting-and-employer-branding-m-w-d-van-der-valk-deutschland-366a32) | Moers | 1 Jan |
 | **Die Autobahn** | [Werkstudent (w/m/d) Recruiting und Personalbetreuung](https://joinippo.com/listing/werkstudent-w-m-d-recruiting-und-personalbetreuung-die-autobahn-9cd11b) | Hennigsdorf | 30 Dec |
 | **OD Solutions** | [Werkstudent HR Personalmanagement (m/w/d)](https://joinippo.com/listing/werkstudent-hr-personalmanagement-m-w-d-od-solutions-76c0f6) | Hamburg | 30 Dec |
-| **Van der Valk Deutschland** | [Praktikum im Personalwesen/ HR - (m/w/d)](https://joinippo.com/listing/praktikum-im-personalwesen-hr-m-w-d-van-der-valk-deutschland-45ef73) | Moers | 30 Dec |
-| **Strautmann Hydraulik** | [Werkstudent Recruiting & Bewerbermanagement (m/w/d)](https://joinippo.com/listing/werkstudent-recruiting-and-bewerbermanagement-m-w-d-strautmann-hydraulik-ff1027) | Melle | 30 Dec |
-| **BMW Group** | [Praktikant Personalmanagement HR Bereichssteuerung und Leadership Experience (w/m/x)](https://joinippo.com/listing/praktikant-personalmanagement-hr-bereichssteuerung-und-leade-bmw-group-8f906e) | Munich | 30 Dec |
 
 ### Engineering
 
@@ -1048,7 +1052,7 @@ Open now on ippo: [1 summer internship](https://joinippo.com/de/fields/creative_
 
 ### Media & journalism
 
-Open now on ippo: [89 internships](https://joinippo.com/de/fields/media_journalism_publishing/internship), [1 research internship](https://joinippo.com/de/fields/media_journalism_publishing/research_internship).
+Open now on ippo: [77 internships](https://joinippo.com/de/fields/media_journalism_publishing/internship), [1 research internship](https://joinippo.com/de/fields/media_journalism_publishing/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -1061,29 +1065,29 @@ Open now on ippo: [89 internships](https://joinippo.com/de/fields/media_journali
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [1 summer internship](https://joinippo.com/de/fields/retail_fmcg_hospitality/summer_internship), [69 internships](https://joinippo.com/de/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/de/fields/retail_fmcg_hospitality/summer_internship), [70 internships](https://joinippo.com/de/fields/retail_fmcg_hospitality/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **The Social Hub** | [Meeting and Events Intern](https://joinippo.com/listing/meeting-and-events-intern-the-social-hub-784618) | Berlin |  | 2 Jan |
 | **Gusti Leder** | [Verkäuferin (m/w/d) - Werkstudent](https://joinippo.com/listing/verkauferin-m-w-d-werkstudent-gusti-leder-28ad0d) | Passau |  | 1 Jan |
 | **YAYA** | [YAYA Köln Werkstudent (m/w/d)](https://joinippo.com/listing/yaya-koln-werkstudent-m-w-d-yaya-db6abb) | Cologne |  | 30 Dec |
 | **YAYA** | [YAYA Heidelberg Werkstudent (m/w/d)](https://joinippo.com/listing/yaya-heidelberg-werkstudent-m-w-d-yaya-44c3e9) | Mainz, Heidelberg |  | 30 Dec |
 | **Lidl** | [Praktikum Store Innovation & Customer Experience](https://joinippo.com/listing/praktikum-store-innovation-and-customer-experience-lidl-c51b16) | Neckarsulm | €1.3k/mo | 30 Dec |
 | **BMW Group** | [Praktikant Retail Enabling and Fulfillment (w/m/x)](https://joinippo.com/listing/praktikant-retail-enabling-and-fulfillment-w-m-x-bmw-group-886681) | Munich |  | 30 Dec |
-| **BMW Group** | [Praktikum Events & Kommunikation BMW Oberklasse (w/m/x)](https://joinippo.com/listing/praktikum-events-and-kommunikation-bmw-oberklasse-w-m-x-bmw-group-953e86) | Munich |  | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [43 internships](https://joinippo.com/de/fields/science_research/internship), [1 placement year](https://joinippo.com/de/fields/science_research/placement_year), [25 research internships](https://joinippo.com/de/fields/science_research/research_internship).
+Open now on ippo: [43 internships](https://joinippo.com/de/fields/science_research/internship), [1 placement year](https://joinippo.com/de/fields/science_research/placement_year), [23 research internships](https://joinippo.com/de/fields/science_research/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **NeuVerge-Tron** | [Testing Intern (m/f/d)](https://joinippo.com/listing/testing-intern-m-f-d-neuverge-tron-7eec9e) | Munich | 2 Jan |
 | **BMW Group** | [Intern Automatic Research Agents in Vehicle Development (f/m/x)](https://joinippo.com/listing/intern-automatic-research-agents-in-vehicle-development-f-m-bmw-group-5463db) | Munich | 30 Dec |
 | **joimax** | [Praktikant (m/w/d) im Bereich Research & Development](https://joinippo.com/listing/praktikant-m-w-d-im-bereich-research-and-development-joimax-4caf18) | Karlsruhe | 30 Dec |
 | **Pisacane Information Services** | [Working Student (f/m/d)](https://joinippo.com/listing/working-student-f-m-d-pisacane-information-services-8e0b01) | Cologne | 30 Dec |
 | **Institute of Molecular Biologgy** | [NexTPro – NextGen Training Programme - IMB Research Placements for Bachelor & Master students (m/f/d)](https://joinippo.com/listing/nextpro-nextgen-training-programme-imb-research-placements-f-institute-of-molecular-biolog-cbfcc0) | Mainz | 30 Dec |
 | **FormMed HealthCare** | [Werkstudent Research & Development (m/w/d)](https://joinippo.com/listing/werkstudent-research-and-development-m-w-d-formmed-healthcare-e9bb17) | Frankfurt | 30 Dec |
-| **Huawei Research Center Germany** | [Intern - Optics Research](https://joinippo.com/listing/intern-optics-research-huawei-research-center-germany-2fce96) | Jena | 28 Dec |
 
 ### Law
 

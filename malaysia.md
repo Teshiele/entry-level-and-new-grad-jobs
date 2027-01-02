@@ -1,25 +1,27 @@
 # Graduate and entry-level jobs in Malaysia 2027, in most fields
 
-**1,368 jobs for the first few years of a career are open in Malaysia on [ippo](https://joinippo.com/my)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,687 jobs for the first few years of a career are open in Malaysia on [ippo](https://joinippo.com/my)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
 ## Good to know
 
 - [New graduate jobs and internships in Malaysia: last 14 days](https://joinippo.com/my/just-opened)
-- [Jobs by degree in Malaysia](https://joinippo.com/my/degrees): 694 of the 1,364 first jobs and internships open in Malaysia on ippo name the degree they want. Named most often: business (287), finance (125), computer science (123), engineering (120), accounting (119).
-- [Remote entry-level jobs in Malaysia](https://joinippo.com/my/remote-jobs): 44 remote jobs for the first years of a career are open in Malaysia on ippo, at 32 employers. 5 are for students and graduates, and 39 are for people with 1 to 5 years of experience. 4 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 10% are hybrid.
-- [Which companies in Malaysia are hiring fresh graduates?](https://joinippo.com/my/companies-hiring-fresh-graduates): 41 employers with jobs open now in Malaysia say in the ad that fresh graduates can apply. They include Deloitte, Citi, Reolink, CIMB, Emerson, Allianz, Ichor, onsemi, VAT Group, Always Marketing Malaysia, Mintel, Texas Instruments, aCommerce, allnex. Most of these jobs are in operations and supply chain, accounting and finance, sales and software and IT. Of the 69 ads for first jobs that ippo has read to the end, 45 say so. 17 of the 827 ads for 1 to 5 years of experience say it too.
-- [Can foreigners get a job in Malaysia?](https://joinippo.com/my/jobs-for-foreigners): Yes, if the job pays enough for a work pass. Since 1 June 2026 that is at least RM5,000 a month. 1,368 jobs are open in Malaysia now. 173 ask for Malay or Mandarin, and 23 are only for Malaysian citizens. 983 say neither, and 189 ads were too long to be read to the end. Hiring now without asking for Malay or Mandarin: Deloitte, EY, HSBC, Amazon, Standard Chartered, Siemens, Stripe, Deutsche Bank.
+- [Jobs by degree in Malaysia](https://joinippo.com/my/degrees): 831 of the 1,683 first jobs and internships open in Malaysia on ippo name the degree they want. Named most often: business (352), finance (160), computer science (149), accounting (146), engineering (141).
+- [Remote entry-level jobs in Malaysia](https://joinippo.com/my/remote-jobs): 99 remote jobs for the first years of a career are open in Malaysia on ippo, at 61 employers. 6 are for students and graduates, and 93 are for people with 1 to 5 years of experience. 8 of those ask for one year at most. That is 6% of all first jobs and internships there, and another 9% are hybrid.
+- [Which companies in Malaysia are hiring fresh graduates?](https://joinippo.com/my/companies-hiring-fresh-graduates): 52 employers with jobs open now in Malaysia say in the ad that fresh graduates can apply. They include Deloitte, Citi, Reolink, CIMB, Fuku, Emerson, Allianz, EPOS, Ichor, onsemi, Texas Instruments, VAT Group, Always Marketing Malaysia, LUXASIA. Most of these jobs are in accounting and finance, operations and supply chain, sales and software and IT. Of the 85 ads for first jobs that ippo has read to the end, 57 say so. 23 of the 1,029 ads for 1 to 5 years of experience say it too.
+- [Can foreigners get a job in Malaysia?](https://joinippo.com/my/jobs-for-foreigners): Yes, if the job pays enough for a work pass. Since 1 June 2026 that is at least RM5,000 a month. 1,687 jobs are open in Malaysia now. 242 ask for Malay or Mandarin, and 32 are only for Malaysian citizens. 1,193 say neither, and 220 ads were too long to be read to the end. Hiring now without asking for Malay or Mandarin: Deloitte, EY, HSBC, Amazon, Standard Chartered, Siemens, Stripe, Deutsche Bank.
 
 ## Graduate and entry-level jobs
 
 ### Operations & supply chain
 
-Open now on ippo: [18 entry-level jobs](https://joinippo.com/my/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/my/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [21 entry-level jobs](https://joinippo.com/my/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/my/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Pay | Closes | Added |
 |---|---|---|---|---|---|---|
+| **Fuku** | [Operations Coordinator Fintech](https://joinippo.com/listing/operations-coordinator-fintech-fuku-7c1c3b) | Kuala Lumpur | Asks for Chinese |  |  | 1 Jan |
+| **BID Operations** | [Junior Client Promotion Operations Officer](https://joinippo.com/listing/junior-client-promotion-operations-officer-bid-operations-81d870) | Kuala Lumpur | Asks for Chinese |  |  | 1 Jan |
 | **Deloitte** | [T&L: Associate/Specialist, AP Operations (Mandarin Speaker) \| 12-Month Contract](https://joinippo.com/listing/t-and-l-associate-specialist-ap-operations-mandarin-speaker-deloitte-bf46c1) | Penang | Asks for Mandarin |  |  | 30 Dec |
 | **Citi** | [KYC Operations Analyst](https://joinippo.com/listing/kyc-operations-analyst-citi-74ab68) | Kuala Lumpur |  |  |  | 30 Dec |
 | **Citi** | [Fraud Operations Analyst (Mandarin and Cantonese proficient)](https://joinippo.com/listing/fraud-operations-analyst-mandarin-and-cantonese-proficient-citi-39130d) | Kuala Lumpur | Asks for Chinese |  |  | 30 Dec |
@@ -30,33 +32,16 @@ Open now on ippo: [18 entry-level jobs](https://joinippo.com/my/fields/operation
 | **BTSE** | [\[Web3\] Junior Operations Support Associate (Mandarin-speaking)](https://joinippo.com/listing/web3-junior-operations-support-associate-mandarin-speaking-btse-aff1fc) | Malaysia-wide or remote | Asks for Mandarin |  |  | 28 Dec |
 | **Tarro** | [Client Operations Specialist (Fresh Graduates) \| Bilingual English & Mandarin](https://joinippo.com/listing/client-operations-specialist-fresh-graduates-bilingual-engli-tarro-0e18e3) | Kuala Lumpur | Asks for Mandarin | RM7k/mo |  | 28 Dec |
 | **Deloitte** | [DRSC GFS Analyst, Process to Pay](https://joinippo.com/listing/drsc-gfs-analyst-process-to-pay-deloitte-243f1b) | Kuala Lumpur |  |  |  | 24 Dec |
-| **Johnsonville** | [Health & Safety Executive (Gourmessa)](https://joinippo.com/listing/health-and-safety-executive-gourmessa-johnsonville-51dd29) | Kuala Lumpur and Selangor |  |  | 4 Feb | 24 Dec |
-| **AT&S** | [Junior Engineer Operations - Fresh Graduate](https://joinippo.com/listing/junior-engineer-operations-fresh-graduate-at-and-s-531c9f) | Kulim |  |  |  | 24 Dec |
-
-### Software & IT
-
-Open now on ippo: [14 entry-level jobs](https://joinippo.com/my/fields/technology_software/entry_level).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Xtremax** | [Cloud Engineer](https://joinippo.com/listing/cloud-engineer-xtremax-pte-f488cd) | Kuala Lumpur |  |  | 31 Dec |
-| **Larian Studios** | [Junior Tools Programmer](https://joinippo.com/listing/junior-tools-programmer-larian-studios-43dc16) | Kuala Lumpur |  |  | 29 Dec |
-| **Larian Studios** | [Junior Gameplay Programmer](https://joinippo.com/listing/junior-gameplay-programmer-larian-studios-50057a) | Kuala Lumpur |  |  | 29 Dec |
-| **Emerson** | [Technical Support Representative (Mandarin/Japanese/Korean Speaking)](https://joinippo.com/listing/technical-support-representative-mandarin-japanese-korean-sp-emerson-04f3a0) | Bayan Lepas | Asks for Mandarin |  | 24 Dec |
-| **Reolink** | [Technical Support Representative（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/technical-support-representative-entry-level-fresh-graduates-reolink-27d4c3) | Kuala Lumpur, Bangsar |  | RM4k–RM6k/mo | 24 Dec |
-| **AvePoint** | [Junior Software Quality Engineer](https://joinippo.com/listing/junior-software-quality-engineer-avepoint-b1ccbb) | Kuala Lumpur |  |  | 24 Dec |
-| **Wesco** | [Technician - Data Center](https://joinippo.com/listing/technician-data-center-wesco-718320) | Johor Bahru |  |  | 21 Dec |
-| **Oracle** | [Data Centre Technician - Trainee Program](https://joinippo.com/listing/data-centre-technician-trainee-program-malaysia-oracle-d58dde) | Malaysia-wide or remote | No visa sponsorship |  | 21 Dec |
-| **Oracle** | [Data Centre Technician - Trainee Program (Cyberjaya)](https://joinippo.com/listing/data-centre-technician-trainee-program-cyberjaya-oracle-933e99) | Malaysia-wide or remote | No visa sponsorship |  | 21 Dec |
-| **SimplifyNext** | [Technology Analyst](https://joinippo.com/listing/technology-analyst-simplifynext-99da15) | Kuala Lumpur | Malaysian citizens only |  | 21 Dec |
-| **Reolink** | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://joinippo.com/listing/e-commerce-specialist-europe-market-entry-level-fresh-gradua-reolink-88c6a6) | Kuala Lumpur, Bangsar |  |  | 21 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [13 entry-level jobs](https://joinippo.com/my/fields/accounting_finance/entry_level).
+Open now on ippo: [17 entry-level jobs](https://joinippo.com/my/fields/accounting_finance/entry_level).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Fuku** | [Service Technician/ Service Engineer](https://joinippo.com/listing/service-technician-service-engineer-fuku-56539b) | Johor Bahru |  |  | 1 Jan |
+| **Fuku** | [Accounting Executive / Junior Accounting Executive](https://joinippo.com/listing/accounting-executive-junior-accounting-executive-fuku-8dc556) | Johor Bahru | Asks for Mandarin |  | 1 Jan |
+| **Volga Partners** | [Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst \| T2](https://joinippo.com/listing/finance-and-insurance-sme-financial-advisor-managers-and-inv-volga-partners-b5bb82) | Malaysia-wide or remote |  |  | 1 Jan |
 | **Always Marketing Malaysia** | [Account Receivable Support - AR](https://joinippo.com/listing/account-receivable-support-ar-always-marketing-malaysia-sdn-bhd-aa2e51) | Kuala Lumpur |  |  | 31 Dec |
 | **Always Marketing Malaysia** | [Account Receivable Specialist](https://joinippo.com/listing/account-receivable-specialist-always-marketing-malaysia-sdn-bhd-bc21b1) | Kuala Lumpur |  |  | 31 Dec |
 | **Deloitte** | [T&L: Associate, Business Tax (Johor Office)](https://joinippo.com/listing/t-and-l-associate-business-tax-johor-office-deloitte-f2de88) | Johor Bahru | Asks for Malay |  | 30 Dec |
@@ -66,35 +51,80 @@ Open now on ippo: [13 entry-level jobs](https://joinippo.com/my/fields/accountin
 | **Emerson** | [GL Accountant](https://joinippo.com/listing/gl-accountant-emerson-99af37) | Bayan Lepas |  |  | 24 Dec |
 | **Masimo** | [Accountant](https://joinippo.com/listing/accountant-masimo-a67ed0) | Johor Bahru |  | 31 Mar | 24 Dec |
 | **Reolink** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-reolink-735d97) | Bangsar |  |  | 21 Dec |
-| **Reolink** | [Associate Accountant (Entry-Level / Fresh Graduates)](https://joinippo.com/listing/associate-accountant-entry-level-fresh-graduates-reolink-f6c8a0) | Bangsar |  |  | 21 Dec |
+
+### Software & IT
+
+Open now on ippo: [15 entry-level jobs](https://joinippo.com/my/fields/technology_software/entry_level).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Trade Nation** | [Junior QA Engineer](https://joinippo.com/listing/junior-qa-engineer-trade-nation-619048) | Kuala Lumpur |  |  | 1 Jan |
+| **Xtremax** | [Cloud Engineer](https://joinippo.com/listing/cloud-engineer-xtremax-pte-f488cd) | Kuala Lumpur |  |  | 31 Dec |
+| **Larian Studios** | [Junior Tools Programmer](https://joinippo.com/listing/junior-tools-programmer-larian-studios-43dc16) | Kuala Lumpur |  |  | 29 Dec |
+| **Larian Studios** | [Junior Gameplay Programmer](https://joinippo.com/listing/junior-gameplay-programmer-larian-studios-50057a) | Kuala Lumpur |  |  | 29 Dec |
+| **Emerson** | [Technical Support Representative (Mandarin/Japanese/Korean Speaking)](https://joinippo.com/listing/technical-support-representative-mandarin-japanese-korean-sp-emerson-04f3a0) | Bayan Lepas | Asks for Mandarin |  | 24 Dec |
+| **Reolink** | [Technical Support Representative（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/technical-support-representative-entry-level-fresh-graduates-reolink-27d4c3) | Kuala Lumpur |  | RM4k–RM6k/mo | 24 Dec |
+| **AvePoint** | [Junior Software Quality Engineer](https://joinippo.com/listing/junior-software-quality-engineer-avepoint-b1ccbb) | Kuala Lumpur |  |  | 24 Dec |
+| **Wesco** | [Technician - Data Center](https://joinippo.com/listing/technician-data-center-wesco-718320) | Johor Bahru |  |  | 21 Dec |
+| **Oracle** | [Data Centre Technician - Trainee Program](https://joinippo.com/listing/data-centre-technician-trainee-program-malaysia-oracle-d58dde) | Malaysia-wide or remote | No visa sponsorship |  | 21 Dec |
+| **Oracle** | [Data Centre Technician - Trainee Program (Cyberjaya)](https://joinippo.com/listing/data-centre-technician-trainee-program-cyberjaya-oracle-933e99) | Malaysia-wide or remote | No visa sponsorship |  | 21 Dec |
+| **SimplifyNext** | [Technology Analyst](https://joinippo.com/listing/technology-analyst-simplifynext-99da15) | Kuala Lumpur | Malaysian citizens only |  | 21 Dec |
+| **Reolink** | [E-Commerce Specialist (Europe Market) （Entry-Level / Fresh Graduates）](https://joinippo.com/listing/e-commerce-specialist-europe-market-entry-level-fresh-gradua-reolink-88c6a6) | Kuala Lumpur |  |  | 21 Dec |
 
 ### Engineering
 
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/my/fields/engineering/entry_level).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Texas Instruments** | [Junior Equipment Technician - Die Attach/Die Bond](https://joinippo.com/listing/junior-equipment-technician-die-attach-die-bond-texas-instruments-ea1ee9) | Kuala Lumpur |  | 30 Dec |
-| **ams OSRAM** | [Junior Technician, Process Engineering (Metallization)](https://joinippo.com/listing/junior-technician-process-engineering-metallization-ams-osram-ed07ed) | Kulim | Asks for Malay | 24 Dec |
-| **Celestica** | [Management Trainee - Associate Engineer, Test Manufacturing 1 2](https://joinippo.com/listing/management-trainee-associate-engineer-test-manufacturing-1-2-celestica-daee3b) | Kulim |  | 24 Dec |
-| **onsemi** | [Failure Analysis Technician](https://joinippo.com/listing/failure-analysis-technician-onsemi-859887) | Seremban |  | 24 Dec |
-| **Ichor** | [Incoming QC Inspector](https://joinippo.com/listing/incoming-qc-inspector-ichor-9f754d) | Shah Alam |  | 24 Dec |
-| **onsemi** | [Entry Level Engineer (ELE)](https://joinippo.com/listing/entry-level-engineer-ele-onsemi-40c6f7) | Seremban |  | 21 Dec |
-| **Vertiv** | [Graduate Project Engineer (Mechanical/Electrical)](https://joinippo.com/listing/graduate-project-engineer-mechanical-electrical-vertiv-fd80b9) | Petaling Jaya |  | 21 Dec |
-| **Vertiv** | [Graduate Technical Engineer (Mechanical)](https://joinippo.com/listing/graduate-technical-engineer-mechanical-vertiv-ba06ce) | Malaysia-wide or remote |  | 21 Dec |
-| **McDermott** | [Associate Field Engineer (Transportation & Installation)](https://joinippo.com/listing/associate-field-engineer-transportation-and-installation-mcdermott-822009) | Kuala Lumpur |  | 21 Dec |
-
-### Sales
-
-Open now on ippo: [7 entry-level jobs](https://joinippo.com/my/fields/sales_business_development/entry_level).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/my/fields/engineering/entry_level).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Texas Instruments** | [Product Engr (Electronics & Electrical Engr Only) - Fresh Grad/ 1 year working exp only](https://joinippo.com/listing/product-engr-electronics-and-electrical-engr-only-fresh-grad-texas-instruments-f367e6) | Melaka |  | 15 Jan | 2 Jan |
+| **Texas Instruments** | [Junior Equipment Technician - Die Attach/Die Bond](https://joinippo.com/listing/junior-equipment-technician-die-attach-die-bond-texas-instruments-ea1ee9) | Kuala Lumpur |  |  | 30 Dec |
+| **ams OSRAM** | [Junior Technician, Process Engineering (Metallization)](https://joinippo.com/listing/junior-technician-process-engineering-metallization-ams-osram-ed07ed) | Kulim | Asks for Malay |  | 24 Dec |
+| **Celestica** | [Management Trainee - Associate Engineer, Test Manufacturing 1 2](https://joinippo.com/listing/management-trainee-associate-engineer-test-manufacturing-1-2-celestica-daee3b) | Kulim |  |  | 24 Dec |
+| **onsemi** | [Failure Analysis Technician](https://joinippo.com/listing/failure-analysis-technician-onsemi-859887) | Seremban |  |  | 24 Dec |
+| **Ichor** | [Incoming QC Inspector](https://joinippo.com/listing/incoming-qc-inspector-ichor-9f754d) | Shah Alam |  |  | 24 Dec |
+| **onsemi** | [Entry Level Engineer (ELE)](https://joinippo.com/listing/entry-level-engineer-ele-onsemi-40c6f7) | Seremban |  |  | 21 Dec |
+| **Vertiv** | [Graduate Project Engineer (Mechanical/Electrical)](https://joinippo.com/listing/graduate-project-engineer-mechanical-electrical-vertiv-fd80b9) | Petaling Jaya |  |  | 21 Dec |
+| **Vertiv** | [Graduate Technical Engineer (Mechanical)](https://joinippo.com/listing/graduate-technical-engineer-mechanical-vertiv-ba06ce) | Malaysia-wide or remote |  |  | 21 Dec |
+| **McDermott** | [Associate Field Engineer (Transportation & Installation)](https://joinippo.com/listing/associate-field-engineer-transportation-and-installation-mcdermott-822009) | Kuala Lumpur |  |  | 21 Dec |
+
+### Sales
+
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/my/fields/sales_business_development/entry_level), [1 graduate programme](https://joinippo.com/my/fields/sales_business_development/graduate_scheme).
+
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **EPOS** | [Customer Service Specialist](https://joinippo.com/listing/customer-service-specialist-epos-8b7e2b) | Kuala Lumpur | Asks for Chinese |  | 1 Jan |
+| **EPOS** | [Account Executive](https://joinippo.com/listing/account-executive-epos-e4af42) | Kuala Lumpur |  |  | 1 Jan |
+| **Rentokil Initial** | [Sales Graduate Scheme](https://joinippo.com/listing/sales-graduate-scheme-rentokil-initial-5d01e5) | Shah Alam |  |  | 1 Jan |
+| **Redox** | [Sales Consultant (Graduate)](https://joinippo.com/listing/sales-consultant-graduate-subang-jaya-redox-4e0fca) | Subang Jaya | Asks for Malay |  | 1 Jan |
 | **Deloitte** | [T&T - Analyst - Sales & Service (Deloitte Digital) - MY](https://joinippo.com/listing/t-and-t-analyst-sales-and-service-deloitte-digital-my-deloitte-ebd4bd) | Kuala Lumpur | Asks for Mandarin | 29 Jan | 30 Dec |
 | **Bank Islam** | [Junior Sales Representative - BDC Kota Kinabalu Airport Arrival](https://joinippo.com/listing/junior-sales-representative-bdc-kota-kinabalu-airport-arriva-bank-islam-70b82a) | Malaysia-wide or remote |  | 21 May | 24 Dec |
 | **Mintel** | [Client Success Executive (AMERICAS Hours)](https://joinippo.com/listing/client-success-executive-americas-hours-mintel-64a477) | Kuala Lumpur |  |  | 24 Dec |
 | **Mintel** | [Client Success Executive (APAC Hours)](https://joinippo.com/listing/client-success-executive-apac-hours-mintel-18a3eb) | Kuala Lumpur | Asks for Mandarin |  | 24 Dec |
 | **Allianz** | [Customer Service Associate - Roadside Assistance (ARSA) Shift - Contract](https://joinippo.com/listing/customer-service-associate-roadside-assistance-arsa-shift-co-allianz-184079) | Kuala Lumpur | Asks for Malay |  | 24 Dec |
+
+### Data & AI
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/data_analytics_ai/entry_level), [2 graduate programmes](https://joinippo.com/my/fields/data_analytics_ai/graduate_scheme).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **AIFT** | [(Junior / Mid) AI Security Analyst, Vulcan](https://joinippo.com/listing/junior-mid-ai-security-analyst-vulcan-aift-e2c391) | Malaysia-wide or remote |  | 2 Jan |
+| **Rentokil Initial** | [Operations Data Analyst (Subang)](https://joinippo.com/listing/operations-data-analyst-subang-rentokil-initial-221c20) | Shah Alam | Malaysian citizens only | 1 Jan |
+| **AnyMind Group** | [Graduate Trainee, E-commerce & AI (AI-Native Programme 2027)](https://joinippo.com/listing/graduate-trainee-e-commerce-and-ai-ai-native-programme-2027-anymind-group-a15243) | Damansara |  | 31 Dec |
+| **Vertiv** | [Graduate Sales Pricing Analytics Analyst (Bid Management Track)](https://joinippo.com/listing/graduate-sales-pricing-analytics-analyst-bid-management-trac-vertiv-df9e31) | Petaling Jaya |  | 21 Dec |
+
+### Banking & investment
+
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/my/fields/banking_investment/entry_level).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Moomoo** | [Branch Associate (Investment Brokerage) - Penang Outlet](https://joinippo.com/listing/branch-associate-investment-brokerage-penang-outlet-moomoo-a999e3) | Bayan Lepas | Asks for Malay | 1 Jan |
+| **Citi** | [Fraud Ops Analyst - (Cantonese Speaker Only)](https://joinippo.com/listing/fraud-ops-analyst-cantonese-speaker-only-citi-b094b4) | Kuala Lumpur | Asks for Cantonese | 30 Dec |
+| **Citi** | [Officer, KYC Due Diligence Analyst 1 - CANTONESE Proficiency](https://joinippo.com/listing/officer-kyc-due-diligence-analyst-1-cantonese-proficiency-citi-091c30) | Kuala Lumpur | Asks for Cantonese | 30 Dec |
+| **Allianz** | [Wealth Planning Executive](https://joinippo.com/listing/wealth-planning-executive-allianz-093377) | Damansara |  | 24 Dec |
 
 ### HR & recruitment
 
@@ -107,6 +137,27 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/hr_recruit
 | **IGT Solutions** | [Trainee - HR-HR](https://joinippo.com/listing/trainee-hr-hr-igt-solutions-49ea0a) | Malaysia-wide or remote |  | 21 Dec |
 | **Castrol** | [People & Culture Graduate program](https://joinippo.com/listing/people-and-culture-graduate-program-castrol-e5d9d3) | Kuala Lumpur |  | 21 Dec |
 
+### Marketing & PR
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/my/fields/marketing_advertising_pr/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **EPOS** | [Ecommerce Growth Specialist](https://joinippo.com/listing/ecommerce-growth-specialist-epos-f79f5c) | Kuala Lumpur | 1 Jan |
+| **ZALORA** | [CRM Executive (Open to Fresh Graduates)](https://joinippo.com/listing/crm-executive-open-to-fresh-graduates-zalora-south-east-asia-pte-2d0b39) | Kuala Lumpur | 31 Dec |
+| **Reolink** | [E-Commerce Website Operation（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/e-commerce-website-operation-entry-level-fresh-graduates-reolink-708fc0) | Kuala Lumpur | 30 Dec |
+| **Reolink** | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://joinippo.com/listing/digital-advertising-executive-entry-level-fresh-graduates-reolink-979b85) | Bangsar | 21 Dec |
+
+### Media & journalism
+
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/my/fields/media_journalism_publishing/entry_level).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **CARMA** | [Reporting Officer (Media Monitoring)](https://joinippo.com/listing/reporting-officer-media-monitoring-carma-394271) | Kuala Lumpur | Asks for Malay | 1 Jan |
+| **TransPerfect** | [Gaming Junior Producer (6 to 12 month-contract)](https://joinippo.com/listing/gaming-junior-producer-6-to-12-month-contract-transperfect-14ff9c) | Kuala Lumpur |  | 21 Dec |
+| **Reolink** | [Video Editor(Entry-Level / Fresh Graduates)](https://joinippo.com/listing/video-editor-entry-level-fresh-graduates-reolink-5e4856) | Bangsar |  | 21 Dec |
+
 ### Science & research
 
 Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/science_research/entry_level), [1 graduate programme](https://joinippo.com/my/fields/science_research/graduate_scheme).
@@ -118,33 +169,24 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/science_re
 | **ams OSRAM** | [Maintenance Junior Technician (Wetchemistry)](https://joinippo.com/listing/maintenance-junior-technician-wetchemistry-ams-osram-1ce968) | Kulim |  | 24 Dec |
 | **Haleon** | [QC Analyst (1 Year Fixed Term Contract)](https://joinippo.com/listing/qc-analyst-1-year-fixed-term-contract-haleon-c0af23) | Kuala Lumpur | 20 Jan | 24 Dec |
 
-### Marketing & PR
+### Creative arts & design
 
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/marketing_advertising_pr/entry_level).
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/creative_arts_design/entry_level).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **ZALORA** | [CRM Executive (Open to Fresh Graduates)](https://joinippo.com/listing/crm-executive-open-to-fresh-graduates-zalora-south-east-asia-pte-2d0b39) | Kuala Lumpur | 31 Dec |
-| **Reolink** | [E-Commerce Website Operation（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/e-commerce-website-operation-entry-level-fresh-graduates-reolink-708fc0) | Kuala Lumpur, Bangsar | 30 Dec |
-| **Reolink** | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://joinippo.com/listing/digital-advertising-executive-entry-level-fresh-graduates-reolink-979b85) | Bangsar | 21 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Side** | [Junior 3D Artist](https://joinippo.com/listing/junior-3d-artist-side-75b67c) | Kuala Lumpur |  | 1 Jan |
+| **Reolink** | [Graphic Designer（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/graphic-designer-entry-level-fresh-graduates-reolink-2d19c5) | Kuala Lumpur |  | 21 Dec |
+| **Reolink** | [Graphic Design（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/graphic-design-entry-level-fresh-graduates-reolink-33ca43) | Bangsar | RM3k–RM5k/mo | 21 Dec |
 
-### Media & journalism
+### Law
 
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/media_journalism_publishing/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **TransPerfect** | [Gaming Junior Producer (6 to 12 month-contract)](https://joinippo.com/listing/gaming-junior-producer-6-to-12-month-contract-transperfect-14ff9c) | Kuala Lumpur | 21 Dec |
-| **Reolink** | [Video Editor(Entry-Level / Fresh Graduates)](https://joinippo.com/listing/video-editor-entry-level-fresh-graduates-reolink-5e4856) | Bangsar | 21 Dec |
-
-### Data & AI
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/my/fields/data_analytics_ai/entry_level), [2 graduate programmes](https://joinippo.com/my/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/law/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **AnyMind Group** | [Graduate Trainee, E-commerce & AI (AI-Native Programme 2027)](https://joinippo.com/listing/graduate-trainee-e-commerce-and-ai-ai-native-programme-2027-anymind-group-a15243) | Damansara | 31 Dec |
-| **Vertiv** | [Graduate Sales Pricing Analytics Analyst (Bid Management Track)](https://joinippo.com/listing/graduate-sales-pricing-analytics-analyst-bid-management-trac-vertiv-df9e31) | Petaling Jaya | 21 Dec |
+| **Fuku** | [Legal Associate Junior](https://joinippo.com/listing/legal-associate-junior-fuku-fb258e) | Kuala Lumpur | 1 Jan |
+| **Funding Societies** | [Junior Executive, Legal](https://joinippo.com/listing/junior-executive-legal-funding-societies-modalku-group-77bb1a) | Kuala Lumpur | 24 Dec |
 
 ### Consulting
 
@@ -155,33 +197,6 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/consulting
 | **Keypath Education** | [Sales Consultant: Student Advisor](https://joinippo.com/listing/sales-consultant-student-advisor-keypath-education-27acfb) | Shah Alam |  |  | 30 Dec |
 | **Napier AI** | [Junior Technical Consultant](https://joinippo.com/listing/junior-technical-consultant-napier-ai-226d59) | Kuala Lumpur | No visa sponsorship | 31 Jan | 30 Dec |
 | **Rolling Arrays** | [SAP SF (HRTA) - Associate Consultant](https://joinippo.com/listing/sap-sf-hrta-associate-consultant-rolling-arrays-consulting-0afef9) | Malaysia-wide or remote |  |  | 24 Dec |
-
-### Banking & investment
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/my/fields/banking_investment/entry_level).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Citi** | [Fraud Ops Analyst - (Cantonese Speaker Only)](https://joinippo.com/listing/fraud-ops-analyst-cantonese-speaker-only-citi-b094b4) | Kuala Lumpur | Asks for Cantonese | 30 Dec |
-| **Citi** | [Officer, KYC Due Diligence Analyst 1 - CANTONESE Proficiency](https://joinippo.com/listing/officer-kyc-due-diligence-analyst-1-cantonese-proficiency-citi-091c30) | Kuala Lumpur | Asks for Cantonese | 30 Dec |
-| **Allianz** | [Wealth Planning Executive](https://joinippo.com/listing/wealth-planning-executive-allianz-093377) | Damansara |  | 24 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/my/fields/creative_arts_design/entry_level).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Reolink** | [Graphic Designer（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/graphic-designer-entry-level-fresh-graduates-reolink-2d19c5) | Kuala Lumpur, Bangsar |  | 21 Dec |
-| **Reolink** | [Graphic Design（Entry-Level / Fresh Graduates）](https://joinippo.com/listing/graphic-design-entry-level-fresh-graduates-reolink-33ca43) | Bangsar | RM3k–RM5k/mo | 21 Dec |
-
-### Law
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/my/fields/law/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Funding Societies** | [Junior Executive, Legal](https://joinippo.com/listing/junior-executive-legal-funding-societies-modalku-group-77bb1a) | Kuala Lumpur | 24 Dec |
 
 ### Insurance & actuarial
 
@@ -204,172 +219,185 @@ Open now on ippo: [1 graduate programme](https://joinippo.com/my/fields/construc
 
 ### Operations & supply chain
 
-Open now on ippo: [242 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/operations_supply_chain).
+Open now on ippo: [286 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/operations_supply_chain).
 
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **RM Staffing** | [Operations Coordinator — Datacenter Services (APAC Timezone)](https://joinippo.com/listing/operations-coordinator-datacenter-services-apac-timezone-rm-staffing-5befcc) | Kuala Lumpur + Johor |  |  | 1 Jan |
-| **Westernacher** | [Customer Solution Value Advisor – Supply Chain Execution](https://joinippo.com/listing/customer-solution-value-advisor-supply-chain-execution-westernacher-54379e) | Malaysia-wide or remote |  |  | 1 Jan |
-| **OKX** | [User Operations Specialist, KOL – Web3 Community Growth](https://joinippo.com/listing/user-operations-specialist-kol-web3-community-growth-okx-e08d5d) | Kuala Lumpur |  |  | 1 Jan |
-| **Binance** | [Wallet Ops Risk Specialist](https://joinippo.com/listing/wallet-ops-risk-specialist-binance-54eb27) | Malaysia-wide or remote | Asks for Mandarin |  | 1 Jan |
-| **Pave Bank** | [Investment Operations Associate](https://joinippo.com/listing/investment-operations-associate-pave-bank-5b97aa) | Kuala Lumpur |  |  | 1 Jan |
-| **Hapag-Lloyd** | [Coordinator Cargo Operations Planning & Execution](https://joinippo.com/listing/coordinator-cargo-operations-planning-and-execution-hapag-lloyd-cf43b9) | Malaysia-wide or remote |  | 31 Jan | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Pavago** | [Operations Specialist](https://joinippo.com/listing/operations-specialist-pavago-d42eaa) | Malaysia-wide or remote | 1 Jan |
+| **LUXASIA** | [Demand Planner Executive (MY)](https://joinippo.com/listing/demand-planner-executive-my-luxasia-2f9645) | Kuala Lumpur | 1 Jan |
+| **LUXASIA** | [Demand Planner](https://joinippo.com/listing/demand-planner-luxasia-acd0f6) | Kuala Lumpur | 1 Jan |
+| **Unison Group** | [Business Analyst (Enterprise Architecture Tool)](https://joinippo.com/listing/business-analyst-enterprise-architecture-tool-unison-group-86e4ae) | Kuala Lumpur | 1 Jan |
+| **UMAEZ** | [Procurement / Purchasing Executive \| On-Site Malaysia](https://joinippo.com/listing/procurement-purchasing-executive-on-site-malaysia-umaez-db28be) | Klang | 1 Jan |
+| **Two95 International** | [PROMIS MES Administrator](https://joinippo.com/listing/promis-mes-administrator-two95-international-67d20b) | George Town | 1 Jan |
 
 ### Sales
 
-Open now on ippo: [181 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/sales_business_development).
+Open now on ippo: [239 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/sales_business_development).
 
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **Wing Assistant** | [Client Success Partner](https://joinippo.com/listing/client-success-partner-wing-assistant-ec1edf) | Malaysia-wide or remote |  |  | 1 Jan |
-| **Binance** | [VIP & Institutional Sales (Mandarin Speaker)](https://joinippo.com/listing/vip-and-institutional-sales-mandarin-speaker-binance-0e5fe7) | Malaysia-wide or remote | Asks for Mandarin |  | 1 Jan |
-| **Wesco** | [Representative - Inside Sales](https://joinippo.com/listing/representative-inside-sales-wesco-ec1864) | Kuala Lumpur |  |  | 31 Dec |
-| **Travelodge Hotels - Asia** | [Reservations Officer](https://joinippo.com/listing/reservations-officer-travelodge-hotels-asia-f86a7f) | Kuala Lumpur |  |  | 31 Dec |
-| **IHG** | [Sales & Marketing Coordinator - Kimpton Naluria Kuala Lumpur](https://joinippo.com/listing/sales-and-marketing-coordinator-kimpton-naluria-kuala-lumpur-ihg-b5a3b6) | Kuala Lumpur |  |  | 31 Dec |
-| **IHG** | [Sales Manager - Regent Kuala Lumpur (Pre-Opening)](https://joinippo.com/listing/sales-manager-regent-kuala-lumpur-pre-opening-ihg-60d5c6) | Kuala Lumpur | Citizens and PRs only | 15 Feb | 31 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Teleport** | [Executive, Customer Success](https://joinippo.com/listing/executive-customer-success-teleport-ab136a) | Kuala Lumpur | Malaysian citizens only | 1 Jan |
+| **Teleport** | [Executive, Customer Care (Contract)](https://joinippo.com/listing/executive-customer-care-contract-teleport-eb957b) | Sepang |  | 1 Jan |
+| **Rentokil Initial** | [Service Planner & Customer Service - Outbound Call (6 months Contract) - Subang](https://joinippo.com/listing/service-planner-and-customer-service-outbound-call-6-months-rentokil-initial-faa5f5) | Shah Alam |  | 1 Jan |
+| **Rentokil Initial** | [National Key Account Executive (NKE)](https://joinippo.com/listing/national-key-account-executive-nke-rentokil-initial-05af6c) | Shah Alam |  | 1 Jan |
+| **PRISM+** | [Customer Service Executive (Confidential Projects)](https://joinippo.com/listing/customer-service-executive-confidential-projects-prism-be74e5) | Kuala Lumpur |  | 1 Jan |
+| **Love, Bonito** | [Sales Assistant - Mid Valley Megamall KL](https://joinippo.com/listing/sales-assistant-mid-valley-megamall-kl-love-bonito-f64baa) | Kuala Lumpur | Asks for Malay, Mandarin | 1 Jan |
 
 ### Software & IT
 
-Open now on ippo: [174 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/technology_software).
+Open now on ippo: [238 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/technology_software).
 
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Coforge** | [OCI cloud engineer](https://joinippo.com/listing/oci-cloud-engineer-coforge-2184a9) | Kuala Lumpur |  | 1 Jan |
-| **Coforge** | [Ansible automation engineer](https://joinippo.com/listing/ansible-automation-engineer-coforge-cf8eb9) | Kuala Lumpur |  | 1 Jan |
-| **Binance** | [DevOps Engineer - Endpoint Security / Zero-Trust Platform Operations Engineer (DACS), Fully Remote](https://joinippo.com/listing/devops-engineer-endpoint-security-zero-trust-platform-operat-binance-b094ba) | Malaysia-wide or remote |  | 1 Jan |
-| **Binance** | [Recommendation Strategy Product Manager - Push](https://joinippo.com/listing/recommendation-strategy-product-manager-push-binance-987d45) | Malaysia-wide or remote | Asks for Chinese | 1 Jan |
-| **ABeam Consulting (Singapore)** | [RPA Power Platform / UiPath Developer](https://joinippo.com/listing/rpa-power-platform-uipath-developer-malaysia-abeam-consulting-singapore-bad763) | Malaysia-wide or remote |  | 31 Dec |
-| **ABeam Consulting (Singapore)** | [RPA UiPath Specialist / Developer](https://joinippo.com/listing/rpa-uipath-specialist-developer-malaysia-abeam-consulting-singapore-552e5f) | Malaysia-wide or remote |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Two95 International** | [Robot Framework & Appium Automation Engineer-Eggplant](https://joinippo.com/listing/robot-framework-and-appium-automation-engineer-eggplant-two95-international-6f4a26) | Kuala Lumpur | 1 Jan |
+| **Fuku** | [Associate Product Manager - Payment](https://joinippo.com/listing/associate-product-manager-payment-fuku-954a0d) | Kuala Lumpur | 1 Jan |
+| **Fuku** | [Cloud Infrastructure Engineer \| AWS / Azure / Alibaba Cloud](https://joinippo.com/listing/cloud-infrastructure-engineer-aws-azure-alibaba-cloud-fuku-aad3bb) | Kuala Lumpur | 1 Jan |
+| **EPOS** | [Payment Product Manager](https://joinippo.com/listing/payment-product-manager-epos-0af744) | Kuala Lumpur | 1 Jan |
+| **Unison Group** | [EDW Developer (Teradata / Informatica)](https://joinippo.com/listing/edw-developer-teradata-informatica-unison-group-14e28b) | Kuala Lumpur | 1 Jan |
+| **Unison Group** | [Full Stack Developer(Node JS/Express JS/AWS)](https://joinippo.com/listing/full-stack-developer-node-js-express-js-aws-unison-group-52c848) | Kuala Lumpur | 1 Jan |
 
 ### Accounting & finance
 
-Open now on ippo: [118 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/accounting_finance).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **WORQ Coworking Space** | [Finance Manager](https://joinippo.com/listing/finance-manager-worq-coworking-space-9d2ff2) | Kuala Lumpur |  |  | 1 Jan |
-| **Binance** | [IT Auditor (APAC Remote)](https://joinippo.com/listing/it-auditor-apac-remote-binance-9b01cd) | Malaysia-wide or remote |  |  | 1 Jan |
-| **Pave Bank** | [Finance Associate](https://joinippo.com/listing/finance-associate-pave-bank-603fa3) | Kuala Lumpur |  |  | 1 Jan |
-| **Yaqeen Institute** | [Finance & Administration Executive](https://joinippo.com/listing/finance-and-administration-executive-yaqeen-institute-c06fec) | Labuan | Asks for Malay | RM4k–RM5k/mo | 31 Dec |
-| **The Auctus Group** | [Billing Coordinator (Surgical)](https://joinippo.com/listing/billing-coordinator-surgical-the-auctus-group-29e010) | Malaysia-wide or remote |  |  | 31 Dec |
-| **EdgeConneX** | [Accountant, VAT](https://joinippo.com/listing/accountant-vat-edgeconnex-debe8d) | Kuala Lumpur |  |  | 31 Dec |
-
-### Engineering
-
-Open now on ippo: [104 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/engineering).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [Data Center Engineering Tech (Chargeman), DCEO](https://joinippo.com/listing/data-center-engineering-tech-chargeman-dceo-amazon-408dbb) | Kuala Lumpur | 31 Dec |
-| **Vertiv** | [Field Service IX – Thermal Start-up](https://joinippo.com/listing/field-service-ix-thermal-start-up-vertiv-596fdc) | Petaling Jaya | 31 Dec |
-| **Vertiv** | [Field Service VII, Power](https://joinippo.com/listing/field-service-vii-power-vertiv-b4c446) | Penang | 31 Dec |
-| **Amazon** | [Data Center Engineering Operations Engineer, DCEO](https://joinippo.com/listing/data-center-engineering-operations-engineer-dceo-amazon-af3722) | Kuala Lumpur | 30 Dec |
-| **Neways Electronics International NV** | [Production Technician](https://joinippo.com/listing/production-technician-neways-electronics-international-nv-a261b9) | Klang | 30 Dec |
-| **Neways Electronics International NV** | [Process Engineer Cabinet Assembly (Cleanroom)](https://joinippo.com/listing/process-engineer-cabinet-assembly-cleanroom-neways-electronics-international-nv-711d4c) | Klang | 30 Dec |
-
-### Marketing & PR
-
-Open now on ippo: [75 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Binance** | [Brand KOL Specialist](https://joinippo.com/listing/brand-kol-specialist-binance-54e923) | Malaysia-wide or remote | 1 Jan |
-| **Foxelli Group** | [Marketing & Brand Assistant \| DTC E-commerce \| 100% Remote EU](https://joinippo.com/listing/marketing-and-brand-assistant-dtc-e-commerce-100-remote-eu-foxelli-group-0a7d35) | Kuala Lumpur | 1 Jan |
-| **The Brand Power Company** | [Campaign Coordinator](https://joinippo.com/listing/campaign-coordinator-the-brand-power-company-339259) | Kuala Lumpur | 31 Dec |
-| **AnyMind Group** | [Client Account Executive (Advertising)](https://joinippo.com/listing/client-account-executive-advertising-anymind-group-d67fd4) | Kuala Lumpur | 31 Dec |
-| **ONErpm** | [Regional APAC Digital Marketing Manager](https://joinippo.com/listing/regional-apac-digital-marketing-manager-malaysia-onerpm-17e6b5) | Kuala Lumpur | 31 Dec |
-| **Agora** | [Manager of Field & Event Marketing – APAC](https://joinippo.com/listing/manager-of-field-and-event-marketing-apac-agora-99fa2c) | Malaysia-wide or remote | 31 Dec |
-
-### Data & AI
-
-Open now on ippo: [66 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Wing Assistant** | [Implementation & Customer Success Manager — AI Agents](https://joinippo.com/listing/implementation-and-customer-success-manager-ai-agents-wing-assistant-e5b650) | Malaysia-wide or remote | 1 Jan |
-| **CFGI** | [Data & AI - Data Engineer](https://joinippo.com/listing/data-and-ai-data-engineer-cfgi-45e68c) | Kuala Lumpur | 1 Jan |
-| **CFGI** | [Data & AI - Artificial Intelligence Engineer](https://joinippo.com/listing/data-and-ai-artificial-intelligence-engineer-cfgi-a508ad) | Kuala Lumpur | 1 Jan |
-| **Binance** | [AI Innovation Associate-Remote](https://joinippo.com/listing/ai-innovation-associate-remote-binance-313438) | Malaysia-wide or remote | 1 Jan |
-| **aCommerce** | [AI Solutions Sales Consultant](https://joinippo.com/listing/ai-solutions-sales-consultant-malaysia-acommerce-31a753) | Malaysia-wide or remote | 1 Jan |
-| **ABeam Consulting (Singapore)** | [Agentic AI Specialist (Based in Malaysia)](https://joinippo.com/listing/agentic-ai-specialist-based-in-malaysia-abeam-consulting-singapore-554812) | Kuala Lumpur | 31 Dec |
-
-### Consulting
-
-Open now on ippo: [60 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/consulting_strategy).
+Open now on ippo: [150 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/accounting_finance).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Westernacher** | [SAP FICO Consultant](https://joinippo.com/listing/sap-fico-consultant-westernacher-9e2e34) | Malaysia-wide or remote | No visa sponsorship | 1 Jan |
-| **Binance** | [Recommendation Strategy PM](https://joinippo.com/listing/recommendation-strategy-pm-binance-49a9c8) | Malaysia-wide or remote | Asks for Chinese | 1 Jan |
-| **EY** | [Technology Consulting - SAP Functional Consultant, Associate (Experienced)](https://joinippo.com/listing/technology-consulting-sap-functional-consultant-associate-ex-ey-11d336) | Penang, Kuala Lumpur |  | 31 Dec |
-| **Guestbook Rewards** | [Regional Development Manager, APAC (Consultant)](https://joinippo.com/listing/regional-development-manager-apac-consultant-guestbook-rewards-d98779) | Malaysia-wide or remote |  | 31 Dec |
-| **Deloitte** | [T&T - Consultant - Digital Trust & Privacy - MY (DRSC)](https://joinippo.com/listing/t-and-t-consultant-digital-trust-and-privacy-my-drsc-deloitte-bb2084) | Kuala Lumpur |  | 30 Dec |
-| **Deloitte** | [T&T Consultant - SAP FICO (AR) - MY Penang](https://joinippo.com/listing/t-and-t-consultant-sap-fico-ar-my-penang-deloitte-6f7210) | Penang |  | 30 Dec |
+| **SupportYourApp** | [(Mandarin Native & fluent English) AML Specialist (Crypto, Remote)](https://joinippo.com/listing/mandarin-native-and-fluent-english-aml-specialist-crypto-rem-supportyourapp-80b66d) | Malaysia-wide or remote, Kuala Lumpur +4 more | Asks for Mandarin | 1 Jan |
+| **Two95 International** | [Capital Market Middle Office](https://joinippo.com/listing/capital-market-middle-office-two95-international-2f858d) | Kuala Lumpur |  | 1 Jan |
+| **Two95 International** | [Capital Market Analyst - Middle Office](https://joinippo.com/listing/capital-market-analyst-middle-office-two95-international-b0d0fc) | Kuala Lumpur |  | 1 Jan |
+| **The Flexi Group** | [Assistant Finance Manager - GL & Reporting](https://joinippo.com/listing/assistant-finance-manager-gl-and-reporting-malaysia-the-flexi-group-b94aa9) | Kuala Lumpur |  | 1 Jan |
+| **The Flexi Group** | [Finance Executive](https://joinippo.com/listing/finance-executive-the-flexi-group-4a2339) | Kuala Lumpur |  | 1 Jan |
+| **Sleek** | [Accountant - Singapore Clients - Remote](https://joinippo.com/listing/accountant-singapore-clients-remote-sleek-6d9090) | Malaysia-wide or remote |  | 1 Jan |
+
+### Engineering
+
+Open now on ippo: [114 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/engineering).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Two95 International** | [Automotive Procurement Specialist (Mandarin-speaking)](https://joinippo.com/listing/automotive-procurement-specialist-mandarin-speaking-two95-international-5629b0) | Klang | Asks for Chinese | 1 Jan |
+| **Two95 International** | [Process Engineer (Mandarin Speaker)](https://joinippo.com/listing/process-engineer-mandarin-speaker-two95-international-032a1b) | Klang | Asks for Mandarin | 1 Jan |
+| **PRISM+** | [Junior Aircon / ACMV Technician](https://joinippo.com/listing/junior-aircon-acmv-technician-prism-997764) | Kuala Lumpur | Asks for Malay | 1 Jan |
+| **PolicyStreet** | [Quality Assurance Engineer (Automation)](https://joinippo.com/listing/quality-assurance-engineer-automation-policystreet-473ed8) | Kuala Lumpur |  | 1 Jan |
+| **PolicyStreet** | [Quality Assurance Engineer](https://joinippo.com/listing/quality-assurance-engineer-policystreet-3d3cab) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [Process Engineer](https://joinippo.com/listing/process-engineer-fuku-acac04) | Kuala Lumpur | Asks for Malay | 1 Jan |
+
+### Marketing & PR
+
+Open now on ippo: [106 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Airwallex** | [Account Manager, SME & Growth](https://joinippo.com/listing/account-manager-sme-and-growth-airwallex-c5d068) | Kuala Lumpur |  | 2 Jan |
+| **PRISM+** | [Performance Marketing Specialist](https://joinippo.com/listing/performance-marketing-specialist-prism-4a127b) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [SEO Content & Copywriting Executive](https://joinippo.com/listing/seo-content-and-copywriting-executive-fuku-6e4eee) | Kuala Lumpur |  | 1 Jan |
+| **Two95 International** | [Functional Tester SMFC (Salesforce Marketing Cloud)(Cantonese or Chinese)](https://joinippo.com/listing/functional-tester-smfc-salesforce-marketing-cloud-cantonese-two95-international-c2d654) | Kuala Lumpur | Asks for Chinese | 1 Jan |
+| **ThreeTrader** | [Conversion Rate Optimisation Manager](https://joinippo.com/listing/conversion-rate-optimisation-manager-threetrader-52096b) | Malaysia-wide or remote |  | 1 Jan |
+| **Teleport** | [Specialist (Junior), Corporate Communications](https://joinippo.com/listing/specialist-junior-corporate-communications-teleport-265468) | Kuala Lumpur |  | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [83 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Pixlr Group** | [AI Short Drama Producer (Contract)](https://joinippo.com/listing/ai-short-drama-producer-contract-pixlr-group-affa19) | Bandar Sunway |  | 1 Jan |
+| **Volga Partners** | [AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) \| Asia](https://joinippo.com/listing/ai-evaluator-musicologists-music-theorists-and-researchers-3-volga-partners-61c439) | Malaysia-wide or remote |  | 1 Jan |
+| **Volga Partners** | [AI Language Specialist \| Mandarin L2 Expertise](https://joinippo.com/listing/ai-language-specialist-mandarin-l2-expertise-volga-partners-d4be31) | Malaysia-wide or remote | Asks for Malay, Mandarin | 1 Jan |
+| **Two95 International** | [Full Stack Python Developer - Agentic AI Platform](https://joinippo.com/listing/full-stack-python-developer-agentic-ai-platform-two95-international-b14631) | George Town |  | 1 Jan |
+| **PolicyStreet** | [AI Automation Engineer (Chatbot)](https://joinippo.com/listing/ai-automation-engineer-chatbot-policystreet-ce1c47) | Kuala Lumpur |  | 1 Jan |
+| **Pavago** | [Data Analyst / Data Engineer](https://joinippo.com/listing/data-analyst-data-engineer-pavago-992572) | Malaysia-wide or remote |  | 1 Jan |
+
+### Consulting
+
+Open now on ippo: [67 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Two95 International** | [SAP S/4HANA Group Reporting Functional Consultant](https://joinippo.com/listing/sap-s-4hana-group-reporting-functional-consultant-two95-international-069452) | Kuala Lumpur |  | 1 Jan |
+| **RHONDOS** | [PowerConnect Consultant](https://joinippo.com/listing/powerconnect-consultant-rhondos-686744) | Malaysia-wide or remote |  | 1 Jan |
+| **PolicyStreet** | [Corporate Strategy Manager](https://joinippo.com/listing/corporate-strategy-manager-policystreet-c61712) | Kuala Lumpur |  | 1 Jan |
+| **LUXASIA** | [ELLE Lifestyle Consultant](https://joinippo.com/listing/elle-lifestyle-consultant-kuala-lumpur-luxasia-f77d60) | Kuala Lumpur |  | 1 Jan |
+| **Control Risks** | [Risk Consultant](https://joinippo.com/listing/risk-consultant-control-risks-ad9f66) | Kuala Lumpur | Asks for Mandarin | 1 Jan |
+| **Avomind** | [Strategy & Venture Development Associate](https://joinippo.com/listing/strategy-and-venture-development-associate-avomind-7e341d) | Kuala Lumpur |  | 1 Jan |
 
 ### Banking & investment
 
-Open now on ippo: [46 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/banking_investment).
+Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/banking_investment).
 
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **Binance** | [KYC Analyst, APAC](https://joinippo.com/listing/kyc-analyst-apac-binance-b3c76b) | Malaysia-wide or remote | Asks for Mandarin |  | 1 Jan |
-| **Binance** | [KYC Analyst, Japanese Speaker (12 months contract)](https://joinippo.com/listing/kyc-analyst-japanese-speaker-12-months-contract-binance-62d127) | Malaysia-wide or remote |  |  | 1 Jan |
-| **Hapag-Lloyd** | [Coordinator, Area Container Execution & Portfolio](https://joinippo.com/listing/coordinator-area-container-execution-and-portfolio-hapag-lloyd-37673b) | Kuala Lumpur |  | 31 Jan | 31 Dec |
-| **Citi** | [Officer, Transaction Capture Analyst 1](https://joinippo.com/listing/officer-transaction-capture-analyst-1-citi-d80cda) | Kuala Lumpur |  |  | 30 Dec |
-| **Citi** | [Loan Documentation and Processing - Reconcilation Intermediate Analyst](https://joinippo.com/listing/loan-documentation-and-processing-reconcilation-intermediate-citi-a9e8f6) | Kuala Lumpur |  |  | 30 Dec |
-| **Oracle** | [Credit & Collections Analyst 1-Fin-Chinese Speaking](https://joinippo.com/listing/credit-and-collections-analyst-1-fin-chinese-speaking-oracle-96b9a8) | Kuala Lumpur | Asks for Chinese |  | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **YouTrip** | [Analyst, KYC](https://joinippo.com/listing/analyst-kyc-youtrip-5ef46b) | Petaling Jaya |  | 1 Jan |
+| **Unison Group** | [.Net Developer (Core Banking - Investments & Wealth)](https://joinippo.com/listing/net-developer-core-banking-investments-and-wealth-unison-group-059801) | Kuala Lumpur |  | 1 Jan |
+| **SupportYourApp** | [(Native Mandarin & fluent English) KYC Specialist (Crypto, Remote)](https://joinippo.com/listing/native-mandarin-and-fluent-english-kyc-specialist-crypto-rem-supportyourapp-f4f818) | Malacca | Asks for Mandarin | 1 Jan |
+| **Moomoo** | [Client Onboarding & KYC Specialist](https://joinippo.com/listing/client-onboarding-and-kyc-specialist-moomoo-6704e0) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [Trading Analyst](https://joinippo.com/listing/trading-analyst-fuku-6bd5dd) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [Trading Complaints Specialist](https://joinippo.com/listing/trading-complaints-specialist-fuku-776fbd) | Kuala Lumpur |  | 1 Jan |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [50 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Love, Bonito** | [Queensbay Mall, Penang - Retail Ambassador (Fulltime)](https://joinippo.com/listing/queensbay-mall-penang-retail-ambassador-fulltime-love-bonito-704d0f) | Bayan Lepas | Asks for Malay, Mandarin |  | 1 Jan |
+| **Love, Bonito** | [Retail Ambassador - One Utama](https://joinippo.com/listing/retail-ambassador-one-utama-love-bonito-079bad) | Petaling Jaya | Asks for Malay, Mandarin |  | 1 Jan |
+| **EPOS** | [Marketplace Operations & Merchandising Specialist](https://joinippo.com/listing/marketplace-operations-and-merchandising-specialist-epos-6fc1d9) | Kuala Lumpur | Asks for Mandarin |  | 1 Jan |
 | **Hilton** | [Beverage Storekeeper - Waldorf Astoria Kuala Lumpur](https://joinippo.com/listing/beverage-storekeeper-waldorf-astoria-kuala-lumpur-hilton-361b9d) | Kuala Lumpur |  |  | 31 Dec |
 | **IHG** | [Sales Manager, Catering & Events - InterContinental Kuala Lumpur](https://joinippo.com/listing/sales-manager-catering-and-events-intercontinental-kuala-lum-ihg-925e8a) | Kuala Lumpur |  | 30 Jan | 31 Dec |
 | **IHG** | [Duty Manager - Regent Kuala Lumpur (Pre-opening)](https://joinippo.com/listing/duty-manager-regent-kuala-lumpur-pre-opening-ihg-973d53) | Kuala Lumpur | Citizens and PRs only | 28 Feb | 31 Dec |
-| **Hilton** | [Spa & Gym Receptionist (Pre-Opening) - Conrad Kuala Lumpur](https://joinippo.com/listing/spa-and-gym-receptionist-pre-opening-conrad-kuala-lumpur-hilton-b18e67) | Kuala Lumpur |  |  | 31 Dec |
-| **Celestica** | [Buying Associate](https://joinippo.com/listing/buying-associate-celestica-878174) | Penang, Kulim |  |  | 30 Dec |
-| **Celestica** | [06 - Buying Associate](https://joinippo.com/listing/06-buying-associate-celestica-4576c3) | Kulim |  |  | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/insurance_actuarial).
+Open now on ippo: [41 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/insurance_actuarial).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Xendit** | [Merchant Underwriting Analyst](https://joinippo.com/listing/merchant-underwriting-analyst-xendit-c0ff37) | Kuala Lumpur | 31 Dec |
-| **Chubb** | [Cyber Underwriting Manager](https://joinippo.com/listing/cyber-underwriting-manager-chubb-3fbc62) | Kuala Lumpur | 30 Dec |
-| **Chubb** | [Assistant Manager, A&H Claims](https://joinippo.com/listing/assistant-manager-a-and-h-claims-chubb-8f5b53) | Kuala Lumpur | 30 Dec |
-| **Great Eastern** | [Assistant Manager - Non Motor Claims](https://joinippo.com/listing/assistant-manager-non-motor-claims-great-eastern-91a359) | Malaysia-wide or remote | 30 Dec |
-| **Great Eastern** | [Assistant Manager - Claims (GETB)](https://joinippo.com/listing/assistant-manager-claims-getb-great-eastern-81f9a2) | Malaysia-wide or remote | 30 Dec |
-| **Zurich** | [Agency Development Executive](https://joinippo.com/listing/agency-development-executive-zurich-d0c295) | Kuala Lumpur | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **PolicyStreet** | [Reinsurance Operations Executive](https://joinippo.com/listing/reinsurance-operations-executive-policystreet-5148f7) | Kuala Lumpur |  | 1 Jan |
+| **Unison Group** | [Business Analyst (Insurance Domain)](https://joinippo.com/listing/business-analyst-insurance-domain-unison-group-30f9a1) | Kuala Lumpur |  | 1 Jan |
+| **PolicyStreet** | [Embedded Insurance Sales Manager (Mandarin Speaker)](https://joinippo.com/listing/embedded-insurance-sales-manager-mandarin-speaker-policystreet-be9575) | Kuala Lumpur | Asks for Mandarin | 1 Jan |
+| **Xendit** | [Merchant Underwriting Analyst](https://joinippo.com/listing/merchant-underwriting-analyst-xendit-c0ff37) | Kuala Lumpur |  | 31 Dec |
+| **Chubb** | [Cyber Underwriting Manager](https://joinippo.com/listing/cyber-underwriting-manager-chubb-3fbc62) | Kuala Lumpur |  | 30 Dec |
+| **Chubb** | [Assistant Manager, A&H Claims](https://joinippo.com/listing/assistant-manager-a-and-h-claims-chubb-8f5b53) | Kuala Lumpur |  | 30 Dec |
 
 ### Law
 
-Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/law).
+Open now on ippo: [36 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/law).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Coforge** | [IAM Controls & Compliance Specialist](https://joinippo.com/listing/iam-controls-and-compliance-specialist-coforge-029a46) | Kuala Lumpur | 1 Jan |
-| **Dynamite Games** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-dynamite-games-441add) | Kuala Lumpur | 1 Jan |
-| **Binance** | [KYB Compliance Analyst (1 year contractor)](https://joinippo.com/listing/kyb-compliance-analyst-1-year-contractor-binance-92383c) | Malaysia-wide or remote | 1 Jan |
-| **Cisco** | [Global Trade Compliance Manager](https://joinippo.com/listing/global-trade-compliance-manager-cisco-0cad10) | Kuala Lumpur | 31 Dec |
-| **Citi** | [Officer, Fund Compliance Intermediate Analyst](https://joinippo.com/listing/officer-fund-compliance-intermediate-analyst-citi-dad2ed) | Kuala Lumpur | 30 Dec |
-| **500 Global** | [Associate Counsel, Investments and Portfolio](https://joinippo.com/listing/associate-counsel-investments-and-portfolio-500-global-c673fb) | Kuala Lumpur | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **PolicyStreet** | [Compliance Officer](https://joinippo.com/listing/compliance-officer-labuan-policystreet-8421b2) | Labuan |  | 1 Jan |
+| **Two95 International** | [Capital Market Regulatory Reporting](https://joinippo.com/listing/capital-market-regulatory-reporting-two95-international-d31b9a) | Kuala Lumpur |  | 1 Jan |
+| **LUXASIA** | [Regional Legal Counsel](https://joinippo.com/listing/regional-legal-counsel-luxasia-560697) | Kuala Lumpur | Asks for Mandarin | 1 Jan |
+| **Fasset** | [Compliance Operations Associate](https://joinippo.com/listing/compliance-operations-associate-fasset-2e2dba) | Kuala Lumpur |  | 1 Jan |
+| **Coforge** | [IAM Controls & Compliance Specialist](https://joinippo.com/listing/iam-controls-and-compliance-specialist-coforge-029a46) | Kuala Lumpur |  | 1 Jan |
+| **Dynamite Games** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-dynamite-games-441add) | Kuala Lumpur |  | 1 Jan |
 
 ### HR & recruitment
 
-Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/hr_recruitment).
+Open now on ippo: [33 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/hr_recruitment).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Binance** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-binance-18d718) | Malaysia-wide or remote | 1 Jan |
-| **EdgeConneX** | [HR Coordinator - APAC](https://joinippo.com/listing/hr-coordinator-apac-edgeconnex-b28624) | Kuala Lumpur | 31 Dec |
-| **IHG** | [Assistant Human Resources Manager](https://joinippo.com/listing/assistant-human-resources-manager-ihg-8a357b) | Kuala Lumpur | 31 Dec |
-| **Vertiv** | [Talent Aquisition Recruiter](https://joinippo.com/listing/talent-aquisition-recruiter-vertiv-b51e6c) | Petaling Jaya | 31 Dec |
-| **G-P** | [HR Project Delivery Manager](https://joinippo.com/listing/hr-project-delivery-manager-g-p-9c7790) | Kuala Lumpur | 31 Dec |
-| **Gen Digital** | [Workplace Experience Manager](https://joinippo.com/listing/workplace-experience-manager-gen-digital-cc4f16) | Kuala Lumpur | 31 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Two95 International** | [Talent Acquisition Executive](https://joinippo.com/listing/talent-acquisition-executive-two95-international-19ab59) | Cyberjaya | Asks for Malay | RM1.8k/mo | 1 Jan |
+| **Sleek** | [Talent Acquisition Specialist](https://joinippo.com/listing/talent-acquisition-specialist-sleek-7f81c1) | Kuala Lumpur | Asks for Chinese |  | 1 Jan |
+| **PRISM+** | [Talent Acquisition Executive](https://joinippo.com/listing/talent-acquisition-executive-prism-3748b4) | Kuala Lumpur |  |  | 1 Jan |
+| **PRISM+** | [Human Resources Generalist](https://joinippo.com/listing/human-resources-generalist-prism-60173d) | Kuala Lumpur |  |  | 1 Jan |
+| **PolicyStreet** | [People Development & Engagement Specialist](https://joinippo.com/listing/people-development-and-engagement-specialist-policystreet-00081b) | Kuala Lumpur |  |  | 1 Jan |
+| **Pavago** | [Recruiter](https://joinippo.com/listing/recruiter-pavago-329364) | Malaysia-wide or remote |  |  | 1 Jan |
+
+### Creative arts & design
+
+Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Teleport** | [Manager, CX Design](https://joinippo.com/listing/manager-cx-design-teleport-4bb0b1) | Kuala Lumpur |  | 1 Jan |
+| **Side** | [3D Artist](https://joinippo.com/listing/3d-artist-side-b9df05) | Kuala Lumpur |  | 1 Jan |
+| **Secure IQ Services** | [Print & Digital Graphic Designer](https://joinippo.com/listing/print-and-digital-graphic-designer-secure-iq-services-a68273) | Malaysia-wide or remote |  | 1 Jan |
+| **Maker Lab** | [Project Manager (B2B Social Creative)](https://joinippo.com/listing/project-manager-b2b-social-creative-maker-lab-57b99a) | Kuala Lumpur |  | 1 Jan |
+| **Lifely** | [Multimedia/Motion & Graphic Designer, Motion and Graphic](https://joinippo.com/listing/multimedia-motion-and-graphic-designer-motion-and-graphic-ma-lifely-839b82) | Malaysia-wide or remote |  | 1 Jan |
+| **Keywords Studios** | [3D Environment Artist](https://joinippo.com/listing/3d-environment-artist-keywords-studios-785fb4) | Malaysia-wide or remote | No visa sponsorship | 1 Jan |
 
 ### Construction & property
 
@@ -386,79 +414,68 @@ Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Science & research
 
-Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/science_research).
+Open now on ippo: [20 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/science_research).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
+| **Avomind** | [Food Technologist](https://joinippo.com/listing/food-technologist-avomind-2d1882) | Pasir Gudang | Asks for Chinese | 1 Jan |
 | **Yaqeen Institute** | [Research Verification Associate](https://joinippo.com/listing/research-verification-associate-yaqeen-institute-c5fae0) | Malaysia-wide or remote |  | 31 Dec |
-| **CFRA Research** | [Equity Research Analyst](https://joinippo.com/listing/equity-research-analyst-cfra-research-13924f) | Kuala Lumpur | Asks for Chinese | 30 Dec |
 | **CIMB** | [Manager, GWBT&M - T&M Research MY](https://joinippo.com/listing/manager-gwbt-and-m-t-and-m-research-my-cimb-366820) | Kuala Lumpur |  | 30 Dec |
 | **Marsh McLennan** | [Oliver Wyman – Research Analyst, Banking & Financial Services](https://joinippo.com/listing/oliver-wyman-research-analyst-banking-and-financial-services-marsh-mclennan-0119a2) | Kuala Lumpur | No visa sponsorship | 30 Dec |
 | **ams OSRAM** | [Equipment Technician (Wet Chemistry)](https://joinippo.com/listing/equipment-technician-wet-chemistry-ams-osram-e4ea45) | Kulim | Asks for Malay | 30 Dec |
 | **ams OSRAM** | [Associate Engineer (Failure Analysis Laboratory)](https://joinippo.com/listing/associate-engineer-failure-analysis-laboratory-ams-osram-8e27da) | Bayan Lepas |  | 30 Dec |
 
-### Creative arts & design
+### Cyber security
 
-Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/creative_arts_design).
+Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/cyber_security).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Binance** | [Product Designer - Wallet](https://joinippo.com/listing/product-designer-wallet-binance-8dd451) | Malaysia-wide or remote |  | 1 Jan |
-| **Yaqeen Institute** | [Animator (2D & 3D)](https://joinippo.com/listing/animator-2d-and-3d-yaqeen-institute-59b740) | Malaysia-wide or remote |  | 31 Dec |
-| **Deloitte** | [T&T Manager - Customer Strategy & Design (FSI Project Management) - MY](https://joinippo.com/listing/t-and-t-manager-customer-strategy-and-design-fsi-project-man-deloitte-0e39dd) | Kuala Lumpur |  | 30 Dec |
-| **TransPerfect** | [Creative Project Coordinator](https://joinippo.com/listing/creative-project-coordinator-transperfect-e1d01c) | Kuala Lumpur |  | 30 Dec |
-| **Reolink** | [3D Rendering Designer](https://joinippo.com/listing/3d-rendering-designer-reolink-319a49) | Bangsar | Asks for Chinese | 30 Dec |
-| **Tarro** | [Product Designer](https://joinippo.com/listing/product-designer-tarro-2d75cb) | Kuala Lumpur |  | 30 Dec |
+| **Two95 International** | [Vulnerability Response Specialist](https://joinippo.com/listing/vulnerability-response-specialist-two95-international-c7f06c) | Kuala Lumpur |  | 1 Jan |
+| **Pavago** | [Cloud / Network / Cybersecurity Engineer](https://joinippo.com/listing/cloud-network-cybersecurity-engineer-pavago-fdb2c9) | Malaysia-wide or remote |  | 1 Jan |
+| **Fuku** | [Penetration Tester](https://joinippo.com/listing/penetration-tester-fuku-e2a8e4) | Kuala Lumpur | Asks for Chinese | 1 Jan |
+| **Coforge** | [Security Engineer Analyst](https://joinippo.com/listing/security-engineer-analyst-coforge-a59f1d) | Kuala Lumpur |  | 1 Jan |
+| **Fortinet** | [Cybersecurity Support Engineer (FortiEDR)](https://joinippo.com/listing/cybersecurity-support-engineer-fortiedr-malaysia-fortinet-e2d863) | Kuala Lumpur |  | 31 Dec |
+| **Deloitte** | [T&T - Consultant - Cyber Operate (SOC) - MY DRSC](https://joinippo.com/listing/t-and-t-consultant-cyber-operate-soc-my-drsc-deloitte-ded06e) | Kuala Lumpur |  | 30 Dec |
 
-### Cyber security
+### Media & journalism
 
-Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/cyber_security).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/media_journalism_publishing).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Coforge** | [Security Engineer Analyst](https://joinippo.com/listing/security-engineer-analyst-coforge-a59f1d) | Kuala Lumpur | 1 Jan |
-| **Fortinet** | [Cybersecurity Support Engineer (FortiEDR)](https://joinippo.com/listing/cybersecurity-support-engineer-fortiedr-malaysia-fortinet-e2d863) | Kuala Lumpur | 31 Dec |
-| **Deloitte** | [T&T - Consultant - Cyber Operate (SOC) - MY DRSC](https://joinippo.com/listing/t-and-t-consultant-cyber-operate-soc-my-drsc-deloitte-ded06e) | Kuala Lumpur | 30 Dec |
-| **Deloitte** | [DRSC Global Technology, Assistant Manager - Penetration Testing](https://joinippo.com/listing/drsc-global-technology-assistant-manager-penetration-testing-deloitte-6dc6db) | Kuala Lumpur | 30 Dec |
-| **MKS PAMP** | [Third-party Risk Management Specialist](https://joinippo.com/listing/third-party-risk-management-specialist-mks-pamp-2051a7) | Kuala Lumpur | 30 Dec |
-| **Bybit** | [Blockchain Risk Control Analyst](https://joinippo.com/listing/blockchain-risk-control-analyst-bybit-bcb028) | Kuala Lumpur | 30 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Fuku** | [Multimedia Designer](https://joinippo.com/listing/multimedia-designer-fuku-3134cf) | Kuala Lumpur |  | 1 Jan |
+| **CARMA** | [Operations Manager (Media Intelligence)](https://joinippo.com/listing/operations-manager-media-intelligence-carma-fbd430) | Kuala Lumpur | Asks for Malay | 1 Jan |
+| **VaynerMedia** | [Video Editor](https://joinippo.com/listing/video-editor-vaynermedia-c3834c) | Malaysia-wide or remote |  | 31 Dec |
+| **WPP Media** | [Manager - Media Planning , Clients Team](https://joinippo.com/listing/manager-media-planning-clients-team-malaysia-wpp-media-1e5c66) | Kuala Lumpur |  | 30 Dec |
+| **WPP Media** | [Manager, Media Planning](https://joinippo.com/listing/manager-media-planning-malaysia-wpp-media-996446) | Kuala Lumpur |  | 30 Dec |
+| **BJAK** | [Videographer/Editor](https://joinippo.com/listing/videographer-editor-bjak-3a2a27) | Bandar Utama |  | 30 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/energy_environment).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/energy_environment).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **SupportYourApp** | [(C1 English and B2 Chinese) Product Support Consultant (Water Solutions, global)](https://joinippo.com/listing/c1-english-and-b2-chinese-product-support-consultant-water-s-supportyourapp-9c2815) | Kuala Lumpur, George Town | Asks for Chinese |  | 1 Jan |
+| **Fuku** | [Manager Sustainability - Smallholders, Conservation & Landscape](https://joinippo.com/listing/manager-sustainability-smallholders-conservation-and-landsca-fuku-a014b1) | Kuala Lumpur |  |  | 1 Jan |
 | **Petron Malaysia** | [Corporate Sustainability Officer](https://joinippo.com/listing/corporate-sustainability-officer-petron-malaysia-f5f481) | Damansara |  |  | 31 Dec |
 | **Deloitte** | [DRSC Assurance - ESG & Sustainability Assurance (S&SA) - Manager](https://joinippo.com/listing/drsc-assurance-esg-and-sustainability-assurance-s-and-sa-man-deloitte-d0ec6d) | Kuala Lumpur | Asks for Malay |  | 30 Dec |
 | **UEM Edgenta** | [Certified Energy Manager (Cyberjaya)](https://joinippo.com/listing/certified-energy-manager-cyberjaya-uem-edgenta-effbc9) | Dengkil |  | 31 Jan | 30 Dec |
 | **Tenaga Nasional Berhad** | [Building Manager, TNB Energy Services Sdn. Bhd. (TNBES)](https://joinippo.com/listing/building-manager-tnb-energy-services-sdn-bhd-tnbes-tenaga-nasional-berhad-673a66) | Kuala Lumpur |  | 11 Jan | 30 Dec |
-| **Gamuda** | [Executive - Sustainability](https://joinippo.com/listing/executive-sustainability-gamuda-80e94d) | Malaysia-wide or remote |  |  | 30 Dec |
-| **Gamuda** | [Environmental Advisor](https://joinippo.com/listing/environmental-advisor-gamuda-4d5902) | Malaysia-wide or remote |  |  | 30 Dec |
-
-### Media & journalism
-
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **VaynerMedia** | [Video Editor](https://joinippo.com/listing/video-editor-vaynermedia-c3834c) | Malaysia-wide or remote | 31 Dec |
-| **WPP Media** | [Manager - Media Planning , Clients Team](https://joinippo.com/listing/manager-media-planning-clients-team-malaysia-wpp-media-1e5c66) | Kuala Lumpur | 30 Dec |
-| **WPP Media** | [Manager, Media Planning](https://joinippo.com/listing/manager-media-planning-malaysia-wpp-media-996446) | Kuala Lumpur | 30 Dec |
-| **BJAK** | [Videographer/Editor](https://joinippo.com/listing/videographer-editor-bjak-3a2a27) | Bandar Utama | 30 Dec |
-| **BJAK** | [Video Editor](https://joinippo.com/listing/video-editor-bjakcareer-57ceb0) | Bandar Utama | 24 Dec |
 
 ### Teaching & education
 
-Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/education_teaching).
+Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/my/early-careers/education_teaching).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Scalesource** | [Customer Service Representative, U.S. Swim School - Remote (Asia)](https://joinippo.com/listing/customer-service-representative-u-s-swim-school-remote-asia-scalesource-f28d67) | Malaysia-wide or remote |  |  | 1 Jan |
+| **Scalesource** | [Administrative Assistant, U.S. Swim School - Remote (Asia)](https://joinippo.com/listing/administrative-assistant-u-s-swim-school-remote-asia-scalesource-f649d5) | Malaysia-wide or remote |  |  | 1 Jan |
+| **Fuku** | [Education Counsellor Study Abroad \| 2+ Years Experience](https://joinippo.com/listing/education-counsellor-study-abroad-2-years-experience-fuku-cb5ad3) | Kuala Lumpur | Asks for Mandarin |  | 1 Jan |
 | **Virtuos** | [Learning Program Manager](https://joinippo.com/listing/learning-program-manager-virtuos-c57fac) | Malaysia-wide or remote |  |  | 30 Dec |
 | **Hilton** | [Learning & Development Executive](https://joinippo.com/listing/learning-and-development-executive-hilton-95b570) | Malaysia-wide or remote |  | 14 Feb | 30 Dec |
 | **Roche** | [Learning Specialist (Mandarin Speaker)](https://joinippo.com/listing/learning-specialist-mandarin-speaker-roche-640809) | Petaling Jaya | Asks for Mandarin |  | 24 Dec |
-| **Roche** | [Instructional Design Advisor ( Fixed Term 2 years )](https://joinippo.com/listing/instructional-design-advisor-fixed-term-2-years-roche-34b78c) | Petaling Jaya |  |  | 24 Dec |
-| **Zurich** | [Takaful Product Specialist Trainer](https://joinippo.com/listing/takaful-product-specialist-trainer-zurich-c5e012) | Kuala Lumpur | Asks for Malay |  | 24 Dec |
 
 ### Healthcare
 
@@ -500,70 +517,83 @@ Open now on ippo: [3 apprenticeships](https://joinippo.com/my/types/apprenticesh
 
 ## Internships and placements
 
-### Accounting & finance
-
-Open now on ippo: [26 internships](https://joinippo.com/my/fields/accounting_finance/internship).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Schaeffler** | [Finance Intern](https://joinippo.com/listing/finance-intern-schaeffler-fbcbd0) | Kuala Lumpur |  |  | 30 Dec |
-| **Deloitte** | [MY - Audit & Assurance - Internship](https://joinippo.com/listing/my-audit-and-assurance-internship-kuala-lumpur-deloitte-18f00d) | Kuala Lumpur |  |  | 24 Dec |
-| **Deloitte** | [MY - Tax Intern, Transfer Pricing](https://joinippo.com/listing/my-tax-intern-transfer-pricing-deloitte-cb35bb) | Kuala Lumpur | Asks for Malay |  | 24 Dec |
-| **Bertelsmann** | [AIP Intern - Finance (Accounting) Track](https://joinippo.com/listing/aip-intern-finance-accounting-track-bertelsmann-ded1eb) | Kuala Lumpur | Malaysian citizens only |  | 24 Dec |
-| **Gamuda** | [Intern - Accounting](https://joinippo.com/listing/intern-accounting-gamuda-461c26) | Petaling Jaya |  |  | 24 Dec |
-| **Funding Societies** | [People Development Intern](https://joinippo.com/listing/people-development-intern-funding-societies-modalku-group-25b664) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
-
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/marketing_advertising_pr/summer_internship), [24 internships](https://joinippo.com/my/fields/marketing_advertising_pr/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/marketing_advertising_pr/summer_internship), [35 internships](https://joinippo.com/my/fields/marketing_advertising_pr/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Teleport** | [Intern, Marketing Operations](https://joinippo.com/listing/intern-marketing-operations-teleport-dba509) | Kuala Lumpur | 1 Jan |
+| **Teleport** | [Intern, Internal Communication](https://joinippo.com/listing/intern-internal-communication-teleport-741027) | Kuala Lumpur | 1 Jan |
+| **Critical Manufacturing** | [Marketing & Administrative Intern](https://joinippo.com/listing/marketing-and-administrative-intern-critical-manufacturing-f008e7) | Penang | 1 Jan |
+| **Rapsodo** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-rapsodo-f72446) | Kuala Lumpur | 1 Jan |
+| **EPOS** | [Social Content Creator (Intern)](https://joinippo.com/listing/social-content-creator-intern-epos-8b8b8e) | Kuala Lumpur | 1 Jan |
+| **PRISM+** | [Content Marketing Intern](https://joinippo.com/listing/content-marketing-intern-prism-d82642) | Kuala Lumpur | 1 Jan |
+
+### Accounting & finance
+
+Open now on ippo: [31 internships](https://joinippo.com/my/fields/accounting_finance/internship).
 
 | Employer | Job | Where | Who can apply | Pay | Added |
 |---|---|---|---|---|---|
-| **ZALORA** | [Social Media Content Creator Intern](https://joinippo.com/listing/social-media-content-creator-intern-zalora-south-east-asia-pte-fd8b5b) | Kuala Lumpur |  |  | 31 Dec |
-| **AnyMind Group** | [Social Media Intern](https://joinippo.com/listing/social-media-intern-anymind-group-1194bf) | Kuala Lumpur |  |  | 31 Dec |
-| **AnyMind Group** | [Marketing Strategy Internship - Jan 2027 Batch](https://joinippo.com/listing/marketing-strategy-internship-jan-2027-batch-anymind-group-cd98b8) | Kuala Lumpur |  |  | 31 Dec |
-| **Luno** | [Social Media Support Associate (3 - 6 Month Internship)](https://joinippo.com/listing/social-media-support-associate-3-6-month-internship-luno-79c8b4) | Kuala Lumpur | Asks for Malay |  | 30 Dec |
-| **Reckitt** | [Marketing Intern, MJN](https://joinippo.com/listing/marketing-intern-mjn-reckitt-de89e7) | Kuala Lumpur |  | RM2.2k/mo | 24 Dec |
-| **Gamuda** | [Intern - Project Marketing](https://joinippo.com/listing/intern-project-marketing-gamuda-677c5c) | Petaling Jaya |  |  | 24 Dec |
-
-### Software & IT
-
-Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/technology_software/summer_internship), [22 internships](https://joinippo.com/my/fields/technology_software/internship), [1 research internship](https://joinippo.com/my/fields/technology_software/research_internship).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **ZALORA** | [Operations / Platform Services Intern](https://joinippo.com/listing/operations-platform-services-intern-zalora-south-east-asia-pte-8ac59b) | Kuala Lumpur |  | 31 Dec |
-| **Larian Studios** | [Engine Programming Internship](https://joinippo.com/listing/engine-programming-internship-larian-studios-6628eb) | Kuala Lumpur |  | 29 Dec |
-| **Bybit** | [Backend Engineering Intern - Golang/Java](https://joinippo.com/listing/backend-engineering-intern-golang-java-bybit-a9f75c) | Kuala Lumpur | Asks for Mandarin | 25 Dec |
-| **ams OSRAM** | [Internship - IT Service Management Platform Development](https://joinippo.com/listing/internship-it-service-management-platform-development-ams-osram-05e460) | Bayan Lepas |  | 24 Dec |
-| **Bertelsmann** | [AIP Intern - IT Support Track](https://joinippo.com/listing/aip-intern-it-support-track-bertelsmann-a0447a) | Kuala Lumpur | Malaysian citizens only | 24 Dec |
-| **SICPA** | [Automation Engineer - Intern (...](https://joinippo.com/listing/automation-engineer-intern-sicpa-c42171) | Cyberjaya |  | 24 Dec |
+| **Teleport** | [Intern, Treasury](https://joinippo.com/listing/intern-treasury-teleport-c07c98) | Kuala Lumpur |  | RM1k/mo | 1 Jan |
+| **Teleport** | [Finance - Teleport Malaysia Internship Program 2026](https://joinippo.com/listing/finance-teleport-malaysia-internship-program-2026-teleport-221914) | Kuala Lumpur |  | RM1k/mo | 1 Jan |
+| **Fuku** | [Account Intern](https://joinippo.com/listing/account-intern-fuku-e749a0) | Kuala Lumpur |  |  | 1 Jan |
+| **Fuku** | [Accounts Intern](https://joinippo.com/listing/accounts-intern-fuku-af8005) | Kuala Lumpur | Asks for Mandarin |  | 1 Jan |
+| **WorldFish** | [Finance Intern (3 Positions) - 2027 Intake](https://joinippo.com/listing/finance-intern-3-positions-2027-intake-worldfish-87f8e2) | Penang | Malaysian citizens only |  | 1 Jan |
+| **Love, Bonito** | [Finance Intern](https://joinippo.com/listing/finance-intern-love-bonito-fa665f) | Kuala Lumpur |  |  | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/operations_supply_chain/summer_internship), [23 internships](https://joinippo.com/my/fields/operations_supply_chain/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/operations_supply_chain/summer_internship), [29 internships](https://joinippo.com/my/fields/operations_supply_chain/internship).
 
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **SBM Offshore** | [Intern - Supply Chain](https://joinippo.com/listing/intern-supply-chain-sbm-offshore-85f257) | Kuala Lumpur |  |  | 24 Dec |
-| **Funding Societies** | [Operations Intern - GVF](https://joinippo.com/listing/operations-intern-gvf-funding-societies-modalku-group-63f5c8) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
-| **Funding Societies** | [Operations Intern](https://joinippo.com/listing/operations-intern-funding-societies-modalku-group-931e76) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
-| **Amazon** | [Logistics Internship program, AWS Data Center](https://joinippo.com/listing/logistics-internship-program-aws-data-center-amazon-c991b2) | Kuala Lumpur and Selangor | Asks for Malay |  | 21 Dec |
-| **Belmond** | [Internship for Train Operations - Kitchen (Malaysian Students Only)](https://joinippo.com/listing/internship-for-train-operations-kitchen-malaysian-students-o-belmond-43ea70) | Johor Bahru |  |  | 21 Dec |
-| **Belmond** | [Internship for Train Operations - F&B (Malaysian Students Only)](https://joinippo.com/listing/internship-for-train-operations-f-and-b-malaysian-students-o-belmond-c54da9) | Johor Bahru |  |  | 21 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Teleport** | [Operations - Teleport Malaysia Internship Program 2026](https://joinippo.com/listing/operations-teleport-malaysia-internship-program-2026-teleport-176fec) | Kuala Lumpur | RM1k/mo | 1 Jan |
+| **EPOS** | [CS Operations Intern](https://joinippo.com/listing/cs-operations-intern-epos-0b29a5) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [Intern - Operations Executive](https://joinippo.com/listing/intern-operations-executive-fuku-4f0790) | Kuala Lumpur |  | 1 Jan |
+| **LUXASIA** | [Supply Chain Internship](https://joinippo.com/listing/supply-chain-internship-luxasia-0ac8c3) | Kuala Lumpur |  | 1 Jan |
+| **SBM Offshore** | [Intern - Supply Chain](https://joinippo.com/listing/intern-supply-chain-sbm-offshore-85f257) | Kuala Lumpur |  | 24 Dec |
+| **Funding Societies** | [Operations Intern - GVF](https://joinippo.com/listing/operations-intern-gvf-funding-societies-modalku-group-63f5c8) | Kuala Lumpur | RM1.2k/mo | 24 Dec |
+
+### Software & IT
+
+Open now on ippo: [1 summer internship](https://joinippo.com/my/fields/technology_software/summer_internship), [25 internships](https://joinippo.com/my/fields/technology_software/internship), [1 research internship](https://joinippo.com/my/fields/technology_software/research_internship).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Critical Manufacturing** | [Software Engineer Intern](https://joinippo.com/listing/software-engineer-intern-critical-manufacturing-b9e068) | Penang |  | 1 Jan |
+| **EPOS** | [IT Operational Support Intern](https://joinippo.com/listing/it-operational-support-intern-epos-980d56) | Kuala Lumpur |  | 1 Jan |
+| **Fuku** | [IT & Digital Internship](https://joinippo.com/listing/it-and-digital-internship-fuku-3975de) | Kuala Lumpur |  | 1 Jan |
+| **ZALORA** | [Operations / Platform Services Intern](https://joinippo.com/listing/operations-platform-services-intern-zalora-south-east-asia-pte-8ac59b) | Kuala Lumpur |  | 31 Dec |
+| **Larian Studios** | [Engine Programming Internship](https://joinippo.com/listing/engine-programming-internship-larian-studios-6628eb) | Kuala Lumpur |  | 29 Dec |
+| **Bybit** | [Backend Engineering Intern - Golang/Java](https://joinippo.com/listing/backend-engineering-intern-golang-java-bybit-a9f75c) | Kuala Lumpur | Asks for Mandarin | 25 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [17 internships](https://joinippo.com/my/fields/hr_recruitment/internship).
+Open now on ippo: [19 internships](https://joinippo.com/my/fields/hr_recruitment/internship).
 
-| Employer | Job | Where | Who can apply | Pay | Closes | Added |
-|---|---|---|---|---|---|---|
-| **Always Marketing Malaysia** | [Human Resources Internship](https://joinippo.com/listing/human-resources-internship-always-marketing-malaysia-sdn-bhd-ad928f) | Kuala Lumpur |  |  |  | 31 Dec |
-| **cbs APAC** | [Internship Program 2027 (Human Resources/ Administration/ PMO)](https://joinippo.com/listing/internship-program-2027-human-resources-administration-pmo-cbs-apac-810578) | Kuala Lumpur |  |  |  | 30 Dec |
-| **Reolink** | [Human Resource Internship](https://joinippo.com/listing/human-resource-internship-reolink-27be83) | Bangsar | Asks for Mandarin |  |  | 29 Dec |
-| **Bertelsmann** | [AIP Intern - Human Resources Track](https://joinippo.com/listing/aip-intern-human-resources-track-bertelsmann-724fc4) | Kuala Lumpur | Malaysian citizens only |  |  | 24 Dec |
-| **Reckitt** | [HR Intern](https://joinippo.com/listing/hr-intern-reckitt-58ce45) | Kuala Lumpur |  | RM2.2k/mo |  | 24 Dec |
-| **allnex** | [Talent Development Intern](https://joinippo.com/listing/talent-development-intern-allnex-e1d7a2) | Petaling Jaya |  |  | 28 Feb | 24 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Critical Manufacturing** | [HR & Administrative Intern](https://joinippo.com/listing/hr-and-administrative-intern-critical-manufacturing-486ef6) | Penang |  |  | 1 Jan |
+| **EPOS** | [HR Intern](https://joinippo.com/listing/hr-intern-epos-6c7d54) | Kuala Lumpur |  | RM1k/mo | 1 Jan |
+| **PolicyStreet** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-policystreet-bfd810) | Kuala Lumpur |  |  | 1 Jan |
+| **Always Marketing Malaysia** | [Human Resources Internship](https://joinippo.com/listing/human-resources-internship-always-marketing-malaysia-sdn-bhd-ad928f) | Kuala Lumpur |  |  | 31 Dec |
+| **cbs APAC** | [Internship Program 2027 (Human Resources/ Administration/ PMO)](https://joinippo.com/listing/internship-program-2027-human-resources-administration-pmo-cbs-apac-810578) | Kuala Lumpur |  |  | 30 Dec |
+| **Reolink** | [Human Resource Internship](https://joinippo.com/listing/human-resource-internship-reolink-27be83) | Bangsar | Asks for Mandarin |  | 29 Dec |
+
+### Sales
+
+Open now on ippo: [18 internships](https://joinippo.com/my/fields/sales_business_development/internship).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Two95 International** | [Business Development Intern](https://joinippo.com/listing/business-development-intern-two95-international-d7d844) | Cyberjaya | Asks for Malay | RM700/mo | 1 Jan |
+| **Rentokil Initial** | [Sales Admin Intern](https://joinippo.com/listing/sales-admin-intern-malacca-rentokil-initial-bb994d) | Malacca |  |  | 1 Jan |
+| **EPOS** | [Commercial Intern](https://joinippo.com/listing/commercial-intern-epos-d4570b) | Kuala Lumpur |  |  | 1 Jan |
+| **Coty** | [Commercial Intern](https://joinippo.com/listing/commercial-intern-coty-89d1da) | Kuala Lumpur |  |  | 24 Dec |
+| **Reckitt** | [TikTok Shop & Affiliate Sales Intern](https://joinippo.com/listing/tiktok-shop-and-affiliate-sales-intern-reckitt-fb0d35) | Kuala Lumpur | Asks for Malay | RM2.2k/mo | 24 Dec |
+| **Funding Societies** | [Sales Intern](https://joinippo.com/listing/sales-intern-funding-societies-modalku-group-72a2e9) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
 
 ### Banking & investment
 
@@ -576,31 +606,31 @@ Open now on ippo: [2 summer internships](https://joinippo.com/my/fields/banking_
 | **Bybit** | [Test Development Engineer Intern - Trading Engine](https://joinippo.com/listing/test-development-engineer-intern-trading-engine-bybit-58e8c7) | Kuala Lumpur | Asks for Chinese | 21 Dec |
 | **Watsons Malaysia** | [Online Business Intern - Trading](https://joinippo.com/listing/online-business-intern-trading-watsons-malaysia-394438) | Malaysia-wide or remote |  | 21 Dec |
 
-### Sales
-
-Open now on ippo: [16 internships](https://joinippo.com/my/fields/sales_business_development/internship).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Coty** | [Commercial Intern](https://joinippo.com/listing/commercial-intern-coty-89d1da) | Kuala Lumpur |  |  | 24 Dec |
-| **Reckitt** | [TikTok Shop & Affiliate Sales Intern](https://joinippo.com/listing/tiktok-shop-and-affiliate-sales-intern-reckitt-fb0d35) | Kuala Lumpur | Asks for Malay | RM2.2k/mo | 24 Dec |
-| **Funding Societies** | [Sales Support Intern](https://joinippo.com/listing/sales-support-intern-funding-societies-modalku-group-7d4ea4) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
-| **Funding Societies** | [Sales Intern](https://joinippo.com/listing/sales-intern-funding-societies-modalku-group-72a2e9) | Kuala Lumpur |  | RM1.2k/mo | 24 Dec |
-| **bolttech** | [Intern, Sales & Operations Team](https://joinippo.com/listing/intern-sales-and-operations-team-bolttech-a3ed6f) | Malaysia-wide or remote |  |  | 23 Dec |
-| **Amazon** | [Associate Technical Account Intern](https://joinippo.com/listing/associate-technical-account-intern-amazon-db77dd) | Kuala Lumpur |  |  | 21 Dec |
-
 ### Data & AI
 
-Open now on ippo: [12 internships](https://joinippo.com/my/fields/data_analytics_ai/internship), [1 research internship](https://joinippo.com/my/fields/data_analytics_ai/research_internship).
+Open now on ippo: [15 internships](https://joinippo.com/my/fields/data_analytics_ai/internship), [1 research internship](https://joinippo.com/my/fields/data_analytics_ai/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **EPOS** | [Data Intern](https://joinippo.com/listing/data-intern-epos-1954a4) | Kuala Lumpur | 1 Jan |
+| **EPOS** | [AI Product Intern](https://joinippo.com/listing/ai-product-intern-epos-61489a) | Kuala Lumpur | 1 Jan |
 | **Funding Societies** | [People Analytics & Reporting Intern](https://joinippo.com/listing/people-analytics-and-reporting-intern-funding-societies-modalku-group-09b990) | Kuala Lumpur | 24 Dec |
 | **Funding Societies** | [Data Intern (April/May 2027 Onwards)](https://joinippo.com/listing/data-intern-funding-societies-modalku-group-ac0b2d) | Kuala Lumpur | 24 Dec |
 | **bolttech** | [Intern, AI Commercial Team](https://joinippo.com/listing/intern-ai-commercial-team-bolttech-bda6b5) | Malaysia-wide or remote | 23 Dec |
 | **Roche** | [Gen AI & Knowledge Systems Intern (Lab Digitalization)](https://joinippo.com/listing/gen-ai-and-knowledge-systems-intern-lab-digitalization-roche-a83b80) | Petaling Jaya | 21 Dec |
-| **Roche** | [Enterprise Master Data Management - Intern](https://joinippo.com/listing/enterprise-master-data-management-intern-roche-0c758d) | Petaling Jaya | 21 Dec |
-| **Marsh McLennan** | [Intern - AI Research and Development Analyst](https://joinippo.com/listing/intern-ai-research-and-development-analyst-marsh-mclennan-9b4cfd) | Damansara, Kuala Lumpur | 21 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [10 internships](https://joinippo.com/my/fields/creative_arts_design/internship).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Pixlr Group** | [Internship - Graphic Designer / Digital Design](https://joinippo.com/listing/internship-graphic-designer-digital-design-pixlr-group-5f430e) | Bandar Sunway |  | 1 Jan |
+| **PRISM+** | [CRO & UI/UX Design Intern](https://joinippo.com/listing/cro-and-ui-ux-design-intern-prism-fbbbe2) | Kuala Lumpur | Asks for Chinese | 1 Jan |
+| **LUXASIA** | [E-Commerce Intern with design skills (October Intake)](https://joinippo.com/listing/e-commerce-intern-with-design-skills-october-intake-luxasia-547615) | Kuala Lumpur |  | 1 Jan |
+| **AnyMind Group** | [Graphic Design Intern](https://joinippo.com/listing/graphic-design-intern-anymind-group-703cd4) | Kuala Lumpur |  | 31 Dec |
+| **AnyMind Group** | [Creative Production Intern - Feb 2027 Batch](https://joinippo.com/listing/creative-production-intern-feb-2027-batch-anymind-group-cbe4ba) | Kuala Lumpur |  | 31 Dec |
+| **Reolink** | [Graphic Design (Internship)](https://joinippo.com/listing/graphic-design-internship-reolink-596661) | Kuala Lumpur |  | 21 Dec |
 
 ### Insurance & actuarial
 
@@ -613,61 +643,56 @@ Open now on ippo: [9 internships](https://joinippo.com/my/fields/insurance_actua
 | **Great Eastern** | [Intern (GEGM Claims Management-Non Motor)](https://joinippo.com/listing/intern-gegm-claims-management-non-motor-great-eastern-168eeb) | Malaysia-wide or remote | 21 Dec |
 | **Great Eastern** | [Intern (GELM SS-Actuarial-Business Actuarial)](https://joinippo.com/listing/intern-gelm-ss-actuarial-business-actuarial-great-eastern-5cf779) | Malaysia-wide or remote | 21 Dec |
 
-### Creative arts & design
+### Law
 
-Open now on ippo: [7 internships](https://joinippo.com/my/fields/creative_arts_design/internship).
+Open now on ippo: [8 internships](https://joinippo.com/my/fields/law/internship).
 
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **AnyMind Group** | [Graphic Design Intern](https://joinippo.com/listing/graphic-design-intern-anymind-group-703cd4) | Kuala Lumpur |  | 31 Dec |
-| **AnyMind Group** | [Creative Production Intern - Feb 2027 Batch](https://joinippo.com/listing/creative-production-intern-feb-2027-batch-anymind-group-cbe4ba) | Kuala Lumpur |  | 31 Dec |
-| **Reolink** | [Graphic Design (Internship)](https://joinippo.com/listing/graphic-design-internship-reolink-596661) | Kuala Lumpur, Bangsar |  | 21 Dec |
-| **EA** | [Game Design Intern](https://joinippo.com/listing/game-design-intern-ea-27438c) | Kuala Lumpur | Asks for Chinese | 21 Dec |
-| **EA** | [Experience Design Intern](https://joinippo.com/listing/experience-design-intern-ea-c958fd) | Kuala Lumpur |  | 21 Dec |
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Teleport** | [Intern, Legal](https://joinippo.com/listing/intern-legal-teleport-a58525) | Damansara |  |  | 1 Jan |
+| **Teleport** | [Legal - Teleport Malaysia Internship Program 2026](https://joinippo.com/listing/legal-teleport-malaysia-internship-program-2026-teleport-f9164d) | Kuala Lumpur |  | RM1k/mo | 1 Jan |
+| **PolicyStreet** | [Legal Intern](https://joinippo.com/listing/legal-intern-policystreet-5ef3e4) | Kuala Lumpur | Asks for Malay |  | 1 Jan |
+| **Love, Bonito** | [Legal Intern](https://joinippo.com/listing/legal-intern-love-bonito-7b0b6e) | Kuala Lumpur |  |  | 1 Jan |
+| **Roche** | [Travel & Expense Compliance Intern (Korea Speaker)](https://joinippo.com/listing/travel-and-expense-compliance-intern-korea-speaker-roche-633bf6) | Petaling Jaya |  |  | 21 Dec |
+| **Roche** | [Travel & Expense Compliance Intern (Mandarin Speaker)](https://joinippo.com/listing/travel-and-expense-compliance-intern-mandarin-speaker-roche-d56c3c) | Petaling Jaya | Asks for Mandarin |  | 21 Dec |
 
-### Science & research
+### Retail, FMCG & hospitality
 
-Open now on ippo: [2 internships](https://joinippo.com/my/fields/science_research/internship), [2 research internships](https://joinippo.com/my/fields/science_research/research_internship).
+Open now on ippo: [7 internships](https://joinippo.com/my/fields/retail_fmcg_hospitality/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Nokia** | [Lab Intern](https://joinippo.com/listing/lab-intern-nokia-6e1bdb) | Kuala Lumpur | 21 Dec |
+| **Love, Bonito** | [Collection Merchandising Intern](https://joinippo.com/listing/collection-merchandising-intern-love-bonito-a9b31d) | Kuala Lumpur | 1 Jan |
+| **Moomoo** | [Retail Operations Intern (Penang Outlet)](https://joinippo.com/listing/retail-operations-intern-penang-outlet-moomoo-033e4d) | Bayan Lepas | 1 Jan |
+| **Moomoo** | [Retail Operations Intern](https://joinippo.com/listing/retail-operations-intern-moomoo-b0e6b5) | Kuala Lumpur | 1 Jan |
+| **Ninja Van** | [Intern - Retail Network Management](https://joinippo.com/listing/intern-retail-network-management-ninjavan-663bf1) | Subang Jaya | 21 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [4 internships](https://joinippo.com/my/fields/media_journalism_publishing/internship).
+Open now on ippo: [6 internships](https://joinippo.com/my/fields/media_journalism_publishing/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **WORQ Coworking Space** | [Graphic Design/Multimedia Intern](https://joinippo.com/listing/graphic-design-multimedia-intern-worq-coworking-space-1a30a5) | Kuala Lumpur | 21 Dec |
 
-### Retail, FMCG & hospitality
+### Science & research
 
-Open now on ippo: [4 internships](https://joinippo.com/my/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [3 internships](https://joinippo.com/my/fields/science_research/internship), [2 research internships](https://joinippo.com/my/fields/science_research/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Ninja Van** | [Intern - Retail Network Management](https://joinippo.com/listing/intern-retail-network-management-ninjavan-663bf1) | Subang Jaya | 21 Dec |
+| **Rentokil Initial** | [Internship for Field Biologist (U5 Shah Alam) - 2027 Intake](https://joinippo.com/listing/internship-for-field-biologist-u5-shah-alam-2027-intake-rentokil-initial-8b24c5) | Shah Alam | 1 Jan |
+| **Nokia** | [Lab Intern](https://joinippo.com/listing/lab-intern-nokia-6e1bdb) | Kuala Lumpur | 21 Dec |
 
 ### Engineering
 
-Open now on ippo: [4 internships](https://joinippo.com/my/fields/engineering/internship).
+Open now on ippo: [3 internships](https://joinippo.com/my/fields/engineering/internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Texas Instruments** | [2027 Engineering/Manufacturing Internship!](https://joinippo.com/listing/2027-engineering-manufacturing-internship-texas-instruments-c60047) | Kuala Lumpur | 31 Jan | 30 Dec |
 | **Amazon** | [Data Center Engineering Operations Intern, AWS Infrastructure Operations](https://joinippo.com/listing/data-center-engineering-operations-intern-aws-infrastructure-amazon-97afe4) | Kuala Lumpur |  | 21 Dec |
 | **Dell** | [Test Engineer Intern](https://joinippo.com/listing/test-engineer-intern-dell-08f21b) | Bukit Mertajam | 8 Jan | 21 Dec |
-| **Oceaneering** | [Mechanical Engineering Intern](https://joinippo.com/listing/mechanical-engineering-intern-oceaneering-0db85c) | Shah Alam |  | 21 Dec |
-
-### Law
-
-Open now on ippo: [4 internships](https://joinippo.com/my/fields/law/internship).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Roche** | [Travel & Expense Compliance Intern (Korea Speaker)](https://joinippo.com/listing/travel-and-expense-compliance-intern-korea-speaker-roche-633bf6) | Petaling Jaya |  | 21 Dec |
-| **Roche** | [Travel & Expense Compliance Intern (Mandarin Speaker)](https://joinippo.com/listing/travel-and-expense-compliance-intern-mandarin-speaker-roche-d56c3c) | Petaling Jaya | Asks for Mandarin | 21 Dec |
 
 ### Consulting
 

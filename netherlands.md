@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in the Netherlands 2027, in most fields
 
-**4,808 jobs for the first few years of a career are open in the Netherlands on [ippo](https://joinippo.com/nl)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**5,045 jobs for the first few years of a career are open in the Netherlands on [ippo](https://joinippo.com/nl)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,11 +9,11 @@
 ## Good to know
 
 - [New graduate jobs and internships in the Netherlands: last 14 days](https://joinippo.com/nl/just-opened)
-- [Remote entry-level jobs in the Netherlands](https://joinippo.com/nl/remote-jobs): 158 remote jobs for the first years of a career are open in the Netherlands on ippo, at 81 employers. 16 are for students and graduates, and 142 are for people with 1 to 5 years of experience. 13 of those ask for one year at most. That is 3% of all first jobs and internships there, and another 42% are hybrid.
-- [First jobs and internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers): English is enough for 891 of the 4,804 first jobs and internships open in the Netherlands on ippo (19%), at 388 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (477), Rotterdam (65) and Eindhoven (33).
-- [Internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers/internships): English is enough for 211 of the 802 internships and student jobs open in the Netherlands on ippo (26%), at 99 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (142), Rotterdam (19) and Venlo (8).
-- [Which companies in the Netherlands can sponsor a visa?](https://joinippo.com/nl/visa-sponsorship): 444 companies that the Dutch immigration service recognises as sponsors have jobs for graduates or for 1 to 5 years of experience open now, 1,697 in all. English is enough for 417 of them. The most in English are at Supermicro (14), QuantWare (14), Mistral AI (12), Picnic (10), Metyis AG (10), Optiver (10), Xebia (9), GXO (9). Only a company that the immigration service recognises can bring you in as a highly skilled migrant. In 2027 the job has to pay at least €4,523 a month if you are under 30, and €6,168 from 30 on. For recent graduates it can be €3,241. Few ads mention a visa: 18 of 4,002 offer one, and 49 say no.
-- [Which internships in the Netherlands are paid?](https://joinippo.com/nl/paid-internships): 337 internships open in the Netherlands now name their pay, at 149 employers. The middle employer pays interns €540 a month, and half of them pay between €450 and €700. They include Citi (€27,000 a year), aaff (€500 to €900 a month), Minor Hotels Europe & Americas (€750 a month). The highest pay is at Citi (€27,000 a year), UNS (€1,535 a month) and GRESB (€1,200 a month). Another 159 say that they pay, without naming a sum. Of 655 internship ads that ippo has read to the end, 50% name the sum and 24% only say that they pay. The others don't mention pay.
+- [Remote entry-level jobs in the Netherlands](https://joinippo.com/nl/remote-jobs): 202 remote jobs for the first years of a career are open in the Netherlands on ippo, at 117 employers. 19 are for students and graduates, and 183 are for people with 1 to 5 years of experience. 13 of those ask for one year at most. That is 4% of all first jobs and internships there, and another 40% are hybrid.
+- [First jobs and internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers): English is enough for 1,037 of the 5,041 first jobs and internships open in the Netherlands on ippo (21%), at 456 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (542), Rotterdam (70) and Eindhoven (40).
+- [Internships in the Netherlands where English is enough](https://joinippo.com/nl/jobs-for-english-speakers/internships): English is enough for 220 of the 813 internships and student jobs open in the Netherlands on ippo (27%), at 104 employers. That means the ad is in English and doesn't ask for Dutch. Most of them are in Amsterdam (146), Rotterdam (20) and Venlo (8).
+- [Which companies in the Netherlands can sponsor a visa?](https://joinippo.com/nl/visa-sponsorship): 444 companies that the Dutch immigration service recognises as sponsors have jobs for graduates or for 1 to 5 years of experience open now, 1,701 in all. English is enough for 419 of them. The most in English are at Supermicro (14), QuantWare (14), Mistral AI (12), Picnic (10), Metyis AG (10), Optiver (10), Xebia (9), GXO (9). Only a company that the immigration service recognises can bring you in as a highly skilled migrant. In 2027 the job has to pay at least €4,523 a month if you are under 30, and €6,168 from 30 on. For recent graduates it can be €3,241. Few ads mention a visa: 21 of 4,228 offer one, and 56 say no.
+- [Which internships in the Netherlands are paid?](https://joinippo.com/nl/paid-internships): 337 internships open in the Netherlands now name their pay, at 149 employers. The middle employer pays interns €540 a month, and half of them pay between €450 and €700. They include Citi (€27,000 a year), aaff (€500 to €900 a month), Minor Hotels Europe & Americas (€750 a month). The highest pay is at Citi (€27,000 a year), UNS (€1,535 a month) and GRESB (€1,200 a month). Another 166 say that they pay, without naming a sum. Of 665 internship ads that ippo has read to the end, 49% name the sum and 24% only say that they pay. The others don't mention pay.
 - [Where in the Netherlands would my pay go furthest? Pay after tax and a room, by city](https://joinippo.com/nl/living): On €42,000 a year, Eindhoven leaves the most after tax and a room, about €2,210 a month. Amsterdam leaves the least, about €1,800.
 - [Could I live and work in Amsterdam? Visa, take-home pay after a room, and open jobs](https://joinippo.com/nl/living/amsterdam): Yes, comfortably in a shared apartment. You'd take home about €2,750 a month after tax and health insurance. A typical room is €950, which leaves about €1,800 for travel, food and everything else.
 - [Could I live and work in Utrecht? Visa, take-home pay after a room, and open jobs](https://joinippo.com/nl/living/utrecht): Yes, comfortably in a shared apartment. You'd take home about €2,750 a month after tax and health insurance. A typical room is €775, which leaves about €1,980 for travel, food and everything else.
@@ -41,10 +41,11 @@ Open now on ippo: [123 entry-level jobs](https://joinippo.com/nl/fields/consulti
 
 ### Software & IT
 
-Open now on ippo: [86 entry-level jobs](https://joinippo.com/nl/fields/technology_software/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/technology_software/graduate_scheme).
+Open now on ippo: [87 entry-level jobs](https://joinippo.com/nl/fields/technology_software/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Pay | Added |
 |---|---|---|---|---|---|
+| **Broadpin** | [Western Europe Broadpin - Junior First Line Support](https://joinippo.com/listing/western-europe-broadpin-junior-first-line-support-broadpin-68f069) | Netherlands-wide or remote |  |  | 1 Jan |
 | **Optiver** | [Graduate ASIC Front-End Design Engineer](https://joinippo.com/listing/graduate-asic-front-end-design-engineer-optiver-61d7d0) | Amsterdam | Sponsors visas |  | 30 Dec |
 | **OGD ict-diensten** | [Traineeship IT Breda](https://joinippo.com/listing/traineeship-it-breda-ogd-ict-diensten-a98ff9) | Eindhoven |  |  | 30 Dec |
 | **OGD ict-diensten** | [Traineeship IT Den Bosch](https://joinippo.com/listing/traineeship-it-den-bosch-ogd-ict-diensten-760691) | Eindhoven |  |  | 30 Dec |
@@ -56,14 +57,14 @@ Open now on ippo: [86 entry-level jobs](https://joinippo.com/nl/fields/technolog
 | **Friday Recruitment** | [Junior IT Engineer](https://joinippo.com/listing/junior-it-engineer-friday-recruitment-058900) | Harderwijk |  |  | 30 Dec |
 | **Esprit ICT** | [Junior Microsoft Engineer](https://joinippo.com/listing/junior-microsoft-engineer-esprit-ict-af58a5) | Utrecht |  |  | 30 Dec |
 | **Esprit ICT** | [Junior Security Engineer](https://joinippo.com/listing/junior-security-engineer-esprit-ict-bd7c40) | Utrecht |  |  | 30 Dec |
-| **Delta Fiber Nederland** | [Applicatiebeheerder Microsoft Dynamics 365 (Jr.)](https://joinippo.com/listing/applicatiebeheerder-microsoft-dynamics-365-jr-delta-fiber-nederland-9e3945) | Schiedam |  | €3k–€4.2k/mo | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [72 entry-level jobs](https://joinippo.com/nl/fields/accounting_finance/entry_level), [2 graduate programmes](https://joinippo.com/nl/fields/accounting_finance/graduate_scheme).
+Open now on ippo: [73 entry-level jobs](https://joinippo.com/nl/fields/accounting_finance/entry_level), [2 graduate programmes](https://joinippo.com/nl/fields/accounting_finance/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Norgine** | [Junior VAT Accountant](https://joinippo.com/listing/junior-vat-accountant-norgine-58cf0e) | Amsterdam |  | 1 Jan |
 | **Rhythm Pharmaceuticals** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-rhythm-pharmaceuticals-493b61) | Amsterdam |  | 31 Dec |
 | **Vermetten \| accountants en adviseurs** | [Junior Belastingadviseur Agro](https://joinippo.com/listing/junior-belastingadviseur-agro-vermetten-accountants-en-adviseurs-15d0b3) | Diessen, Sint-Oedenrode +1 more | €3.7k–€4.4k/mo | 30 Dec |
 | **Vintage.com** | [Junior Management Accountant](https://joinippo.com/listing/junior-management-accountant-vintage-com-21673a) | Duiven |  | 30 Dec |
@@ -75,7 +76,6 @@ Open now on ippo: [72 entry-level jobs](https://joinippo.com/nl/fields/accountin
 | **Friday Recruitment** | [Junior Finance Applicatiespecialist](https://joinippo.com/listing/junior-finance-applicatiespecialist-friday-recruitment-3c6e02) | Zwolle |  | 30 Dec |
 | **Countus Groep** | [Junior Fiscalist Cluster Zuid](https://joinippo.com/listing/junior-fiscalist-cluster-zuid-countus-groep-5051a9) | Utrecht, Wageningen | €3.7k–€5.3k/mo | 30 Dec |
 | **Countus Groep** | [Junior Assistent Accountant Barneveld](https://joinippo.com/listing/junior-assistent-accountant-barneveld-countus-groep-b9b266) | Barneveld | €2.6k–€3.9k/mo | 30 Dec |
-| **Joanknecht** | [Junior belastingadviseur](https://joinippo.com/listing/junior-belastingadviseur-joanknecht-4285f1) | Eindhoven |  | 30 Dec |
 
 ### Data & AI
 
@@ -98,10 +98,13 @@ Open now on ippo: [50 entry-level jobs](https://joinippo.com/nl/fields/data_anal
 
 ### Sales
 
-Open now on ippo: [43 entry-level jobs](https://joinippo.com/nl/fields/sales_business_development/entry_level).
+Open now on ippo: [46 entry-level jobs](https://joinippo.com/nl/fields/sales_business_development/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Esendex** | [Business Development Representative (German Speaking)](https://joinippo.com/listing/business-development-representative-german-speaking-esendex-c4903b) | Amsterdam | €2.7k–€3k/mo | 1 Jan |
+| **Esendex** | [Business Development Representative](https://joinippo.com/listing/business-development-representative-esendex-0070a1) | Amsterdam | €2.8k–€3k/mo | 1 Jan |
+| **CPM Benelux** | [Junior Field Accountmanager Samsung](https://joinippo.com/listing/junior-field-accountmanager-samsung-cpm-benelux-ffd4a3) | Rotterdam | €2.9k/mo | 1 Jan |
 | **Van Mossel Automotive Group Netherlands** | [(Junior) Verkoopadviseur](https://joinippo.com/listing/junior-verkoopadviseur-van-mossel-automotive-group-netherlands-47dc01) | Roosendaal |  | 1 Jan |
 | **Youvia BV** | [Junior Accountmanager](https://joinippo.com/listing/junior-accountmanager-youvia-bv-1df8b2) | Amsterdam |  | 30 Dec |
 | **Polestar** | [Young Graduate \| Inside Sales Representative \| Fleet Sales Netherlands](https://joinippo.com/listing/young-graduate-inside-sales-representative-fleet-sales-nethe-polestar-1e18e8) | Beesd |  | 30 Dec |
@@ -111,16 +114,14 @@ Open now on ippo: [43 entry-level jobs](https://joinippo.com/nl/fields/sales_bus
 | **Simvia** | [Jr Sales – Business Development Associate – Benelux (Dutch-native)](https://joinippo.com/listing/jr-sales-business-development-associate-benelux-dutch-native-simvia-0f8719) | Amsterdam |  | 30 Dec |
 | **Nedal Aluminium** | [Junior Salesmanager](https://joinippo.com/listing/junior-salesmanager-nedal-aluminium-1633cc) | Utrecht |  | 30 Dec |
 | **Friday Recruitment** | [Junior Sales Executive New Business](https://joinippo.com/listing/junior-sales-executive-new-business-friday-recruitment-b5e595) | Utrecht |  | 30 Dec |
-| **Friday Recruitment** | [Junior Accountmanager Sales Development](https://joinippo.com/listing/junior-accountmanager-sales-development-friday-recruitment-ef2131) | Utrecht |  | 30 Dec |
-| **Louwman Group** | [Junior Verkoopadviseur](https://joinippo.com/listing/junior-verkoopadviseur-louwman-group-36fbe3) | Dordrecht |  | 30 Dec |
-| **Handpicked** | [Traineeship Sales](https://joinippo.com/listing/traineeship-sales-handpicked-0e0eed) | Breda | €2.6k/mo | 30 Dec |
 
 ### Engineering
 
-Open now on ippo: [26 entry-level jobs](https://joinippo.com/nl/fields/engineering/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/engineering/graduate_scheme).
+Open now on ippo: [27 entry-level jobs](https://joinippo.com/nl/fields/engineering/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/engineering/graduate_scheme).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Destinus** | [Junior Quality Engineer](https://joinippo.com/listing/junior-quality-engineer-destinus-7abd98) | Hengelo |  | 1 Jan |
 | **VIRO Group** | [Junior Electrical Engineer](https://joinippo.com/listing/junior-electrical-engineer-viro-group-f23472) | Schiedam |  | 30 Dec |
 | **VIRO Group** | [Junior Mechanical Engineer Energietransitie](https://joinippo.com/listing/junior-mechanical-engineer-energietransitie-viro-group-eefb62) | Echt |  | 30 Dec |
 | **The Trainee Company** | [Trainee Applicatiebeheer Engineering](https://joinippo.com/listing/trainee-applicatiebeheer-engineering-the-trainee-company-9f224d) | Rotterdam | €2.6k–€2.8k/mo | 30 Dec |
@@ -132,7 +133,6 @@ Open now on ippo: [26 entry-level jobs](https://joinippo.com/nl/fields/engineeri
 | **Hollander Techniek** | [Junior BIM Engineer Installatietechniek](https://joinippo.com/listing/junior-bim-engineer-installatietechniek-hollander-techniek-733678) | Apeldoorn |  | 30 Dec |
 | **ALEWIJNSE** | [Junior Hardware Engineer](https://joinippo.com/listing/junior-hardware-engineer-alewijnse-b609f6) | Oss | €3.7k–€4.3k/mo | 30 Dec |
 | **Biggelaar Groep** | [Junior Project Engineer](https://joinippo.com/listing/junior-project-engineer-biggelaar-groep-7e4110) | Wessem |  | 30 Dec |
-| **Rijksoverheid** | [Junior Medewerker Marine Engineering](https://joinippo.com/listing/junior-medewerker-marine-engineering-rijksoverheid-83b934) | Utrecht | €3.7k–€5.9k/mo | 24 Dec |
 
 ### Retail, FMCG & hospitality
 
@@ -152,7 +152,7 @@ Open now on ippo: [26 entry-level jobs](https://joinippo.com/nl/fields/retail_fm
 
 ### Marketing & PR
 
-Open now on ippo: [21 entry-level jobs](https://joinippo.com/nl/fields/marketing_advertising_pr/entry_level).
+Open now on ippo: [22 entry-level jobs](https://joinippo.com/nl/fields/marketing_advertising_pr/entry_level).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -171,11 +171,12 @@ Open now on ippo: [21 entry-level jobs](https://joinippo.com/nl/fields/marketing
 
 ### Operations & supply chain
 
-Open now on ippo: [19 entry-level jobs](https://joinippo.com/nl/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [20 entry-level jobs](https://joinippo.com/nl/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Pay | Closes | Added |
 |---|---|---|---|---|---|---|
-| **Picnic** | [Supply Chain and Operations Traineeship (HBO)](https://joinippo.com/listing/supply-chain-and-operations-traineeship-hbo-picnic-a27fd6) | Maastricht, Amsterdam +6 more |  |  | 1 Mar | 1 Jan |
+| **Gonini** | [Graduate Business Operations Associate](https://joinippo.com/listing/graduate-business-operations-associate-gonini-3944a1) | Amsterdam |  |  |  | 1 Jan |
+| **Picnic** | [Supply Chain and Operations Traineeship (HBO)](https://joinippo.com/listing/supply-chain-and-operations-traineeship-hbo-picnic-a27fd6) | Maastricht |  |  | 1 Mar | 1 Jan |
 | **Zhejiang Dingli Machinery Co** | [Junior Warehouse Employee](https://joinippo.com/listing/junior-warehouse-employee-zhejiang-dingli-machinery-co-ddd443) | Weert | No visa sponsorship |  |  | 31 Dec |
 | **BMW Group** | [Jr. Business Analyst - Marketing](https://joinippo.com/listing/jr-business-analyst-marketing-bmw-group-16a80f) | Rijswijk |  | €200/mo |  | 30 Dec |
 | **Breinstein detachering** | [Junior Business Analyst – Dutch Speaking!](https://joinippo.com/listing/junior-business-analyst-dutch-speaking-breinstein-detachering-2eb1d7) | Rotterdam, Schiedam +9 more |  |  |  | 30 Dec |
@@ -186,7 +187,6 @@ Open now on ippo: [19 entry-level jobs](https://joinippo.com/nl/fields/operation
 | **Heerema Marine Contractors** | [Jr. Document Controller](https://joinippo.com/listing/jr-document-controller-heerema-marine-contractors-535eee) | Leiden | No visa sponsorship | €72k/yr |  | 24 Dec |
 | **Heat Geek** | [Junior Operations & Support Associate](https://joinippo.com/listing/junior-operations-and-support-associate-heat-geek-99c028) | Utrecht |  | €30k–€50k/yr |  | 24 Dec |
 | **Picnic** | [Junior Maintenance Technician](https://joinippo.com/listing/junior-maintenance-technician-picnic-70ebf2) | Dordrecht |  | €3.8k/mo |  | 20 Dec |
-| **Vencomatic Group** | [Junior Export Planner](https://joinippo.com/listing/junior-export-planner-vencomatic-group-888ea2) | Eersel |  |  |  | 19 Dec |
 
 ### Banking & investment
 
@@ -241,6 +241,25 @@ Open now on ippo: [5 entry-level jobs](https://joinippo.com/nl/fields/law/entry_
 | **Het Notarieel** | [Junior Compliance Officer](https://joinippo.com/listing/junior-compliance-officer-het-notarieel-9e021b) | Zwolle |  |  | 19 Dec |
 | **BarentsKrans** | [Gevorderd advocaat-stagiaire / beginnend medewerker EU & Competition](https://joinippo.com/listing/gevorderd-advocaat-stagiaire-beginnend-medewerker-eu-and-com-barentskrans-080ca4) | The Hague | €4.7k/mo |  | 19 Dec |
 
+### HR & recruitment
+
+Open now on ippo: [13 entry-level jobs](https://joinippo.com/nl/fields/hr_recruitment/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/hr_recruitment/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Destinus** | [(Junior) HR Assistant](https://joinippo.com/listing/junior-hr-assistant-destinus-388363) | Hengelo |  | 1 Jan |
+| **Hukseflux Thermal Sensors** | [(Junior) HR Officer](https://joinippo.com/listing/junior-hr-officer-hukseflux-thermal-sensors-f32cf2) | Delft |  | 1 Jan |
+| **Thermotraffic** | [Junior HR Officer (tijdelijk)](https://joinippo.com/listing/junior-hr-officer-tijdelijk-thermotraffic-3f910d) | Rotterdam |  | 30 Dec |
+| **LOAVIES** | [Junior HR Officer](https://joinippo.com/listing/junior-hr-officer-loavies-8ee41e) | Zwolle |  | 30 Dec |
+| **Hotel TwentySeven** | [HR medewerker](https://joinippo.com/listing/hr-medewerker-hotel-twentyseven-0d24ab) | Amsterdam | €2.6k–€3k/mo | 30 Dec |
+| **Young Colfield** | [Talent Program](https://joinippo.com/listing/young-colfield-talent-program-young-colfield-4a1823) | Amsterdam | €2.7k–€2.9k/mo | 30 Dec |
+| **VIGO Groep** | [Junior HR Adviseur \| 28-32 uur](https://joinippo.com/listing/junior-hr-adviseur-28-32-uur-zetten-vigo-groep-8d6c66) | Zetten | €3.6k/mo | 28 Dec |
+| **Nebius** | [Site Reliability Engineer (SRE) - Early Talent](https://joinippo.com/listing/site-reliability-engineer-sre-early-talent-nebius-14eb13) | Amsterdam |  | 23 Dec |
+| **Profource** | [Traineeship HR](https://joinippo.com/listing/traineeship-hr-werken-bij-profource-e4f90f) | Netherlands-wide or remote | €2.9k/mo | 20 Dec |
+| **Vertage** | [Junior Contractmanager](https://joinippo.com/listing/junior-contractmanager-vertage-f8bded) | Hoofddorp |  | 19 Dec |
+| **Happy Capital HRM** | [Junior HR Adviseur](https://joinippo.com/listing/junior-hr-adviseur-happy-capital-hrm-779ee2) | Haarlem | €3.4k–€4.1k/mo | 19 Dec |
+| **dnata** | [(junior) HR Advisor Passenger Services](https://joinippo.com/listing/junior-hr-advisor-passenger-services-dnata-c94395) | Schiphol | €2.9k–€3.8k/mo | 19 Dec |
+
 ### Cyber security
 
 Open now on ippo: [14 entry-level jobs](https://joinippo.com/nl/fields/cyber_security/entry_level).
@@ -255,25 +274,6 @@ Open now on ippo: [14 entry-level jobs](https://joinippo.com/nl/fields/cyber_sec
 | **Rijksoverheid** | [Junior Beheerder Endpoint Protection](https://joinippo.com/listing/junior-beheerder-endpoint-protection-rijksoverheid-2bbd31) | Utrecht |  | €3.4k–€4.6k/mo | 24 Dec |
 | **ON2IT** | [Traineeship Cybersecurity](https://joinippo.com/listing/traineeship-cybersecurity-on2it-83db1d) | Zaltbommel | No visa sponsorship |  | 19 Dec |
 | **Blue Sky Group** | [(Junior) Security Officer](https://joinippo.com/listing/junior-security-officer-blue-sky-group-4b8c41) | Amstelveen |  | €4.5k–€5.3k/mo | 19 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [12 entry-level jobs](https://joinippo.com/nl/fields/hr_recruitment/entry_level), [1 graduate programme](https://joinippo.com/nl/fields/hr_recruitment/graduate_scheme).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Hukseflux Thermal Sensors** | [(Junior) HR Officer](https://joinippo.com/listing/junior-hr-officer-hukseflux-thermal-sensors-f32cf2) | Delft |  | 1 Jan |
-| **Thermotraffic** | [Junior HR Officer (tijdelijk)](https://joinippo.com/listing/junior-hr-officer-tijdelijk-thermotraffic-3f910d) | Rotterdam |  | 30 Dec |
-| **LOAVIES** | [Junior HR Officer](https://joinippo.com/listing/junior-hr-officer-loavies-8ee41e) | Zwolle |  | 30 Dec |
-| **Hotel TwentySeven** | [HR medewerker](https://joinippo.com/listing/hr-medewerker-hotel-twentyseven-0d24ab) | Amsterdam | €2.6k–€3k/mo | 30 Dec |
-| **Young Colfield** | [Talent Program](https://joinippo.com/listing/young-colfield-talent-program-young-colfield-4a1823) | Amsterdam | €2.7k–€2.9k/mo | 30 Dec |
-| **VIGO Groep** | [Junior HR Adviseur \| 28-32 uur](https://joinippo.com/listing/junior-hr-adviseur-28-32-uur-zetten-vigo-groep-8d6c66) | Zetten | €3.6k/mo | 28 Dec |
-| **Nebius** | [Site Reliability Engineer (SRE) - Early Talent](https://joinippo.com/listing/site-reliability-engineer-sre-early-talent-nebius-14eb13) | Amsterdam |  | 23 Dec |
-| **Profource** | [Traineeship HR](https://joinippo.com/listing/traineeship-hr-werken-bij-profource-e4f90f) | Netherlands-wide or remote | €2.9k/mo | 20 Dec |
-| **Vertage** | [Junior Contractmanager](https://joinippo.com/listing/junior-contractmanager-vertage-f8bded) | Hoofddorp |  | 19 Dec |
-| **Happy Capital HRM** | [Junior HR Adviseur](https://joinippo.com/listing/junior-hr-adviseur-happy-capital-hrm-779ee2) | Haarlem | €3.4k–€4.1k/mo | 19 Dec |
-| **dnata** | [(junior) HR Advisor Passenger Services](https://joinippo.com/listing/junior-hr-advisor-passenger-services-dnata-c94395) | Schiphol | €2.9k–€3.8k/mo | 19 Dec |
-| **BAS Group** | [Junior Functioneel Beheerder HR](https://joinippo.com/listing/junior-functioneel-beheerder-hr-bas-group-83cefe) | Veghel |  | 19 Dec |
 
 ### Science & research
 
@@ -357,172 +357,172 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/nl/fields/insurance_a
 
 ### Software & IT
 
-Open now on ippo: [618 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/technology_software).
+Open now on ippo: [655 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/technology_software).
 
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Channable** | [Python Software Engineer - Product team](https://joinippo.com/listing/python-software-engineer-product-team-channable-9f6b0b) | Utrecht |  | €3.6k–€4.6k/mo | 1 Jan |
-| **DPD** | [Skilled servicedeskmedewerker](https://joinippo.com/listing/skilled-servicedeskmedewerker-dpd-16b748) | Eindhoven |  | €3k–€4k/mo | 1 Jan |
-| **Travix** | [Flights Product Manager](https://joinippo.com/listing/flights-product-manager-travix-79ee7a) | Amsterdam |  |  | 1 Jan |
-| **Travix** | [Systems Support Engineer](https://joinippo.com/listing/systems-support-engineer-travix-9b5a67) | Amsterdam | No visa sponsorship |  | 1 Jan |
-| **SurePay** | [Cloud Security Engineer](https://joinippo.com/listing/cloud-security-engineer-surepay-ff31f8) | Utrecht |  |  | 1 Jan |
-| **Schuberg Philis** | [Workplace Engineer](https://joinippo.com/listing/workplace-engineer-schuberg-philis-454b92) | Schiphol-Rijk |  |  | 1 Jan |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Suitsupply** | [Junior Product Manager – IT Fulfillment](https://joinippo.com/listing/junior-product-manager-it-fulfillment-suitsupply-c1adb7) | Amsterdam | 2 Jan |
+| **Redwood Software** | [Full Stack Engineer](https://joinippo.com/listing/full-stack-engineer-redwood-software-7bacab) | Netherlands-wide or remote | 2 Jan |
+| **Adyen** | [GTM Systems Manager](https://joinippo.com/listing/gtm-systems-manager-adyen-69c8ff) | Amsterdam | 2 Jan |
+| **Stream** | [IT Administrator](https://joinippo.com/listing/it-administrator-stream-13419a) | Amsterdam | 2 Jan |
+| **SITS Group** | [IAM Engineer](https://joinippo.com/listing/iam-engineer-sits-group-340235) | Waardenburg | 2 Jan |
+| **SITS Group** | [IAM Software Engineer](https://joinippo.com/listing/iam-software-engineer-sits-group-aecb39) | Waardenburg | 2 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [599 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/operations_supply_chain).
+Open now on ippo: [640 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **ECOM Trading** | [Logistics Coordinator Cocoa Beans](https://joinippo.com/listing/logistics-coordinator-cocoa-beans-ecom-trading-4100c2) | Amsterdam |  | 1 Jan |
-| **Sterk in Matches** | [Planner - Soest](https://joinippo.com/listing/planner-soest-sterk-in-matches-799f5c) | Utrecht |  | 1 Jan |
-| **RM Staffing** | [Operations Coordinator — Datacenter Services (Americas Timezone)](https://joinippo.com/listing/operations-coordinator-datacenter-services-americas-timezone-rm-staffing-bd03ac) | Amsterdam and North Holland | €1k–€1.5k/mo | 1 Jan |
-| **RM Staffing** | [Operations Coordinator — Datacenter Services (EMEA Timezone)](https://joinippo.com/listing/operations-coordinator-datacenter-services-emea-timezone-rm-staffing-518b9e) | Amsterdam and North Holland | €1k–€1.5k/mo | 1 Jan |
-| **Arc'teryx** | [Manager, Demand Planning - Supply Chain EMEA (m/w/d)](https://joinippo.com/listing/manager-demand-planning-supply-chain-emea-m-w-d-arc-teryx-2f3386) | Amsterdam |  | 1 Jan |
-| **AHEAD** | [Production Supervisor](https://joinippo.com/listing/production-supervisor-ahead-a41635) | Breda | €40k–€60k/yr | 1 Jan |
+| **Suitsupply** | [Fulfillment Specialist](https://joinippo.com/listing/fulfillment-specialist-suitsupply-094060) | Amsterdam |  | 2 Jan |
+| **Inshur** | [Operations Associate](https://joinippo.com/listing/operations-associate-inshur-0f2957) | Amsterdam | €45k–€50k/yr | 2 Jan |
+| **DeWarmte** | [Installation Support Coordinator](https://joinippo.com/listing/installation-support-coordinator-dewarmte-c999fc) | The Hague | €3k–€4k/mo | 2 Jan |
+| **The Social Hub** | [Community Coordinator](https://joinippo.com/listing/community-coordinator-the-social-hub-885678) | Amsterdam |  | 2 Jan |
+| **The Social Hub** | [Front Office Manager](https://joinippo.com/listing/front-office-manager-the-social-hub-04d019) | Rotterdam |  | 2 Jan |
+| **Mews** | [Operations Manager - Fintech](https://joinippo.com/listing/operations-manager-fintech-mews-ba7ada) | Netherlands-wide or remote | €92k–€110k/yr | 2 Jan |
 
 ### Sales
 
-Open now on ippo: [506 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/sales_business_development).
+Open now on ippo: [554 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/sales_business_development).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Athora Netherlands** | [Continu Verbeter Specialist](https://joinippo.com/listing/continu-verbeter-specialist-athora-netherlands-075093) | Amsterdam | 1 Jan |
-| **Grafana Labs** | [Commercial Account Executive, Acquisition \| Remote](https://joinippo.com/listing/commercial-account-executive-acquisition-remote-netherlands-grafana-labs-81158b) | Netherlands-wide or remote | 1 Jan |
-| **Van Mossel Automotive Group Netherlands** | [Verkoopadviseur bij Mercedes-Benz](https://joinippo.com/listing/verkoopadviseur-bij-mercedes-benz-van-mossel-automotive-group-netherlands-21e01d) | Rotterdam | 1 Jan |
-| **Telnyx** | [Founding Account Executive, Benelux](https://joinippo.com/listing/founding-account-executive-benelux-telnyx-6932ab) | Amsterdam | 1 Jan |
-| **Grafana Labs** | [Enterprise Account Executive, Growth \| Remote](https://joinippo.com/listing/enterprise-account-executive-growth-remote-netherlands-grafana-labs-e71ec1) | Netherlands-wide or remote | 1 Jan |
-| **GitLab** | [New Business Account Executive - Nordics](https://joinippo.com/listing/new-business-account-executive-nordics-gitlab-1d99fb) | Netherlands-wide or remote | 1 Jan |
+| **Picus** | [Enterprise Account Executive - Benelux](https://joinippo.com/listing/enterprise-account-executive-benelux-picus-fb042c) | Amsterdam | 2 Jan |
+| **DoiT** | [Customer Success Manager, PerfectScale](https://joinippo.com/listing/customer-success-manager-perfectscale-doit-f35622) | Netherlands-wide or remote | 2 Jan |
+| **Adyen** | [Global Emerging Verticals Manager](https://joinippo.com/listing/global-emerging-verticals-manager-adyen-0b2f93) | Amsterdam | 2 Jan |
+| **Zip** | [Enterprise Account Executive](https://joinippo.com/listing/enterprise-account-executive-zip-692ed5) | Amsterdam | 2 Jan |
+| **XDS** | [Territory Sales Manager](https://joinippo.com/listing/territory-sales-manager-netherlands-xds-7d92af) | Amsterdam | 2 Jan |
+| **Vio** | [Workforce Planning Expert](https://joinippo.com/listing/workforce-planning-expert-vio-9d0d35) | Netherlands-wide or remote | 2 Jan |
 
 ### Consulting
 
-Open now on ippo: [455 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/consulting_strategy).
+Open now on ippo: [458 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **SITS Group** | [Technical Consultant Sailpoint](https://joinippo.com/listing/technical-consultant-sailpoint-sits-group-c1e154) | Waardenburg |  | 2 Jan |
+| **Broadpin** | [Junior/Medior Managed Operational Security Consultant](https://joinippo.com/listing/junior-medior-managed-operational-security-consultant-broadpin-2bfff5) | Netherlands-wide or remote |  | 1 Jan |
+| **Next Job Abroad** | [Dutch Customer Support Consultant in Sofia](https://joinippo.com/listing/dutch-customer-support-consultant-in-sofia-next-job-abroad-78b46d) | Amsterdam, Groningen +3 more |  | 1 Jan |
 | **De Kennisprofessionals** | [Allround Wmo Consulent (32-36 uur)](https://joinippo.com/listing/allround-wmo-consulent-32-36-uur-de-kennisprofessionals-77549d) | Moerdijk | 8 Jan | 1 Jan |
 | **De Kennisprofessionals** | [Consulent Brede Toegang](https://joinippo.com/listing/consulent-brede-toegang-de-kennisprofessionals-772126) | Dordrecht | 6 Jan | 1 Jan |
 | **Payhawk** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-payhawk-4b1620) | Amsterdam |  | 1 Jan |
-| **KYP Holding** | [Business Analyst - Strategy](https://joinippo.com/listing/business-analyst-strategy-kyp-holding-f5926d) | Amsterdam |  | 1 Jan |
-| **Swiss IT Security Group AG** | [Technical Consultant Sailpoint](https://joinippo.com/listing/technical-consultant-sailpoint-swiss-it-security-group-ag-22fe00) | Waardenburg |  | 1 Jan |
-| **EY** | [Ervaren Consultant \| Risk Consulting (Publiek)](https://joinippo.com/listing/ervaren-consultant-risk-consulting-publiek-ey-20c5eb) | Amsterdam |  | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [368 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/accounting_finance).
+Open now on ippo: [389 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/accounting_finance).
 
-| Employer | Job | Where | Pay | Closes | Added |
-|---|---|---|---|---|---|
-| **De Kennisprofessionals** | [Functioneel Beheerder AFAS HRM/Payroll (18-36 uur)](https://joinippo.com/listing/functioneel-beheerder-afas-hrm-payroll-18-36-uur-de-kennisprofessionals-4b7f97) | Apeldoorn |  | 11 Jan | 1 Jan |
-| **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote EU](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-eu-oktober-a97404) | Amsterdam |  |  | 1 Jan |
-| **aaff** | [Manager Accountancy & Advies](https://joinippo.com/listing/manager-accountancy-and-advies-aaff-4a0d32) | Helmond | €5.1k–€8.5k/mo |  | 1 Jan |
-| **idea.ai** | [Financial Controller](https://joinippo.com/listing/financial-controller-idea-ai-ee1f87) | Amsterdam |  |  | 1 Jan |
-| **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote (NL) or Amsterdam](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-nl-or-amste-oktober-287129) | Amsterdam |  |  | 1 Jan |
-| **Rippling** | [Payroll Operations Specialist (Netherlands Payroll) - Contract Opportunity](https://joinippo.com/listing/payroll-operations-specialist-netherlands-payroll-contract-o-rippling-6bb9e8) | Netherlands-wide or remote |  |  | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Adyen** | [Internal Control Specialist - Non Financial Risk](https://joinippo.com/listing/internal-control-specialist-non-financial-risk-adyen-b770f4) | Amsterdam | 2 Jan |
+| **Adyen** | [Internal Control Specialist - Finance](https://joinippo.com/listing/internal-control-specialist-finance-adyen-9bbab2) | Amsterdam | 2 Jan |
+| **Tomtom** | [Corporate Accounting Manager](https://joinippo.com/listing/corporate-accounting-manager-tomtom-7c0cdb) | Amsterdam | 2 Jan |
+| **Qwello** | [Finance Medewerker](https://joinippo.com/listing/finance-medewerker-qwello-00dd97) | Amersfoort | 2 Jan |
+| **Redwood Software** | [International Tax Manager](https://joinippo.com/listing/international-tax-manager-redwood-software-048d4b) | Netherlands-wide or remote | 2 Jan |
+| **Studyportals** | [Finance Assistant](https://joinippo.com/listing/finance-assistant-studyportals-0b8c5d) | Eindhoven | 1 Jan |
 
 ### Engineering
 
-Open now on ippo: [247 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/engineering).
+Open now on ippo: [266 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/engineering).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **SkyGeo** | [Geotechnical InSAR Analyst - Mining Applications \| Latin America](https://joinippo.com/listing/geotechnical-insar-analyst-mining-applications-latin-america-skygeo-aa49a2) | Delft |  | 1 Jan |
-| **Sherwin-Williams** | [Multi-Site Quality Engineer](https://joinippo.com/listing/multi-site-quality-engineer-sherwin-williams-9df84f) | Lelystad | €62k–€80k/yr | 31 Dec |
-| **Arcadis** | [Quality Manager](https://joinippo.com/listing/quality-manager-arcadis-8f0709) | Amsterdam, Amersfoort +1 more |  | 31 Dec |
-| **Goodman** | [Data Centre Controls Engineer](https://joinippo.com/listing/data-centre-controls-engineer-goodman-4738af) | Amsterdam |  | 31 Dec |
-| **ICEYE** | [Engineering Supply Chain Manager (Electronics)](https://joinippo.com/listing/engineering-supply-chain-manager-electronics-iceye-a1bc64) | Amsterdam |  | 31 Dec |
-| **Hunter Douglas** | [Maintenance Engineer](https://joinippo.com/listing/maintenance-engineer-hunter-douglas-625124) | Boxtel |  | 31 Dec |
+| **The Social Hub** | [Maintenance Manager](https://joinippo.com/listing/maintenance-manager-the-social-hub-7c9607) | Amsterdam |  | 2 Jan |
+| **The Investigo Group** | [Technical Systems Support Engineer (technisch systeemondersteuningsingenieur)](https://joinippo.com/listing/technical-systems-support-engineer-technisch-systeemonderste-the-investigo-group-c2e52c) | Utrecht | €3.5k–€4.5k/mo | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - Hardware Engineering](https://joinippo.com/listing/forward-deployed-operator-hardware-engineering-onodrim-industries-970c2e) | Amsterdam |  | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - Production Engineering](https://joinippo.com/listing/forward-deployed-operator-production-engineering-onodrim-industries-4f4417) | Amsterdam |  | 1 Jan |
+| **NORIT Activated Carbon** | [Milieu Specialist](https://joinippo.com/listing/milieu-specialist-norit-activated-carbon-9dcaaf) | Zaandam | €60k–€80k/yr | 1 Jan |
+| **KRUSH Labs** | [UAV Assembly Technician](https://joinippo.com/listing/uav-assembly-technician-krush-labs-bde53f) | Eindhoven |  | 1 Jan |
 
 ### Marketing & PR
 
-Open now on ippo: [206 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/marketing_advertising_pr).
+Open now on ippo: [228 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/marketing_advertising_pr).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Schuberg Philis** | [Employer Branding Specialist](https://joinippo.com/listing/employer-branding-specialist-schuberg-philis-1d08f6) | Schiphol-Rijk | 1 Jan |
-| **Payhawk** | [Content Manager - Dutch Speaking](https://joinippo.com/listing/content-manager-dutch-speaking-payhawk-bda063) | Amsterdam | 1 Jan |
-| **Cato Networks** | [GTM Product Marketing Manager EMEA](https://joinippo.com/listing/gtm-product-marketing-manager-emea-cato-networks-939d2e) | Amsterdam | 1 Jan |
-| **OKTOBER** | [CRM Specialist \| Dutch-speaking \| gn \| Remote](https://joinippo.com/listing/crm-specialist-dutch-speaking-gn-remote-oktober-019ccf) | Amsterdam | 1 Jan |
-| **Higgsfield** | [Strategic Account Executive, France & Benelux — Advertising (Brands, Agencies, Platforms)](https://joinippo.com/listing/strategic-account-executive-france-and-benelux-advertising-b-higgsfield-8d4574) | Amsterdam | 1 Jan |
-| **Foxelli Group** | [Marketing & Brand Assistant \| DTC E-commerce \| 100% Remote EU](https://joinippo.com/listing/marketing-and-brand-assistant-dtc-e-commerce-100-remote-eu-foxelli-group-9b59e0) | Amsterdam | 1 Jan |
-
-### HR & recruitment
-
-Open now on ippo: [205 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **RM Staffing** | [DCT Recruitment Specialist (Americas Timezone)](https://joinippo.com/listing/dct-recruitment-specialist-americas-timezone-rm-staffing-71a1f2) | Amsterdam and North Holland |  | €600–€1k/mo | 1 Jan |
-| **RM Staffing** | [DCT Recruitment Specialist (APAC Timezone)](https://joinippo.com/listing/dct-recruitment-specialist-apac-timezone-rm-staffing-25bc44) | Amsterdam and North Holland |  | €600–€1k/mo | 1 Jan |
-| **Sterk in Matches** | [HR Adviseur - Soest](https://joinippo.com/listing/hr-adviseur-soest-sterk-in-matches-401769) | Utrecht |  |  | 1 Jan |
-| **Dayco** | [HR Systems Analyst](https://joinippo.com/listing/hr-systems-analyst-dayco-c74348) | Amsterdam |  |  | 31 Dec |
-| **Caseware** | [Office Manager](https://joinippo.com/listing/office-manager-caseware-836443) | Apeldoorn |  |  | 31 Dec |
-| **OneStream** | [Employee Relations Specialist](https://joinippo.com/listing/employee-relations-specialist-onestream-3b2614) | Netherlands-wide or remote | No visa sponsorship |  | 31 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **The Social Hub** | [Rooms Division Manager​](https://joinippo.com/listing/rooms-division-manager-the-social-hub-3b51ef) | Rotterdam |  | 2 Jan |
+| **Tandem Health** | [Marketing Associate](https://joinippo.com/listing/marketing-associate-netherlands-tandem-health-a5c8a4) | Leiden |  | 2 Jan |
+| **Polaris Growth** | [CRM Specialist (Retention, Klaviyo, Email)](https://joinippo.com/listing/crm-specialist-retention-klaviyo-email-polaris-growth-b70bac) | Netherlands-wide or remote |  | 2 Jan |
+| **The Social Hub** | [F&B Manager](https://joinippo.com/listing/f-and-b-manager-the-social-hub-b6f5e6) | Groningen, Eindhoven |  | 2 Jan |
+| **Airwallex** | [Account Executive, SME & Growth - BENELUX](https://joinippo.com/listing/account-executive-sme-and-growth-benelux-airwallex-78bc1d) | Amsterdam |  | 2 Jan |
+| **Pearl Abyss Europe** | [Public Relations (PR) Specialist / Manager - European Region](https://joinippo.com/listing/public-relations-pr-specialist-manager-european-region-pearl-abyss-europe-48dd1a) | Amstelveen, Amsterdam | €450/mo | 1 Jan |
 
 ### Data & AI
 
-Open now on ippo: [205 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/data_analytics_ai).
+Open now on ippo: [218 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Hiltermann Lease BV** | [Credit Risk Data Analyst](https://joinippo.com/listing/credit-risk-data-analyst-hiltermann-lease-bv-d79171) | Hoofddorp | €4.1k/mo | 1 Jan |
-| **SurePay** | [Data Scientist](https://joinippo.com/listing/data-scientist-surepay-899433) | Utrecht |  | 1 Jan |
-| **SpaceX** | [AI Deployment Manager - Benelux](https://joinippo.com/listing/ai-deployment-manager-benelux-spacex-dbf054) | Netherlands-wide or remote |  | 1 Jan |
-| **Nebius** | [Growth Marketing Manager, AI Inference](https://joinippo.com/listing/growth-marketing-manager-ai-inference-nebius-4d9029) | Amsterdam |  | 1 Jan |
-| **KYP Holding** | [Data Engineer](https://joinippo.com/listing/data-engineer-kyp-holding-939a97) | Netherlands-wide or remote |  | 1 Jan |
-| **Hiltermann Lease BV** | [BI Governance specialist](https://joinippo.com/listing/bi-governance-specialist-hiltermann-lease-bv-b61eb3) | Hoofddorp |  | 1 Jan |
+| **Tomtom** | [Machine Learning Applied Scientist - ADAS Online](https://joinippo.com/listing/machine-learning-applied-scientist-adas-online-tomtom-ef9f33) | Amsterdam |  | 2 Jan |
+| **Mitek Systems** | [Data Collection Associate](https://joinippo.com/listing/data-collection-associate-mitek-systems-910ee3) | Amsterdam | €25k–€35k/yr | 2 Jan |
+| **Contentstack** | [Business Intelligence Data Architect](https://joinippo.com/listing/business-intelligence-data-architect-contentstack-51477a) | Netherlands-wide or remote | €75k–€95k/yr | 2 Jan |
+| **Innatera Nanosystems** | [Business Development Manager (Edge AI/Physical AI)](https://joinippo.com/listing/business-development-manager-edge-ai-physical-ai-innatera-nanosystems-635024) | Rijswijk |  | 2 Jan |
+| **Adyen** | [Supply Chain Data Engineer & Integration Manager](https://joinippo.com/listing/supply-chain-data-engineer-and-integration-manager-adyen-04374a) | Amsterdam |  | 2 Jan |
+| **Deeploy** | [Partner Manager, AI Governance](https://joinippo.com/listing/partner-manager-ai-governance-deeploy-22da36) | Amsterdam |  | 2 Jan |
+
+### HR & recruitment
+
+Open now on ippo: [212 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Lemonade** | [Talent Acquisition Specialist](https://joinippo.com/listing/talent-acquisition-specialist-lemonade-b6dedb) | Amsterdam |  | 2 Jan |
+| **TAWANTECH** | [Technical Talent Acquisition Specialist - Philippines](https://joinippo.com/listing/technical-talent-acquisition-specialist-philippines-tawantech-93452a) | Rest of the Netherlands |  | 1 Jan |
+| **Nippon Express Group** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-nippon-express-group-ad79b5) | Amsterdam and North Holland | €4.5k–€5.3k/mo | 1 Jan |
+| **KRUSH Labs** | [Technical Recruiter](https://joinippo.com/listing/technical-recruiter-krush-labs-8f7d97) | Eindhoven |  | 1 Jan |
+| **Exotec** | [HR Operations Manager](https://joinippo.com/listing/hr-operations-manager-exotec-0fd1ca) | Netherlands-wide or remote |  | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - People & Talent](https://joinippo.com/listing/forward-deployed-operator-people-and-talent-onodrim-industries-a48d9b) | Amsterdam |  | 1 Jan |
 
 ### Law
 
-Open now on ippo: [135 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/law).
+Open now on ippo: [140 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Adyen** | [Commercial Counsel](https://joinippo.com/listing/commercial-counsel-adyen-4ca693) | Amsterdam | 2 Jan |
+| **Adyen** | [Legal Innovation Specialist](https://joinippo.com/listing/legal-innovation-specialist-adyen-6442b5) | Amsterdam | 2 Jan |
+| **1GLOBAL** | [Telecom Regulatory Counsel (9-Month FTC with Potential to Extend)](https://joinippo.com/listing/telecom-regulatory-counsel-9-month-ftc-with-potential-to-ext-1global-432f66) | Netherlands-wide or remote | 1 Jan |
+| **Onodrim Industries** | [Forward Deployed Operator - Legal & Compliance](https://joinippo.com/listing/forward-deployed-operator-legal-and-compliance-onodrim-industries-9857cb) | Amsterdam | 1 Jan |
 | **Cohere** | [Counsel, Commercial Technology](https://joinippo.com/listing/counsel-commercial-technology-cohere-36141b) | Amsterdam | 1 Jan |
 | **Arcadis** | [Medior Jurist Omgevingsrecht](https://joinippo.com/listing/medior-jurist-omgevingsrecht-arcadis-3cdb19) | Amersfoort, Arnhem +5 more | 31 Dec |
-| **Mistral AI** | [Anti-Corruption & Trade Compliance Legal Counsel](https://joinippo.com/listing/anti-corruption-and-trade-compliance-legal-counsel-mistral-ai-fde1d8) | Amsterdam | 30 Dec |
-| **Mistral AI** | [Privacy Legal Counsel](https://joinippo.com/listing/privacy-legal-counsel-mistral-ai-5771d2) | Amsterdam | 30 Dec |
-| **GAC MOTOR Europe** | [Europe Legal Counsel](https://joinippo.com/listing/europe-legal-counsel-gac-motor-europe-0b13ad) | Amsterdam | 30 Dec |
-| **Van Cranenbroek** | [Teamleider Product Compliance in Budel](https://joinippo.com/listing/teamleider-product-compliance-in-budel-van-cranenbroek-b1dd49) | Budel | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [98 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/retail_fmcg_hospitality).
+Open now on ippo: [99 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/retail_fmcg_hospitality).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **XDS** | [Events Manager - EU](https://joinippo.com/listing/events-manager-eu-xds-70937c) | Amsterdam |  | 2 Jan |
 | **D-reizen** | [Reisadviseur Allround](https://joinippo.com/listing/reisadviseur-allround-d-reizen-8312dc) | Hazerswoude-Rijndijk, Dedemsvaart +6 more |  | 1 Jan |
 | **Payhawk** | [Events Coordinator](https://joinippo.com/listing/events-coordinator-payhawk-b53a51) | Amsterdam |  | 1 Jan |
 | **Axon** | [Events Specialist](https://joinippo.com/listing/events-specialist-axon-45dc63) | Amsterdam |  | 1 Jan |
 | **adidas** | [Visual Merchandising](https://joinippo.com/listing/visual-merchandising-lelystad-adidas-6726d3) | Lelystad |  | 30 Dec |
 | **The Hospitality Recruiters** | [Manager Retail & Operations](https://joinippo.com/listing/manager-retail-and-operations-the-hospitality-recruiters-ab7634) | Rotterdam | €4.1k–€5.3k/mo | 30 Dec |
-| **The Hospitality Recruiters** | [Assistent Bedrijfsleider](https://joinippo.com/listing/assistent-bedrijfsleider-the-hospitality-recruiters-3b890c) | The Hague |  | 30 Dec |
 
 ### Construction & property
 
-Open now on ippo: [62 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/construction_property).
+Open now on ippo: [63 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/construction_property).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Lemonade** | [CLX Property Advocate, NL](https://joinippo.com/listing/clx-property-advocate-nl-lemonade-3dc145) | Amsterdam |  | 2 Jan |
 | **LPI Group** | [Quantity Surveyor](https://joinippo.com/listing/quantity-surveyor-lpi-group-89ee70) | Amsterdam |  | 31 Dec |
 | **Vertiv** | [EHS Construction Specialist](https://joinippo.com/listing/ehs-construction-specialist-vertiv-1d0a98) | Amsterdam |  | 31 Dec |
 | **Five Guys International** | [Real Estate Manager, Europe](https://joinippo.com/listing/real-estate-manager-europe-five-guys-international-51e229) | Amsterdam | €80k–€90k/yr | 30 Dec |
 | **Howden** | [Broking Specialist Property](https://joinippo.com/listing/broking-specialist-property-howden-a73f70) | Rotterdam | €4.5k–€7k/mo | 30 Dec |
 | **VDK Groep** | [BIM Modelleur E 3D (Revit) \| Benschop \| 24 uur](https://joinippo.com/listing/bim-modelleur-e-3d-revit-benschop-24-uur-vdk-groep-af243f) | Utrecht |  | 30 Dec |
-| **VDK Groep** | [Project Engineer / Calculator Utiliteit](https://joinippo.com/listing/project-engineer-calculator-utiliteit-numansdorp-vdk-groep-4f0276) | Numansdorp |  | 30 Dec |
 
 ### Banking & investment
 
-Open now on ippo: [58 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/banking_investment).
+Open now on ippo: [59 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/banking_investment).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Mews** | [Credit Risk Analyst](https://joinippo.com/listing/credit-risk-analyst-mews-d5dd7c) | Netherlands-wide or remote | €53k–€75k/yr | 2 Jan |
 | **West Coast Supply Group** | [Commercial Trader - Liquor & Spirits](https://joinippo.com/listing/commercial-trader-liquor-and-spirits-west-coast-supply-group-ebe5dc) | Leiden |  | 30 Dec |
 | **Triple Jump** | [ESG & Impact Officer – Direct Investments](https://joinippo.com/listing/esg-and-impact-officer-direct-investments-triple-jump-2b2d84) | Amsterdam |  | 30 Dec |
 | **Pure Energie Groep** | [Quantitative Analyst](https://joinippo.com/listing/quantitative-analyst-pure-energie-groep-652e81) | Enschede |  | 30 Dec |
 | **Mathrix** | [Quant Analyst](https://joinippo.com/listing/quant-analyst-mathrix-c701bb) | Utrecht |  | 30 Dec |
 | **Marktlink** | [M&A Manager](https://joinippo.com/listing/m-and-a-manager-marktlink-b33542) | Hengelo |  | 30 Dec |
-| **Invest-NL N.V.** | [Investment Manager Deep Tech Fonds](https://joinippo.com/listing/investment-manager-deep-tech-fonds-invest-nl-n-v-8310c8) | Amsterdam | €5k–€6.9k/mo | 30 Dec |
 
 ### Energy & environment
 
@@ -539,59 +539,59 @@ Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Cyber security
 
-Open now on ippo: [50 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/cyber_security).
+Open now on ippo: [53 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/cyber_security).
 
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Prosus** | [Cyber Security Specialist](https://joinippo.com/listing/cyber-security-specialist-prosus-a61c41) | Amsterdam |  | 1 Jan |
-| **Spektrum** | [Cyber Security Integration Engineer](https://joinippo.com/listing/cyber-security-integration-engineer-spektrum-4bd3a3) | The Hague |  | 31 Dec |
-| **Spektrum** | [Cyber Security Engineer](https://joinippo.com/listing/cyber-security-engineer-spektrum-5ad211) | Brunssum |  | 31 Dec |
-| **ViCentra** | [Product Cybersecurity Engineer](https://joinippo.com/listing/product-cybersecurity-engineer-vicentra-a15705) | Utrecht |  | 30 Dec |
-| **Translink** | [Security Specialist](https://joinippo.com/listing/security-specialist-translink-15c011) | Amersfoort | €5k–€6k/mo | 30 Dec |
-| **Quality** | [Specialist Informatiebeveiliging](https://joinippo.com/listing/specialist-informatiebeveiliging-quality-6de7da) | Capelle aan den IJssel | €4k–€6k/mo | 30 Dec |
-
-### Science & research
-
-Open now on ippo: [41 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/science_research).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-4f3fb1) | Netherlands-wide or remote |  | 1 Jan |
-| **Koninklijk Nederlands Lucht- en Ruimtevaartcentrum** | [R&D Engineer High-Speed Aerodynamics (m/v/x)](https://joinippo.com/listing/r-and-d-engineer-high-speed-aerodynamics-m-v-x-koninklijk-nederlands-lucht-en-ruimtevaartc-d53f9c) | Marknesse, Amsterdam |  | 30 Dec |
-| **Neways Electronics International NV** | [Development Lab Technician](https://joinippo.com/listing/development-lab-technician-neways-electronics-international-nv-39505d) | Son |  | 30 Dec |
-| **Invisix** | [Experimental Physicist, Soft X-ray Source Development](https://joinippo.com/listing/experimental-physicist-soft-x-ray-source-development-invisix-e92471) | Eindhoven |  | 30 Dec |
-| **Friday Recruitment** | [Manager Research en Development](https://joinippo.com/listing/manager-research-en-development-friday-recruitment-fff284) | Epe |  | 30 Dec |
-| **A. de Jong Groep** | [R&D manager](https://joinippo.com/listing/r-and-d-manager-a-de-jong-groep-fdd165) | Schiedam | 1 Jun | 30 Dec |
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **EMW** | [C005728 Integration Security Engineer (NS) - FRI 8 Jan](https://joinippo.com/listing/c005728-integration-security-engineer-ns-fri-8-jan-emw-98d923) | The Hague |  | 8 Jan | 1 Jan |
+| **Prosus** | [Cyber Security Specialist](https://joinippo.com/listing/cyber-security-specialist-prosus-a61c41) | Amsterdam |  |  | 1 Jan |
+| **Spektrum** | [Cyber Security Integration Engineer](https://joinippo.com/listing/cyber-security-integration-engineer-spektrum-4bd3a3) | The Hague |  |  | 31 Dec |
+| **Spektrum** | [Cyber Security Engineer](https://joinippo.com/listing/cyber-security-engineer-spektrum-5ad211) | Brunssum |  |  | 31 Dec |
+| **ViCentra** | [Product Cybersecurity Engineer](https://joinippo.com/listing/product-cybersecurity-engineer-vicentra-a15705) | Utrecht |  |  | 30 Dec |
+| **Translink** | [Security Specialist](https://joinippo.com/listing/security-specialist-translink-15c011) | Amersfoort | €5k–€6k/mo |  | 30 Dec |
 
 ### Creative arts & design
 
-Open now on ippo: [40 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/creative_arts_design).
+Open now on ippo: [47 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Banyan Software** | [Forward Deployed Product Designer](https://joinippo.com/listing/forward-deployed-product-designer-banyan-software-e4de68) | Netherlands-wide or remote |  | 1 Jan |
-| **EdgeConneX** | [Security Design Specialist - Amsterdam, NL](https://joinippo.com/listing/security-design-specialist-amsterdam-nl-edgeconnex-fdbc4e) | Netherlands-wide or remote |  | 31 Dec |
-| **Duna** | [Brand Designer](https://joinippo.com/listing/brand-designer-duna-649d2c) | Netherlands-wide or remote |  | 31 Dec |
-| **Wellis** | [Product Designer (UX/UI)](https://joinippo.com/listing/product-designer-ux-ui-wellis-cb2e17) | Rotterdam | €3.5k–€5.5k/mo | 30 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-4707dc) | Petten, Alkmaar +2 more |  | 30 Dec |
-| **Ploonk (Smartphonehoesjes.nl)** | [Visual Creative (Art Direction & Concept)](https://joinippo.com/listing/visual-content-creative-beeldmaker-ploonk-smartphonehoesjes-nl-b10878) | Utrecht | €3.2k–€4.1k/mo | 30 Dec |
+| **Pearl Abyss Europe** | [Marketing Creative Designer](https://joinippo.com/listing/marketing-creative-designer-pearl-abyss-europe-670df6) | Amstelveen, Amsterdam | €450/mo | 1 Jan |
+| **Goliath** | [Graphic Designer / Creative Artworker - POS & Customer Exclusives](https://joinippo.com/listing/graphic-designer-creative-artworker-pos-and-customer-exclusi-goliath-f94c9f) | Hattem |  | 1 Jan |
+| **We Are Social** | [Creative (Writer)](https://joinippo.com/listing/creative-writer-we-are-social-d46d02) | Amsterdam |  | 1 Jan |
+| **Goliath** | [Character & Toy Designer](https://joinippo.com/listing/character-and-toy-designer-goliath-f091aa) | Hattem |  | 1 Jan |
+| **Goldbergh** | [Fashion Designer Outerwear](https://joinippo.com/listing/fashion-designer-outerwear-goldbergh-7463f9) | Amsterdam |  | 1 Jan |
+| **Goldbergh** | [Fashion Designer Active Wear](https://joinippo.com/listing/fashion-designer-active-wear-goldbergh-6ef820) | Amsterdam |  | 1 Jan |
+
+### Science & research
+
+Open now on ippo: [47 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/science_research).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **QphoX** | [Microwave Quantum Scientist (D/F/M)](https://joinippo.com/listing/microwave-quantum-scientist-d-f-m-qphox-bcdb4c) | Delft |  |  | 2 Jan |
+| **Hendrix-Genetics** | [Research Geneticist](https://joinippo.com/listing/research-geneticist-hendrix-genetics-1ab3c9) | Boxmeer | Sponsors visas | €3.5k–€4.5k/mo | 1 Jan |
+| **Laterite** | [Research Manager - Sierra Leone](https://joinippo.com/listing/research-manager-sierra-leone-laterite-778c89) | Amsterdam |  |  | 1 Jan |
+| **Gramian Consulting Group** | [Scientist in Residence - Immunology & Oncology](https://joinippo.com/listing/scientist-in-residence-immunology-and-oncology-gramian-consulting-group-dd2845) | Netherlands-wide or remote |  |  | 1 Jan |
+| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-4f3fb1) | Netherlands-wide or remote |  |  | 1 Jan |
+| **Koninklijk Nederlands Lucht- en Ruimtevaartcentrum** | [R&D Engineer High-Speed Aerodynamics (m/v/x)](https://joinippo.com/listing/r-and-d-engineer-high-speed-aerodynamics-m-v-x-koninklijk-nederlands-lucht-en-ruimtevaartc-d53f9c) | Marknesse, Amsterdam |  |  | 30 Dec |
 
 ### Insurance & actuarial
 
-Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/insurance_actuarial).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Lemonade** | [Schadebehandelaar Particulier (Inboedel & Opstal) 36–40 uur](https://joinippo.com/listing/schadebehandelaar-particulier-inboedel-and-opstal-36-40-uur-lemonade-b085bc) | Amsterdam |  | 2 Jan |
 | **Marsh McLennan** | [Bidmanager (m/v/x)](https://joinippo.com/listing/bidmanager-m-v-x-marsh-mclennan-4fb885) | Rotterdam | €62k–€81k/yr | 31 Dec |
 | **Fidamy** | [Insurance operations manager](https://joinippo.com/listing/insurance-operations-manager-fidamy-8c632f) | Amsterdam |  | 31 Dec |
 | **WTW** | [Medior Analyst Pension Brokerage](https://joinippo.com/listing/medior-analyst-pension-brokerage-wtw-93a076) | Eindhoven, Rotterdam +1 more |  | 30 Dec |
 | **Insify** | [Claims Handler (Remote in the Netherlands)](https://joinippo.com/listing/claims-handler-remote-in-the-netherlands-insify-b31b9a) | Netherlands-wide or remote |  | 30 Dec |
 | **Insify** | [Insurance Product Manager / Underwriter, Europe (P&C)](https://joinippo.com/listing/insurance-product-manager-underwriter-europe-p-and-c-insify-237ee5) | Amsterdam |  | 30 Dec |
-| **Marsh McLennan** | [Client Executive Corporate](https://joinippo.com/listing/client-executive-corporate-marsh-mclennan-131122) | Rotterdam | €73k–€105k/yr | 30 Dec |
 
 ### Healthcare
 
-Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/healthcare_nursing).
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -604,7 +604,7 @@ Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Media & journalism
 
-Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/media_journalism_publishing).
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -654,15 +654,16 @@ Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/
 
 ### Pharma & biotech
 
-Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/pharma_biotech).
+Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/nl/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Asahi Intecc Europe** | [Regional Manager - Medical Devices](https://joinippo.com/listing/regional-manager-medical-devices-asahi-intecc-europe-b3afc5) | Amsterdam |  | 1 Jan |
+| **Allucent** | [Clinical Research Associate (Belgium, Netherlands)](https://joinippo.com/listing/clinical-research-associate-belgium-netherlands-allucent-57207a) | Amsterdam |  | 1 Jan |
 | **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-netherlands-brooklyn-health-9e6f59) | Netherlands-wide or remote |  | 1 Jan |
 | **De NatuurApotheek** | [Farmaceutisch administratief medewerker](https://joinippo.com/listing/farmaceutisch-administratief-medewerker-de-natuurapotheek-2f269a) | Simpelveld | €2.7k/mo | 30 Dec |
 | **Cognite** | [Enterprise Field Engineer (Life Sciences & Pharmaceuticals)](https://joinippo.com/listing/enterprise-field-engineer-life-sciences-and-pharmaceuticals-cognite-093051) | Amsterdam |  | 30 Dec |
 | **Wellis** | [Assistant(e) en pharmacie en ligne – francophone et néerlandophone (télétravail)](https://joinippo.com/listing/assistant-e-en-pharmacie-en-ligne-francophone-et-neerlandoph-wellis-929867) | Rotterdam | €2.7k–€3.7k/mo | 30 Dec |
-| **MAT Research** | [Manufacturing Operator/Technician (Immunology, BioTech)](https://joinippo.com/listing/manufacturing-operator-technician-immunology-biotech-mat-research-8e2987) | Leiden |  | 30 Dec |
 
 ## Apprenticeships
 
@@ -678,16 +679,16 @@ Open now on ippo: [2 degree apprenticeships](https://joinippo.com/nl/types/degre
 
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/nl/fields/marketing_advertising_pr/summer_internship), [204 internships](https://joinippo.com/nl/fields/marketing_advertising_pr/internship), [7 research internships](https://joinippo.com/nl/fields/marketing_advertising_pr/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/nl/fields/marketing_advertising_pr/summer_internship), [206 internships](https://joinippo.com/nl/fields/marketing_advertising_pr/internship), [7 research internships](https://joinippo.com/nl/fields/marketing_advertising_pr/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **The Social Hub** | [Marketing & Activations Intern](https://joinippo.com/listing/marketing-and-activations-intern-the-social-hub-13fdd8) | Amsterdam |  | 2 Jan |
+| **Medis Medical Imaging** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-medis-medical-imaging-e3d830) | Leiden |  | 1 Jan |
 | **Compliance Champs** | [Working Student Marketing & Communication](https://joinippo.com/listing/working-student-marketing-and-communication-compliance-champs-be8dbb) | Rotterdam |  | 1 Jan |
 | **Greener Power Solutions** | [Marketing Internship](https://joinippo.com/listing/marketing-internship-greener-power-solutions-ac26f5) | Amsterdam | €600/mo | 1 Jan |
 | **Rijksoverheid** | [Stagiair(e) Contentspecialist](https://joinippo.com/listing/stagiair-e-contentspecialist-rijksoverheid-65ae5b) | Rotterdam, The Hague and South Holland | €800/mo | 31 Dec |
 | **Mondrio** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-amsterdam-mondrio-5d651a) | Amsterdam | €500/mo | 31 Dec |
-| **YoungOnes** | [Stage Social Media & Community Management](https://joinippo.com/listing/stage-social-media-and-community-management-youngones-9f1407) | Breda | €450/mo | 30 Dec |
-| **Wibra** | [Stagiair Social Media & Content](https://joinippo.com/listing/stagiair-social-media-and-content-wibra-437708) | Epe | €500/mo | 30 Dec |
 
 ### Accounting & finance
 
@@ -702,48 +703,48 @@ Open now on ippo: [1 summer internship](https://joinippo.com/nl/fields/accountin
 | **Oostendorp Groep** | [Finance & Control Mbo-stage](https://joinippo.com/listing/finance-and-control-mbo-stage-oostendorp-groep-42304f) | Uden |  | 30 Dec |
 | **Northwave Cyber Security** | [Werkstudent Junior Financieel Controller](https://joinippo.com/listing/werkstudent-junior-financieel-controller-northwave-cyber-security-042542) | Utrecht |  | 30 Dec |
 
-### Operations & supply chain
+### Sales
 
-Open now on ippo: [2 summer internships](https://joinippo.com/nl/fields/operations_supply_chain/summer_internship), [59 internships](https://joinippo.com/nl/fields/operations_supply_chain/internship), [5 research internships](https://joinippo.com/nl/fields/operations_supply_chain/research_internship).
+Open now on ippo: [5 summer internships](https://joinippo.com/nl/fields/sales_business_development/summer_internship), [65 internships](https://joinippo.com/nl/fields/sales_business_development/internship), [2 research internships](https://joinippo.com/nl/fields/sales_business_development/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **The Social Hub** | [Summer Sales Intern](https://joinippo.com/listing/summer-sales-intern-the-social-hub-b8c906) | The Hague |  | 2 Jan |
+| **Esendex** | [Sales Development Representative Internship (DACH)](https://joinippo.com/listing/sales-development-representative-internship-dach-esendex-1ca7ca) | Amsterdam |  | 1 Jan |
+| **Esendex** | [Sales Development Representative Internship (BELUX)](https://joinippo.com/listing/sales-development-representative-internship-belux-esendex-ca5fcf) | Amsterdam |  | 1 Jan |
+| **YoungOnes** | [Stage Customer Success](https://joinippo.com/listing/stage-customer-success-youngones-bcfc5f) | Breda | €450/mo | 30 Dec |
+| **Wibra** | [BOL Stage - Verkoopmedewerker](https://joinippo.com/listing/bol-stage-verkoopmedewerker-wibra-7694c3) | Rest of the Netherlands, Utrecht +3 more | €250/mo | 30 Dec |
+| **West Coast Supply Group** | [Internship - Commercial - Feb 2027](https://joinippo.com/listing/internship-commercial-feb-2027-west-coast-supply-group-edb1dc) | Leiden |  | 30 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [2 summer internships](https://joinippo.com/nl/fields/operations_supply_chain/summer_internship), [61 internships](https://joinippo.com/nl/fields/operations_supply_chain/internship), [5 research internships](https://joinippo.com/nl/fields/operations_supply_chain/research_internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **The Social Hub** | [Membership Operations Intern](https://joinippo.com/listing/membership-operations-intern-the-social-hub-fadbf2) | Amsterdam |  | 2 Jan |
+| **Nacre Capital** | [Operations Intern](https://joinippo.com/listing/operations-intern-nacre-capital-1b27b1) | Wervershoof |  | 1 Jan |
 | **TFH Holland Beheer BV** | [Afstudeerstage Project Management & Business Improvement](https://joinippo.com/listing/afstudeerstage-project-management-and-business-improvement-tfh-holland-beheer-bv-c6b6fa) | Bussum |  | 1 Jan |
 | **West Coast Supply Group** | [Internship - Supply Chain - Feb 2027](https://joinippo.com/listing/internship-supply-chain-feb-2027-west-coast-supply-group-386df3) | Leiden |  | 30 Dec |
 | **Van Lanschot Kempen** | [Intern Reporting Business Analyst](https://joinippo.com/listing/intern-reporting-business-analyst-van-lanschot-kempen-bc5a61) | Amsterdam | €900/mo | 30 Dec |
 | **Urban Arrow** | [Stage Supply Chain @ Urban Arrow](https://joinippo.com/listing/stage-supply-chain-urban-arrow-urban-arrow-2d4ac8) | Amsterdam | €400/mo | 30 Dec |
-| **Upfront** | [Stagiair Supply Chain](https://joinippo.com/listing/stagiair-supply-chain-upfront-6ee163) | Rotterdam | €750/mo | 30 Dec |
-| **Van der Valk Stages** | [Product Stagiair(e) — Operations Team](https://joinippo.com/listing/product-stagiair-e-operations-team-van-der-valk-stages-0f3a00) | Utrecht |  | 30 Dec |
-
-### Sales
-
-Open now on ippo: [63 internships](https://joinippo.com/nl/fields/sales_business_development/internship), [2 research internships](https://joinippo.com/nl/fields/sales_business_development/research_internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **YoungOnes** | [Stage Customer Success](https://joinippo.com/listing/stage-customer-success-youngones-bcfc5f) | Breda | €450/mo | 30 Dec |
-| **Wibra** | [BOL Stage - Verkoopmedewerker](https://joinippo.com/listing/bol-stage-verkoopmedewerker-wibra-7694c3) | Rest of the Netherlands, Utrecht +3 more | €250/mo | 30 Dec |
-| **West Coast Supply Group** | [Internship - Commercial - Feb 2027](https://joinippo.com/listing/internship-commercial-feb-2027-west-coast-supply-group-edb1dc) | Leiden |  | 30 Dec |
-| **Van Wijnen** | [Stage Bouw](https://joinippo.com/listing/stage-bouw-van-wijnen-74dc12) | Deventer | €700/mo | 30 Dec |
-| **Trunkrs** | [Inside Sales Stagiair](https://joinippo.com/listing/inside-sales-stagiair-trunkrs-bcdf33) | Utrecht |  | 30 Dec |
-| **Simvia** | [Sales stage BENELUX (Nederlandstalig) - Growing Impact Scale Up](https://joinippo.com/listing/sales-stage-benelux-nederlandstalig-growing-impact-scale-up-simvia-11dacf) | Amsterdam | €600/mo | 30 Dec |
 
 ### Data & AI
 
-Open now on ippo: [52 internships](https://joinippo.com/nl/fields/data_analytics_ai/internship), [11 research internships](https://joinippo.com/nl/fields/data_analytics_ai/research_internship).
+Open now on ippo: [53 internships](https://joinippo.com/nl/fields/data_analytics_ai/internship), [11 research internships](https://joinippo.com/nl/fields/data_analytics_ai/research_internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Enjins** | [Working Student (AI Engineering)](https://joinippo.com/listing/working-student-ai-engineering-enjins-976cc8) | Amsterdam | €22/hr | 1 Jan |
 | **BearingPoint Netherlands** | [Stageopdracht BearingPoint x Topsport: hoe helpt data een kajaksprinter om sneller te varen?](https://joinippo.com/listing/stageopdracht-bearingpoint-x-topsport-hoe-helpt-data-een-kaj-bearingpoint-netherlands-466f05) | Amsterdam | €450–€650/mo | 1 Jan |
 | **Prosus** | [(MSc/PhD) AI Research Intern, LLMs, Causal Inference & Decision Making](https://joinippo.com/listing/msc-phd-ai-research-intern-llms-causal-inference-and-decisio-prosus-3b2aa8) | Amsterdam |  | 1 Jan |
 | **Upfront** | [Stagiair MSc Computer Vision](https://joinippo.com/listing/stagiair-msc-computer-vision-upfront-f380af) | Rotterdam | €750/mo | 30 Dec |
 | **Sweco Nederland** | [(Afstudeer)stage GIS/GEO-ICT](https://joinippo.com/listing/afstudeer-stage-gis-geo-ict-sweco-nederland-1ee42e) | Utrecht | €750/mo | 30 Dec |
 | **BMW Group** | [Meewerkstage Data Science](https://joinippo.com/listing/meewerkstage-data-science-bmw-group-cf015f) | Breda | €650/mo | 30 Dec |
-| **Friday Recruitment** | [Afstudeerstage Maintenance Processen en Data](https://joinippo.com/listing/afstudeerstage-maintenance-processen-en-data-friday-recruitment-f58795) | Harderwijk |  | 30 Dec |
 
 ### Software & IT
 
-Open now on ippo: [2 summer internships](https://joinippo.com/nl/fields/technology_software/summer_internship), [49 internships](https://joinippo.com/nl/fields/technology_software/internship), [9 research internships](https://joinippo.com/nl/fields/technology_software/research_internship).
+Open now on ippo: [2 summer internships](https://joinippo.com/nl/fields/technology_software/summer_internship), [50 internships](https://joinippo.com/nl/fields/technology_software/internship), [9 research internships](https://joinippo.com/nl/fields/technology_software/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -884,19 +885,6 @@ Open now on ippo: [16 internships](https://joinippo.com/nl/fields/energy_environ
 | **SkyTeam Airline Alliance Management Cooperatie U.A.** | [Sustainability and Emissions Internship (Feb 2027)](https://joinippo.com/listing/sustainability-and-emissions-internship-feb-2027-skyteam-airline-alliance-management-coope-f6961f) | Amstelveen | €424/mo | 30 Dec |
 | **GMB** | [Stage uitvoering / werkvoorbereiding project drinkwater productielocatie Heemskerk](https://joinippo.com/listing/stage-uitvoering-werkvoorbereiding-project-drinkwater-produc-gmb-83438b) | Heemskerk | €650/mo | 21 Dec |
 
-### Construction & property
-
-Open now on ippo: [9 internships](https://joinippo.com/nl/fields/construction_property/internship), [3 research internships](https://joinippo.com/nl/fields/construction_property/research_internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Sweco Nederland** | [(Afstudeer)stage Bouwprojectmanagement](https://joinippo.com/listing/afstudeer-stage-bouwprojectmanagement-sweco-nederland-25d376) | Utrecht, Zwolle +1 more | €750/mo | 30 Dec |
-| **Sweco Nederland** | [Meewerkstage marketing landschapsarchitectuur en stedenbouw](https://joinippo.com/listing/meewerkstage-marketing-landschapsarchitectuur-en-stedenbouw-sweco-nederland-06e46b) | Rotterdam | €750/mo | 30 Dec |
-| **Iv** | [Stage / afstudeerstage maritieme techniek](https://joinippo.com/listing/stage-afstudeerstage-maritieme-techniek-iv-c019b0) | Rotterdam | €400–€800/mo | 30 Dec |
-| **Arcadis** | [Stagiair Architectuur / Bouwkunde](https://joinippo.com/listing/stagiair-architectuur-bouwkunde-arcadis-e3a70f) | Amersfoort, Rotterdam |  | 20 Dec |
-| **Arcadis** | [Stagiair Bouwkunde - Technische Architectuur](https://joinippo.com/listing/stagiair-bouwkunde-technische-architectuur-arcadis-c7144c) | Zwolle, Maastricht |  | 20 Dec |
-| **UNS** | [Architectural Internship Jan/Feb 2027](https://joinippo.com/listing/architectural-internship-jan-feb-2027-uns-a6282f) | Amsterdam | €1.5k/mo | 19 Dec |
-
 ### Agriculture & veterinary
 
 Open now on ippo: [6 internships](https://joinippo.com/nl/fields/agriculture_veterinary/internship), [5 research internships](https://joinippo.com/nl/fields/agriculture_veterinary/research_internship).
@@ -907,6 +895,19 @@ Open now on ippo: [6 internships](https://joinippo.com/nl/fields/agriculture_vet
 | **Vallei Finance Group** | [Derdejaarsstage Agri / Barneveld](https://joinippo.com/listing/derdejaarsstage-agri-barneveld-vallei-finance-group-75e374) | Barneveld |  | 30 Dec |
 | **aaff** | [Afstudeerstage samenstelpraktijk Agri & Food](https://joinippo.com/listing/afstudeerstage-samenstelpraktijk-agri-and-food-aaff-d74342) | Utrecht | €900/mo | 28 Dec |
 | **aaff** | [Meewerkstage samenstelpraktijk Agri & Food](https://joinippo.com/listing/meewerkstage-samenstelpraktijk-agri-and-food-aaff-32e11a) | Tilburg | €900/mo | 19 Dec |
+
+### Construction & property
+
+Open now on ippo: [8 internships](https://joinippo.com/nl/fields/construction_property/internship), [3 research internships](https://joinippo.com/nl/fields/construction_property/research_internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Sweco Nederland** | [(Afstudeer)stage Bouwprojectmanagement](https://joinippo.com/listing/afstudeer-stage-bouwprojectmanagement-sweco-nederland-25d376) | Utrecht, Zwolle +1 more | €750/mo | 30 Dec |
+| **Sweco Nederland** | [Meewerkstage marketing landschapsarchitectuur en stedenbouw](https://joinippo.com/listing/meewerkstage-marketing-landschapsarchitectuur-en-stedenbouw-sweco-nederland-06e46b) | Rotterdam | €750/mo | 30 Dec |
+| **Iv** | [Stage / afstudeerstage maritieme techniek](https://joinippo.com/listing/stage-afstudeerstage-maritieme-techniek-iv-c019b0) | Rotterdam | €400–€800/mo | 30 Dec |
+| **Arcadis** | [Stagiair Architectuur / Bouwkunde](https://joinippo.com/listing/stagiair-architectuur-bouwkunde-arcadis-e3a70f) | Amersfoort, Rotterdam |  | 20 Dec |
+| **UNS** | [Architectural Internship Jan/Feb 2027](https://joinippo.com/listing/architectural-internship-jan-feb-2027-uns-a6282f) | Amsterdam | €1.5k/mo | 19 Dec |
+| **Vertage** | [Werkstudent Property Management](https://joinippo.com/listing/werkstudent-property-management-vertage-3ab52a) | Hoofddorp |  | 19 Dec |
 
 ### Psychology & social care
 

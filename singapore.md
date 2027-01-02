@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Singapore 2027, in most fields
 
-**2,032 jobs for the first few years of a career are open in Singapore on [ippo](https://joinippo.com/sg)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**2,507 jobs for the first few years of a career are open in Singapore on [ippo](https://joinippo.com/sg)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -9,13 +9,32 @@
 ## Good to know
 
 - [New graduate jobs and internships in Singapore: last 14 days](https://joinippo.com/sg/just-opened)
-- [Jobs by degree in Singapore](https://joinippo.com/sg/degrees): 942 of the 2,017 first jobs and internships open in Singapore on ippo name the degree they want. Named most often: computer science (338), business (266), engineering (210), information systems (182), finance (164).
-- [Remote graduate and entry-level jobs in Singapore](https://joinippo.com/sg/remote-jobs): 87 remote jobs for the first years of a career are open in Singapore on ippo, at 41 employers. 4 are for students and graduates, and 83 are for people with 1 to 5 years of experience. 4 of those ask for one year at most. That is 4% of all first jobs and internships there, and another 9% are hybrid.
-- [Which companies in Singapore are hiring fresh graduates?](https://joinippo.com/sg/companies-hiring-fresh-graduates): 35 employers with jobs open now in Singapore say in the ad that fresh graduates can apply. They include Deloitte, Hudson River Trading, JPMorgan Chase, Siemens, National University Health System, Dentons, Apple, Ichor, IHG, MDPI Singapore, SimplifyNext, ST Engineering, Xcellink, Acuity. Most of these jobs are in software and IT, operations and supply chain, engineering and sales. Of the 80 ads for first jobs that ippo has read to the end, 27 say so. 11 of the 1,181 ads for 1 to 5 years of experience say it too.
-- [Can foreigners get a first job in Singapore?](https://joinippo.com/sg/jobs-for-foreigners): Yes, if the job pays enough for a work pass. From 1 January 2027 that is S$3,600 a month for an S Pass and S$6,000 for an Employment Pass. 2,032 jobs are open in Singapore now. 85 ask for Mandarin, and 40 are only for citizens and permanent residents. 1,575 say neither, and 332 ads were too long to be read to the end. Hiring now without asking for Mandarin: Deloitte, Amazon, Squarepoint Capital, Citi, JPMorgan Chase, Tower Research Capital, EY, Jump Trading.
+- [Jobs by degree in Singapore](https://joinippo.com/sg/degrees): 1,150 of the 2,492 first jobs and internships open in Singapore on ippo name the degree they want. Named most often: computer science (376), business (338), engineering (252), information systems (207), finance (194).
+- [Remote graduate and entry-level jobs in Singapore](https://joinippo.com/sg/remote-jobs): 124 remote jobs for the first years of a career are open in Singapore on ippo, at 72 employers. 5 are for students and graduates, and 119 are for people with 1 to 5 years of experience. 8 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 8% are hybrid.
+- [Which companies in Singapore are hiring fresh graduates?](https://joinippo.com/sg/companies-hiring-fresh-graduates): 42 employers with jobs open now in Singapore say in the ad that fresh graduates can apply. They include Deloitte, Hudson River Trading, JPMorgan Chase, Siemens, Fuku, National University Health System, Dentons, Infosys Singapore & Australia, Apple, Ichor, IHG, MDPI Singapore, SimplifyNext, ST Engineering. Most of these jobs are in software and IT, operations and supply chain, engineering and sales. Of the 87 ads for first jobs that ippo has read to the end, 33 say so. 13 of the 1,482 ads for 1 to 5 years of experience say it too.
+- [Can foreigners get a first job in Singapore?](https://joinippo.com/sg/jobs-for-foreigners): Yes, if the job pays enough for a work pass. From 1 January 2027 that is S$3,600 a month for an S Pass and S$6,000 for an Employment Pass. 2,507 jobs are open in Singapore now. 115 ask for Mandarin, and 44 are only for citizens and permanent residents. 1,965 say neither, and 383 ads were too long to be read to the end. Hiring now without asking for Mandarin: Deloitte, Amazon, Squarepoint Capital, Citi, JPMorgan Chase, Tower Research Capital, EY, Jump Trading.
 - [Could I live and work in Singapore? Visa, take-home pay after a room, and open jobs](https://joinippo.com/sg/living/singapore): Yes, comfortably in a shared apartment. You'd take home about S$5,770 a month after tax. A typical room is S$1,300, which leaves about S$4,470 for travel, food and everything else.
 
 ## Graduate and entry-level jobs
+
+### Software & IT
+
+Open now on ippo: [25 entry-level jobs](https://joinippo.com/sg/fields/technology_software/entry_level), [3 graduate programmes](https://joinippo.com/sg/fields/technology_software/graduate_scheme).
+
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **POET Technologies** | [(SG) Software Developer](https://joinippo.com/listing/sg-software-developer-poet-technologies-939da5) | Singapore |  |  | 1 Jan |
+| **Unison Group** | [Junior L2 Production Support](https://joinippo.com/listing/junior-l2-production-support-unison-group-00703d) | Singapore |  |  | 1 Jan |
+| **TEAM LEWIS** | [Associate, Orbital Academy](https://joinippo.com/listing/associate-orbital-academy-team-lewis-86ebb3) | Singapore |  |  | 30 Dec |
+| **Stripe** | [Integration Reliability Engineer, Technical Operations](https://joinippo.com/listing/integration-reliability-engineer-technical-operations-stripe-c3c653) | Singapore |  |  | 24 Dec |
+| **Lidl** | [IT Project Administrator (1 Year Contract)](https://joinippo.com/listing/it-project-administrator-1-year-contract-lidl-86cb46) | Singapore |  | 5 Feb | 24 Dec |
+| **SGX Group** | [Program Manager, GEMS (2 year contract)](https://joinippo.com/listing/program-manager-gems-2-year-contract-sgx-group-d09769) | Singapore |  | 9 Jan | 24 Dec |
+| **Synapxe** | [Jan/Feb 2027 Software Engineer (HealthTech Associate Programme)](https://joinippo.com/listing/jan-feb-2027-software-engineer-healthtech-associate-programm-synapxe-e3575f) | Singapore (remote or various) |  |  | 24 Dec |
+| **Screening Eagle** | [Software Engineer](https://joinippo.com/listing/software-engineer-dreamlab-f925b8) | Singapore |  |  | 24 Dec |
+| **Thoughtworks** | [Graduate Developer (Associate)](https://joinippo.com/listing/graduate-developer-associate-thoughtworks-ec30e1) | Singapore | Citizens only |  | 23 Dec |
+| **Squarepoint Capital** | [Junior SRE](https://joinippo.com/listing/junior-sre-squarepoint-capital-62c4a6) | Singapore |  |  | 21 Dec |
+| **Squarepoint Capital** | [Graduate Software Developer](https://joinippo.com/listing/graduate-software-developer-squarepoint-capital-14d885) | Singapore |  |  | 21 Dec |
+| **Citi** | [Technology- Application Development, Full Time Analyst, Singapore 2027](https://joinippo.com/listing/technology-application-development-full-time-analyst-singapo-citi-f7e97b) | Singapore | No visa sponsorship |  | 21 Dec |
 
 ### Banking & investment
 
@@ -36,31 +55,15 @@ Open now on ippo: [17 entry-level jobs](https://joinippo.com/sg/fields/banking_i
 | **Barclays** | [Quantitative Analytics Analyst Graduate Programme 2027 Singapore](https://joinippo.com/listing/quantitative-analytics-analyst-graduate-programme-2027-singa-barclays-0309a1) | Singapore | 20 Dec |
 | **Schonfeld** | [Junior Executive Assistant](https://joinippo.com/listing/junior-executive-assistant-schonfeld-97c643) | Singapore | 20 Dec |
 
-### Software & IT
-
-Open now on ippo: [23 entry-level jobs](https://joinippo.com/sg/fields/technology_software/entry_level), [3 graduate programmes](https://joinippo.com/sg/fields/technology_software/graduate_scheme).
-
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **TEAM LEWIS** | [Associate, Orbital Academy](https://joinippo.com/listing/associate-orbital-academy-team-lewis-86ebb3) | Singapore |  |  | 30 Dec |
-| **Stripe** | [Integration Reliability Engineer, Technical Operations](https://joinippo.com/listing/integration-reliability-engineer-technical-operations-stripe-c3c653) | Singapore |  |  | 24 Dec |
-| **Lidl** | [IT Project Administrator (1 Year Contract)](https://joinippo.com/listing/it-project-administrator-1-year-contract-lidl-86cb46) | Singapore |  | 5 Feb | 24 Dec |
-| **SGX Group** | [Program Manager, GEMS (2 year contract)](https://joinippo.com/listing/program-manager-gems-2-year-contract-sgx-group-d09769) | Singapore |  | 9 Jan | 24 Dec |
-| **Synapxe** | [Jan/Feb 2027 Software Engineer (HealthTech Associate Programme)](https://joinippo.com/listing/jan-feb-2027-software-engineer-healthtech-associate-programm-synapxe-e3575f) | Singapore (remote or various) |  |  | 24 Dec |
-| **Screening Eagle** | [Software Engineer](https://joinippo.com/listing/software-engineer-dreamlab-f925b8) | Singapore |  |  | 24 Dec |
-| **Thoughtworks** | [Graduate Developer (Associate)](https://joinippo.com/listing/graduate-developer-associate-thoughtworks-ec30e1) | Singapore | Citizens only |  | 23 Dec |
-| **Squarepoint Capital** | [Junior SRE](https://joinippo.com/listing/junior-sre-squarepoint-capital-62c4a6) | Singapore |  |  | 21 Dec |
-| **Squarepoint Capital** | [Graduate Software Developer](https://joinippo.com/listing/graduate-software-developer-squarepoint-capital-14d885) | Singapore |  |  | 21 Dec |
-| **Citi** | [Technology- Application Development, Full Time Analyst, Singapore 2027](https://joinippo.com/listing/technology-application-development-full-time-analyst-singapo-citi-f7e97b) | Singapore | No visa sponsorship |  | 21 Dec |
-| **Xcellink** | [DC Junior Hands and Eyes (SS-FRW260731 010/02)](https://joinippo.com/listing/dc-junior-hands-and-eyes-ss-frw260731-010-02-xcellink-pte-e737ee) | Singapore |  |  | 20 Dec |
-| **Xcellink** | [DC Junior Hands and Eyes (SS-FRW260604 015/01)](https://joinippo.com/listing/dc-junior-hands-and-eyes-ss-frw260604-015-01-xcellink-pte-cf491e) | Singapore |  |  | 20 Dec |
-
 ### Operations & supply chain
 
-Open now on ippo: [15 entry-level jobs](https://joinippo.com/sg/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/operations_supply_chain/graduate_scheme).
+Open now on ippo: [19 entry-level jobs](https://joinippo.com/sg/fields/operations_supply_chain/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/operations_supply_chain/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Pathlight School / Autism Resource Centre (Singapore)** | [Job Support Assistant](https://joinippo.com/listing/job-support-assistant-pathlight-school-autism-resource-centre-singapore-99c85f) | Singapore |  |  | 1 Jan |
+| **Fuku** | [Operations Associate Entry Level](https://joinippo.com/listing/operations-associate-entry-level-fuku-37a93e) | Singapore |  |  | 1 Jan |
+| **Sleek** | [Operations Executive (Graduates welcome)](https://joinippo.com/listing/operations-executive-graduates-welcome-sleek-c73bf2) | Singapore |  |  | 1 Jan |
 | **JPMorgan Chase** | [Future and Options Operations - Analyst](https://joinippo.com/listing/future-and-options-operations-analyst-jpmorgan-chase-576b0a) | Singapore |  |  | 31 Dec |
 | **Apple** | [Allocation Execution Specialist (12 Months Contract)](https://joinippo.com/listing/allocation-execution-specialist-12-months-contract-apple-75a487) | Singapore |  |  | 30 Dec |
 | **MORROW & MORROW Medical** | [Facility Operations Junior Technician](https://joinippo.com/listing/facility-operations-junior-technician-morrow-and-morrow-medical-13cc1a) | Singapore |  |  | 26 Dec |
@@ -70,40 +73,41 @@ Open now on ippo: [15 entry-level jobs](https://joinippo.com/sg/fields/operation
 | **National University Health System** | [Management Trainee, NUHS Group Operations](https://joinippo.com/listing/management-trainee-nuhs-group-operations-national-university-health-system-ee6ba8) | Singapore |  | 29 Jan | 24 Dec |
 | **Novo Nordisk** | [International Operations Business Graduate](https://joinippo.com/listing/international-operations-business-graduate-novo-nordisk-048ebd) | Singapore | Citizens only |  | 24 Dec |
 | **Velocity Electronics** | [Quality Inspector](https://joinippo.com/listing/quality-inspector-velocity-electronics-730489) | Singapore | No visa sponsorship |  | 24 Dec |
-| **Sourceability** | [Junior Excess Buyer](https://joinippo.com/listing/junior-excess-buyer-sourceability-320e26) | Singapore | Asks for Mandarin |  | 23 Dec |
-| **Think Academy SG** | [Student Affairs Specialist](https://joinippo.com/listing/student-affairs-specialist-think-academy-sg-fc1122) | Singapore | Asks for Chinese |  | 21 Dec |
-| **Roche** | [Buyer Trainee - Attach & Train program](https://joinippo.com/listing/buyer-trainee-attach-and-train-program-roche-ac9025) | Singapore |  |  | 20 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [11 entry-level jobs](https://joinippo.com/sg/fields/accounting_finance/entry_level), [5 graduate programmes](https://joinippo.com/sg/fields/accounting_finance/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Deloitte** | [T&L: Associate - Global Trade Advisory (Indirect Tax)](https://joinippo.com/listing/t-and-l-associate-global-trade-advisory-indirect-tax-deloitte-35adcc) | Singapore |  | 30 Dec |
-| **Frasers Property** | [Management Associate (Finance)](https://joinippo.com/listing/management-associate-finance-frasers-property-ce71cb) | Singapore (remote or various) |  | 30 Dec |
-| **Lidl** | [2027 Graduate Trainee (Business Controlling)](https://joinippo.com/listing/2027-graduate-trainee-business-controlling-singapore-lidl-c7ffc6) | Singapore | 1 Jan | 30 Dec |
-| **Deloitte** | [T&L: Associate - Goods & Services Tax (2027 Graduate)](https://joinippo.com/listing/t-and-l-associate-goods-and-services-tax-2027-graduate-deloitte-1d06ea) | Singapore |  | 24 Dec |
-| **National University Health System** | [Management Trainee, NUHS Group Finance](https://joinippo.com/listing/management-trainee-nuhs-group-finance-national-university-health-system-a7ce03) | Singapore | 29 Jan | 24 Dec |
-| **SATS** | [SATS Graduate Associate Programme (Finance Specialisation Track) 2027](https://joinippo.com/listing/sats-graduate-associate-programme-finance-specialisation-tra-sats-0b5d1b) | Singapore (remote or various) |  | 24 Dec |
-| **Makers Fund** | [Fund Accountant (Junior)](https://joinippo.com/listing/fund-accountant-junior-makers-fund-59bb8c) | Singapore |  | 24 Dec |
-| **DM Financial** | [Junior Associate, Financial Reporting – Singapore (Full Time/Permanent Role)](https://joinippo.com/listing/junior-associate-financial-reporting-singapore-full-time-per-dm-financial-pte-ltd-singapor-83a925) | Singapore |  | 19 Dec |
 
 ### Data & AI
 
-Open now on ippo: [5 entry-level jobs](https://joinippo.com/sg/fields/data_analytics_ai/entry_level), [10 graduate programmes](https://joinippo.com/sg/fields/data_analytics_ai/graduate_scheme).
+Open now on ippo: [8 entry-level jobs](https://joinippo.com/sg/fields/data_analytics_ai/entry_level), [10 graduate programmes](https://joinippo.com/sg/fields/data_analytics_ai/graduate_scheme).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **AIFT** | [(Junior / Mid) AI Security Analyst, Vulcan](https://joinippo.com/listing/junior-mid-ai-security-analyst-vulcan-aift-317ced) | Singapore |  | 2 Jan |
+| **SPD** | [Executive - Programme Operations & Data](https://joinippo.com/listing/executive-programme-operations-and-data-spd-d3bff1) | Singapore (remote or various) |  | 1 Jan |
+| **Fuku** | [AI Engineer--Conversational AI](https://joinippo.com/listing/ai-engineer-conversational-ai-fuku-82700d) | Singapore |  | 1 Jan |
 | **Toku** | [Makimoto Early Careers – AI & Engineering Opportunities](https://joinippo.com/listing/makimoto-early-careers-ai-and-engineering-opportunities-toku-4fdb48) | Singapore |  | 30 Dec |
 | **Synapxe** | [Jan/Feb 2027 Data Analyst (HealthTech Associate Programme)](https://joinippo.com/listing/jan-feb-2027-data-analyst-healthtech-associate-programme-synapxe-9e4b4b) | Singapore (remote or various) |  | 24 Dec |
 | **Shift Technology** | [Data Scientist](https://joinippo.com/listing/data-scientist-shift-technology-6165e8) | Singapore | 6 Apr | 24 Dec |
 | **Squarepoint Capital** | [Junior Quant Researcher - ML Alpha Research](https://joinippo.com/listing/junior-quant-researcher-ml-alpha-research-squarepoint-capital-b5e0a5) | Singapore |  | 21 Dec |
 | **Metabit Technology** | [Market Data Connectivity Engineer - 27 New Grad](https://joinippo.com/listing/market-data-connectivity-engineer-27-new-grad-metabit-technology-bb71e2) | Singapore |  | 19 Dec |
 
+### Accounting & finance
+
+Open now on ippo: [13 entry-level jobs](https://joinippo.com/sg/fields/accounting_finance/entry_level), [4 graduate programmes](https://joinippo.com/sg/fields/accounting_finance/graduate_scheme).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Fuku** | [Student Services Executive](https://joinippo.com/listing/student-services-executive-fuku-1336ff) | Singapore | S$2k–S$3k/mo |  | 1 Jan |
+| **Cesna Recruitment** | [Finance Assistant - Open to High School and Associate Diploma Graduates](https://joinippo.com/listing/finance-assistant-open-to-high-school-and-associate-diploma-cesna-recruitment-926c90) | Singapore |  |  | 1 Jan |
+| **Deloitte** | [T&L: Associate - Global Trade Advisory (Indirect Tax)](https://joinippo.com/listing/t-and-l-associate-global-trade-advisory-indirect-tax-deloitte-35adcc) | Singapore |  |  | 30 Dec |
+| **Frasers Property** | [Management Associate (Finance)](https://joinippo.com/listing/management-associate-finance-frasers-property-ce71cb) | Singapore (remote or various) |  |  | 30 Dec |
+| **Deloitte** | [T&L: Associate - Goods & Services Tax (2027 Graduate)](https://joinippo.com/listing/t-and-l-associate-goods-and-services-tax-2027-graduate-deloitte-1d06ea) | Singapore |  |  | 24 Dec |
+| **National University Health System** | [Management Trainee, NUHS Group Finance](https://joinippo.com/listing/management-trainee-nuhs-group-finance-national-university-health-system-a7ce03) | Singapore |  | 29 Jan | 24 Dec |
+| **SATS** | [SATS Graduate Associate Programme (Finance Specialisation Track) 2027](https://joinippo.com/listing/sats-graduate-associate-programme-finance-specialisation-tra-sats-0b5d1b) | Singapore (remote or various) |  |  | 24 Dec |
+| **Makers Fund** | [Fund Accountant (Junior)](https://joinippo.com/listing/fund-accountant-junior-makers-fund-59bb8c) | Singapore |  |  | 24 Dec |
+| **DM Financial** | [Junior Associate, Financial Reporting – Singapore (Full Time/Permanent Role)](https://joinippo.com/listing/junior-associate-financial-reporting-singapore-full-time-per-dm-financial-pte-ltd-singapor-83a925) | Singapore |  |  | 19 Dec |
+
 ### Sales
 
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/sales_business_development/entry_level), [9 graduate programmes](https://joinippo.com/sg/fields/sales_business_development/graduate_scheme).
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/sg/fields/sales_business_development/entry_level), [9 graduate programmes](https://joinippo.com/sg/fields/sales_business_development/graduate_scheme).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -130,12 +134,24 @@ Open now on ippo: [11 entry-level jobs](https://joinippo.com/sg/fields/engineeri
 
 ### Consulting
 
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/sg/fields/consulting_strategy/entry_level), [2 graduate programmes](https://joinippo.com/sg/fields/consulting_strategy/graduate_scheme).
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/sg/fields/consulting_strategy/entry_level), [3 graduate programmes](https://joinippo.com/sg/fields/consulting_strategy/graduate_scheme).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
+| **Infosys Singapore & Australia** | [Graduate Analyst](https://joinippo.com/listing/graduate-analyst-infosys-singapore-and-australia-b6ce46) | Singapore |  | 1 Jan |
+| **Infosys Singapore & Australia** | [Graduate Analyst - WX](https://joinippo.com/listing/graduate-analyst-wx-infosys-singapore-and-australia-1a8c6d) | Singapore |  | 1 Jan |
 | **Advancy Partners** | [Junior Consultant](https://joinippo.com/listing/singapore-junior-consultant-advancy-partners-a89b29) | Singapore |  | 19 Dec |
 | **FGS Global** | [2027 Graduate Programme - Asia](https://joinippo.com/listing/2027-graduate-programme-asia-fgs-global-16d238) | Singapore | Asks for Chinese | 19 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/marketing_advertising_pr/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/marketing_advertising_pr/graduate_scheme).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Studyportals** | [Marketing & Partnerships Executive](https://joinippo.com/listing/marketing-and-partnerships-executive-studyportals-4464c6) | Singapore |  | 1 Jan |
+| **Ahrefs** | [Junior Marketing Assistant](https://joinippo.com/listing/junior-marketing-assistant-ahrefs-c68753) | Singapore |  | 25 Dec |
+| **Deloitte** | [T&T - Graduate Analyst - Marketing, Commerce & Product (Deloitte Digital) - SG](https://joinippo.com/listing/t-and-t-graduate-analyst-marketing-commerce-and-product-delo-deloitte-135f8f) | Singapore | 29 Jan | 24 Dec |
 
 ### Science & research
 
@@ -145,15 +161,6 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/science_re
 |---|---|---|---|
 | **Binance** | [Binance Accelerator Program - Research Data Analyst](https://joinippo.com/listing/binance-accelerator-program-research-data-analyst-binance-7f895e) | Singapore | 1 Jan |
 
-### Marketing & PR
-
-Open now on ippo: [2 entry-level jobs](https://joinippo.com/sg/fields/marketing_advertising_pr/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/marketing_advertising_pr/graduate_scheme).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Ahrefs** | [Junior Marketing Assistant](https://joinippo.com/listing/junior-marketing-assistant-ahrefs-c68753) | Singapore |  | 25 Dec |
-| **Deloitte** | [T&T - Graduate Analyst - Marketing, Commerce & Product (Deloitte Digital) - SG](https://joinippo.com/listing/t-and-t-graduate-analyst-marketing-commerce-and-product-delo-deloitte-135f8f) | Singapore | 29 Jan | 24 Dec |
-
 ### HR & recruitment
 
 Open now on ippo: [2 entry-level jobs](https://joinippo.com/sg/fields/hr_recruitment/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/hr_recruitment/graduate_scheme).
@@ -162,16 +169,6 @@ Open now on ippo: [2 entry-level jobs](https://joinippo.com/sg/fields/hr_recruit
 |---|---|---|---|
 | **HoYoverse** | [HR Associate, People Operations & Talent Acquisition](https://joinippo.com/listing/hr-associate-people-operations-and-talent-acquisition-hoyoverse-19ff42) | Singapore | 30 Dec |
 | **Amazon** | [Solutions Architect, APJ Early Career Talent](https://joinippo.com/listing/solutions-architect-apj-early-career-talent-amazon-3675d5) | Singapore | 20 Dec |
-
-### Law
-
-Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/law/entry_level).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Deloitte** | [Legal Practice Trainee - Sabara Law LLC](https://joinippo.com/listing/legal-practice-trainee-sabara-law-llc-deloitte-6c8ad4) | Singapore | 24 Dec |
-| **SATS** | [GRIT Traineeship, Legal Operations](https://joinippo.com/listing/grit-traineeship-legal-operations-sats-62d21a) | Singapore (remote or various) | 24 Dec |
-| **Hermès** | [VIE - Regional Junior Legal Consel (H/F)](https://joinippo.com/listing/vie-regional-junior-legal-consel-h-f-hermes-9071a2) | Singapore | 20 Dec |
 
 ### Pharma & biotech
 
@@ -192,6 +189,24 @@ Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/retail_fmc
 | **MORROW & MORROW Medical** | [Junior Chef](https://joinippo.com/listing/junior-chef-morrow-and-morrow-medical-c96902) | Singapore | 26 Dec |
 | **IHG** | [Front Office Executive - voco Orchard Singapore](https://joinippo.com/listing/front-office-executive-voco-orchard-singapore-ihg-6fcfa6) | Singapore | 24 Dec |
 
+### Law
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/sg/fields/law/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fuku** | [Legal Executive](https://joinippo.com/listing/legal-executive-fuku-c571e0) | Singapore | 1 Jan |
+| **Deloitte** | [Legal Practice Trainee - Sabara Law LLC](https://joinippo.com/listing/legal-practice-trainee-sabara-law-llc-deloitte-6c8ad4) | Singapore | 24 Dec |
+| **SATS** | [GRIT Traineeship, Legal Operations](https://joinippo.com/listing/grit-traineeship-legal-operations-sats-62d21a) | Singapore (remote or various) | 24 Dec |
+
+### Teaching & education
+
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/sg/fields/education_teaching/entry_level).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Think Academy SG** | [Future Leader Trainee](https://joinippo.com/listing/future-leader-trainee-singapore-think-academy-sg-74974b) | Singapore | Asks for Mandarin | 21 Dec |
+
 ### Cyber security
 
 Open now on ippo: [1 entry-level job](https://joinippo.com/sg/fields/cyber_security/entry_level), [1 graduate programme](https://joinippo.com/sg/fields/cyber_security/graduate_scheme).
@@ -199,7 +214,6 @@ Open now on ippo: [1 entry-level job](https://joinippo.com/sg/fields/cyber_secur
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
 | **Deloitte** | [T&T Analyst - Cyber OSCP Training Program - Cyber Defence & Resilience - SG](https://joinippo.com/listing/t-and-t-analyst-cyber-oscp-training-program-cyber-defence-an-deloitte-e194da) | Singapore | 27 Feb | 24 Dec |
-| **Xcellink** | [SOC Analyst L1 (Cybersecurity) (i2i Traineeship Program)](https://joinippo.com/listing/soc-analyst-l1-cybersecurity-i2i-traineeship-program-xcellink-pte-ae4580) | Singapore |  | 19 Dec |
 
 ### Healthcare
 
@@ -227,14 +241,6 @@ Open now on ippo: [1 graduate programme](https://joinippo.com/sg/fields/public_s
 |---|---|---|---|
 | **Singapore Economic Development Board** | [EDB Associate Programme 2027](https://joinippo.com/listing/edb-associate-programme-2027-singapore-economic-development-board-b7a8e4) | Singapore | 20 Dec |
 
-### Teaching & education
-
-Open now on ippo: [1 entry-level job](https://joinippo.com/sg/fields/education_teaching/entry_level).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Think Academy SG** | [Future Leader Trainee](https://joinippo.com/listing/future-leader-trainee-singapore-think-academy-sg-74974b) | Singapore | Asks for Mandarin | 21 Dec |
-
 ### Construction & property
 
 Open now on ippo: [1 graduate programme](https://joinippo.com/sg/fields/construction_property/graduate_scheme).
@@ -247,225 +253,252 @@ Open now on ippo: [1 graduate programme](https://joinippo.com/sg/fields/construc
 
 ### Software & IT
 
-Open now on ippo: [340 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/technology_software).
+Open now on ippo: [430 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/technology_software).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Zimperium** | [Pre-Sales Engineer (Mobile Apps & Cybersecurity)](https://joinippo.com/listing/pre-sales-engineer-mobile-apps-and-cybersecurity-singapore-zimperium-d1976e) | Singapore |  | 1 Jan |
-| **Twilio** | [Forward Deployed Engineer](https://joinippo.com/listing/forward-deployed-engineer-twilio-540428) | Singapore |  | 1 Jan |
-| **Twilio** | [Presales Architect](https://joinippo.com/listing/presales-architect-twilio-147052) | Singapore |  | 1 Jan |
-| **Thunes** | [IT Security Specialist](https://joinippo.com/listing/it-security-specialist-thunes-012abd) | Singapore |  | 1 Jan |
-| **Telnyx** | [Forward Deployed Engineer](https://joinippo.com/listing/forward-deployed-engineer-singapore-telnyx-297e87) | Singapore | Asks for Malay, Mandarin | 1 Jan |
-| **SpaceX** | [Field Engineer - ASEAN](https://joinippo.com/listing/field-engineer-asean-spacex-77b651) | Singapore |  | 1 Jan |
+| **Zilliz** | [Solutions Architect - Southeast Asia](https://joinippo.com/listing/solutions-architect-southeast-asia-zilliz-a3add0) | Singapore |  | 2 Jan |
+| **Startale Group** | [App Security Engineer](https://joinippo.com/listing/app-security-engineer-startale-group-b3e54d) | Singapore |  | 2 Jan |
+| **Forter** | [Technical Support Engineer - English & Mandarin](https://joinippo.com/listing/technical-support-engineer-english-and-mandarin-forter-90cd5c) | Singapore | Asks for Mandarin | 2 Jan |
+| **Adyen** | [Implementation Engineer](https://joinippo.com/listing/implementation-engineer-adyen-100be7) | Singapore |  | 2 Jan |
+| **Sitecore** | [Solution Architect (Customer Engineer)](https://joinippo.com/listing/solution-architect-customer-engineer-sitecore-c34485) | Singapore |  | 2 Jan |
+| **LangChain** | [Deployed Engineer](https://joinippo.com/listing/deployed-engineer-singapore-langchain-35fab1) | Singapore |  | 2 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [292 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/operations_supply_chain).
+Open now on ippo: [359 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/operations_supply_chain).
 
-| Employer | Job | Where | Who can apply | Pay | Added |
-|---|---|---|---|---|---|
-| **Wing Assistant** | [Founder's Associate – Strategy & Operations](https://joinippo.com/listing/founder-s-associate-strategy-and-operations-wing-assistant-65282d) | Singapore |  | S$12k–S$14k/mo | 1 Jan |
-| **Wing Assistant** | [Strategy & Operations Manager — Client Onboarding, Activation & Retention](https://joinippo.com/listing/strategy-and-operations-manager-client-onboarding-activation-wing-assistant-a288a4) | Singapore |  | S$12k–S$14k/mo | 1 Jan |
-| **Ripple** | [Physical Security Manager, APAC/MENA](https://joinippo.com/listing/physical-security-manager-apac-mena-ripple-3d65a3) | Singapore |  |  | 1 Jan |
-| **Binance** | [Wallet Ops Risk Specialist](https://joinippo.com/listing/wallet-ops-risk-specialist-binance-98ab58) | Singapore | Asks for Mandarin |  | 1 Jan |
-| **JPMorgan Chase** | [Quality Control Analyst, Asset Wealth Management Operations](https://joinippo.com/listing/quality-control-analyst-asset-wealth-management-operations-jpmorgan-chase-eaf063) | Singapore | Asks for Mandarin |  | 31 Dec |
-| **Yubico** | [Order Management Specialist](https://joinippo.com/listing/order-management-specialist-yubico-0ee880) | Singapore |  |  | 31 Dec |
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **PlayStation** | [Operations Specialist](https://joinippo.com/listing/operations-specialist-playstation-def427) | Singapore |  | 2 Jan |
+| **Precision for Medicine** | [Project Manager - Global Project Management, Lab Services](https://joinippo.com/listing/project-manager-global-project-management-lab-services-precision-for-medicine-53e741) | Singapore | No visa sponsorship | 2 Jan |
+| **Object First** | [Operations Program Manager, APJ](https://joinippo.com/listing/operations-program-manager-apj-object-first-c82793) | Singapore | No visa sponsorship | 2 Jan |
+| **EdgeConneX** | [Technical Project Manager II, Customer Implementation](https://joinippo.com/listing/technical-project-manager-ii-customer-implementation-edgeconnex-d3846a) | Singapore |  | 2 Jan |
+| **Adyen** | [Customer Onboarding Manager](https://joinippo.com/listing/customer-onboarding-manager-adyen-ccde0d) | Singapore |  | 2 Jan |
+| **Airwallex** | [Manager, Revenue Operations, SG](https://joinippo.com/listing/manager-revenue-operations-sg-airwallex-5f5d1f) | Singapore | Asks for Mandarin | 2 Jan |
 
 ### Sales
 
-Open now on ippo: [247 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/sales_business_development).
+Open now on ippo: [301 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/sales_business_development).
 
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Wing Assistant** | [Client Success Partner](https://joinippo.com/listing/client-success-partner-wing-assistant-a499d3) | Singapore |  | 1 Jan |
-| **fun.xyz** | [Client Success Manager](https://joinippo.com/listing/client-success-manager-fun-xyz-630c5c) | Singapore |  | 1 Jan |
-| **Telnyx** | [Account Executive](https://joinippo.com/listing/account-executive-singapore-telnyx-999e9b) | Singapore |  | 1 Jan |
-| **SpaceX** | [Account Executive - Commercial](https://joinippo.com/listing/account-executive-commercial-spacex-9d2fba) | Singapore |  | 1 Jan |
-| **Lighthouse** | [Regional Sales Manager](https://joinippo.com/listing/regional-sales-manager-lighthouse-14feae) | Singapore | No visa sponsorship | 1 Jan |
-| **Klaviyo** | [Commercial Sales Manager, Greater China](https://joinippo.com/listing/commercial-sales-manager-greater-china-klaviyo-0870ca) | Singapore | Asks for Mandarin | 1 Jan |
-
-### Data & AI
-
-Open now on ippo: [133 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Thunes** | [AI Engineer](https://joinippo.com/listing/ai-engineer-thunes-48cc8f) | Singapore |  | 1 Jan |
-| **Thunes** | [Business Intelligence Analyst](https://joinippo.com/listing/business-intelligence-analyst-thunes-627ce1) | Singapore |  | 1 Jan |
-| **Firmus Technologies** | [Site Reliability Engineer - AI Infrastructure](https://joinippo.com/listing/site-reliability-engineer-ai-infrastructure-firmus-technologies-77e8dc) | Singapore |  | 1 Jan |
-| **Binance** | [Data Analyst (Exchange & Growth Analytics)](https://joinippo.com/listing/data-analyst-exchange-and-growth-analytics-binance-6fd1d1) | Singapore | Asks for Mandarin | 1 Jan |
-| **Binance** | [AI Innovation Associate-Remote](https://joinippo.com/listing/ai-innovation-associate-remote-binance-982069) | Singapore |  | 1 Jan |
-| **aCommerce** | [AI Solutions Sales Consultant](https://joinippo.com/listing/ai-solutions-sales-consultant-acommerce-02292d) | Singapore |  | 1 Jan |
-
-### Engineering
-
-Open now on ippo: [126 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/engineering).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Emerson** | [Quality Technician](https://joinippo.com/listing/quality-technician-emerson-5a7def) | Singapore |  | 31 Dec |
-| **Kulicke & Soffa** | [Associate Engineer, Equipment Production](https://joinippo.com/listing/associate-engineer-equipment-production-kulicke-and-soffa-88b1d5) | Singapore |  | 31 Dec |
-| **Vertiv** | [Field Service XI (Power)](https://joinippo.com/listing/field-service-xi-power-vertiv-a12b71) | Singapore |  | 31 Dec |
-| **Maybell Quantum Industries** | [Quality Engineer](https://joinippo.com/listing/quality-engineer-singapore-maybell-quantum-industries-af4544) | Singapore |  | 31 Dec |
-| **Maybell Quantum Industries** | [Technician](https://joinippo.com/listing/technician-maybell-quantum-industries-ed3b62) | Singapore |  | 31 Dec |
-| **Concentric Advisors** | [Intelligence and Threat Assessment Manager (APAC)](https://joinippo.com/listing/intelligence-and-threat-assessment-manager-apac-concentric-advisors-3d97ac) | Singapore | No visa sponsorship | 31 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Oni** | [Sales Executive - RoW](https://joinippo.com/listing/sales-executive-row-oni-af1cce) | Singapore | 2 Jan |
+| **Similarweb** | [Customer Success Manager, Enterprise (INSEA)](https://joinippo.com/listing/customer-success-manager-enterprise-insea-similarweb-eaa6f1) | Singapore | 2 Jan |
+| **Similarweb** | [Data Strategist, Investor Sales APJ (Pre-Sales & Post Sales)](https://joinippo.com/listing/data-strategist-investor-sales-apj-pre-sales-and-post-sales-similarweb-a8d7a0) | Singapore | 2 Jan |
+| **Okta** | [Technical Enablement Business Partner](https://joinippo.com/listing/technical-enablement-business-partner-okta-960923) | Singapore | 2 Jan |
+| **Forter** | [Strategic Alliance Manager](https://joinippo.com/listing/strategic-alliance-manager-forter-395b40) | Singapore | 2 Jan |
+| **DoiT** | [Account Manager, Japan](https://joinippo.com/listing/account-manager-japan-doit-e8c4c0) | Singapore | 2 Jan |
 
 ### Accounting & finance
 
-Open now on ippo: [115 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/accounting_finance).
+Open now on ippo: [171 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/accounting_finance).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Adyen** | [Technical Support Engineer (Finance)](https://joinippo.com/listing/technical-support-engineer-finance-adyen-0c896f) | Singapore |  | 2 Jan |
+| **Airwallex** | [Analyst, Product Finance](https://joinippo.com/listing/analyst-product-finance-airwallex-72e2a0) | Singapore |  | 2 Jan |
+| **Airwallex** | [Product & Tech Finance Manager](https://joinippo.com/listing/product-and-tech-finance-manager-airwallex-835823) | Singapore |  | 2 Jan |
+| **Moomoo** | [Financial Education Specialist](https://joinippo.com/listing/financial-education-specialist-moomoo-973c64) | Singapore |  | 1 Jan |
+| **Fuku** | [Event Executive](https://joinippo.com/listing/event-executive-fuku-49a353) | Singapore | S$2.5k–S$3.8k/mo | 1 Jan |
+| **Fuku** | [Group Finance Executive](https://joinippo.com/listing/group-finance-executive-fuku-c69bce) | Singapore |  | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [162 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/data_analytics_ai).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **BitGo** | [Finance Manager](https://joinippo.com/listing/finance-manager-bitgo-be5cab) | Singapore | 1 Jan |
-| **Binance** | [IT Auditor (APAC Remote)](https://joinippo.com/listing/it-auditor-apac-remote-binance-a463d3) | Singapore | 1 Jan |
-| **JPMorgan Chase** | [Payments - Structured Working Capital & Supply Chain Finance - Associate](https://joinippo.com/listing/payments-structured-working-capital-and-supply-chain-finance-jpmorgan-chase-ba5b67) | Singapore | 31 Dec |
-| **JPMorgan Chase** | [Valuation Controller - Associate](https://joinippo.com/listing/valuation-controller-associate-singapore-jpmorgan-chase-41ffff) | Singapore | 31 Dec |
-| **SYSCORT MENA FZCO** | [Treasury Technology Consultant](https://joinippo.com/listing/treasury-technology-consultant-syscort-mena-fzco-9e151d) | Singapore | 31 Dec |
-| **EY** | [Associate, Corporate Responsibility](https://joinippo.com/listing/associate-corporate-responsibility-ey-a6ee5d) | Singapore (remote or various) | 31 Dec |
+| **Airwallex** | [Manager, Operations Strategy (AI Chatbot/CS System)](https://joinippo.com/listing/manager-operations-strategy-ai-chatbot-cs-system-airwallex-773fa2) | Singapore | 2 Jan |
+| **YouTrip** | [Associate Data Product Manager](https://joinippo.com/listing/associate-data-product-manager-youtrip-03756e) | Singapore | 1 Jan |
+| **Unison Group** | [AI Engineer - Forward Deployed Engineer](https://joinippo.com/listing/ai-engineer-forward-deployed-engineer-unison-group-2c3e7f) | Singapore | 1 Jan |
+| **Unison Group** | [Systems Analyst - Data & AI](https://joinippo.com/listing/systems-analyst-data-and-ai-unison-group-8a47de) | Singapore | 1 Jan |
+| **Royal Ocean Marine** | [AI & Full-Stack Software Developer (0087 August 2026)](https://joinippo.com/listing/ai-and-full-stack-software-developer-0087-august-2026-royal-ocean-marine-09f062) | Singapore | 1 Jan |
+| **Rajah & Tann Singapore** | [AI Application Developer](https://joinippo.com/listing/ai-application-developer-rajah-and-tann-singapore-7d86d1) | Singapore | 1 Jan |
 
-### Banking & investment
+### Engineering
 
-Open now on ippo: [109 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/banking_investment).
+Open now on ippo: [153 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/engineering).
 
-| Employer | Job | Where | Closes | Added |
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **DRW** | [Crypto Trader](https://joinippo.com/listing/crypto-trader-drw-696c07) | Singapore |  | 1 Jan |
-| **OKX** | [Controls & Governance Manager - OKX SG](https://joinippo.com/listing/controls-and-governance-manager-okx-sg-okx-5a30a5) | Singapore |  | 1 Jan |
-| **OKX** | [Product Expert, Advanced Trading (Spot/Derivatives/Crypto Trading)](https://joinippo.com/listing/product-expert-advanced-trading-spot-derivatives-crypto-trad-okx-0b14d1) | Singapore |  | 1 Jan |
-| **Binance** | [Research Analyst- Equity Capital Markets](https://joinippo.com/listing/research-analyst-equity-capital-markets-binance-4f00c7) | Singapore |  | 1 Jan |
-| **JPMorgan Chase** | [International Private Bank, Banker Analyst for China Market, based in Singapore](https://joinippo.com/listing/international-private-bank-banker-analyst-for-china-market-b-jpmorgan-chase-7ff4e5) | Singapore | 5 Jan | 31 Dec |
-| **Standard Chartered** | [Specialist, Markets Client Onboarding Manager](https://joinippo.com/listing/specialist-markets-client-onboarding-manager-standard-chartered-4d1a1d) | Singapore |  | 31 Dec |
+| **The Vita Coco Company** | [Process Engineer](https://joinippo.com/listing/process-engineer-the-vita-coco-company-30a36a) | Singapore |  | 2 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [Process Engineer (System Integration)](https://joinippo.com/listing/process-engineer-system-integration-vdl-enabling-technologies-group-singapore-f230de) | Singapore |  | 1 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [Production Engineer (System Integration)](https://joinippo.com/listing/production-engineer-system-integration-vdl-enabling-technologies-group-singapore-3a1d16) | Singapore |  | 1 Jan |
+| **Sécheron Hasler Group** | [Field Service Engineer](https://joinippo.com/listing/field-service-engineer-secheron-hasler-group-268ce7) | Singapore | No visa sponsorship | 1 Jan |
+| **Rapsodo** | [Hardware Validation Engineer](https://joinippo.com/listing/hardware-validation-engineer-rapsodo-a21eec) | Singapore |  | 1 Jan |
+| **PRISM+** | [Onsite Technician (Large Home Appliances)](https://joinippo.com/listing/onsite-technician-large-home-appliances-prism-415551) | Singapore |  | 1 Jan |
 
 ### Marketing & PR
 
-Open now on ippo: [92 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/marketing_advertising_pr).
+Open now on ippo: [127 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Wiz** | [Marketing Operations Manager](https://joinippo.com/listing/marketing-operations-manager-wiz-de7c05) | Singapore | No visa sponsorship | 1 Jan |
-| **Viral Nation** | [Project Manager, Influencer Marketing](https://joinippo.com/listing/project-manager-influencer-marketing-viral-nation-89209f) | Singapore |  | 1 Jan |
-| **Twilio** | [Demand Creation Regional Campaign Marketing Manager](https://joinippo.com/listing/demand-creation-regional-campaign-marketing-manager-twilio-634d6b) | Singapore |  | 1 Jan |
-| **OKX** | [VIP Growth Manager (VIP增长经理)](https://joinippo.com/listing/vip-growth-manager-vip-okx-9b6f04) | Singapore | Asks for Chinese | 1 Jan |
-| **OKX** | [Growth Product Manager, Listing Campaign](https://joinippo.com/listing/growth-product-manager-listing-campaign-okx-ba8eda) | Singapore |  | 1 Jan |
-| **MoneyHero Group** | [Assistant Manager, Growth & Community (Offline Events Focus)](https://joinippo.com/listing/assistant-manager-growth-and-community-offline-events-focus-moneyhero-group-55d95f) | Singapore |  | 1 Jan |
+| **Blood** | [Performance Marketer](https://joinippo.com/listing/performance-marketer-blood-dce011) | Singapore |  | 2 Jan |
+| **Starknet Foundation** | [Growth Manager (APAC)](https://joinippo.com/listing/growth-manager-apac-starknet-foundation-b8d51a) | Singapore |  | 2 Jan |
+| **Airwallex** | [GTM Partnerships Manager, SME & Growth (Thailand Market)](https://joinippo.com/listing/gtm-partnerships-manager-sme-and-growth-thailand-market-airwallex-8e496f) | Singapore |  | 2 Jan |
+| **Airwallex** | [Customer Success Manager, SME & Growth](https://joinippo.com/listing/customer-success-manager-sme-and-growth-airwallex-1d4833) | Singapore | Asks for Chinese | 2 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [Engagement & Communication Specialist](https://joinippo.com/listing/engagement-and-communication-specialist-vdl-enabling-technologies-group-singapore-075736) | Singapore |  | 1 Jan |
+| **Secure IQ Services** | [Content Coordinator - Social Media, Email & Local Marketing](https://joinippo.com/listing/content-coordinator-social-media-email-and-local-marketing-secure-iq-services-bf0843) | Singapore (remote or various) |  | 1 Jan |
+
+### Banking & investment
+
+Open now on ippo: [126 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/banking_investment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Moreton Capital Partners** | [Quantitative Analyst - Prediction Markets](https://joinippo.com/listing/quantitative-analyst-prediction-markets-moreton-capital-partners-8f3af3) | Singapore (remote or various) | 1 Jan |
+| **Royal Ocean Marine** | [Freight Trader (0102 October 2026)](https://joinippo.com/listing/freight-trader-0102-october-2026-royal-ocean-marine-fe948c) | Singapore | 1 Jan |
+| **Rajah & Tann Singapore** | [Legal Associates - Banking & Finance](https://joinippo.com/listing/legal-associates-banking-and-finance-rajah-and-tann-singapore-53f684) | Singapore | 1 Jan |
+| **Rajah & Tann Singapore** | [Legal Associate, Banking & Finance (Debt Capital Markets)](https://joinippo.com/listing/legal-associate-banking-and-finance-debt-capital-markets-rajah-and-tann-singapore-64ba45) | Singapore | 1 Jan |
+| **hermeneutic research** | [Crypto Trading Operations Associate](https://joinippo.com/listing/crypto-trading-operations-associate-hermeneutic-research-5fa891) | Singapore (remote or various) | 1 Jan |
+| **G MASS** | [KYC Analyst](https://joinippo.com/listing/kyc-analyst-singapore-g-mass-7f2785) | Singapore | 1 Jan |
 
 ### Consulting
 
-Open now on ippo: [88 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/consulting_strategy).
+Open now on ippo: [98 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/consulting_strategy).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **OKX** | [Fraud Risk Strategy Expert, Anti-Scam](https://joinippo.com/listing/fraud-risk-strategy-expert-anti-scam-okx-caf02b) | Singapore |  | 1 Jan |
-| **Binance** | [Recommendation Strategy PM](https://joinippo.com/listing/recommendation-strategy-pm-binance-50026b) | Singapore | Asks for Chinese | 1 Jan |
-| **ProcessUnity** | [Solutions Consultant](https://joinippo.com/listing/solutions-consultant-singapore-processunity-a367c6) | Singapore |  | 31 Dec |
-| **Guestbook Rewards** | [Regional Development Manager, APAC (Consultant)](https://joinippo.com/listing/regional-development-manager-apac-consultant-guestbook-rewards-9020d0) | Singapore |  | 31 Dec |
-| **ABeam Consulting (Singapore)** | [SAP SuccessFactors PMGM Consultant (Performance & Goals Management/SDP))](https://joinippo.com/listing/sap-successfactors-pmgm-consultant-performance-and-goals-man-abeam-consulting-singapore-d9df6f) | Singapore |  | 31 Dec |
-| **ABeam Consulting (Singapore)** | [SAP FI Consultant (Japanese Speaking)](https://joinippo.com/listing/sap-fi-consultant-japanese-speaking-abeam-consulting-singapore-d62e5c) | Singapore |  | 31 Dec |
-
-### Law
-
-Open now on ippo: [52 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/law).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Binance** | [Litigation Paralegal](https://joinippo.com/listing/litigation-paralegal-binance-4c64af) | Singapore |  | 1 Jan |
-| **OKX** | [Compliance Analyst, AML Investigations](https://joinippo.com/listing/compliance-analyst-aml-investigations-okx-f5746f) | Singapore |  | 1 Jan |
-| **OKX** | [Compliance Analyst](https://joinippo.com/listing/compliance-analyst-okx-486a88) | Singapore | Asks for Mandarin | 1 Jan |
-| **EBANX** | [Compliance/AML Specialist Singapore](https://joinippo.com/listing/compliance-aml-specialist-singapore-ebanx-6c7af3) | Singapore |  | 1 Jan |
-| **EBANX** | [Risk Specialist](https://joinippo.com/listing/risk-specialist-singapore-ebanx-5d85d5) | Singapore |  | 1 Jan |
-| **Dynamite Games** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-dynamite-games-696af7) | Singapore |  | 1 Jan |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Western Union** | [Retail Sales and Customer Service Associate (Full Time)](https://joinippo.com/listing/retail-sales-and-customer-service-associate-full-time-singap-western-union-9bd03b) | Singapore | 1 Jan |
-| **IHG** | [Assistant Front Office Manager - Holiday Inn Express Serangoon](https://joinippo.com/listing/assistant-front-office-manager-holiday-inn-express-serangoon-ihg-f4cbac) | Singapore | 31 Dec |
-| **IHG** | [Duty Manager - Holiday Inn Express Serangoon](https://joinippo.com/listing/duty-manager-holiday-inn-express-serangoon-ihg-f13e5d) | Singapore | 31 Dec |
-| **Hilton** | [Food & Beverage Executive, Italian Specialty Restaurant (Hilton Singapore Orchard)](https://joinippo.com/listing/food-and-beverage-executive-italian-specialty-restaurant-hil-hilton-1c2d9c) | Singapore | 31 Dec |
-| **ITP Media Group** | [Videographer, Time Out Singapore](https://joinippo.com/listing/videographer-time-out-singapore-itp-media-group-ae98bb) | Singapore | 30 Dec |
-| **Wfa** | [Events Coordinator (APAC)](https://joinippo.com/listing/events-coordinator-apac-wfa-275d9f) | Singapore | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [42 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/hr_recruitment).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Binance** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-binance-27117d) | Singapore |  | 1 Jan |
-| **JPMorgan Chase** | [APAC Early Careers Servicing, Associate](https://joinippo.com/listing/apac-early-careers-servicing-associate-jpmorgan-chase-03d85a) | Singapore |  | 31 Dec |
-| **NetEase Games** | [SG Campus Recruitment - User Acquisition Associate](https://joinippo.com/listing/sg-campus-recruitment-user-acquisition-associate-netease-games-e3c279) | Singapore (remote or various) | Asks for Chinese | 31 Dec |
-| **Nas Company** | [HR Manager](https://joinippo.com/listing/hr-manager-nas-company-6a7077) | Singapore |  | 31 Dec |
-| **LogicMonitor** | [Talent Acquisition Specialist - Contract](https://joinippo.com/listing/talent-acquisition-specialist-contract-logicmonitor-b29388) | Singapore |  | 31 Dec |
-| **OpenAI** | [Recruiting Coordinator](https://joinippo.com/listing/recruiting-coordinator-singapore-openai-d33e28) | Singapore |  | 31 Dec |
-
-### Science & research
-
-Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/science_research).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Recorded Future** | [Associate Threat Intelligence Analyst (Global Response)](https://joinippo.com/listing/associate-threat-intelligence-analyst-global-response-recorded-future-de45da) | Singapore | 31 Dec |
-| **Recorded Future** | [Associate Threat Intelligence Analyst](https://joinippo.com/listing/associate-threat-intelligence-analyst-recorded-future-e006a8) | Singapore | 31 Dec |
-| **Allium** | [Research Analyst](https://joinippo.com/listing/research-analyst-allium-8f613e) | Singapore | 31 Dec |
-| **National University Health System** | [Research Assistant](https://joinippo.com/listing/research-assistant-national-university-health-system-67f860) | Singapore | 30 Dec |
-| **Schaeffler** | [R&D Lab Executive (Contract)](https://joinippo.com/listing/r-and-d-lab-executive-contract-schaeffler-79e889) | Singapore | 30 Dec |
-| **Franklin Templeton** | [Research Analyst](https://joinippo.com/listing/research-analyst-franklin-templeton-6febd6) | Singapore | 30 Dec |
+| **Bloomreach** | [Strategic Solutions Consultant (APAC)](https://joinippo.com/listing/strategic-solutions-consultant-apac-bloomreach-84f3f0) | Singapore |  | 2 Jan |
+| **Airwallex** | [Manager, Enterprise Strategy & GTM, CN](https://joinippo.com/listing/manager-enterprise-strategy-and-gtm-cn-airwallex-cbac13) | Singapore | Asks for Mandarin | 2 Jan |
+| **Porsche Asia Pacific** | [Service Advisor / Consultant (Porsche Service Centre)](https://joinippo.com/listing/service-advisor-consultant-porsche-service-centre-porsche-asia-pacific-63eee1) | Singapore |  | 1 Jan |
+| **Infosys Singapore & Australia** | [Technology Transformation Consultant](https://joinippo.com/listing/technology-transformation-consultant-infosys-singapore-and-australia-670581) | Singapore |  | 1 Jan |
+| **Euromonitor** | [Client Consultant](https://joinippo.com/listing/client-consultant-euromonitor-43b293) | Singapore |  | 1 Jan |
+| **Euromonitor** | [Associate Consultant/Consultant](https://joinippo.com/listing/associate-consultant-consultant-euromonitor-dd3d19) | Singapore |  | 1 Jan |
 
 ### Cyber security
 
-Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/cyber_security).
+Open now on ippo: [62 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/cyber_security).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Coforge** | [Cybersecurity Engineer](https://joinippo.com/listing/cybersecurity-engineer-coforge-b39ade) | Singapore |  | 1 Jan |
-| **Binance** | [Security Engineer, Application Security & Penetration Testing (APAC Remote)](https://joinippo.com/listing/security-engineer-application-security-and-penetration-testi-binance-d6ce5b) | Singapore |  | 1 Jan |
-| **Goldman Sachs** | [Internal Audit – Foundation Engineering / Tech Risk and Cybersecurity, Associate](https://joinippo.com/listing/internal-audit-foundation-engineering-tech-risk-and-cybersec-goldman-sachs-44915a) | Singapore |  | 31 Dec |
-| **Elastic** | [Consulting Architect - Security](https://joinippo.com/listing/consulting-architect-security-elastic-5884ca) | Singapore | Citizens only | 31 Dec |
-| **EY** | [Cybersecurity Consultant, Technology Consulting](https://joinippo.com/listing/cybersecurity-consultant-technology-consulting-ey-6cd43e) | Singapore (remote or various) |  | 31 Dec |
-| **Amazon** | [Security Engineer, Field Innovation, Security Search and Observability (SSO)](https://joinippo.com/listing/security-engineer-field-innovation-security-search-and-obser-amazon-ba453e) | Singapore (remote or various) |  | 30 Dec |
+| **Bitdefender** | [Cybersecurity Consultant - GRC](https://joinippo.com/listing/cybersecurity-consultant-grc-bitdefender-9be51b) | Singapore | Asks for Chinese | 2 Jan |
+| **Fastly** | [Threat Detection Analyst (Japanese Speaking Required)](https://joinippo.com/listing/threat-detection-analyst-japanese-speaking-required-fastly-4cd49c) | Singapore |  | 2 Jan |
+| **OpenAI Deployment Company** | [Forward Deployed Engineer - Cybersecurity - SGP](https://joinippo.com/listing/forward-deployed-engineer-cybersecurity-sgp-openai-deployment-company-f941c7) | Singapore |  | 2 Jan |
+| **Unison Group** | [Managed Security Services Engineer - Cybersecurity](https://joinippo.com/listing/managed-security-services-engineer-cybersecurity-unison-group-1eec14) | Singapore |  | 1 Jan |
+| **Unison Group** | [Cybersecurity Engineer](https://joinippo.com/listing/cybersecurity-engineer-unison-group-ce9df0) | Singapore |  | 1 Jan |
+| **Rajah & Tann Singapore** | [Cybersecurity Manager](https://joinippo.com/listing/cybersecurity-manager-rajah-and-tann-singapore-74ddb5) | Singapore |  | 1 Jan |
 
-### Creative arts & design
+### Law
 
-Open now on ippo: [29 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/creative_arts_design).
+Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/law).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Binance** | [Product Designer - Wallet](https://joinippo.com/listing/product-designer-wallet-binance-75bc82) | Singapore | 1 Jan |
-| **Maneuver Marketing** | [Creative Strategist (TikTok Shop)](https://joinippo.com/listing/creative-strategist-tiktok-shop-maneuver-marketing-7aff31) | Singapore | 1 Jan |
-| **Maneuver Marketing** | [Creative Strategist (AppLovin)](https://joinippo.com/listing/creative-strategist-applovin-maneuver-marketing-ed9be3) | Singapore | 1 Jan |
-| **PALO IT** | [UXUI Designer (6-Months Contract)](https://joinippo.com/listing/uxui-designer-6-months-contract-palo-it-35af80) | Singapore | 31 Dec |
-| **MORROW & MORROW Medical** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-morrow-and-morrow-medical-1573ef) | Singapore | 30 Dec |
-| **Activate Interactive** | [UX Researcher/ Service Designer (Product Discovery) - A26308](https://joinippo.com/listing/ux-researcher-service-designer-product-discovery-a26308-activate-interactive-pte-8ff17a) | Singapore | 30 Dec |
+| **Unison Group** | [Governance, Risk and Compliance Specialist](https://joinippo.com/listing/governance-risk-and-compliance-specialist-unison-group-708fd7) | Singapore | 1 Jan |
+| **Techconnect.id** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-techconnect-id-75cf80) | Singapore | 1 Jan |
+| **SHIELD** | [Legal Operations Manager](https://joinippo.com/listing/legal-operations-manager-shield-88c0c6) | Singapore | 1 Jan |
+| **Royal Ocean Marine** | [Compliance & Credit Risk Executive (0069 July 2026)](https://joinippo.com/listing/compliance-and-credit-risk-executive-0069-july-2026-royal-ocean-marine-0ca27f) | Singapore | 1 Jan |
+| **Rajah & Tann Singapore** | [Legal Associates - Employment Practice](https://joinippo.com/listing/legal-associates-employment-practice-rajah-and-tann-singapore-ddc4e5) | Singapore | 1 Jan |
+| **Moomoo** | [Compliance Specialist](https://joinippo.com/listing/compliance-specialist-moomoo-d2c83d) | Singapore | 1 Jan |
+
+### HR & recruitment
+
+Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Adyen** | [Compensation Manager, APAC](https://joinippo.com/listing/compensation-manager-apac-adyen-18a1e2) | Singapore | 2 Jan |
+| **Airwallex** | [People Operations Partner](https://joinippo.com/listing/people-operations-partner-airwallex-5400d9) | Singapore | 2 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [HR Operation Specialist (1 Year Contract - Renewable)](https://joinippo.com/listing/hr-operation-specialist-1-year-contract-renewable-vdl-enabling-technologies-group-singapor-7c1d81) | Singapore | 1 Jan |
+| **PRISM+** | [Associate, People Operations](https://joinippo.com/listing/associate-people-operations-prism-ea2225) | Singapore | 1 Jan |
+| **Royal Ocean Marine** | [HR Executive (Talent Acquisition)- (0112 NOV 2026)](https://joinippo.com/listing/hr-executive-talent-acquisition-0112-nov-2026-royal-ocean-marine-df7918) | Singapore | 1 Jan |
+| **Pathlight School / Autism Resource Centre (Singapore)** | [Assistant Manager, HR Business Partner](https://joinippo.com/listing/assistant-manager-hr-business-partner-pathlight-school-autism-resource-centre-singapore-fed6e9) | Singapore | 1 Jan |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [51 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/retail_fmcg_hospitality).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Blood** | [Product Innovation & NPD Manager (FMCG, Personal Care)](https://joinippo.com/listing/product-innovation-and-npd-manager-fmcg-personal-care-blood-8ad9e3) | Singapore | 2 Jan |
+| **Western Union** | [Own Store Support Specialist](https://joinippo.com/listing/own-store-support-specialist-western-union-5e4687) | Singapore | 2 Jan |
+| **Love, Bonito** | [Visual Merchandising Executive](https://joinippo.com/listing/visual-merchandising-executive-love-bonito-d9b1e2) | Singapore | 1 Jan |
+| **LOTTE Travel Retail Singapore** | [Merchandising Executive](https://joinippo.com/listing/merchandising-executive-lotte-travel-retail-singapore-a9dde5) | Singapore | 1 Jan |
+| **Fuku** | [Assistant Dean School of Tourism and Hospitality](https://joinippo.com/listing/assistant-dean-school-of-tourism-and-hospitality-fuku-0998c0) | Singapore | 1 Jan |
+| **Fuku** | [Retail Nutritionist](https://joinippo.com/listing/retail-nutritionist-fuku-7c9f83) | Singapore | 1 Jan |
+
+### Science & research
+
+Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/science_research).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fuku** | [Physics / Chemistry Teacher](https://joinippo.com/listing/physics-chemistry-teacher-fuku-813fa8) | Singapore | 1 Jan |
+| **hermeneutic research** | [On-Chain Researcher (Attribution & Monitoring)](https://joinippo.com/listing/on-chain-researcher-attribution-and-monitoring-hermeneutic-research-3fef02) | Singapore (remote or various) | 1 Jan |
+| **hermeneutic research** | [Strategic Investments Researcher](https://joinippo.com/listing/strategic-investments-researcher-hermeneutic-research-858584) | Singapore (remote or various) | 1 Jan |
+| **Gramian Consulting Group** | [Scientist in Residence - Immunology & Oncology](https://joinippo.com/listing/scientist-in-residence-immunology-and-oncology-gramian-consulting-group-cbc204) | Singapore (remote or various) | 1 Jan |
+| **Cariflex** | [Laboratory Analyst](https://joinippo.com/listing/laboratory-analyst-cariflex-92afb7) | Singapore | 1 Jan |
+| **Recorded Future** | [Associate Threat Intelligence Analyst (Global Response)](https://joinippo.com/listing/associate-threat-intelligence-analyst-global-response-recorded-future-de45da) | Singapore | 31 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [37 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **Happy Hour Games** | [2D Animator (Mobile Games)](https://joinippo.com/listing/2d-animator-mobile-games-happy-hour-games-ef7a8f) | Singapore |  |  | 1 Jan |
+| **Happy Hour Games** | [Game Animator](https://joinippo.com/listing/game-animator-happy-hour-games-54fa37) | Singapore |  |  | 1 Jan |
+| **Clermont** | [Graphic Designer (6-Month Contract)](https://joinippo.com/listing/graphic-designer-6-month-contract-clermont-6f83b4) | Singapore |  |  | 1 Jan |
+| **Love, Bonito** | [Junior Fashion Designer](https://joinippo.com/listing/junior-fashion-designer-love-bonito-8876bc) | Singapore | Asks for Chinese |  | 1 Jan |
+| **Immortals** | [Creative Strategist, International](https://joinippo.com/listing/creative-strategist-international-immortals-ae786d) | Singapore (remote or various) |  |  | 1 Jan |
+| **Fuku** | [Graphic Designer](https://joinippo.com/listing/graphic-designer-fuku-248b7d) | Singapore |  | S$2.5k–S$4k/mo | 1 Jan |
 
 ### Healthcare
 
-Open now on ippo: [25 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/healthcare_nursing).
+Open now on ippo: [27 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **Intellect** | [Nutritionist/Dietician (Singapore)](https://joinippo.com/listing/nutritionist-dietician-singapore-intellect-1d3538) | Singapore |  |  | 1 Jan |
 | **Dover Park Hospice** | [Pharmacy Technician (Contract)](https://joinippo.com/listing/pharmacy-technician-contract-dover-park-hospice-120395) | Singapore |  |  | 30 Dec |
 | **Great Eastern** | [Manager - Case Management](https://joinippo.com/listing/manager-case-management-great-eastern-04175b) | Singapore |  |  | 30 Dec |
 | **National University Health System** | [Engineering Assistant, Group Biomedical Engineering](https://joinippo.com/listing/engineering-assistant-group-biomedical-engineering-national-university-health-system-73306a) | Singapore | Citizens and PRs only | 4 Jan | 30 Dec |
 | **National University Health System** | [Care Coordinator, AWeSOME programme (2-year Contract)](https://joinippo.com/listing/care-coordinator-awesome-programme-2-year-contract-national-university-health-system-2b06c7) | Singapore |  | 29 Jan | 30 Dec |
 | **SATS** | [Dietitian](https://joinippo.com/listing/dietitian-sats-b3ea03) | Singapore (remote or various) |  |  | 30 Dec |
-| **Synapxe** | [Manager - Service Management (PopHealth Record)](https://joinippo.com/listing/manager-service-management-pophealth-record-synapxe-6d53af) | Singapore (remote or various) |  |  | 30 Dec |
 
-### Public sector & policy
+### Teaching & education
 
-Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/public_sector_policy).
+Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/education_teaching).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
+| **Pathlight School / Autism Resource Centre (Singapore)** | [Trainer, Life Skills](https://joinippo.com/listing/trainer-life-skills-pathlight-school-autism-resource-centre-singapore-090c8c) | Singapore |  | 1 Jan |
+| **Fuku** | [Chemistry Teacher](https://joinippo.com/listing/chemistry-teacher-fuku-f26da9) | Singapore |  | 1 Jan |
+| **Fuku** | [Family Teacher](https://joinippo.com/listing/family-teacher-fuku-f7d771) | Singapore |  | 1 Jan |
+| **Moomoo** | [Investing Education Specialist](https://joinippo.com/listing/investing-education-specialist-moomoo-2572df) | Singapore |  | 1 Jan |
+| **Boutique Education** | [Full-Time English & Math Teacher (Hiring - January 2027)](https://joinippo.com/listing/full-time-english-and-math-teacher-hiring-january-2027-boutique-education-0828b4) | Singapore |  | 1 Jan |
+| **Boutique Education** | [Part-Time Chinese Teacher (Hiring - November 2026)](https://joinippo.com/listing/part-time-chinese-teacher-hiring-november-2026-boutique-education-58199c) | Singapore | Asks for Chinese | 1 Jan |
+
+### Construction & property
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/construction_property).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Fuku** | [Quantity Surveyor Electrical](https://joinippo.com/listing/quantity-surveyor-electrical-fuku-b20fbe) | Singapore | S$4k–S$6k/mo | 1 Jan |
+| **PRISM+** | [Aircon Site Surveyor](https://joinippo.com/listing/aircon-site-surveyor-prism-36c2eb) | Singapore |  | 1 Jan |
+| **Fuku** | [Assistant Quantity Surveyor](https://joinippo.com/listing/assistant-quantity-surveyor-fuku-694380) | Singapore | S$3k–S$5k/mo | 1 Jan |
+| **ESR Group** | [Property Executive](https://joinippo.com/listing/property-executive-esr-group-553e30) | Singapore (remote or various) |  | 1 Jan |
+| **ENGIE** | [Quantity Surveyor](https://joinippo.com/listing/quantity-surveyor-engie-953f8f) | Singapore |  | 30 Dec |
+| **EY** | [Associate, Real Estate Valuation, Other Assurance](https://joinippo.com/listing/associate-real-estate-valuation-other-assurance-ey-911568) | Singapore (remote or various) |  | 30 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Mitti Labs** | [Policy Manager - South East Asia](https://joinippo.com/listing/policy-manager-south-east-asia-mitti-labs-c61abe) | Singapore (remote or various) |  | 1 Jan |
 | **Xtremax** | [Project Manager (Public Sector)](https://joinippo.com/listing/project-manager-public-sector-xtremax-pte-425d4b) | Singapore | Citizens and PRs only | 31 Dec |
 | **Xtremax** | [Technical Project Manager (Public Sector)](https://joinippo.com/listing/technical-project-manager-public-sector-xtremax-pte-7a6812) | Singapore |  | 31 Dec |
 | **Income Insurance Limited** | [Executive, Health Policy Mgt (Non- MS)](https://joinippo.com/listing/executive-health-policy-mgt-non-ms-income-insurance-limited-07ad17) | Singapore |  | 24 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/media_journalism_publishing).
+Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/media_journalism_publishing).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
@@ -476,80 +509,57 @@ Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Jack Morton Worldwide** | [Producer (India)](https://joinippo.com/listing/producer-india-jack-morton-worldwide-3f8aaf) | Singapore |  | 30 Dec |
 | **Jack Morton Worldwide** | [Producer (Korea / Thailand)](https://joinippo.com/listing/producer-korea-thailand-jack-morton-worldwide-20d359) | Singapore |  | 30 Dec |
 
+### Energy & environment
+
+Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/energy_environment).
+
+| Employer | Job | Where | Who can apply | Pay | Added |
+|---|---|---|---|---|---|
+| **SupportYourApp** | [(C1 English and B2 Chinese) Product Support Consultant (Water Solutions, remote)](https://joinippo.com/listing/c1-english-and-b2-chinese-product-support-consultant-water-s-supportyourapp-b488de) | Singapore (remote or various) | Asks for Chinese |  | 1 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [Material Planner (1 Year Renewable Contract)](https://joinippo.com/listing/material-planner-1-year-renewable-contract-vdl-enabling-technologies-group-singapore-07aa23) | Singapore |  |  | 1 Jan |
+| **VDL Enabling Technologies Group (Singapore)** | [Polisher (Manual) (1 Year Contract - Renewable)](https://joinippo.com/listing/polisher-manual-1-year-contract-renewable-vdl-enabling-technologies-group-singapore-22c14e) | Singapore |  |  | 1 Jan |
+| **Royal Ocean Marine** | [Health, Safety & Environment (HSE) Officer (0095 Sept 0206)](https://joinippo.com/listing/health-safety-and-environment-hse-officer-0095-sept-0206-royal-ocean-marine-ccbd59) | Singapore |  |  | 1 Jan |
+| **Pacific Environment** | [Singapore Shipping Manager](https://joinippo.com/listing/singapore-shipping-manager-pacific-environment-d3bc40) | Singapore |  | S$102k–S$114k/yr | 31 Dec |
+| **Amazon** | [Technical Infra Program Manager, Energy and Water, APAC](https://joinippo.com/listing/technical-infra-program-manager-energy-and-water-apac-amazon-ced7cd) | Singapore (remote or various) |  |  | 30 Dec |
+
 ### Insurance & actuarial
 
-Open now on ippo: [12 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/insurance_actuarial).
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/insurance_actuarial).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Unison Group** | [Business Analyst (Insurance Domain)](https://joinippo.com/listing/business-analyst-insurance-domain-unison-group-59521b) | Singapore | 1 Jan |
 | **Chubb** | [Underwriting Assistant, Marine & Specialty](https://joinippo.com/listing/underwriting-assistant-marine-and-specialty-chubb-085dd1) | Singapore | 30 Dec |
 | **Chubb** | [Underwriter, Industry Practices](https://joinippo.com/listing/underwriter-industry-practices-chubb-419387) | Singapore | 30 Dec |
 | **Income Insurance Limited** | [Assistant Manager, Business Analyst (Health Claims)](https://joinippo.com/listing/assistant-manager-business-analyst-health-claims-income-insurance-limited-8bb8b1) | Singapore | 30 Dec |
 | **Income Insurance Limited** | [Manager, Business Finance (with Insurance Financials knowledge or Actuarial knowledge)](https://joinippo.com/listing/manager-business-finance-with-insurance-financials-knowledge-income-insurance-limited-502248) | Singapore | 30 Dec |
 | **Great Eastern** | [Associate - Underwriting (Marine)](https://joinippo.com/listing/associate-underwriting-marine-great-eastern-62c52f) | Singapore | 30 Dec |
-| **Capco** | [Insurance Finance Transformation - All levels](https://joinippo.com/listing/insurance-finance-transformation-all-levels-capco-5defd5) | Singapore | 30 Dec |
-
-### Teaching & education
-
-Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/education_teaching).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **LTC Language Solutions** | [Children's English Language Instructor](https://joinippo.com/listing/children-s-english-language-instructor-ltc-language-solutions-8f7a9a) | Singapore |  | 31 Dec |
-| **EY** | [Associate, Learning & Development](https://joinippo.com/listing/associate-learning-and-development-ey-67d6c8) | Singapore (remote or various) |  | 30 Dec |
-| **SUSS** | [Executive (Service Learning), 1 year contract](https://joinippo.com/listing/executive-service-learning-1-year-contract-suss-f02d5c) | Singapore (remote or various) |  | 30 Dec |
-| **SUSS** | [Executive (1 year contract), Experiential Learning](https://joinippo.com/listing/executive-1-year-contract-experiential-learning-suss-e848c1) | Singapore (remote or various) |  | 30 Dec |
-| **SMRT Corporation** | [Learning Solutionist](https://joinippo.com/listing/learning-solutionist-smrt-corporation-f52c3e) | Singapore | 30 Apr | 30 Dec |
-| **SMRT Corporation** | [Manager, Education & Outreach](https://joinippo.com/listing/manager-education-and-outreach-smrt-corporation-10ee30) | Singapore | 31 Jan | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [10 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/construction_property).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **ENGIE** | [Quantity Surveyor](https://joinippo.com/listing/quantity-surveyor-engie-953f8f) | Singapore | 30 Dec |
-| **EY** | [Associate, Real Estate Valuation, Other Assurance](https://joinippo.com/listing/associate-real-estate-valuation-other-assurance-ey-911568) | Singapore (remote or various) | 30 Dec |
-| **Mapletree** | [Assistant/ Manager, Group Property Management (Based in Singapore)](https://joinippo.com/listing/assistant-manager-group-property-management-based-in-singapo-mapletree-a3ad06) | Singapore | 30 Dec |
-| **CMA CGM Group** | [Facilities Management Professional Singapore](https://joinippo.com/listing/facilities-management-professional-singapore-cma-cgm-group-0ec8eb) | Singapore | 24 Dec |
-| **Frasers Property** | [Executive, Leasing, Northpoint City](https://joinippo.com/listing/executive-leasing-northpoint-city-frasers-property-2baf97) | Singapore (remote or various) | 24 Dec |
-| **Wesco** | [Coordinator - Facilities](https://joinippo.com/listing/coordinator-facilities-wesco-a2cb63) | Singapore | 24 Dec |
-
-### Pharma & biotech
-
-Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/pharma_biotech).
-
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **Wood** | [Project Engineer - Pharma](https://joinippo.com/listing/project-engineer-pharma-wood-c52405) | Singapore |  |  | 30 Dec |
-| **DNV** | [Clinical Assessor](https://joinippo.com/listing/clinical-assessor-dnv-a3e990) | Singapore |  |  | 30 Dec |
-| **Precision Medicine Group** | [Clinical Trial Manager](https://joinippo.com/listing/clinical-trial-manager-precision-medicine-group-437161) | Singapore | No visa sponsorship |  | 30 Dec |
-| **Patsnap** | [Drug-Patent Relationship Specialist](https://joinippo.com/listing/drug-patent-relationship-specialist-patsnap-9b0ea4) | Singapore |  |  | 24 Dec |
-| **Lyra Health** | [Client Services Executive](https://joinippo.com/listing/client-services-executive-lyrahealth-319405) | Singapore |  |  | 24 Dec |
-| **MSD** | [Pharmaceutical Technician (WDA)](https://joinippo.com/listing/pharmaceutical-technician-wda-msd-d95c3c) | Singapore |  | 28 Feb | 24 Dec |
 
 ### Psychology & social care
 
-Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/psychology_social_care).
+Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/psychology_social_care).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **SPD** | [Social Worker - Enabling Services Hub (Tampines)](https://joinippo.com/listing/social-worker-enabling-services-hub-tampines-spd-5dfb7c) | Singapore (remote or various) | 1 Jan |
+| **SPD** | [Social Worker - Enabling Services Hub](https://joinippo.com/listing/social-worker-enabling-services-hub-punggol-spd-91b95d) | Punggol | 1 Jan |
 | **Dover Park Hospice** | [Social Work Associate](https://joinippo.com/listing/social-work-associate-dover-park-hospice-3ba4b8) | Singapore | 30 Dec |
 | **National University Health System** | [Psychologist Associate (CDU), Paediatrics (Contract)](https://joinippo.com/listing/psychologist-associate-cdu-paediatrics-contract-national-university-health-system-d0f3a5) | Singapore | 30 Dec |
 | **SUSS** | [Clinical Programs Manager (Counsellor)](https://joinippo.com/listing/clinical-programs-manager-counsellor-suss-b046a1) | Singapore (remote or various) | 30 Dec |
 | **National University Health System** | [Social Work Assistant](https://joinippo.com/listing/social-work-assistant-national-university-health-system-ce9875) | Singapore | 24 Dec |
 
-### Energy & environment
+### Pharma & biotech
 
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/energy_environment).
+Open now on ippo: [11 jobs for 1 to 5 years of experience](https://joinippo.com/sg/early-careers/pharma_biotech).
 
-| Employer | Job | Where | Pay | Added |
+| Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Pacific Environment** | [Singapore Shipping Manager](https://joinippo.com/listing/singapore-shipping-manager-pacific-environment-d3bc40) | Singapore | S$102k–S$114k/yr | 31 Dec |
-| **Amazon** | [Technical Infra Program Manager, Energy and Water, APAC](https://joinippo.com/listing/technical-infra-program-manager-energy-and-water-apac-amazon-ced7cd) | Singapore (remote or various) |  | 30 Dec |
-| **Amazon** | [Energy Ops Manager - APJC, Energy Portfolio Operations](https://joinippo.com/listing/energy-ops-manager-apjc-energy-portfolio-operations-amazon-b32ca2) | Singapore (remote or various) |  | 30 Dec |
-| **Reckitt** | [Utility Associate Engineer](https://joinippo.com/listing/utility-associate-engineer-reckitt-0f79c0) | Singapore |  | 30 Dec |
-| **Esri** | [Business Development Manager – Utilities & Telecom (APAC)](https://joinippo.com/listing/business-development-manager-utilities-and-telecom-apac-esri-ca5445) | Singapore |  | 25 Dec |
+| **Precision for Medicine** | [Clinical Trial Manager](https://joinippo.com/listing/clinical-trial-manager-precision-for-medicine-9835b7) | Singapore | No visa sponsorship | 2 Jan |
+| **Fuku** | [Product Manager Pharmaceutical](https://joinippo.com/listing/product-manager-pharmaceutical-fuku-360c33) | Singapore |  | 1 Jan |
+| **Fuku** | [Regional Quality Manager GMP/GDP / Pharmaceutical MNC](https://joinippo.com/listing/regional-quality-manager-gmp-gdp-pharmaceutical-mnc-fuku-c857db) | Singapore |  | 1 Jan |
+| **Wood** | [Project Engineer - Pharma](https://joinippo.com/listing/project-engineer-pharma-wood-c52405) | Singapore |  | 30 Dec |
+| **DNV** | [Clinical Assessor](https://joinippo.com/listing/clinical-assessor-dnv-a3e990) | Singapore |  | 30 Dec |
+| **Precision Medicine Group** | [Clinical Trial Manager](https://joinippo.com/listing/clinical-trial-manager-precision-medicine-group-437161) | Singapore | No visa sponsorship | 30 Dec |
 
 ### Charity & NGO
 
@@ -573,136 +583,150 @@ Open now on ippo: [3 degree apprenticeships](https://joinippo.com/sg/types/degre
 
 ### Software & IT
 
-Open now on ippo: [12 summer internships](https://joinippo.com/sg/fields/technology_software/summer_internship), [71 internships](https://joinippo.com/sg/fields/technology_software/internship), [1 research internship](https://joinippo.com/sg/fields/technology_software/research_internship).
+Open now on ippo: [12 summer internships](https://joinippo.com/sg/fields/technology_software/summer_internship), [75 internships](https://joinippo.com/sg/fields/technology_software/internship), [1 research internship](https://joinippo.com/sg/fields/technology_software/research_internship).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **StraitsX** | [Software Engineer Intern, Transaction Experience](https://joinippo.com/listing/software-engineer-intern-transaction-experience-straitsx-f22965) | Singapore |  | 30 Dec |
-| **Open Government Products** | [Software Engineering Intern (Summer 2027)](https://joinippo.com/listing/software-engineering-intern-summer-2027-open-government-products-c8b539) | Singapore |  | 30 Dec |
-| **Deloitte** | [T&T - IT Intern -Jan 2027 intake - SG](https://joinippo.com/listing/t-and-t-it-intern-jan-2027-intake-sg-deloitte-ed6a6a) | Singapore | 15 Jan | 24 Dec |
-| **SGX Group** | [Intern - Securities Engineering (Spring 2027, Jan to Jun)](https://joinippo.com/listing/intern-securities-engineering-spring-2027-jan-to-jun-sgx-group-eb7001) | Singapore | 1 Jan | 24 Dec |
-| **ENGIE** | [IT Intern](https://joinippo.com/listing/it-intern-engie-401fc2) | Singapore |  | 24 Dec |
-| **SATS** | [Intern, Engineering Services (Quality Control)](https://joinippo.com/listing/intern-engineering-services-quality-control-sats-801261) | Singapore (remote or various) |  | 24 Dec |
-
-### Data & AI
-
-Open now on ippo: [3 summer internships](https://joinippo.com/sg/fields/data_analytics_ai/summer_internship), [52 internships](https://joinippo.com/sg/fields/data_analytics_ai/internship), [3 research internships](https://joinippo.com/sg/fields/data_analytics_ai/research_internship).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **0G Labs** | [AI Education & Certification Intern](https://joinippo.com/listing/ai-education-and-certification-intern-0g-labs-f89cb2) | Singapore |  | 31 Dec |
-| **Patsnap** | [Small-Molecule Bioactivity Data Quality Control Intern](https://joinippo.com/listing/small-molecule-bioactivity-data-quality-control-intern-patsnap-e85f5c) | Singapore | Asks for Chinese | 30 Dec |
-| **Patsnap** | [life science data analytics intern](https://joinippo.com/listing/life-science-data-analytics-intern-patsnap-83fa36) | Singapore |  | 30 Dec |
-| **Fortive** | [Business Analytics Intern](https://joinippo.com/listing/business-analytics-intern-fortive-c5cf35) | Singapore |  | 30 Dec |
-| **Coda** | [Payments Data and Automation Intern](https://joinippo.com/listing/payments-data-and-automation-intern-coda-4e17a8) | Singapore |  | 28 Dec |
-| **Deloitte** | [Growth Intern - AI Pursuit Center of Excellence ( AI PCOE) (SG)](https://joinippo.com/listing/growth-intern-ai-pursuit-center-of-excellence-ai-pcoe-sg-deloitte-51f622) | Singapore |  | 24 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Red Airship** | [Fullstack Software Engineer Internship (2027/2028)](https://joinippo.com/listing/fullstack-software-engineer-internship-2027-2028-red-airship-9d39ac) | Singapore |  |  | 1 Jan |
+| **Rapsodo** | [IT Intern (IT Operations & Cybersecurity)](https://joinippo.com/listing/it-intern-it-operations-and-cybersecurity-rapsodo-c99625) | Singapore |  |  | 1 Jan |
+| **Fuku** | [IT Support Intern](https://joinippo.com/listing/it-support-intern-fuku-08a3f6) | Singapore | Asks for Mandarin |  | 1 Jan |
+| **StraitsX** | [Software Engineer Intern, Transaction Experience](https://joinippo.com/listing/software-engineer-intern-transaction-experience-straitsx-f22965) | Singapore |  |  | 30 Dec |
+| **Open Government Products** | [Software Engineering Intern (Summer 2027)](https://joinippo.com/listing/software-engineering-intern-summer-2027-open-government-products-c8b539) | Singapore |  |  | 30 Dec |
+| **Deloitte** | [T&T - IT Intern -Jan 2027 intake - SG](https://joinippo.com/listing/t-and-t-it-intern-jan-2027-intake-sg-deloitte-ed6a6a) | Singapore |  | 15 Jan | 24 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [4 summer internships](https://joinippo.com/sg/fields/marketing_advertising_pr/summer_internship), [46 internships](https://joinippo.com/sg/fields/marketing_advertising_pr/internship), [1 placement year](https://joinippo.com/sg/fields/marketing_advertising_pr/placement_year).
+Open now on ippo: [5 summer internships](https://joinippo.com/sg/fields/marketing_advertising_pr/summer_internship), [68 internships](https://joinippo.com/sg/fields/marketing_advertising_pr/internship), [1 placement year](https://joinippo.com/sg/fields/marketing_advertising_pr/placement_year).
 
 | Employer | Job | Where | Who can apply | Added |
 |---|---|---|---|---|
-| **Thunes** | [Field Marketing Intern (Asia)](https://joinippo.com/listing/field-marketing-intern-asia-thunes-a0ef93) | Singapore |  | 1 Jan |
-| **Thunes** | [Customer Marketing Intern (Global)](https://joinippo.com/listing/customer-marketing-intern-global-thunes-e1c7b9) | Singapore |  | 1 Jan |
-| **Finn Partners** | [PR Intern](https://joinippo.com/listing/pr-intern-finn-partners-f16d69) | Singapore |  | 31 Dec |
-| **Finn Partners** | [Content Intern](https://joinippo.com/listing/content-intern-finn-partners-98f514) | Singapore |  | 31 Dec |
-| **Antler** | [Content Creator & Video Producer Intern (Antler CEO Personal Brand)](https://joinippo.com/listing/content-creator-and-video-producer-intern-antler-ceo-persona-antler-b6d2ec) | Singapore | No visa sponsorship | 31 Dec |
-| **0G Labs** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-0g-labs-4bacb5) | Singapore |  | 31 Dec |
+| **Stranger Soccer** | [Customer Experience and Growth Intern](https://joinippo.com/listing/customer-experience-and-growth-intern-stranger-soccer-45d13f) | Singapore |  | 1 Jan |
+| **Ksisters** | [Marketplace & Livestream Intern (3 Month Full Time Internship)](https://joinippo.com/listing/marketplace-and-livestream-intern-3-month-full-time-internsh-ksisters-ee5bb3) | Singapore (remote or various) |  | 1 Jan |
+| **Ksisters** | [Marketing Intern (3-Month Full-Time Internship)](https://joinippo.com/listing/marketing-intern-3-month-full-time-internship-ksisters-0aa136) | Singapore | Citizens and PRs only | 1 Jan |
+| **YouTrip** | [Marketing Campaigns Intern](https://joinippo.com/listing/marketing-campaigns-intern-youtrip-37a12c) | Singapore |  | 1 Jan |
+| **YouTrip** | [Social Media Content Intern](https://joinippo.com/listing/social-media-content-intern-youtrip-2e658a) | Singapore |  | 1 Jan |
+| **EPOS** | [HR Intern - Internal Communications](https://joinippo.com/listing/hr-intern-internal-communications-epos-9e8209) | Singapore |  | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [3 summer internships](https://joinippo.com/sg/fields/data_analytics_ai/summer_internship), [63 internships](https://joinippo.com/sg/fields/data_analytics_ai/internship), [3 research internships](https://joinippo.com/sg/fields/data_analytics_ai/research_internship).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **YouTrip** | [Data Analytics Intern](https://joinippo.com/listing/data-analytics-intern-youtrip-678acd) | Singapore |  | 1 Jan |
+| **Fuku** | [AI Intern](https://joinippo.com/listing/ai-intern-fuku-7b2bb8) | Singapore |  | 1 Jan |
+| **Fuku** | [Data Engineer Intern](https://joinippo.com/listing/data-engineer-intern-fuku-2e70ab) | Singapore | Asks for Mandarin | 1 Jan |
+| **PRISM+** | [Data Analyst Intern](https://joinippo.com/listing/data-analyst-intern-prism-62ab22) | Singapore |  | 1 Jan |
+| **PRISM+** | [Forward Deployed AI Engineer Intern (6 months)](https://joinippo.com/listing/forward-deployed-ai-engineer-intern-6-months-prism-f91be5) | Singapore |  | 1 Jan |
+| **NUSX** | [Applied AI Engineer, Evaluations Intern](https://joinippo.com/listing/applied-ai-engineer-evaluations-intern-nusx-506d65) | Singapore | Asks for Chinese | 1 Jan |
 
 ### Operations & supply chain
 
-Open now on ippo: [2 summer internships](https://joinippo.com/sg/fields/operations_supply_chain/summer_internship), [42 internships](https://joinippo.com/sg/fields/operations_supply_chain/internship).
+Open now on ippo: [2 summer internships](https://joinippo.com/sg/fields/operations_supply_chain/summer_internship), [55 internships](https://joinippo.com/sg/fields/operations_supply_chain/internship).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **MANN+HUMMEL** | [IoT Project Management Intern](https://joinippo.com/listing/iot-project-management-intern-mann-hummel-baddf7) | Singapore | 28 Feb | 24 Dec |
-| **Coty** | [Supply Chain Intern](https://joinippo.com/listing/supply-chain-intern-coty-1d3000) | Singapore |  | 24 Dec |
-| **SATS** | [Intern, Flight Controller](https://joinippo.com/listing/intern-flight-controller-sats-be773c) | Singapore (remote or various) |  | 24 Dec |
-| **SATS** | [Intern, Global Procurement](https://joinippo.com/listing/intern-global-procurement-sats-2abbfb) | Singapore (remote or various) |  | 24 Dec |
-| **International SOS** | [HRIS Business Analyst Intern](https://joinippo.com/listing/hris-business-analyst-intern-international-sos-4652ae) | Singapore (remote or various) |  | 24 Dec |
-| **Synapxe** | [Poly Internship Mar 2027 to Feb 2028 - NHG One QMS Implementation & Business Analyst](https://joinippo.com/listing/poly-internship-mar-2027-to-feb-2028-nhg-one-qms-implementat-synapxe-f3461e) | Singapore (remote or various) |  | 24 Dec |
+| Employer | Job | Where | Who can apply | Closes | Added |
+|---|---|---|---|---|---|
+| **Dell** | [Supply Chain Undergraduate Intern](https://joinippo.com/listing/supply-chain-undergraduate-intern-dell-c34be5) | Singapore |  |  | 2 Jan |
+| **EPOS** | [Key Account Project Management Intern](https://joinippo.com/listing/key-account-project-management-intern-epos-63158d) | Singapore | Asks for Mandarin |  | 1 Jan |
+| **EPOS** | [Merchant Operations Intern](https://joinippo.com/listing/merchant-operations-intern-epos-3bb182) | Singapore |  |  | 1 Jan |
+| **PRISM+** | [Operations Intern (Confidential Projects)](https://joinippo.com/listing/operations-intern-confidential-projects-prism-e26999) | Singapore |  |  | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Supply Chain & Retail Operations (Porsche Lifestyle)](https://joinippo.com/listing/intern-supply-chain-and-retail-operations-porsche-lifestyle-porsche-asia-pacific-0e883c) | Singapore |  |  | 1 Jan |
+| **MANN+HUMMEL** | [IoT Project Management Intern](https://joinippo.com/listing/iot-project-management-intern-mann-hummel-baddf7) | Singapore |  | 28 Feb | 24 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [15 summer internships](https://joinippo.com/sg/fields/accounting_finance/summer_internship), [27 internships](https://joinippo.com/sg/fields/accounting_finance/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fuku** | [Dealer Intern FX & CFDs](https://joinippo.com/listing/dealer-intern-fx-and-cfds-fuku-5e754c) | Singapore | 1 Jan |
+| **Fuku** | [MI Intern](https://joinippo.com/listing/mi-intern-fuku-464c5c) | Singapore | 1 Jan |
+| **ESR Group** | [Intern, Internal Audit](https://joinippo.com/listing/intern-internal-audit-esr-group-fabf2e) | Singapore | 1 Jan |
+| **ESR Group** | [Intern, Group Finance](https://joinippo.com/listing/intern-group-finance-esr-group-c7a021) | Singapore | 1 Jan |
+| **Moomoo** | [Finance Intern](https://joinippo.com/listing/finance-intern-moomoo-4b0996) | Singapore | 1 Jan |
+| **Moomoo** | [Financial Media & Content Intern](https://joinippo.com/listing/financial-media-and-content-intern-moomoo-6cc124) | Singapore | 1 Jan |
 
 ### Banking & investment
 
-Open now on ippo: [19 summer internships](https://joinippo.com/sg/fields/banking_investment/summer_internship), [18 internships](https://joinippo.com/sg/fields/banking_investment/internship), [3 research internships](https://joinippo.com/sg/fields/banking_investment/research_internship).
+Open now on ippo: [19 summer internships](https://joinippo.com/sg/fields/banking_investment/summer_internship), [17 internships](https://joinippo.com/sg/fields/banking_investment/internship), [3 research internships](https://joinippo.com/sg/fields/banking_investment/research_internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Techconnect.id** | [Investment Intern](https://joinippo.com/listing/investment-intern-techconnect-id-e1dc17) | Singapore |  | 1 Jan |
 | **Point72** | [Quantitative Researcher Intern](https://joinippo.com/listing/quantitative-researcher-intern-point72-a55264) | Singapore |  | 25 Dec |
 | **Point72** | [Quantitative Researcher Intern](https://joinippo.com/listing/quantitative-researcher-intern-point72-bd5cc8) | Singapore |  | 25 Dec |
 | **Partners Group** | [Intern (6-months, Private Infrastructure Investment Team)](https://joinippo.com/listing/intern-6-months-private-infrastructure-investment-team-partners-group-58c034) | Singapore |  | 24 Dec |
 | **ENGIE** | [Trading Analyst Intern](https://joinippo.com/listing/trading-analyst-intern-engie-a84b50) | Singapore |  | 24 Dec |
 | **COFCO International** | [G&O Trading Intern](https://joinippo.com/listing/g-and-o-trading-intern-cofco-international-7ba35a) | Singapore | 30 May | 24 Dec |
-| **Raine Group** | [2027 Off-Cycle Analyst](https://joinippo.com/listing/2027-off-cycle-analyst-singapore-raine-group-f39e17) | Singapore |  | 21 Dec |
 
-### Accounting & finance
+### Sales
 
-Open now on ippo: [15 summer internships](https://joinippo.com/sg/fields/accounting_finance/summer_internship), [19 internships](https://joinippo.com/sg/fields/accounting_finance/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/sales_business_development/summer_internship), [27 internships](https://joinippo.com/sg/fields/sales_business_development/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Deloitte** | [T&L: Tax & Legal Intern - Tax - Global Investment and Innovation Incentives (Gi3) (Summer 2027)](https://joinippo.com/listing/t-and-l-tax-and-legal-intern-tax-global-investment-and-innov-deloitte-33d13e) | Singapore | 24 Dec |
-| **Deloitte** | [T&L: Tax & Legal Intern - Business Process Solutions (Summer 2027)](https://joinippo.com/listing/t-and-l-tax-and-legal-intern-business-process-solutions-summ-deloitte-9946fe) | Singapore | 24 Dec |
-| **Jet Aviation** | [Finance Intern](https://joinippo.com/listing/finance-intern-jet-aviation-e72ef7) | Singapore | 24 Dec |
-| **SATS** | [Intern, Group Tax](https://joinippo.com/listing/intern-group-tax-sats-91ddf7) | Singapore (remote or various) | 24 Dec |
-| **SATS** | [Intern - Group Treasury](https://joinippo.com/listing/intern-group-treasury-sats-1c7132) | Singapore (remote or various) | 24 Dec |
-| **Funding Societies** | [Performance Management & Rewards Intern](https://joinippo.com/listing/performance-management-and-rewards-intern-funding-societies-modalku-group-07ae35) | Singapore | 24 Dec |
+| **We Are Social** | [Account Management Intern](https://joinippo.com/listing/account-management-intern-we-are-social-ea8ef8) | Singapore | 1 Jan |
+| **BeamNG** | [Business Development Intern (Remote/Onsite)](https://joinippo.com/listing/business-development-intern-remote-onsite-beamng-4417a8) | Singapore (remote or various) | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Sales Operations](https://joinippo.com/listing/intern-sales-operations-porsche-asia-pacific-9df247) | Singapore | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Aftersales](https://joinippo.com/listing/intern-aftersales-porsche-asia-pacific-6966ce) | Singapore | 1 Jan |
+| **Decathlon Singapore** | [Click & Collect Omnichannel Sales Advisor Internship](https://joinippo.com/listing/click-and-collect-omnichannel-sales-advisor-internship-decathlon-singapore-1a616f) | Singapore | 1 Jan |
+| **2C2P** | [Business Associate Intern (Airlines & Travel)](https://joinippo.com/listing/business-associate-intern-airlines-and-travel-2c2p-0a6185) | Singapore | 1 Jan |
 
 ### Science & research
 
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/science_research/summer_internship), [10 internships](https://joinippo.com/sg/fields/science_research/internship), [8 research internships](https://joinippo.com/sg/fields/science_research/research_internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/science_research/summer_internship), [13 internships](https://joinippo.com/sg/fields/science_research/internship), [8 research internships](https://joinippo.com/sg/fields/science_research/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Rapsodo** | [R&D Intern - Validation](https://joinippo.com/listing/r-and-d-intern-validation-rapsodo-811183) | Singapore | 1 Jan |
+| **Rapsodo** | [R&D Intern - Hardware Engineering](https://joinippo.com/listing/r-and-d-intern-hardware-engineering-rapsodo-2ae533) | Singapore | 1 Jan |
 | **Qube Research & Technologies** | [2027 – Internship, Data Scientist](https://joinippo.com/listing/2027-internship-data-scientist-qube-research-and-technologies-83dc4b) | Singapore | 19 Dec |
 | **Centre for Strategic Infocomm Technologies (CSIT)** | [Vulnerability Research on Mobile Devices (Internship Project)](https://joinippo.com/listing/vulnerability-research-on-mobile-devices-internship-project-csit-43cc4b) | Singapore | 19 Dec |
 | **Centre for Strategic Infocomm Technologies (CSIT)** | [Anti-Malware Research on Mobile Devices (Internship Project)](https://joinippo.com/listing/anti-malware-research-on-mobile-devices-internship-project-csit-e0ef43) | Singapore | 19 Dec |
 | **GenScript** | [Intern - Research Associate](https://joinippo.com/listing/intern-research-associate-genscript-c2d070) | Singapore | 19 Dec |
-| **Simular** | [PhD Research Intern](https://joinippo.com/listing/phd-research-intern-simular-3849c2) | Singapore | 19 Dec |
-| **HUD** | [Research Engineer Intern (Summer 2027)](https://joinippo.com/listing/research-engineer-intern-summer-2027-hud-03d1b6) | Singapore | 19 Dec |
 
 ### Engineering
 
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/engineering/summer_internship), [17 internships](https://joinippo.com/sg/fields/engineering/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/engineering/summer_internship), [21 internships](https://joinippo.com/sg/fields/engineering/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Rapsodo** | [R&D Intern - Mechatronics](https://joinippo.com/listing/r-and-d-intern-mechatronics-rapsodo-063634) | Singapore | 1 Jan |
+| **PRISM+** | [Product Management Intern (Hardware)](https://joinippo.com/listing/product-management-intern-hardware-prism-0b84bc) | Singapore | 1 Jan |
 | **Astera Labs Early Career** | [Physical Design AMS Engineer (Intern)](https://joinippo.com/listing/physical-design-ams-engineer-intern-astera-labs-early-career-b58f6c) | Singapore | 1 Jan |
 | **Astera Labs Early Career** | [Analog/Mixed Signal Design Engineer (Intern)](https://joinippo.com/listing/analog-mixed-signal-design-engineer-intern-astera-labs-early-career-edd252) | Singapore | 1 Jan |
 | **Astera Labs** | [Physical Design AMS Engineer (Intern)](https://joinippo.com/listing/physical-design-ams-engineer-intern-astera-labs-80e4e2) | Singapore | 31 Dec |
 | **Astera Labs** | [Analog/Mixed Signal Design Engineer (Intern)](https://joinippo.com/listing/analog-mixed-signal-design-engineer-intern-astera-labs-b90c34) | Singapore | 31 Dec |
-| **Amazon** | [Control Engineer Intern, AWS Data Center Controls Deployment & Services team](https://joinippo.com/listing/control-engineer-intern-aws-data-center-controls-deployment-amazon-8409e3) | Singapore | 20 Dec |
-| **Jurong Port** | [Intern, Mechanical Equipment](https://joinippo.com/listing/intern-mechanical-equipment-jurong-port-6872dc) | Singapore | 20 Dec |
-
-### Sales
-
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/sales_business_development/summer_internship), [17 internships](https://joinippo.com/sg/fields/sales_business_development/internship).
-
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **0G Labs** | [Business Development Intern](https://joinippo.com/listing/business-development-intern-0g-labs-9eff19) | Singapore |  |  | 31 Dec |
-| **OceanX** | [Partnerships Intern](https://joinippo.com/listing/partnerships-intern-oceanx-834022) | Singapore | No visa sponsorship | 1 Feb | 29 Dec |
-| **DNV** | [Sales Back Office intern](https://joinippo.com/listing/sales-back-office-intern-dnv-663caf) | Singapore |  |  | 26 Dec |
-| **SATS** | [Intern, Gateway Partnerships](https://joinippo.com/listing/intern-gateway-partnerships-sats-9a2fa8) | Singapore (remote or various) |  |  | 24 Dec |
-| **AnyMind Group** | [Account Management Intern (E-Commerce)- Feb/March 2027 Intake](https://joinippo.com/listing/account-management-intern-e-commerce-feb-march-2027-intake-anymind-group-557eef) | Singapore |  |  | 21 Dec |
-| **AnyMind Group** | [Client Account Management Intern - Jan/Feb 2027 Intake](https://joinippo.com/listing/account-management-intern-agency-business-jan-feb-2027-intak-anymind-group-6123f1) | Singapore |  |  | 21 Dec |
 
 ### Law
 
-Open now on ippo: [12 summer internships](https://joinippo.com/sg/fields/law/summer_internship), [3 internships](https://joinippo.com/sg/fields/law/internship).
+Open now on ippo: [12 summer internships](https://joinippo.com/sg/fields/law/summer_internship), [8 internships](https://joinippo.com/sg/fields/law/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **YouTrip** | [Compliance Intern, KYC](https://joinippo.com/listing/compliance-intern-kyc-youtrip-5535d7) | Singapore | 1 Jan |
+| **YouTrip** | [Compliance Intern, Transaction Monitoring](https://joinippo.com/listing/compliance-intern-transaction-monitoring-youtrip-08278d) | Singapore | 1 Jan |
+| **Love, Bonito** | [Legal Intern](https://joinippo.com/listing/legal-intern-love-bonito-2b4ee4) | Singapore | 1 Jan |
+| **Moomoo** | [Compliance Intern](https://joinippo.com/listing/compliance-intern-moomoo-fbb306) | Singapore | 1 Jan |
 | **SATS** | [Intern, Risk & Compliance](https://joinippo.com/listing/intern-risk-and-compliance-sats-e69e44) | Singapore (remote or various) | 24 Dec |
 | **SATS** | [Intern, Compliance](https://joinippo.com/listing/intern-compliance-sats-5a12e9) | Singapore (remote or various) | 24 Dec |
-| **Income Insurance Limited** | [Summer Internship 2027 - Legal](https://joinippo.com/listing/summer-internship-2027-legal-income-insurance-limited-1dfc37) | Singapore | 20 Dec |
-| **Income Insurance Limited** | [Summer Internship 2027 - Compliance](https://joinippo.com/listing/summer-internship-2027-compliance-income-insurance-limited-f2a61e) | Singapore | 20 Dec |
-| **k-ID** | [Legal Internship Program](https://joinippo.com/listing/legal-internship-program-k-id-d8d961) | Singapore | 19 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/hr_recruitment/summer_internship), [17 internships](https://joinippo.com/sg/fields/hr_recruitment/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **EPOS** | [HR Admin Intern](https://joinippo.com/listing/hr-admin-intern-epos-b5b4fe) | Singapore | 1 Jan |
+| **EPOS** | [HR Compensation & Benefits Intern](https://joinippo.com/listing/hr-compensation-and-benefits-intern-epos-7f3b83) | Singapore | 1 Jan |
+| **Fuku** | [HR & Admin Intern](https://joinippo.com/listing/hr-and-admin-intern-fuku-e4fa6c) | Singapore | 1 Jan |
+| **ESR Group** | [Intern, Talent & Organisation Development (HR)](https://joinippo.com/listing/intern-talent-and-organisation-development-hr-esr-group-2d0866) | Singapore | 1 Jan |
+| **ESR Group** | [Intern, HR Operations and HRBP](https://joinippo.com/listing/intern-hr-operations-and-hrbp-esr-group-205d8f) | Singapore | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Human Resources](https://joinippo.com/listing/intern-human-resources-porsche-asia-pacific-bc592c) | Singapore | 1 Jan |
 
 ### Cyber security
 
-Open now on ippo: [3 summer internships](https://joinippo.com/sg/fields/cyber_security/summer_internship), [11 internships](https://joinippo.com/sg/fields/cyber_security/internship).
+Open now on ippo: [3 summer internships](https://joinippo.com/sg/fields/cyber_security/summer_internship), [12 internships](https://joinippo.com/sg/fields/cyber_security/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
@@ -713,48 +737,35 @@ Open now on ippo: [3 summer internships](https://joinippo.com/sg/fields/cyber_se
 | **Income Insurance Limited** | [Summer Internship 2027 - Risk Management](https://joinippo.com/listing/summer-internship-2027-risk-management-income-insurance-limited-3c7aed) | Singapore | 20 Dec |
 | **Jurong Port** | [Intern, Cyber Governance](https://joinippo.com/listing/intern-cyber-governance-jurong-port-186e2c) | Singapore | 20 Dec |
 
-### HR & recruitment
-
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/hr_recruitment/summer_internship), [10 internships](https://joinippo.com/sg/fields/hr_recruitment/internship).
-
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **CMA CGM Group** | [Regional HR Intern](https://joinippo.com/listing/regional-hr-intern-cma-cgm-group-be1fa2) | Singapore |  |  | 24 Dec |
-| **MANN+HUMMEL** | [Human Resources Intern](https://joinippo.com/listing/human-resources-intern-mann-hummel-52f8ec) | Singapore |  | 28 Feb | 24 Dec |
-| **Grifols** | [HR Trainee](https://joinippo.com/listing/hr-trainee-grifols-6ae68d) | Singapore |  |  | 24 Dec |
-| **Teradyne** | [HR Intern (Teradyne, Singapore)](https://joinippo.com/listing/hr-intern-teradyne-singapore-teradyne-8ee9ff) | Singapore (remote or various) |  |  | 24 Dec |
-| **ENGIE** | [HR Intern (Project)](https://joinippo.com/listing/hr-intern-project-engie-7da849) | Singapore |  |  | 24 Dec |
-| **GenScript** | [Intern - HR Generalist](https://joinippo.com/listing/intern-hr-generalist-genscript-f3a3b7) | Singapore | Asks for Chinese |  | 23 Dec |
-
 ### Creative arts & design
 
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/creative_arts_design/summer_internship), [10 internships](https://joinippo.com/sg/fields/creative_arts_design/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/creative_arts_design/summer_internship), [13 internships](https://joinippo.com/sg/fields/creative_arts_design/internship).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
+| **EPOS** | [Product Design Intern](https://joinippo.com/listing/product-design-intern-epos-e3f114) | Singapore |  |  | 1 Jan |
+| **Love, Bonito** | [Fashion Development Intern](https://joinippo.com/listing/fashion-development-intern-love-bonito-f57d56) | Singapore | Citizens and PRs only |  | 1 Jan |
+| **Love, Bonito** | [Product Development Intern (Fashion)](https://joinippo.com/listing/product-development-intern-fashion-love-bonito-b4de82) | Singapore | Citizens and PRs only |  | 1 Jan |
 | **Open Government Products** | [Intern, Product Design](https://joinippo.com/listing/intern-product-design-open-government-products-f004bb) | Singapore |  |  | 30 Dec |
 | **OceanX** | [Immersive Creative Technologist Intern](https://joinippo.com/listing/immersive-creative-technologist-intern-oceanx-19d1b1) | Singapore | No visa sponsorship | 1 Feb | 29 Dec |
 | **SATS** | [Operational Excellence Digital Design Intern](https://joinippo.com/listing/operational-excellence-digital-design-intern-sats-4395a0) | Singapore (remote or various) |  |  | 24 Dec |
-| **Income Insurance Limited** | [Summer Internship 2027 - Graphic Design](https://joinippo.com/listing/summer-internship-2027-graphic-design-income-insurance-limited-6fbf24) | Singapore |  |  | 20 Dec |
-| **Trust Bank** | [Design Creative Intern](https://joinippo.com/listing/design-creative-intern-trust-bank-7192dc) | Singapore |  |  | 19 Dec |
-| **Simular** | [Design Engineer Intern](https://joinippo.com/listing/design-engineer-intern-simular-b0e270) | Singapore |  |  | 19 Dec |
 
 ### Consulting
 
-Open now on ippo: [2 summer internships](https://joinippo.com/sg/fields/consulting_strategy/summer_internship), [8 internships](https://joinippo.com/sg/fields/consulting_strategy/internship).
+Open now on ippo: [2 summer internships](https://joinippo.com/sg/fields/consulting_strategy/summer_internship), [11 internships](https://joinippo.com/sg/fields/consulting_strategy/internship).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Ministry of Manpower (MOM)** | [Intern, Strategic Planning, CED](https://joinippo.com/listing/intern-strategic-planning-ced-ministry-of-manpower-mom-ace028) | Singapore |  | 1 Jan |
+| **Rapsodo** | [Technology and Strategy Intern](https://joinippo.com/listing/technology-and-strategy-intern-rapsodo-713d02) | Singapore |  | 1 Jan |
+| **Igloo** | [Corporate Strategy Intern](https://joinippo.com/listing/corporate-strategy-intern-singapore-igloo-492499) | Singapore |  | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Corporate Development and Strategy](https://joinippo.com/listing/intern-corporate-development-and-strategy-porsche-asia-pacific-265a69) | Singapore |  | 1 Jan |
 | **MANN+HUMMEL** | [Corporate Strategy Intern](https://joinippo.com/listing/corporate-strategy-intern-mann-hummel-51a9c9) | Singapore | 31 Jan | 24 Dec |
-| **Allianz** | [Intern, Strategy](https://joinippo.com/listing/intern-strategy-allianz-d2de99) | Singapore |  | 23 Dec |
 | **ShopBack** | [Business & Strategy Analyst Intern (Regional Payments)](https://joinippo.com/listing/business-and-strategy-analyst-intern-regional-payments-shopback-256071) | Singapore |  | 21 Dec |
-| **Income Insurance Limited** | [Summer Internship 2027 - Strategic Program Office](https://joinippo.com/listing/summer-internship-2027-strategic-program-office-income-insurance-limited-ff5bec) | Singapore |  | 20 Dec |
-| **Ipsos** | [Strategy 3 Intern](https://joinippo.com/listing/strategy-3-intern-ipsos-ee8900) | Singapore |  | 20 Dec |
-| **Allianz** | [Intern - Corporate Strategy and Distribution Growth (6-month internship)](https://joinippo.com/listing/intern-corporate-strategy-and-distribution-growth-6-month-in-allianz-insurance-48439b) | Singapore |  | 19 Dec |
 
 ### Media & journalism
 
-Open now on ippo: [9 internships](https://joinippo.com/sg/fields/media_journalism_publishing/internship).
+Open now on ippo: [10 internships](https://joinippo.com/sg/fields/media_journalism_publishing/internship).
 
 | Employer | Job | Where | Who can apply | Closes | Added |
 |---|---|---|---|---|---|
@@ -774,6 +785,18 @@ Open now on ippo: [2 summer internships](https://joinippo.com/sg/fields/insuranc
 | **Income Insurance Limited** | [Summer Internship 2027 - Actuarial](https://joinippo.com/listing/summer-internship-2027-actuarial-income-insurance-limited-e94c29) | Singapore | 20 Dec |
 | **Zurich** | [Claims Intern](https://joinippo.com/listing/claims-intern-zurich-69d472) | Singapore | 19 Dec |
 | **Zurich** | [Reserving Actuarial Intern](https://joinippo.com/listing/reserving-actuarial-intern-zurich-56d086) | Singapore | 19 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/retail_fmcg_hospitality/summer_internship), [7 internships](https://joinippo.com/sg/fields/retail_fmcg_hospitality/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **PRISM+** | [Events Operations Intern](https://joinippo.com/listing/events-operations-intern-prism-a0feb3) | Singapore | 1 Jan |
+| **Love, Bonito** | [Collection Merchandising Intern](https://joinippo.com/listing/collection-merchandising-intern-love-bonito-65c8db) | Singapore | 1 Jan |
+| **Porsche Asia Pacific** | [Intern Retail & Guest Experience](https://joinippo.com/listing/intern-retail-and-guest-experience-porsche-asia-pacific-e6f97c) | Singapore | 1 Jan |
+| **Decathlon Singapore** | [E-Commerce & Merchandising Intern (6-Month)](https://joinippo.com/listing/e-commerce-and-merchandising-intern-6-month-decathlon-singapore-46455b) | Singapore | 1 Jan |
+| **Tiffany** | [Merchandising Intern](https://joinippo.com/listing/merchandising-intern-tiffany-c6edee) | Singapore | 30 Dec |
 
 ### Pharma & biotech
 
@@ -798,15 +821,14 @@ Open now on ippo: [6 internships](https://joinippo.com/sg/fields/healthcare_nurs
 | **Roche** | [Pharmacy Intern](https://joinippo.com/listing/pharmacy-intern-roche-f8512b) | Singapore | 20 Dec |
 | **SGGC** | [Intern, Healthcare](https://joinippo.com/listing/intern-healthcare-sggc-9975b7) | Singapore | 19 Dec |
 
-### Retail, FMCG & hospitality
+### Teaching & education
 
-Open now on ippo: [1 summer internship](https://joinippo.com/sg/fields/retail_fmcg_hospitality/summer_internship), [3 internships](https://joinippo.com/sg/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [3 internships](https://joinippo.com/sg/fields/education_teaching/internship).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Tiffany** | [Merchandising Intern](https://joinippo.com/listing/merchandising-intern-tiffany-c6edee) | Singapore | 30 Dec |
-| **OUE Restaurants** | [Shisen Hanten - Intern (TAP)](https://joinippo.com/listing/shisen-hanten-intern-tap-oue-restaurants-pte-2a9527) | Singapore | 19 Dec |
-| **OUE Restaurants** | [Chatterbox - Intern (TAP)](https://joinippo.com/listing/chatterbox-intern-tap-oue-restaurants-pte-e06110) | Singapore | 19 Dec |
+| Employer | Job | Where | Who can apply | Pay | Closes | Added |
+|---|---|---|---|---|---|---|
+| **Pathlight School / Autism Resource Centre (Singapore)** | [Teaching Support Interns (Youths for Autism)](https://joinippo.com/listing/teaching-support-interns-youths-for-autism-pathlight-school-autism-resource-centre-singapo-67a1c4) | Singapore |  | S$1.6k/mo |  | 1 Jan |
+| **OceanX** | [Ocean Education Intern](https://joinippo.com/listing/ocean-education-intern-oceanx-066728) | Singapore | No visa sponsorship |  | 1 Feb | 29 Dec |
 
 ### Construction & property
 
@@ -824,14 +846,6 @@ Open now on ippo: [2 internships](https://joinippo.com/sg/fields/energy_environm
 |---|---|---|---|
 | **SATS** | [Group Sustainability Intern](https://joinippo.com/listing/group-sustainability-intern-sats-02e03b) | Singapore (remote or various) | 24 Dec |
 | **Hoya** | [Environmental Sustainability Intern](https://joinippo.com/listing/environmental-sustainability-intern-hoya-fbfb2a) | Singapore | 20 Dec |
-
-### Teaching & education
-
-Open now on ippo: [2 internships](https://joinippo.com/sg/fields/education_teaching/internship).
-
-| Employer | Job | Where | Who can apply | Closes | Added |
-|---|---|---|---|---|---|
-| **OceanX** | [Ocean Education Intern](https://joinippo.com/listing/ocean-education-intern-oceanx-066728) | Singapore | No visa sponsorship | 1 Feb | 29 Dec |
 
 ## How this list is made
 

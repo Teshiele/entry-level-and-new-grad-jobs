@@ -1,226 +1,363 @@
 # Graduate and entry-level jobs in Belgium 2027, in most fields
 
-**1,039 jobs for the first few years of a career are open in Belgium on [ippo](https://joinippo.com/be)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,139 jobs for the first few years of a career are open in Belgium on [ippo](https://joinippo.com/be)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Internships and placements](#internships-and-placements)
 
 ## Good to know
 
-- [Remote entry-level jobs in Belgium](https://joinippo.com/be/remote-jobs): 48 remote jobs for the first years of a career are open in Belgium on ippo, at 29 employers. 3 are for students and graduates, and 45 are for people with 1 to 5 years of experience. 4 of those ask for one year at most. That is 5% of all first jobs and internships there, and another 33% are hybrid.
-- [First jobs and internships in Belgium where English is enough](https://joinippo.com/be/jobs-for-english-speakers): English is enough for 311 of the 1,038 first jobs and internships open in Belgium on ippo (30%), at 144 employers. That means the ad is in English and doesn't ask for French or Dutch. Most of them are in Brussels (90), Antwerp (42) and Leuven (33).
-- [Internships in Belgium where English is enough](https://joinippo.com/be/jobs-for-english-speakers/internships): English is enough for 59 of the 124 internships and student jobs open in Belgium on ippo (48%), at 31 employers. That means the ad is in English and doesn't ask for French or Dutch. 
+- [Remote entry-level jobs in Belgium](https://joinippo.com/be/remote-jobs): 65 remote jobs for the first years of a career are open in Belgium on ippo, at 37 employers. 2 are for students and graduates, and 63 are for people with 1 to 5 years of experience. 4 of those ask for one year at most. That is 6% of all first jobs and internships there, and another 31% are hybrid.
+- [First jobs and internships in Belgium where English is enough](https://joinippo.com/be/jobs-for-english-speakers): English is enough for 357 of the 1,138 first jobs and internships open in Belgium on ippo (31%), at 175 employers. That means the ad is in English and doesn't ask for French or Dutch. Most of them are in Brussels (107), Antwerp (46) and Ghent (36).
+- [Internships in Belgium where English is enough](https://joinippo.com/be/jobs-for-english-speakers/internships): English is enough for 60 of the 138 internships and student jobs open in Belgium on ippo (43%), at 32 employers. That means the ad is in English and doesn't ask for French or Dutch. 
 
 ## Graduate and entry-level jobs
 
-Open now on ippo: [57 entry-level jobs](https://joinippo.com/be/types/entry_level), [1 graduate programme](https://joinippo.com/be/types/graduate_scheme).
-
-| Employer | Job | Field | Where | Closes | Added |
-|---|---|---|---|---|---|
-| **Keyrus EPM** | [Junior EPM Consultant](https://joinippo.com/listing/junior-epm-consultant-keyrus-epm-89cd02) | Consulting | Brussels |  | 1 Jan |
-| **Etam** | [Student Verkoopster - Knokke/Brugge/Oostende - Flexibelle uren](https://joinippo.com/listing/student-verkoopster-etam-knokke-brugge-oostende-flexibelle-u-etam-c680ff) | Sales | Knokke, Bruges |  | 1 Jan |
-| **Oliver Wyman** | [Entry-Level Consultant](https://joinippo.com/listing/oliver-wyman-entry-level-consultant-brussels-belgium-oliver-wyman-e4c2e3) | Consulting | Brussels |  | 31 Dec |
-| **Marsh McLennan** | [Junior Multinational Incoming Client Executive](https://joinippo.com/listing/junior-multinational-incoming-client-executive-marsh-mclennan-ee2ba1) | Sales | Brussels |  | 31 Dec |
-| **Fincons Group** | [Low-Code Platform Engineer - Junior](https://joinippo.com/listing/low-code-platform-engineer-junior-fincons-group-466c2d) | Software & IT | Brussels |  | 31 Dec |
-| **Ypto NV** | [Junior Cyber Security Specialist](https://joinippo.com/listing/junior-cyber-security-specialist-ypto-nv-135499) | Cyber security | Brussels |  | 30 Dec |
-| **VIRO Group** | [Junior Mechanical Engineer](https://joinippo.com/listing/junior-mechanical-engineer-viro-group-f2eea3) | Engineering | Herentals |  | 30 Dec |
-| **VIRO Group** | [Student Masterthesis Mechanical](https://joinippo.com/listing/student-masterthesis-mechanical-viro-group-7f7e0d) | Engineering | Herentals |  | 30 Dec |
-| **Rode Kruis-Vlaanderen** | [Junior Onderzoeker CEBaP (Doctoraatspositie)](https://joinippo.com/listing/junior-onderzoeker-cebap-doctoraatspositie-rode-kruis-vlaanderen-cd4219) | Science & research | Mechelen |  | 30 Dec |
-| **ENGIE** | [Junior Project Engineer Transport Infrastructure](https://joinippo.com/listing/junior-project-engineer-transport-infrastructure-engie-3fbbe0) | Engineering | Hasselt |  | 30 Dec |
-| **ENGIE** | [Junior Project Engineer Transport Infrastructures](https://joinippo.com/listing/junior-project-engineer-transport-infrastructures-engie-a3c149) | Engineering | Hasselt |  | 30 Dec |
-| **Vandemoortele** | [Traineeship - Future Operations Leader](https://joinippo.com/listing/traineeship-future-operations-leader-vandemoortele-b37e38) | Operations & supply chain | Eeklo |  | 30 Dec |
-| **Daikin** | [Junior Embedded Software Engineer](https://joinippo.com/listing/junior-embedded-software-engineer-daikin-53f00c) | Software & IT | Ghent |  | 30 Dec |
-| **Parte NV** | [Junior Corporate Accountant](https://joinippo.com/listing/junior-corporate-accountant-parte-nv-c75f74) | Accounting & finance | Antwerp |  | 30 Dec |
-| **Parte NV** | [Junior Property Accountant](https://joinippo.com/listing/junior-property-accountant-parte-nv-ded974) | Accounting & finance | Antwerp |  | 30 Dec |
-| **Ormit Belgium NV** | [AI & data traineeship](https://joinippo.com/listing/ai-and-data-traineeship-ormit-belgium-nv-263cb5) | Data & AI | Brussels |  | 30 Dec |
-| **Octiva** | [Strategic Projects Trainee](https://joinippo.com/listing/strategic-projects-trainee-octiva-e8d7c4) | Consulting | Zemst |  | 30 Dec |
-| **Datashift** | [Junior Data Engineer - start in September 2027](https://joinippo.com/listing/junior-data-engineer-start-in-september-2027-datashift-nv-7c25f0) | Data & AI | Antwerp |  | 30 Dec |
-| **Datashift** | [Junior Data & AI Strategy Analyst - start in September 2027](https://joinippo.com/listing/junior-data-and-ai-strategy-analyst-start-in-september-2027-datashift-nv-536677) | Data & AI | Mechelen, Leuven +1 more |  | 30 Dec |
-| **Van der Valk Stages** | [Sales Trainee België](https://joinippo.com/listing/sales-trainee-belgie-van-der-valk-stages-8da6fb) | Sales | Ghent and East Flanders, Elsewhere in Belgium |  | 30 Dec |
-| **Peripass** | [Junior Sales Development Representative - Dutch Market](https://joinippo.com/listing/junior-sales-development-representative-dutch-market-peripass-746cd4) | Sales | Ghent |  | 30 Dec |
-| **Grant Thornton Belgium** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-grant-thornton-belgium-97387f) | Accounting & finance | Ghent |  | 30 Dec |
-| **Grant Thornton Belgium** | [Junior Tax Advisor - September 2026](https://joinippo.com/listing/junior-tax-advisor-september-2026-grant-thornton-belgium-b210f9) | Accounting & finance | Brussels |  | 30 Dec |
-| **Faktion BV** | [Junior AI Engineer](https://joinippo.com/listing/junior-ai-engineer-faktion-bv-b74b5a) | Data & AI | Antwerp |  | 30 Dec |
-| **Fever** | [Junior Event Producer](https://joinippo.com/listing/junior-event-producer-fever-c69b12) | Media & journalism | Brussels |  | 30 Dec |
-| **Ebury** | [Business Developer / FX Sales Associate - Flemish Speaking](https://joinippo.com/listing/business-developer-fx-sales-associate-flemish-speaking-ebury-11d9f9) | Sales | Brussels, Antwerp |  | 30 Dec |
-| **Ebury** | [Business Developer / FX Sales Associate](https://joinippo.com/listing/business-developer-fx-sales-associate-ebury-aefe0d) | Sales | Antwerp |  | 30 Dec |
-| **GOPA Com** | [Project Assistant](https://joinippo.com/listing/project-assistant-gopa-com-39ef18) | Operations & supply chain | Brussels |  | 30 Dec |
-| **Computacenter** | [Early Careers - Sales Talent Programme 2027](https://joinippo.com/listing/early-careers-sales-talent-programme-2027-computacenter-656207) | Sales | Zaventem | 31 Aug | 30 Dec |
-| **BrightAnalytics** | [Young Graduate Sales](https://joinippo.com/listing/young-graduate-sales-brightanalytics-9826e5) | Sales | Hooglede |  | 30 Dec |
-
-## Jobs for 1 to 5 years of experience
-
-### Operations & supply chain
-
-Open now on ippo: [166 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **RM Staffing** | [Technical Project Manager - Data Center (Remote)](https://joinippo.com/listing/technical-project-manager-data-center-remote-rm-staffing-9f451e) | Aalst | 1 Jan |
-| **Sailpeak** | [Business Analyst](https://joinippo.com/listing/business-analyst-sailpeak-c50b71) | Brussels | 1 Jan |
-| **Maneuver Marketing** | [Human Resource Business Partner](https://joinippo.com/listing/human-resource-business-partner-maneuver-marketing-252306) | Across Belgium | 1 Jan |
-| **Euroclear** | [EB Operations Function Analyst](https://joinippo.com/listing/eb-operations-function-analyst-euroclear-e9b921) | Across Belgium | 31 Dec |
-| **LPI Group** | [Junior Project Manager](https://joinippo.com/listing/junior-project-manager-lpi-group-3b7ec8) | Across Belgium | 31 Dec |
-| **Hermès** | [Retail Operations Project Manager](https://joinippo.com/listing/retail-operations-project-manager-hermes-0271ad) | Brussels | 31 Dec |
-
-### Sales
-
-Open now on ippo: [156 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/sales_business_development).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Arrive** | [Strategic Account Manager – Mobility Solutions](https://joinippo.com/listing/strategic-account-manager-mobility-solutions-arrive-3c6052) | Brussels | 1 Jan |
-| **Arrive** | [Team Manager, Partner Success](https://joinippo.com/listing/team-manager-partner-success-arrive-21421f) | Brussels | 1 Jan |
-| **Amazon** | [New Account Manager (Dutch), Belgium Marketplace](https://joinippo.com/listing/new-account-manager-dutch-belgium-marketplace-amazon-782cf2) | Brussels | 31 Dec |
-| **Uber** | [Account Executive (French Speaking), Uber Eats SMB](https://joinippo.com/listing/account-executive-french-speaking-uber-eats-smb-uber-d28c62) | Across Belgium | 31 Dec |
-| **Uber** | [Account Executive (Dutch Speaking), Eats SMB](https://joinippo.com/listing/account-executive-dutch-speaking-eats-smb-uber-44de54) | Across Belgium | 31 Dec |
-| **Fortinet** | [Channel Account Manager](https://joinippo.com/listing/channel-account-manager-belgium-fortinet-5519f1) | Diegem | 31 Dec |
-
 ### Software & IT
 
-Open now on ippo: [145 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/technology_software).
+Open now on ippo: [13 entry-level jobs](https://joinippo.com/be/fields/technology_software/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Cato Networks** | [Channel Sales Engineer](https://joinippo.com/listing/channel-sales-engineer-cato-networks-466553) | Brussels | 1 Jan |
-| **Cato Networks** | [Sales Engineer](https://joinippo.com/listing/sales-engineer-cato-networks-299856) | Antwerp, Brussels | 1 Jan |
-| **Amazon** | [Belgium Country Product Manager, Belgium Store](https://joinippo.com/listing/belgium-country-product-manager-belgium-store-amazon-cfb4de) | Brussels | 31 Dec |
-| **Redwire Space** | [Full Stack Software Engineer](https://joinippo.com/listing/full-stack-software-engineer-redwire-space-external-careerpage-c6de2d) | Kruibeke | 31 Dec |
-| **Quantexa** | [Data Engineer](https://joinippo.com/listing/data-engineer-quantexa-83ed59) | Brussels | 31 Dec |
-| **Arcadis** | [Digital Information Manager](https://joinippo.com/listing/digital-information-manager-arcadis-46f28f) | Antwerp, Ghent +2 more | 31 Dec |
-
-### Data & AI
-
-Open now on ippo: [98 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/data_analytics_ai).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Predikt** | [AI Implementation Consultant](https://joinippo.com/listing/ai-implementation-consultant-predikt-8ddb78) | Leuven |  | 1 Jan |
-| **Orion Pharma** | [Business Process & Data Specialist](https://joinippo.com/listing/business-process-and-data-specialist-orion-2c7d44) | Arendonk |  | 31 Dec |
-| **DP World** | [Data & AI Solutions Engineer](https://joinippo.com/listing/data-and-ai-solutions-engineer-dp-world-fe5e61) | Across Belgium | 1 Apr | 31 Dec |
-| **DP World** | [Data Engineer ad interim](https://joinippo.com/listing/data-engineer-ad-interim-dp-world-be4c88) | Across Belgium | 15 Jan | 31 Dec |
-| **CellCarta** | [Operational Data & Solutions Analyst I](https://joinippo.com/listing/operational-data-and-solutions-analyst-i-cellcarta-63f3d8) | Antwerp |  | 31 Dec |
-| **Spektrum** | [Data Analyst – Business Intelligence & Reporting](https://joinippo.com/listing/data-analyst-business-intelligence-and-reporting-spektrum-004b10) | Brussels |  | 31 Dec |
-
-### Engineering
-
-Open now on ippo: [72 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/engineering).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Luminus** | [Bedrijfsmeestergast \| Gent Ringvaart](https://joinippo.com/listing/bedrijfsmeestergast-gent-ringvaart-luminus-775e1f) | Ghent |  | 1 Jan |
-| **Aperam** | [Préparateur de Maintenance Électrique](https://joinippo.com/listing/preparateur-de-maintenance-electrique-aperam-0eb460) | Châtelet |  | 31 Dec |
-| **Aperam** | [Ingénieur fiabilité](https://joinippo.com/listing/ingenieur-fiabilite-aperam-00d20f) | Châtelet |  | 31 Dec |
-| **Black Box** | [Application Engineer / Project Engineer (Control Room Solutions) – EMEA (France/Belgium) – M/F](https://joinippo.com/listing/application-engineer-project-engineer-control-room-solutions-black-box-16a74d) | Across Belgium | 31 Dec | 31 Dec |
-| **Arcadis** | [Junior Project Engineer Wind](https://joinippo.com/listing/junior-project-engineer-wind-arcadis-66a08d) | Brussels |  | 31 Dec |
-| **Redwire Space** | [Mechanical Systems Engineer](https://joinippo.com/listing/mechanical-systems-engineer-redwire-space-external-careerpage-540aa1) | Kruibeke |  | 31 Dec |
-
-### Consulting
-
-Open now on ippo: [71 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/consulting_strategy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-205987) | Across Belgium | 31 Dec |
-| **APCO** | [Consultant, Health Policy](https://joinippo.com/listing/consultant-health-policy-apco-e07be5) | Brussels | 31 Dec |
-| **Telenet** | [Strategy Manager - B2B](https://joinippo.com/listing/strategy-manager-b2b-telenet-fb73e6) | Mechelen | 31 Dec |
-| **Telenet** | [Strategy & Business Steering Manager - B2B](https://joinippo.com/listing/strategy-and-business-steering-manager-b2b-telenet-e5a51d) | Mechelen | 31 Dec |
-| **OMP** | [Advisory Consultant](https://joinippo.com/listing/advisory-consultant-omp-16e5b1) | Antwerp, Ghent +1 more | 31 Dec |
-| **VanRoey** | [Functional Consultant Customer Engagement](https://joinippo.com/listing/functional-consultant-customer-engagement-vanroey-80867f) | Turnhout | 30 Dec |
+| **EUROPEAN DYNAMICS** | [Junior Java Developer](https://joinippo.com/listing/junior-java-developer-european-dynamics-2e1ca2) | Brussels | 1 Jan |
+| **Fincons Group** | [Low-Code Platform Engineer - Junior](https://joinippo.com/listing/low-code-platform-engineer-junior-fincons-group-466c2d) | Brussels | 31 Dec |
+| **Daikin** | [Junior Embedded Software Engineer](https://joinippo.com/listing/junior-embedded-software-engineer-daikin-53f00c) | Ghent | 30 Dec |
+| **Ebury** | [Business Developer - French Speaking](https://joinippo.com/listing/business-developer-french-speaking-ebury-241f12) | Brussels | 30 Dec |
+| **Datashift** | [Business & Technology Analyst - start in September 2027](https://joinippo.com/listing/business-and-technology-analyst-start-in-september-2027-datashift-nv-3b76be) | Antwerp | 30 Dec |
+| **Bluecrux** | [Junior Software Engineer](https://joinippo.com/listing/junior-software-engineer-bluecrux-2a37b4) | Mechelen | 30 Dec |
+| **AXI Holding Services** | [Junior Sales Developer](https://joinippo.com/listing/junior-sales-developer-axi-holding-services-d4fa28) | Zaventem, Tielt | 30 Dec |
+| **AXI Holding Services** | [System Engineer (junior/medior)](https://joinippo.com/listing/system-engineer-junior-medior-axi-holding-services-177949) | Antwerp | 30 Dec |
+| **element61 N.V.** | [Junior Data Security Engineer](https://joinippo.com/listing/junior-data-security-engineer-element61-n-v-0d1a5b) | Brussels, Antwerp +1 more | 30 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [60 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/accounting_finance).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/be/fields/accounting_finance/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Parte NV** | [Junior Corporate Accountant](https://joinippo.com/listing/junior-corporate-accountant-parte-nv-c75f74) | Antwerp | 30 Dec |
+| **Parte NV** | [Junior Property Accountant](https://joinippo.com/listing/junior-property-accountant-parte-nv-ded974) | Antwerp | 30 Dec |
+| **Grant Thornton Belgium** | [Junior Accountant](https://joinippo.com/listing/junior-accountant-grant-thornton-belgium-97387f) | Ghent | 30 Dec |
+| **Grant Thornton Belgium** | [Junior Tax Advisor - September 2026](https://joinippo.com/listing/junior-tax-advisor-september-2026-grant-thornton-belgium-b210f9) | Brussels | 30 Dec |
+| **Vandelanotte** | [Junior Advisor Accountancy](https://joinippo.com/listing/junior-advisor-accountancy-vandelanotte-1c9c70) | Zele | 30 Dec |
+| **Guardsquare** | [Junior Controller](https://joinippo.com/listing/junior-controller-guardsquare-1ed243) | Leuven | 30 Dec |
+
+### Sales
+
+Open now on ippo: [11 entry-level jobs](https://joinippo.com/be/fields/sales_business_development/entry_level).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Etam** | [Student Verkoopster - Knokke/Brugge/Oostende - Flexibelle uren](https://joinippo.com/listing/student-verkoopster-etam-knokke-brugge-oostende-flexibelle-u-etam-c680ff) | Knokke, Bruges |  | 1 Jan |
+| **Marsh McLennan** | [Junior Multinational Incoming Client Executive](https://joinippo.com/listing/junior-multinational-incoming-client-executive-marsh-mclennan-ee2ba1) | Brussels |  | 31 Dec |
+| **Van der Valk Stages** | [Sales Trainee België](https://joinippo.com/listing/sales-trainee-belgie-van-der-valk-stages-8da6fb) | Ghent and East Flanders, Elsewhere in Belgium |  | 30 Dec |
+| **Peripass** | [Junior Sales Development Representative - Dutch Market](https://joinippo.com/listing/junior-sales-development-representative-dutch-market-peripass-746cd4) | Ghent |  | 30 Dec |
+| **Ebury** | [Business Developer / FX Sales Associate - Flemish Speaking](https://joinippo.com/listing/business-developer-fx-sales-associate-flemish-speaking-ebury-11d9f9) | Brussels |  | 30 Dec |
+| **Ebury** | [Business Developer / FX Sales Associate](https://joinippo.com/listing/business-developer-fx-sales-associate-ebury-aefe0d) | Antwerp |  | 30 Dec |
+| **Computacenter** | [Early Careers - Sales Talent Programme 2027](https://joinippo.com/listing/early-careers-sales-talent-programme-2027-computacenter-656207) | Zaventem | 31 Aug | 30 Dec |
+| **BrightAnalytics** | [Young Graduate Sales](https://joinippo.com/listing/young-graduate-sales-brightanalytics-9826e5) | Hooglede |  | 30 Dec |
+| **Pandox Belgium** | [Sales Trainee](https://joinippo.com/listing/sales-trainee-pandox-belgium-376cd8) | Brussels |  | 30 Dec |
+
+### Data & AI
+
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/be/fields/data_analytics_ai/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **BOI** | [Jr AI Strategist](https://joinippo.com/listing/jr-ai-strategist-boi-ad8208) | Antwerp | 1 Jan |
+| **Ormit Belgium NV** | [AI & data traineeship](https://joinippo.com/listing/ai-and-data-traineeship-ormit-belgium-nv-263cb5) | Brussels | 30 Dec |
+| **Datashift** | [Junior Data Engineer - start in September 2027](https://joinippo.com/listing/junior-data-engineer-start-in-september-2027-datashift-nv-7c25f0) | Antwerp | 30 Dec |
+| **Datashift** | [Junior Data & AI Strategy Analyst - start in September 2027](https://joinippo.com/listing/junior-data-and-ai-strategy-analyst-start-in-september-2027-datashift-nv-536677) | Mechelen, Leuven +1 more | 30 Dec |
+| **Faktion BV** | [Junior AI Engineer](https://joinippo.com/listing/junior-ai-engineer-faktion-bv-b74b5a) | Antwerp | 30 Dec |
+| **BrightAnalytics** | [Junior Business & Data](https://joinippo.com/listing/junior-business-and-data-brightanalytics-10b4b8) | Hooglede | 30 Dec |
+
+### Consulting
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/be/fields/consulting_strategy/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Keyrus EPM** | [Junior EPM Consultant](https://joinippo.com/listing/junior-epm-consultant-keyrus-epm-89cd02) | Brussels | 1 Jan |
+| **Oliver Wyman** | [Entry-Level Consultant](https://joinippo.com/listing/oliver-wyman-entry-level-consultant-brussels-belgium-oliver-wyman-e4c2e3) | Brussels | 31 Dec |
+| **Octiva** | [Strategic Projects Trainee](https://joinippo.com/listing/strategic-projects-trainee-octiva-e8d7c4) | Zemst | 30 Dec |
+| **Bluecrux** | [Junior Supply Chain Consultant - September 2027](https://joinippo.com/listing/junior-supply-chain-consultant-september-2027-bluecrux-7715ce) | Aalst, Mechelen | 30 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/be/fields/operations_supply_chain/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Vandemoortele** | [Traineeship - Future Operations Leader](https://joinippo.com/listing/traineeship-future-operations-leader-vandemoortele-b37e38) | Eeklo | 30 Dec |
+| **GOPA Com** | [Project Assistant](https://joinippo.com/listing/project-assistant-gopa-com-39ef18) | Brussels | 30 Dec |
+| **AUBAY** | [Chargé(e) d'inventaire réseau ICS/OT junior](https://joinippo.com/listing/charge-e-d-inventaire-reseau-ics-ot-junior-aubay-d15f03) | Namur | 30 Dec |
+| **Desotec NV** | [Young graduate Engineer - Operations Planner Waste](https://joinippo.com/listing/young-graduate-engineer-operations-planner-waste-desotec-nv-bab37b) | Roeselare | 30 Dec |
+
+### Engineering
+
+Open now on ippo: [5 entry-level jobs](https://joinippo.com/be/fields/engineering/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **VIRO Group** | [Junior Mechanical Engineer](https://joinippo.com/listing/junior-mechanical-engineer-viro-group-f2eea3) | Herentals | 30 Dec |
+| **VIRO Group** | [Student Masterthesis Mechanical](https://joinippo.com/listing/student-masterthesis-mechanical-viro-group-7f7e0d) | Herentals | 30 Dec |
+| **ENGIE** | [Junior Project Engineer Transport Infrastructure](https://joinippo.com/listing/junior-project-engineer-transport-infrastructure-engie-3fbbe0) | Hasselt | 30 Dec |
+| **ENGIE** | [Junior Project Engineer Transport Infrastructures](https://joinippo.com/listing/junior-project-engineer-transport-infrastructures-engie-a3c149) | Hasselt | 30 Dec |
+
+### Marketing & PR
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/be/fields/marketing_advertising_pr/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **TEAM LEWIS** | [Junior PR Advisor](https://joinippo.com/listing/junior-pr-advisor-team-lewis-23dede) | Brussels, Antwerp | 30 Dec |
+| **Pandox Belgium** | [Sales & Marketing Trainee](https://joinippo.com/listing/sales-and-marketing-trainee-pandox-belgium-5e84fc) | Brussels | 30 Dec |
+| **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-ca7095) | Brussels, Bruges +2 more | 30 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/be/fields/hr_recruitment/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Legend Biotech EU** | [Master OPS Jr Expert Talent Pool](https://joinippo.com/listing/master-ops-jr-expert-talent-pool-legend-biotech-eu-b558c2) | Ghent | 2 Jan |
+| **Legend Biotech EU** | [Bachelor OPS Jr Expert Talent Pool](https://joinippo.com/listing/bachelor-ops-jr-expert-talent-pool-legend-biotech-eu-0a26a2) | Ghent | 2 Jan |
+
+### Cyber security
+
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/be/fields/cyber_security/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Ypto NV** | [Junior Cyber Security Specialist](https://joinippo.com/listing/junior-cyber-security-specialist-ypto-nv-135499) | Brussels | 30 Dec |
+
+### Retail, FMCG & hospitality
+
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/be/fields/retail_fmcg_hospitality/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Pandox Belgium** | [Meetings and Events Trainee](https://joinippo.com/listing/meetings-and-events-trainee-pandox-belgium-f5d86c) | Brussels | 30 Dec |
+| **Pandox Belgium** | [Group& Events and Reservation Trainee](https://joinippo.com/listing/group-and-events-and-reservation-trainee-pandox-belgium-dca1e3) | Brussels | 30 Dec |
+
+### Insurance & actuarial
+
+Open now on ippo: [1 graduate programme](https://joinippo.com/be/fields/insurance_actuarial/graduate_scheme).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Alan** | [Insurance graduate program 🇧🇪](https://joinippo.com/listing/insurance-graduate-program-alan-6b1a03) | Across Belgium | 30 Dec |
+
+### Media & journalism
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/be/fields/media_journalism_publishing/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Fever** | [Junior Event Producer](https://joinippo.com/listing/junior-event-producer-fever-c69b12) | Brussels | 30 Dec |
+
+### Law
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/be/fields/law/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Grant Thornton Belgium** | [Junior Customs Advisor](https://joinippo.com/listing/junior-customs-advisor-grant-thornton-belgium-8654be) | Antwerp | 30 Dec |
+
+### Science & research
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/be/fields/science_research/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Rode Kruis-Vlaanderen** | [Junior Onderzoeker CEBaP (Doctoraatspositie)](https://joinippo.com/listing/junior-onderzoeker-cebap-doctoraatspositie-rode-kruis-vlaanderen-cd4219) | Mechelen | 30 Dec |
+
+## Jobs for 1 to 5 years of experience
+
+### Sales
+
+Open now on ippo: [175 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/sales_business_development).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **XDS** | [Territory Sales Manager](https://joinippo.com/listing/territory-sales-manager-belgium-xds-a011c3) | Brussels |  | 2 Jan |
+| **Ashby** | [Mid Market Account Executive - EMEA (French Speaking)](https://joinippo.com/listing/mid-market-account-executive-emea-french-speaking-ashby-c9ed5b) | Across Belgium |  | 2 Jan |
+| **Ashby** | [Enterprise Account Executive - DACH](https://joinippo.com/listing/enterprise-account-executive-dach-ashby-0b3b9f) | Across Belgium |  | 2 Jan |
+| **Viva.com** | [Client Relationship Representative (Field-Based)](https://joinippo.com/listing/client-relationship-representative-field-based-viva-com-a5b44d) | Brussels |  | 1 Jan |
+| **Solvay Brussels School Lifelong Learning** | [Account Manager (Dutch/French/English)](https://joinippo.com/listing/account-manager-dutch-french-english-solvay-brussels-school-lifelong-learning-4f6814) | Ixelles | 15 Dec | 1 Jan |
+| **Rydoo** | [Business Development Representative - German, Dutch or Nordic languages](https://joinippo.com/listing/business-development-representative-german-dutch-or-nordic-l-rydoo-1c5d5b) | Antwerp |  | 1 Jan |
+
+### Operations & supply chain
+
+Open now on ippo: [172 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/operations_supply_chain).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Milltown Partners** | [Office & Operations Manager](https://joinippo.com/listing/office-and-operations-manager-milltown-partners-0466f8) | Brussels |  |  | 2 Jan |
+| **Legend Biotech EU** | [CAR-T production supervisor](https://joinippo.com/listing/car-t-production-supervisor-legend-biotech-eu-880d9c) | Ghent |  |  | 2 Jan |
+| **OMP Careers** | [Knowledge Excellence Coordinator](https://joinippo.com/listing/knowledge-excellence-coordinator-omp-careers-862810) | Antwerp |  |  | 2 Jan |
+| **European Endowment for Democracy** | [Programme Assistant (Western Balkans)](https://joinippo.com/listing/programme-assistant-western-balkans-european-endowment-for-democracy-b69eb7) | Brussels | €3.9k/mo | 10 Jan | 1 Jan |
+| **World Organization of Family Doctors (WONCA)** | [Administration and Projects Officer](https://joinippo.com/listing/administration-and-projects-officer-world-organization-of-family-doctors-wonca-7e2192) | Brussels | €3.2k–€3.4k/mo | 12 Jan | 1 Jan |
+| **Smappee** | [R&D Project Manager](https://joinippo.com/listing/r-and-d-project-manager-smappee-425ea8) | Harelbeke |  |  | 1 Jan |
+
+### Software & IT
+
+Open now on ippo: [172 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/technology_software).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Yuso Website** | [Python Engineer](https://joinippo.com/listing/python-engineer-yuso-website-3ef9a4) | Waregem |  | 2 Jan |
+| **Sunrise Group** | [Back-End Developer](https://joinippo.com/listing/back-end-developer-sunrise-group-3cb9c0) | Across Belgium |  | 2 Jan |
+| **Hootsuite** | [Intermediate Software Developer, Backend](https://joinippo.com/listing/intermediate-software-developer-backend-hootsuite-9ff300) | Hasselt |  | 2 Jan |
+| **IZIX** | [Deployment and Support Engineer](https://joinippo.com/listing/deployment-and-support-engineer-izix-1aaa17) | Brussels |  | 1 Jan |
+| **EMW** | [C005717 DevOps Engineer (CTS) - WED 6 Jan](https://joinippo.com/listing/c005717-devops-engineer-cts-wed-6-jan-emw-def197) | Mons | 6 Jan | 1 Jan |
+| **Smappee** | [Java Software Engineer](https://joinippo.com/listing/java-software-engineer-smappee-5afc84) | Harelbeke |  | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [109 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Sunrise Group** | [Data Analyst](https://joinippo.com/listing/data-analyst-sunrise-group-101422) | Namur | €50k–€65k/yr | 2 Jan |
+| **PlayStation** | [Machine Learning Engineer](https://joinippo.com/listing/machine-learning-engineer-playstation-e3a7e8) | Zaventem |  | 2 Jan |
+| **In The Pocket** | [AI Solution Architect](https://joinippo.com/listing/ai-solution-architect-in-the-pocket-4a9b34) | Across Belgium |  | 2 Jan |
+| **In The Pocket** | [AI Transformation Expert](https://joinippo.com/listing/ai-transformation-expert-in-the-pocket-6f3934) | Across Belgium |  | 2 Jan |
+| **Intetics** | [Data Scientist](https://joinippo.com/listing/data-scientist-intetics-8e12cb) | Across Belgium |  | 1 Jan |
+| **Volga Partners** | [AI Language Specialist \| Dutch L2 Expertise](https://joinippo.com/listing/ai-language-specialist-dutch-l2-expertise-volga-partners-43ed91) | Across Belgium |  | 1 Jan |
+
+### Engineering
+
+Open now on ippo: [77 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/engineering).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Sunrise Group** | [Industrialization Engineer](https://joinippo.com/listing/industrialization-engineer-sunrise-group-627c00) | Across Belgium |  | 2 Jan |
+| **AI-Blox** | [Mechanical Design Engineer](https://joinippo.com/listing/mechanical-design-engineer-ai-blox-37eacd) | Brussels |  | 1 Jan |
+| **MSL Engineering** | [Mechanical Piping Superintendent](https://joinippo.com/listing/mechanical-piping-superintendent-msl-engineering-47f524) | Geel |  | 1 Jan |
+| **MORO TECHNOLOGY** | [Automotive Technical Support Engineer](https://joinippo.com/listing/automotive-technical-support-engineer-moro-technology-82b9d0) | Zaventem |  | 1 Jan |
+| **AI-Blox** | [Electronic Hardware Engineer](https://joinippo.com/listing/electronic-hardware-engineer-ai-blox-00e90c) | Brussels |  | 1 Jan |
+| **3E** | [Customer Success Engineer - BESS & Solar](https://joinippo.com/listing/customer-success-engineer-bess-and-solar-3e-844d2c) | Brussels | No visa sponsorship | 1 Jan |
+
+### Consulting
+
+Open now on ippo: [75 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Pay | Closes | Added |
+|---|---|---|---|---|---|
+| **Peasy** | [Adviseur consumentenkrediet](https://joinippo.com/listing/adviseur-consumentenkrediet-peasy-a63938) | Antwerp |  |  | 1 Jan |
+| **Next Job Abroad** | [Dutch Customer Support Consultant in Sofia](https://joinippo.com/listing/dutch-customer-support-consultant-in-sofia-next-job-abroad-369d19) | Antwerp, Hasselt +3 more |  |  | 1 Jan |
+| **Future Advocacy** | [Strategic Communications Consultant - EU](https://joinippo.com/listing/strategic-communications-consultant-eu-future-advocacy-cd9d1c) | Brussels | €39k–€48k/yr | 10 Jan | 1 Jan |
+| **Biztory** | [Analytics Consultant - Biztory Belgium](https://joinippo.com/listing/analytics-consultant-biztory-belgium-biztory-66f960) | Antwerp |  |  | 1 Jan |
+| **Guestbook Rewards** | [Regional Development Manager, EMEA (Consultant)](https://joinippo.com/listing/regional-development-manager-emea-consultant-guestbook-rewards-205987) | Across Belgium |  |  | 31 Dec |
+| **APCO** | [Consultant, Health Policy](https://joinippo.com/listing/consultant-health-policy-apco-e07be5) | Brussels |  |  | 31 Dec |
+
+### Accounting & finance
+
+Open now on ippo: [61 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/accounting_finance).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Customs4trade** | [Parttime Accountant](https://joinippo.com/listing/parttime-accountant-customs4trade-4b7cc2) | Mechelen | 1 Jan |
 | **OKTOBER** | [Finance Specialist (20–24h) \| Scale-up Agency \| Remote EU](https://joinippo.com/listing/finance-specialist-20-24h-scale-up-agency-remote-eu-oktober-67b1f0) | Across Belgium | 1 Jan |
 | **EY** | [Technical Analyst - Credit Risk Systems - Financial Services](https://joinippo.com/listing/technical-analyst-credit-risk-systems-financial-services-ey-300021) | Diegem | 31 Dec |
 | **CSC** | [Client Accountant](https://joinippo.com/listing/client-accountant-csc-c95b8b) | Brussels | 31 Dec |
 | **Savencia** | [Junior Business Controller](https://joinippo.com/listing/junior-business-controller-savencia-6d9656) | Ixelles | 31 Dec |
 | **Carmeuse** | [Financial Controller](https://joinippo.com/listing/financial-controller-carmeuse-423c41) | Ottignies-Louvain-la-Neuve | 31 Dec |
-| **Canon** | [Financial Business Analyst](https://joinippo.com/listing/financial-business-analyst-canon-6d5a32) | Brussels | 31 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [51 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **OKTOBER** | [CRM Specialist \| Dutch-speaking \| gn \| Remote](https://joinippo.com/listing/crm-specialist-dutch-speaking-gn-remote-oktober-24e5c0) | Across Belgium | 1 Jan |
-| **Telenet** | [Customer Value Proposition Manager Residential & SOHO](https://joinippo.com/listing/customer-value-proposition-manager-residential-and-soho-telenet-b7179a) | Mechelen | 31 Dec |
-| **Spektrum** | [Atlassian Engineer](https://joinippo.com/listing/atlassian-engineer-spektrum-625cd4) | Braine-l'Alleud | 31 Dec |
-| **Spektrum** | [Microsoft System Center Engineer](https://joinippo.com/listing/microsoft-system-center-engineer-spektrum-267cd9) | Braine-l'Alleud | 31 Dec |
-| **WWF Belgium** | [Press Officer & Spokesperson](https://joinippo.com/listing/press-officer-and-spokesperson-wwf-belgium-283bca) | Brussels | 30 Dec |
-| **Worldline** | [Local Campaign Manager](https://joinippo.com/listing/local-campaign-manager-worldline-b298c4) | Brussels | 30 Dec |
-
-### Law
-
-Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/law).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Vertical Compute** | [Fractional Legal Counsel](https://joinippo.com/listing/fractional-legal-counsel-vertical-compute-868113) | Leuven | 30 Dec |
-| **Ebury** | [FCC Analyst - Escalations](https://joinippo.com/listing/fcc-analyst-escalations-ebury-282d05) | Brussels | 30 Dec |
-| **KEYES** | [Corporate Legal Counsel](https://joinippo.com/listing/corporate-legal-counsel-keyes-787976) | Liège | 30 Dec |
-| **Vandelanotte** | [Associate Corporate Commercial Law](https://joinippo.com/listing/associate-corporate-commercial-law-vandelanotte-445f63) | Antwerp, Mechelen +1 more | 30 Dec |
-| **Van Bael & Bellis** | [Associate - Litigation and commercial law](https://joinippo.com/listing/associate-litigation-and-commercial-law-van-bael-and-bellis-68e935) | Brussels | 30 Dec |
-| **ScioTeq** | [Trade Compliance Specialist](https://joinippo.com/listing/trade-compliance-specialist-scioteq-e769f4) | Kortrijk | 30 Dec |
-
-### Cyber security
-
-Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/cyber_security).
+Open now on ippo: [59 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/marketing_advertising_pr).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Eclipse Foundation** | [Site Reliability Engineer (Security Operations)](https://joinippo.com/listing/site-reliability-engineer-security-operations-eclipse-foundation-356596) | Brussels | €60k–€80k/yr | 31 Dec |
-| **Spektrum** | [Cyber Boundary Protection Level 3 Support](https://joinippo.com/listing/cyber-boundary-protection-level-3-support-spektrum-20050b) | Mons |  | 31 Dec |
-| **Spektrum** | [Cyber Security Detection Engineer & SOC Escalation Analyst](https://joinippo.com/listing/cyber-security-detection-engineer-and-soc-escalation-analyst-spektrum-b2690b) | Mons |  | 31 Dec |
-| **Primion Technology** | [Solution Manager (m/f/d) Integrated Security Services](https://joinippo.com/listing/solution-manager-m-f-d-integrated-security-services-primion-technology-87ca53) | Antwerp |  | 30 Dec |
-| **Forcyd** | [Cyber & eDiscovery consultant](https://joinippo.com/listing/cyber-and-ediscovery-consultant-forcyd-fc7311) | Brussels |  | 30 Dec |
-| **Aikido Security** | [Incident Responder (DFIR)](https://joinippo.com/listing/incident-responder-dfir-aikido-security-3f9864) | Ghent |  | 30 Dec |
+| **Optimile** | [GTM Marketeer - Mobiflow](https://joinippo.com/listing/gtm-marketeer-mobiflow-optimile-84ba8d) | Ghent |  | 1 Jan |
+| **3E** | [Content Marketeer](https://joinippo.com/listing/content-marketeer-3e-230ece) | Brussels |  | 1 Jan |
+| **Viva.com** | [Technical & E-commerce Support Analyst](https://joinippo.com/listing/technical-and-e-commerce-support-analyst-viva-com-366fe1) | Brussels |  | 1 Jan |
+| **Pavago** | [SEO & Digital Marketing Specialist](https://joinippo.com/listing/seo-and-digital-marketing-specialist-pavago-b4a482) | Across Belgium |  | 1 Jan |
+| **Next Job Abroad** | [Relocate to Sofia - French Content Analyst & Ad Safety Specialist](https://joinippo.com/listing/relocate-to-sofia-french-content-analyst-and-ad-safety-speci-next-job-abroad-b20f23) | Namur | €1.2k/mo | 1 Jan |
+| **EUROPEAN DYNAMICS** | [Technical Writer & Technical Communications Specialist](https://joinippo.com/listing/technical-writer-and-technical-communications-specialist-european-dynamics-22fd5c) | Brussels |  | 1 Jan |
+
+### Law
+
+Open now on ippo: [29 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/law).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Silverfin** | [Associate Legal Counsel](https://joinippo.com/listing/associate-legal-counsel-silverfin-11e522) | Ghent | €62k–€84k/yr | 2 Jan |
+| **Vertical Compute** | [Fractional Legal Counsel](https://joinippo.com/listing/fractional-legal-counsel-vertical-compute-868113) | Leuven |  | 30 Dec |
+| **Ebury** | [FCC Analyst - Escalations](https://joinippo.com/listing/fcc-analyst-escalations-ebury-282d05) | Brussels |  | 30 Dec |
+| **KEYES** | [Corporate Legal Counsel](https://joinippo.com/listing/corporate-legal-counsel-keyes-787976) | Liège |  | 30 Dec |
+| **Vandelanotte** | [Associate Corporate Commercial Law](https://joinippo.com/listing/associate-corporate-commercial-law-vandelanotte-445f63) | Antwerp, Mechelen +1 more |  | 30 Dec |
+| **Van Bael & Bellis** | [Associate - Litigation and commercial law](https://joinippo.com/listing/associate-litigation-and-commercial-law-van-bael-and-bellis-68e935) | Brussels |  | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/science_research).
+Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/science_research).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Vesuvius** | [R&D Automation Engineer](https://joinippo.com/listing/r-and-d-automation-engineer-vesuvius-897491) | Mons | 1 Jan |
 | **Savencia** | [Porteur de projets R&D- Nutrition (h/f/x)](https://joinippo.com/listing/porteur-de-projets-r-and-d-nutrition-h-f-x-savencia-1d5d22) | Liège | 31 Dec |
 | **CellCarta** | [Assay Lifecycle Associate I - Histopathology](https://joinippo.com/listing/assay-lifecycle-associate-i-histopathology-cellcarta-802b4b) | Antwerp | 31 Dec |
 | **Redwire Space** | [Materials & Processes Engineer](https://joinippo.com/listing/materials-and-processes-engineer-redwire-space-external-careerpage-6e1c3b) | Kruibeke | 31 Dec |
 | **ScioTeq** | [Safety & Reliability Engineer](https://joinippo.com/listing/safety-and-reliability-engineer-scioteq-8fa763) | Kortrijk | 30 Dec |
 | **UCB** | [ADME Scientist](https://joinippo.com/listing/adme-scientist-ucb-e8f1f2) | Braine-l'Alleud | 30 Dec |
-| **Purna Pharmaceuticals nv** | [QC Analyst](https://joinippo.com/listing/qc-analyst-puurs-be-purna-pharmaceuticals-nv-e08172) | Puurs | 30 Dec |
+
+### Cyber security
+
+Open now on ippo: [27 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/cyber_security).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **EUROPEAN DYNAMICS** | [Security Engineer](https://joinippo.com/listing/security-engineer-european-dynamics-218d60) | Brussels |  | 1 Jan |
+| **Eclipse Foundation** | [Site Reliability Engineer (Security Operations)](https://joinippo.com/listing/site-reliability-engineer-security-operations-eclipse-foundation-356596) | Brussels | €60k–€80k/yr | 31 Dec |
+| **Spektrum** | [Cyber Boundary Protection Level 3 Support](https://joinippo.com/listing/cyber-boundary-protection-level-3-support-spektrum-20050b) | Mons |  | 31 Dec |
+| **Spektrum** | [Cyber Security Detection Engineer & SOC Escalation Analyst](https://joinippo.com/listing/cyber-security-detection-engineer-and-soc-escalation-analyst-spektrum-b2690b) | Mons |  | 31 Dec |
+| **Primion Technology** | [Solution Manager (m/f/d) Integrated Security Services](https://joinippo.com/listing/solution-manager-m-f-d-integrated-security-services-primion-technology-87ca53) | Antwerp |  | 30 Dec |
+| **Forcyd** | [Cyber & eDiscovery consultant](https://joinippo.com/listing/cyber-and-ediscovery-consultant-forcyd-fc7311) | Brussels |  | 30 Dec |
 
 ### Creative arts & design
 
-Open now on ippo: [22 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/creative_arts_design).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/creative_arts_design).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **In The Pocket** | [Service Designer (Government & Public Services)](https://joinippo.com/listing/service-designer-government-and-public-services-in-the-pocket-4447ae) | Across Belgium | 2 Jan |
+| **In The Pocket** | [Product Designer](https://joinippo.com/listing/product-designer-in-the-pocket-0be4d7) | Across Belgium | 2 Jan |
 | **Banyan Software** | [Forward Deployed Product Designer](https://joinippo.com/listing/forward-deployed-product-designer-banyan-software-7151a9) | Across Belgium | 1 Jan |
 | **Maneuver Marketing** | [Creative Strategist (TikTok Shop)](https://joinippo.com/listing/creative-strategist-tiktok-shop-maneuver-marketing-31a5f8) | Across Belgium | 1 Jan |
 | **Maneuver Marketing** | [Creative Strategist (AppLovin)](https://joinippo.com/listing/creative-strategist-applovin-maneuver-marketing-b9ef4f) | Across Belgium | 1 Jan |
 | **Arcadis** | [Designer Energietransitie](https://joinippo.com/listing/designer-energietransitie-arcadis-62cfa9) | Antwerp, Ghent | 31 Dec |
-| **AKQA** | [Designer](https://joinippo.com/listing/designer-akqa-fc1ce7) | Brussels | 31 Dec |
-| **TechBiz Global** | [Creative Strategist (YouTube Ads)](https://joinippo.com/listing/creative-strategist-youtube-ads-techbiz-global-bf20ed) | Brussels | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [21 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/hr_recruitment).
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/hr_recruitment).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Nippon Express Group** | [HR Officer](https://joinippo.com/listing/hr-officer-nippon-express-group-4ee60a) | Genk | 1 Jan |
+| **Comate** | [HR Business Partner](https://joinippo.com/listing/hr-business-partner-comate-dfcd5c) | Leuven | 1 Jan |
+| **Avomind** | [Talent Acquisition French Fluency: Belgium](https://joinippo.com/listing/talent-acquisition-french-fluency-belgium-avomind-e3233d) | Across Belgium | 1 Jan |
 | **RM Staffing** | [Technical Recruiter (Remote)](https://joinippo.com/listing/technical-recruiter-remote-rm-staffing-98da3a) | Aalst | 1 Jan |
 | **SYNLAB** | [Payroll and HR Administration Specialist](https://joinippo.com/listing/payroll-and-hr-administration-specialist-synlab-0899c2) | Across Belgium | 31 Dec |
 | **Portwest** | [Regional HR Generalist](https://joinippo.com/listing/regional-hr-generalist-portwest-42b32e) | Opglabbeek | 30 Dec |
-| **Lidl** | [HR Applications Specialist](https://joinippo.com/listing/hr-applications-specialist-lidl-a47372) | Merelbeke | 30 Dec |
-| **GXO** | [HR Officer](https://joinippo.com/listing/hr-officer-gxo-647e76) | Asse | 30 Dec |
-| **Polestar** | [Regional HR Business Partner \| BeNeLux](https://joinippo.com/listing/regional-hr-business-partner-benelux-polestar-b6d860) | Brussels | 30 Dec |
+
+### Energy & environment
+
+Open now on ippo: [16 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/energy_environment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Hysopt** | [Energy Engineer](https://joinippo.com/listing/energy-engineer-hysopt-ee17e7) | Antwerp | 1 Jan |
+| **Darling Ingredients** | [Procestechnoloog Vergisting en waterzuivering](https://joinippo.com/listing/procestechnoloog-vergisting-en-waterzuivering-darling-ingredients-a6607b) | Denderleeuw | 31 Dec |
+| **Arcadis** | [Projectleider Waterzuivering](https://joinippo.com/listing/projectleider-waterzuivering-arcadis-a864d3) | Antwerp, Ghent | 31 Dec |
+| **Goodman** | [Sustainability Engineer](https://joinippo.com/listing/sustainability-engineer-goodman-9a07b1) | Vilvoorde, Brussels | 31 Dec |
+| **Goodman** | [Energy Procurement & Commercialization Manager](https://joinippo.com/listing/energy-procurement-and-commercialization-manager-goodman-658275) | Brussels, Vilvoorde | 31 Dec |
+| **SuReal** | [Project Manager - Sustainability](https://joinippo.com/listing/project-manager-sustainability-sureal-a4ad32) | Brussels | 30 Dec |
 
 ### Construction & property
 
-Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/construction_property).
+Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/construction_property).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -257,19 +394,6 @@ Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/
 | **Maximizd** | [Meewerkend Productie Chefkok bij Aramark](https://joinippo.com/listing/meewerkend-productie-chefkok-bij-aramark-maximizd-664416) | Antwerp | €22.58–€24.82/hr | 30 Dec |
 | **eXtra Shop** | [👩‍💻Assistant Buyer & Import (H-F-X)](https://joinippo.com/listing/assistant-buyer-and-import-h-f-x-extra-shop-715560) | Zwevegem |  | 30 Dec |
 
-### Energy & environment
-
-Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/energy_environment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Darling Ingredients** | [Procestechnoloog Vergisting en waterzuivering](https://joinippo.com/listing/procestechnoloog-vergisting-en-waterzuivering-darling-ingredients-a6607b) | Denderleeuw | 31 Dec |
-| **Arcadis** | [Projectleider Waterzuivering](https://joinippo.com/listing/projectleider-waterzuivering-arcadis-a864d3) | Antwerp, Ghent | 31 Dec |
-| **Goodman** | [Sustainability Engineer](https://joinippo.com/listing/sustainability-engineer-goodman-9a07b1) | Vilvoorde, Brussels | 31 Dec |
-| **Goodman** | [Energy Procurement & Commercialization Manager](https://joinippo.com/listing/energy-procurement-and-commercialization-manager-goodman-658275) | Brussels, Vilvoorde | 31 Dec |
-| **SuReal** | [Project Manager - Sustainability](https://joinippo.com/listing/project-manager-sustainability-sureal-a4ad32) | Brussels | 30 Dec |
-| **EnergyKing** | [Assistent Boormeester Geothermie](https://joinippo.com/listing/assistent-boormeester-geothermie-energyking-44b7c4) | Erembodegem | 30 Dec |
-
 ### Teaching & education
 
 Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/education_teaching).
@@ -295,7 +419,7 @@ Open now on ippo: [9 jobs for 1 to 5 years of experience](https://joinippo.com/b
 
 ### Public sector & policy
 
-Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/public_sector_policy).
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/public_sector_policy).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -307,10 +431,11 @@ Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/b
 
 ### Pharma & biotech
 
-Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/pharma_biotech).
+Open now on ippo: [7 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/pharma_biotech).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
+| **Allucent** | [Clinical Research Associate (Belgium, Netherlands)](https://joinippo.com/listing/clinical-research-associate-belgium-netherlands-allucent-1fa362) | Elsewhere in Belgium |  | 1 Jan |
 | **Brooklyn Health** | [Clinical Rater](https://joinippo.com/listing/clinical-rater-belgium-brooklyn-health-afbc97) | Across Belgium |  | 1 Jan |
 | **CellCarta** | [Clinical Study Associate I](https://joinippo.com/listing/clinical-study-associate-i-cellcarta-733e34) | Antwerp |  | 31 Dec |
 | **Normec Healthcare BE** | [Ambitious Life Sciences Expert](https://joinippo.com/listing/ambitious-life-sciences-expert-normec-healthcare-be-956a24) | Puurs, Antwerp +4 more |  | 30 Dec |
@@ -319,7 +444,7 @@ Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/b
 
 ### Healthcare
 
-Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/healthcare_nursing).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/be/early-careers/healthcare_nursing).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
@@ -344,16 +469,29 @@ Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/b
 
 ### Marketing & PR
 
-Open now on ippo: [1 summer internship](https://joinippo.com/be/fields/marketing_advertising_pr/summer_internship), [24 internships](https://joinippo.com/be/fields/marketing_advertising_pr/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/be/fields/marketing_advertising_pr/summer_internship), [28 internships](https://joinippo.com/be/fields/marketing_advertising_pr/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Legend Biotech EU** | [Stage Communicatie](https://joinippo.com/listing/stage-communicatie-legend-biotech-eu-ca6cbd) | Ghent | 2 Jan |
+| **Legend Biotech EU** | [Internship Communications](https://joinippo.com/listing/internship-communications-legend-biotech-eu-800087) | Ghent | 2 Jan |
+| **Too Good To Go** | [B2C Marketing Student Worker](https://joinippo.com/listing/b2c-marketing-student-worker-too-good-to-go-1d1a1f) | Brussels | 2 Jan |
+| **More.com** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-brussels-more-com-4a9824) | Brussels | 1 Jan |
 | **Nestlé** | [Brand & Trade Marketing Intern - Nestlé Breakfast Cereals (Cereal Partners Worldwide)](https://joinippo.com/listing/brand-and-trade-marketing-intern-nestle-breakfast-cereals-ce-nestle-296200) | Brussels | 30 Dec |
 | **EF / Hult** | [Marketing Intern](https://joinippo.com/listing/marketing-intern-ef-hult-45f828) | Brussels | 30 Dec |
-| **Euroclear** | [Brand Internship](https://joinippo.com/listing/brand-internship-euroclear-dda5e5) | Across Belgium | 30 Dec |
-| **Greenpeace Belgium** | [Digital Marketing Intern](https://joinippo.com/listing/digital-marketing-intern-greenpeace-belgium-a8ad78) | Brussels | 30 Dec |
-| **DPG Media** | [Stage Online Content Creative JOE (Zomer 2027)](https://joinippo.com/listing/stage-online-content-creative-joe-zomer-2027-dpg-media-c99bec) | Vilvoorde | 30 Dec |
-| **Hotel Beveren** | [Marketing stage](https://joinippo.com/listing/marketing-stage-hotel-beveren-855efa) | Beveren-Kruibeke-Zwijndrecht | 30 Dec |
+
+### HR & recruitment
+
+Open now on ippo: [1 summer internship](https://joinippo.com/be/fields/hr_recruitment/summer_internship), [18 internships](https://joinippo.com/be/fields/hr_recruitment/internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Legend Biotech EU** | [Stage HR (Bachelor)](https://joinippo.com/listing/stage-hr-bachelor-legend-biotech-eu-500341) | Ghent |  | 2 Jan |
+| **Legend Biotech EU** | [Internship HR (Bachelor)](https://joinippo.com/listing/internship-hr-bachelor-legend-biotech-eu-7743ab) | Ghent |  | 2 Jan |
+| **Altesia** | [Stagiaire RH](https://joinippo.com/listing/stagiaire-rh-altesia-6dda40) | La Hulpe |  | 1 Jan |
+| **Yazaki** | [Talent Management Intern / Working student](https://joinippo.com/listing/talent-management-intern-working-student-yazaki-910194) | Across Belgium |  | 30 Dec |
+| **Solvay** | [Human Resources Intern (F/M/X)](https://joinippo.com/listing/human-resources-intern-f-m-x-solvay-5a054a) | Brussels | €350–€500/mo | 30 Dec |
+| **Endress+Hauser** | [Stage Ressources Humaines](https://joinippo.com/listing/stage-ressources-humaines-endress-hauser-facae2) | Brussels |  | 30 Dec |
 
 ### Data & AI
 
@@ -367,19 +505,6 @@ Open now on ippo: [4 summer internships](https://joinippo.com/be/fields/data_ana
 | **Bridgestone** | [P2P Data & Process Improvement Intern](https://joinippo.com/listing/p2p-data-and-process-improvement-intern-bridgestone-57a89f) | Zaventem | 30 Dec |
 | **Barco** | [Thesis student - Data Optimalisatie](https://joinippo.com/listing/thesis-student-data-optimalisatie-barco-3a89ec) | Kortrijk | 30 Dec |
 | **Agfa** | [Internship - Commercial Excellence & Business Analytics](https://joinippo.com/listing/internship-commercial-excellence-and-business-analytics-agfa-a61114) | Mortsel | 30 Dec |
-
-### HR & recruitment
-
-Open now on ippo: [15 internships](https://joinippo.com/be/fields/hr_recruitment/internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Yazaki** | [Talent Management Intern / Working student](https://joinippo.com/listing/talent-management-intern-working-student-yazaki-910194) | Across Belgium |  | 30 Dec |
-| **Solvay** | [Human Resources Intern (F/M/X)](https://joinippo.com/listing/human-resources-intern-f-m-x-solvay-5a054a) | Brussels | €350–€500/mo | 30 Dec |
-| **Endress+Hauser** | [Stage Ressources Humaines](https://joinippo.com/listing/stage-ressources-humaines-endress-hauser-facae2) | Brussels |  | 30 Dec |
-| **Lansweeper** | [HR Generalist Intern](https://joinippo.com/listing/hr-generalist-intern-lansweeper-5b6e61) | Ghent |  | 30 Dec |
-| **VanRoey** | [Stageplaatsen - academiejaar 2026/2027](https://joinippo.com/listing/stageplaatsen-academiejaar-2026-2027-vanroey-324fcb) | Turnhout |  | 30 Dec |
-| **Hotel Beveren** | [HR stage](https://joinippo.com/listing/hr-stage-hotel-beveren-17f6aa) | Beveren-Kruibeke-Zwijndrecht |  | 30 Dec |
 
 ### Software & IT
 
@@ -396,33 +521,45 @@ Open now on ippo: [2 summer internships](https://joinippo.com/be/fields/technolo
 
 ### Operations & supply chain
 
-Open now on ippo: [11 internships](https://joinippo.com/be/fields/operations_supply_chain/internship).
+Open now on ippo: [12 internships](https://joinippo.com/be/fields/operations_supply_chain/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Eurostar International** | [Procurement & Transformation Intern](https://joinippo.com/listing/procurement-and-transformation-intern-eurostar-international-4ced92) | Brussels | 1 Jan |
 | **Amazon** | [Operations Intern - Belgium START DATE 2027, Amazon Logistics](https://joinippo.com/listing/operations-intern-belgium-start-date-2027-amazon-logistics-amazon-3b0896) | Antwerp | 31 Dec |
 | **Bridgestone** | [Planning Analyst Intern](https://joinippo.com/listing/planning-analyst-intern-bridgestone-4b745c) | Zaventem | 30 Dec |
 | **Barco** | [Internship - Supply Chain](https://joinippo.com/listing/internship-supply-chain-barco-53e133) | Kortrijk | 30 Dec |
 | **Amplifon** | [Internship – Supply Chain Operations Analyst Belgium](https://joinippo.com/listing/internship-supply-chain-operations-analyst-belgium-amplifon-750125) | Brussels | 30 Dec |
 | **BrightAnalytics** | [Internship Business Analyst](https://joinippo.com/listing/internship-business-analyst-brightanalytics-18c08f) | Hooglede | 30 Dec |
-| **Pandox Belgium** | [Groups Operations Success Internship](https://joinippo.com/listing/groups-operations-success-internship-pandox-belgium-8b8b07) | Brussels | 30 Dec |
 
 ### Sales
 
-Open now on ippo: [1 summer internship](https://joinippo.com/be/fields/sales_business_development/summer_internship), [9 internships](https://joinippo.com/be/fields/sales_business_development/internship).
+Open now on ippo: [1 summer internship](https://joinippo.com/be/fields/sales_business_development/summer_internship), [10 internships](https://joinippo.com/be/fields/sales_business_development/internship).
 
 | Employer | Job | Where | Pay | Closes | Added |
 |---|---|---|---|---|---|
+| **Altesia** | [Stagiaire Sales](https://joinippo.com/listing/stagiaire-sales-altesia-6ec39e) | La Hulpe |  |  | 1 Jan |
 | **Syensqo** | [Change Management Commercial Excellence - Business Analyst Intern](https://joinippo.com/listing/change-management-commercial-excellence-business-analyst-int-syensqo-8b4b39) | Brussels | €350–€1.1k/mo |  | 30 Dec |
 | **EF / Hult** | [Sales Intern](https://joinippo.com/listing/sales-intern-ef-hult-61b6c8) | Brussels |  |  | 30 Dec |
 | **Hotel Beveren** | [Sales stage](https://joinippo.com/listing/sales-stage-hotel-beveren-ffd3b8) | Beveren-Kruibeke-Zwijndrecht |  |  | 30 Dec |
 | **TUI** | [Stage - Safety Management Zaventem](https://joinippo.com/listing/stage-safety-management-zaventem-tui-256d94) | Zaventem |  | 29 Jan | 30 Dec |
 | **Easyfairs Belgium** | [Stage: Business Development](https://joinippo.com/listing/stage-business-development-easyfairs-belgium-335c8b) | Ghent, Antwerp |  |  | 30 Dec |
-| **Undiz** | [Verkoopmedewerker Oostende - 6u/week - STUDENT](https://joinippo.com/listing/verkoopmedewerker-oostende-6u-week-student-undiz-30e681) | Ostend |  |  | 30 Dec |
+
+### Banking & investment
+
+Open now on ippo: [8 internships](https://joinippo.com/be/fields/banking_investment/internship), [1 research internship](https://joinippo.com/be/fields/banking_investment/research_internship).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Maxus Capital** | [Investment Analyst Intern - Spring 2027](https://joinippo.com/listing/investment-analyst-intern-spring-2027-maxus-capital-3ff699) | Ghent |  | 1 Jan |
+| **Lincoln International** | [Intern, M&A](https://joinippo.com/listing/intern-m-and-a-lincoln-international-0c0602) | Brussels |  | 31 Dec |
+| **Leo Stevens Vermogensbeheer** | [Stage Portfolio & Analyse](https://joinippo.com/listing/stage-portfolio-and-analyse-leo-stevens-vermogensbeheer-290252) | Antwerp |  | 30 Dec |
+| **Keyrock** | [DeFi Quant Trader Intern (Digital Assets Market Making)](https://joinippo.com/listing/defi-quant-trader-intern-digital-assets-market-making-brusse-keyrock-a0af7b) | Brussels | 18 Jan | 30 Dec |
+| **Keyrock** | [Quantitative Analyst Intern (Digital Assets Market Making - HFT)](https://joinippo.com/listing/quantitative-analyst-intern-digital-assets-market-making-hft-keyrock-a0a94e) | Brussels | 18 Jan | 30 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [9 internships](https://joinippo.com/be/fields/retail_fmcg_hospitality/internship).
+Open now on ippo: [8 internships](https://joinippo.com/be/fields/retail_fmcg_hospitality/internship).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
@@ -430,19 +567,20 @@ Open now on ippo: [9 internships](https://joinippo.com/be/fields/retail_fmcg_hos
 | **Hotel Brussels Airport** | [Stage Hospitality](https://joinippo.com/listing/stage-hospitality-hotel-brussels-airport-2ddc53) | Diegem |  | 30 Dec |
 | **My Jewellery** | [Stage Visual Merchandising B2B België](https://joinippo.com/listing/stage-visual-merchandising-b2b-belgie-my-jewellery-2d30ed) | Across Belgium |  | 30 Dec |
 | **Suspicious Antwerp** | [Store Associate Gent (Student)](https://joinippo.com/listing/store-associate-gent-student-suspicious-antwerp-4a981f) | Ghent |  | 30 Dec |
-| **Hermès** | [Greeter Knokke (Student Job)](https://joinippo.com/listing/greeter-knokke-student-job-hermes-f44936) | Knokke-Heist |  | 30 Dec |
 | **Pandox Belgium** | [Food and Beverage Operational Internship (Restaurant)](https://joinippo.com/listing/food-and-beverage-operational-internship-restaurant-pandox-belgium-cdef5b) | Brussels | €750/mo | 30 Dec |
 
-### Banking & investment
+### Accounting & finance
 
-Open now on ippo: [7 internships](https://joinippo.com/be/fields/banking_investment/internship), [1 research internship](https://joinippo.com/be/fields/banking_investment/research_internship).
+Open now on ippo: [8 internships](https://joinippo.com/be/fields/accounting_finance/internship).
 
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **Lincoln International** | [Intern, M&A](https://joinippo.com/listing/intern-m-and-a-lincoln-international-0c0602) | Brussels |  | 31 Dec |
-| **Leo Stevens Vermogensbeheer** | [Stage Portfolio & Analyse](https://joinippo.com/listing/stage-portfolio-and-analyse-leo-stevens-vermogensbeheer-290252) | Antwerp |  | 30 Dec |
-| **Keyrock** | [DeFi Quant Trader Intern (Digital Assets Market Making)](https://joinippo.com/listing/defi-quant-trader-intern-digital-assets-market-making-brusse-keyrock-a0af7b) | Brussels | 18 Jan | 30 Dec |
-| **Keyrock** | [Quantitative Analyst Intern (Digital Assets Market Making - HFT)](https://joinippo.com/listing/quantitative-analyst-intern-digital-assets-market-making-hft-keyrock-a0a94e) | Brussels | 18 Jan | 30 Dec |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Silverfin** | [Finance Intern - AP/AR/GL](https://joinippo.com/listing/finance-intern-ap-ar-gl-silverfin-cda652) | Ghent | 2 Jan |
+| **Handicap International** | [Stagiaire en financement institutionnel - Belgique](https://joinippo.com/listing/stagiaire-en-financement-institutionnel-belgique-handicap-international-0e20ce) | Brussels | 1 Jan |
+| **Altesia** | [Stagiaire - HR, BD, Finance](https://joinippo.com/listing/stagiaire-hr-bd-finance-altesia-5a9e4f) | Rixensart | 1 Jan |
+| **BePark** | [Finance & Accounting Intern (From April 2027)](https://joinippo.com/listing/finance-and-accounting-intern-from-april-2027-bepark-84f520) | Ixelles | 1 Jan |
+| **Allianz** | [Internship \| Internal Audit](https://joinippo.com/listing/internship-internal-audit-allianz-de9cb1) | Brussels | 31 Dec |
+| **Endress+Hauser** | [Internship Controlling](https://joinippo.com/listing/internship-controlling-endress-hauser-84c9f1) | Brussels | 30 Dec |
 
 ### Creative arts & design
 
@@ -465,6 +603,18 @@ Open now on ippo: [2 summer internships](https://joinippo.com/be/fields/engineer
 | **IAS BV** | [Internship - Automotive Technical Trainer](https://joinippo.com/listing/internship-automotive-technical-trainer-belgium-ias-bv-9a596f) | Antwerp, Brussels +1 more | 30 Dec |
 | **IAS BV** | [Internship - Automotive Sales & Product Trainer](https://joinippo.com/listing/internship-automotive-sales-and-product-trainer-belgium-ias-bv-370002) | Antwerp, Brussels +1 more | 30 Dec |
 
+### Consulting
+
+Open now on ippo: [5 internships](https://joinippo.com/be/fields/consulting_strategy/internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Ogilvy Social.Lab** | [Intelligence Internship Opportunity](https://joinippo.com/listing/intelligence-internship-opportunity-ogilvy-social-lab-b016a8) | Brussels | 2 Jan |
+| **Oliver Wyman** | [Oliver Wyman -Intern Consultant](https://joinippo.com/listing/oliver-wyman-intern-consultant-brussels-belgium-oliver-wyman-2b2c4e) | Brussels | 31 Dec |
+| **Fujitsu** | [Internship - Strategic persuits](https://joinippo.com/listing/internship-strategic-persuits-fujitsu-c48ff6) | Diegem | 30 Dec |
+| **Relu** | [Strategy & Ops - Internship](https://joinippo.com/listing/strategy-and-ops-internship-relu-c54dab) | Leuven | 30 Dec |
+| **Novaspace** | [Intern](https://joinippo.com/listing/intern-novaspace-0af8f4) | Brussels | 30 Dec |
+
 ### Science & research
 
 Open now on ippo: [4 internships](https://joinippo.com/be/fields/science_research/internship), [1 research internship](https://joinippo.com/be/fields/science_research/research_internship).
@@ -474,28 +624,6 @@ Open now on ippo: [4 internships](https://joinippo.com/be/fields/science_researc
 | **Tereos Starch & Sweeteners Belgium NV** | [Internship R&D - Alternative proteins: Food Applications and Sensory Evaluation](https://joinippo.com/listing/internship-r-and-d-alternative-proteins-food-applications-an-tereos-starch-and-sweeteners-7bdfa0) | Aalst | 30 Dec |
 | **Belden** | [Internship R&D](https://joinippo.com/listing/internship-r-and-d-belden-837c7d) | Olen | 30 Dec |
 | **Agfa** | [Internship : DISCOVERY project Applications Research](https://joinippo.com/listing/internship-discovery-project-applications-research-agfa-e12c83) | Mortsel | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [4 internships](https://joinippo.com/be/fields/consulting_strategy/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Oliver Wyman** | [Oliver Wyman -Intern Consultant](https://joinippo.com/listing/oliver-wyman-intern-consultant-brussels-belgium-oliver-wyman-2b2c4e) | Brussels | 31 Dec |
-| **Fujitsu** | [Internship - Strategic persuits](https://joinippo.com/listing/internship-strategic-persuits-fujitsu-c48ff6) | Diegem | 30 Dec |
-| **Relu** | [Strategy & Ops - Internship](https://joinippo.com/listing/strategy-and-ops-internship-relu-c54dab) | Leuven | 30 Dec |
-| **Novaspace** | [Intern](https://joinippo.com/listing/intern-novaspace-0af8f4) | Brussels | 30 Dec |
-
-### Accounting & finance
-
-Open now on ippo: [4 internships](https://joinippo.com/be/fields/accounting_finance/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Allianz** | [Internship \| Internal Audit](https://joinippo.com/listing/internship-internal-audit-allianz-de9cb1) | Brussels | 31 Dec |
-| **Endress+Hauser** | [Internship Controlling](https://joinippo.com/listing/internship-controlling-endress-hauser-84c9f1) | Brussels | 30 Dec |
-| **Hotel Beveren** | [Finance stage](https://joinippo.com/listing/finance-stage-hotel-beveren-fd5d1b) | Beveren-Kruibeke-Zwijndrecht | 30 Dec |
-| **Vandelanotte** | [Stage Payroll](https://joinippo.com/listing/stage-payroll-vandelanotte-b38747) | Bruges | 30 Dec |
 
 ### Healthcare
 

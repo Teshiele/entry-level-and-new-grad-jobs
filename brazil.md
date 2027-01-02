@@ -1,6 +1,6 @@
 # Graduate and entry-level jobs in Brazil 2027, in most fields
 
-**1,113 jobs for the first few years of a career are open in Brazil on [ippo](https://joinippo.com/br)**, 1 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
+**1,578 jobs for the first few years of a career are open in Brazil on [ippo](https://joinippo.com/br)**, 2 January 2027. Below are the newest, from employers' own careers sites. [All countries](README.md)
 
 **On this page:** [Graduate and entry-level jobs](#graduate-and-entry-level-jobs) · [Jobs for 1 to 5 years of experience](#jobs-for-1-to-5-years-of-experience) · [Apprenticeships](#apprenticeships) · [Internships and placements](#internships-and-placements)
 
@@ -8,330 +8,470 @@
 
 ## Good to know
 
-- [New graduate jobs, internships and apprenticeships in Brazil: last 14 days](https://joinippo.com/br/just-opened)
-- [Remote entry-level jobs in Brazil](https://joinippo.com/br/remote-jobs): 191 remote jobs for the first years of a career are open in Brazil on ippo, at 112 employers. 10 are for students and graduates, and 181 are for people with 1 to 5 years of experience. 13 of those ask for one year at most. That is 17% of all first jobs and internships there, and another 15% are hybrid.
+- [New graduate jobs, internships and apprenticeships in Brazil this week](https://joinippo.com/br/just-opened)
+- [Remote entry-level jobs in Brazil](https://joinippo.com/br/remote-jobs): 591 remote jobs for the first years of a career are open in Brazil on ippo, at 205 employers. 39 are for students and graduates, and 552 are for people with 1 to 5 years of experience. 35 of those ask for one year at most. That is 37% of all first jobs and internships there, and another 12% are hybrid.
 
 ## Graduate and entry-level jobs
 
-Open now on ippo: [42 entry-level jobs](https://joinippo.com/br/types/entry_level), [2 graduate programs](https://joinippo.com/br/types/graduate_scheme).
-
-| Employer | Job | Field | Where | Closes | Added |
-|---|---|---|---|---|---|
-| **Banco PAN** | [Consultor(a) Comercial Jr \| Produtos Consignado](https://joinippo.com/listing/consultor-a-comercial-jr-produtos-consignado-banco-pan-c17007) | Consulting | São Paulo |  | 1 Jan |
-| **EY** | [Programa de Entry level EY Negócios](https://joinippo.com/listing/programa-de-entry-level-ey-negocios-ey-903752) | Accounting & finance | São Paulo | 1 Jan | 31 Dec |
-| **EY** | [Junior AWS Cloud Engineer \| Cloud Migration](https://joinippo.com/listing/junior-aws-cloud-engineer-cloud-migration-ey-086fc8) | Software & IT | São Paulo |  | 31 Dec |
-| **Cisco** | [Associate Sales Representative (Full Time)](https://joinippo.com/listing/associate-sales-representative-full-time-brazil-cisco-aecaac) | Sales | São Paulo, Rio de Janeiro |  | 31 Dec |
-| **Cisco** | [Associate Solutions Engineer (Full Time)](https://joinippo.com/listing/associate-solutions-engineer-full-time-brazil-cisco-7d6ac2) | Software & IT | São Paulo, Rio de Janeiro |  | 31 Dec |
-| **Lupus Consulting Zrt** | [Junior SAP ABAP Developer](https://joinippo.com/listing/junior-sap-abap-developer-lupus-consulting-zrt-2a0a4e) | Software & IT | Curitiba |  | 31 Dec |
-| **iFood** | [Especialista TA- Early Talent e Programas](https://joinippo.com/listing/especialista-ta-early-talent-e-programas-ifood-8cfcee) | HR & recruitment | São Paulo, Osasco |  | 31 Dec |
-| **BTG Pactual** | [Analista Junior \| Arquitetura Técnica e Plataforma](https://joinippo.com/listing/analista-junior-arquitetura-tecnica-e-plataforma-btg-pactual-6bc524) | Software & IT | São Paulo |  | 31 Dec |
-| **BTG Pactual** | [Analista de Reconciliação Financeira Jr](https://joinippo.com/listing/analista-de-reconciliacao-financeira-jr-btg-pactual-c08474) | Accounting & finance | São Paulo |  | 31 Dec |
-| **Elo** | [Analista Fiscal Junior \| Vaga Afirmativa PcD](https://joinippo.com/listing/analista-fiscal-junior-vaga-afirmativa-pcd-elo-a72158) | Accounting & finance | Barueri |  | 31 Dec |
-| **Elo** | [Analista de Marketing Jr \| Vaga Afirmativa PcD](https://joinippo.com/listing/analista-de-marketing-jr-vaga-afirmativa-pcd-elo-a8c8a5) | Marketing & PR | Barueri |  | 31 Dec |
-| **Cargill** | [Junior Associate - Ethics & Compliance Technology Analyst](https://joinippo.com/listing/junior-associate-ethics-and-compliance-technology-analyst-cargill-3a1218) | Law | Uberlandia |  | 30 Dec |
-| **Vertiv** | [Banco de Talentos Técnico Mecânico JR (HVAC)](https://joinippo.com/listing/banco-de-talentos-tecnico-mecanico-jr-hvac-vertiv-4c28b5) | HR & recruitment | São Paulo |  | 30 Dec |
-| **WPP Media** | [Pessoa Analista de BI Junior](https://joinippo.com/listing/pessoa-analista-de-bi-junior-wpp-media-341711) | Data & AI | São Paulo |  | 30 Dec |
-| **SONDA** | [Analista Fiscal Jr. (Extensiva PcD)](https://joinippo.com/listing/analista-fiscal-jr-extensiva-pcd-sonda-59cea9) | Accounting & finance | Across Brazil |  | 30 Dec |
-| **HR Path** | [Consultor(a) SuccessFactors Employee Central Trainee - Brasil](https://joinippo.com/listing/consultor-a-successfactors-employee-central-trainee-brasil-hr-path-e82161) | Consulting | São Paulo |  | 30 Dec |
-| **Danfoss** | [Junior Tax Analyst](https://joinippo.com/listing/junior-tax-analyst-danfoss-b6c685) | Accounting & finance | Caxias do Sul |  | 30 Dec |
-| **Nestlé** | [Consultoria de Boutique JR (Temporário) \| Nespresso \| Shopping Iguatemi Fortaleza](https://joinippo.com/listing/consultoria-de-boutique-jr-temporario-nespresso-shopping-igu-nestle-762f8b) | Consulting | Fortaleza |  | 30 Dec |
-| **Nestlé** | [Consultoria de Vendas JR \| Nespresso \| BH Shopping](https://joinippo.com/listing/consultoria-de-vendas-jr-nespresso-bh-shopping-nestle-e48b94) | Consulting | Belo Horizonte |  | 30 Dec |
-| **Reckitt** | [Sales Farma Jr KA - Associativismo (Salvador, BA ou Aracaju, SE) - Reckitt Comercial](https://joinippo.com/listing/sales-farma-jr-ka-associativismo-salvador-ba-ou-aracaju-se-r-reckitt-bc7467) | Sales | Salvador |  | 30 Dec |
-| **COFCO International** | [Analista de Logística Jr - Maringá (PR)](https://joinippo.com/listing/analista-de-logistica-jr-maringa-pr-cofco-international-6ea88a) | Marketing & PR | Maringá |  | 30 Dec |
-| **EF / Hult** | [Junior Commercial Analyst](https://joinippo.com/listing/junior-commercial-analyst-ef-hult-dfff4b) | Sales | São Paulo |  | 30 Dec |
-| **SCOR** | [Junior Accounting Analyst](https://joinippo.com/listing/junior-accounting-analyst-scor-bb9cae) | Accounting & finance | Rio de Janeiro |  | 30 Dec |
-| **Diebold Nixdorf** | [Analista de Materiais Jr](https://joinippo.com/listing/analista-de-materiais-jr-diebold-nixdorf-391bfd) | Operations & supply chain | Osasco |  | 30 Dec |
-| **St. Paul's School** | [Junior School Music Teacher (Key Stage 2) - Fixed Term](https://joinippo.com/listing/junior-school-music-teacher-key-stage-2-fixed-term-st-paul-s-school-f8e2d3) | Teaching & education | São Paulo |  | 30 Dec |
-| **Spiralyze** | [Junior Analytics Specialist](https://joinippo.com/listing/junior-analytics-specialist-spiralyze-8e090d) | Data & AI | Across Brazil |  | 30 Dec |
-| **SumUp** | [Junior Business Analyst, Payments Processing (Acquiring)](https://joinippo.com/listing/junior-business-analyst-payments-processing-acquiring-sumup-1ee9b7) | Operations & supply chain | São Paulo |  | 30 Dec |
-| **TransPerfect** | [Client Services Associate](https://joinippo.com/listing/client-services-associate-sao-paulo-transperfect-4dad57) | Sales | São Paulo |  | 30 Dec |
-| **TransPerfect** | [Client Services Associate (Medical Writing)](https://joinippo.com/listing/client-services-associate-medical-writing-sao-paulo-transperfect-4067e4) | Healthcare | São Paulo |  | 30 Dec |
-| **Cyncly** | [Junior Data Analyst (Digital Experience)](https://joinippo.com/listing/junior-data-analyst-digital-experience-cyncly-b00226) | Data & AI | Across Brazil |  | 30 Dec |
-
-## Jobs for 1 to 5 years of experience
-
-### Operations & supply chain
-
-Open now on ippo: [189 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/operations_supply_chain).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Binance** | [Wallet Operations Specialist (LATAM Remote)](https://joinippo.com/listing/wallet-operations-specialist-latam-remote-binance-df2e8c) | Across Brazil | 1 Jan |
-| **Megaport** | [Systems Integration Engineer (OSS/BSS)](https://joinippo.com/listing/systems-integration-engineer-oss-bss-megaport-8fba03) | São Paulo | 1 Jan |
-| **Hkr** | [Procurement Coordinator](https://joinippo.com/listing/procurement-coordinator-hkr-a726af) | Across Brazil | 1 Jan |
-| **XP** | [Business Analyst \| Segmento Trader](https://joinippo.com/listing/business-analyst-segmento-trader-xp-f20bb7) | São Paulo | 1 Jan |
-| **OKX** | [Business Development Operations Associate, OKX Brazil](https://joinippo.com/listing/business-development-operations-associate-okx-brazil-okx-4fbd3d) | São Paulo | 1 Jan |
-| **Netcracker** | [Receptionist - Administrative Assistant](https://joinippo.com/listing/receptionist-administrative-assistant-netcracker-60a6e6) | São Paulo, Campinas | 1 Jan |
-
 ### Software & IT
 
-Open now on ippo: [188 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/technology_software).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Jeeves (business banking)** | [IT Systems Administrator](https://joinippo.com/listing/it-systems-administrator-jeeves-business-banking-a48a96) | São Paulo |  | 1 Jan |
-| **Jeeves (business banking)** | [DevOps Engineer](https://joinippo.com/listing/devops-engineer-jeeves-business-banking-ea559d) | Across Brazil |  | 1 Jan |
-| **Megaport** | [Network Engineer](https://joinippo.com/listing/network-engineer-megaport-96206c) | São Paulo |  | 1 Jan |
-| **Wiz** | [Solutions Support Engineer, São Paulo (SP)](https://joinippo.com/listing/solutions-support-engineer-sao-paulo-sp-brazil-wiz-2438b7) | São Paulo | No visa sponsorship | 1 Jan |
-| **Orca Security** | [Sales Engineer](https://joinippo.com/listing/sales-engineer-brazil-orca-security-dbeae3) | Across Brazil |  | 1 Jan |
-| **Interview Engineering** | [Interview Engineer](https://joinippo.com/listing/interview-engineer-brazil-interview-engineering-d37838) | Across Brazil |  | 1 Jan |
-
-### Sales
-
-Open now on ippo: [153 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/sales_business_development).
+Open now on ippo: [25 entry-level jobs](https://joinippo.com/br/fields/technology_software/entry_level), [1 graduate program](https://joinippo.com/br/fields/technology_software/graduate_scheme).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Bluelight Consulting** | [Account Executive, Technology Consulting – Remote, Latin America](https://joinippo.com/listing/account-executive-technology-consulting-remote-latin-america-bluelight-consulting-ac723b) | Belo Horizonte, Porto Alegre +10 more | 1 Jan |
-| **ActiveCampaign** | [Account Executive - Trilingual](https://joinippo.com/listing/account-executive-trilingual-activecampaign-1feb08) | São Paulo | 1 Jan |
-| **Stone - Linkedin** | [Analista de Sales Operations PL](https://joinippo.com/listing/analista-de-sales-operations-pl-stone-linkedin-73c840) | Rio de Janeiro | 1 Jan |
-| **SpaceX** | [Sales Manager, LatAm (Global Starlink Enterprise Sales)](https://joinippo.com/listing/sales-manager-latam-global-starlink-enterprise-sales-spacex-a86319) | São Paulo | 1 Jan |
-| **Netskope** | [Territory Sales Manager (Mid-Market)](https://joinippo.com/listing/territory-sales-manager-mid-market-netskope-217144) | Across Brazil | 1 Jan |
-| **Netcracker** | [Sales Operations Analyst](https://joinippo.com/listing/sales-operations-analyst-netcracker-af1114) | São Paulo | 1 Jan |
-
-### Marketing & PR
-
-Open now on ippo: [97 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/marketing_advertising_pr).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Megaport** | [Field Marketing Manager](https://joinippo.com/listing/field-marketing-manager-megaport-8cc86e) | São Paulo | 1 Jan |
-| **OKX** | [Growth Manager - Influencers](https://joinippo.com/listing/growth-manager-influencers-brazil-okx-d44fa2) | São Paulo | 1 Jan |
-| **Pragmatike** | [Brand & Marketing Manager](https://joinippo.com/listing/brand-and-marketing-manager-pragmatike-8eee84) | Across Brazil | 1 Jan |
-| **Pragmatike** | [Social Media Specialist](https://joinippo.com/listing/social-media-specialist-pragmatike-dd3df4) | Across Brazil | 1 Jan |
-| **Optery** | [Lifecycle Marketing Manager](https://joinippo.com/listing/lifecycle-marketing-manager-optery-bd590c) | Across Brazil | 1 Jan |
-| **Optery** | [Performance Marketing Manager](https://joinippo.com/listing/performance-marketing-manager-optery-8ad4ad) | Across Brazil | 1 Jan |
+| **ília** | [JR Desenvolvimento Front-end (React)](https://joinippo.com/listing/jr-desenvolvimento-front-end-react-ilia-d335cf) | Across Brazil | 2 Jan |
+| **Sezzle** | [Junior Software Engineer with Accounting Experience](https://joinippo.com/listing/junior-software-engineer-with-accounting-experience-brazil-sezzle-fff09d) | Across Brazil | 2 Jan |
+| **Bask Health** | [Software Engineer, Early Career](https://joinippo.com/listing/software-engineer-early-career-bask-health-cbd67e) | Across Brazil | 2 Jan |
+| **Bask Health** | [Junior Backend Engineer](https://joinippo.com/listing/junior-backend-engineer-bask-health-96a60c) | Across Brazil | 2 Jan |
+| **360dialog** | [Junior Software Engineer \| Remote](https://joinippo.com/listing/junior-software-engineer-remote-360dialog-7c392c) | Across Brazil | 1 Jan |
+| **OrderMesh** | [Junior Software Development Engineer in Test (SDET)](https://joinippo.com/listing/junior-software-development-engineer-in-test-sdet-ordermesh-05634e) | Across Brazil | 1 Jan |
+| **Blue Stout** | [Shopify Plus Developer (Remote - US Time Zones) (NO US CANDIDATES)](https://joinippo.com/listing/shopify-plus-developer-remote-us-time-zones-no-us-candidates-blue-stout-8990cf) | Across Brazil | 1 Jan |
+| **EY** | [Junior AWS Cloud Engineer \| Cloud Migration](https://joinippo.com/listing/junior-aws-cloud-engineer-cloud-migration-ey-086fc8) | São Paulo | 31 Dec |
+| **Cisco** | [Associate Solutions Engineer (Full Time)](https://joinippo.com/listing/associate-solutions-engineer-full-time-brazil-cisco-7d6ac2) | São Paulo, Rio de Janeiro | 31 Dec |
+| **Lupus Consulting Zrt** | [Junior SAP ABAP Developer](https://joinippo.com/listing/junior-sap-abap-developer-lupus-consulting-zrt-2a0a4e) | Curitiba | 31 Dec |
+| **BTG Pactual** | [Analista Junior \| Arquitetura Técnica e Plataforma](https://joinippo.com/listing/analista-junior-arquitetura-tecnica-e-plataforma-btg-pactual-6bc524) | São Paulo | 31 Dec |
 
 ### Accounting & finance
 
-Open now on ippo: [93 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/accounting_finance).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Cloud Accountant Staffing** | [Tax Accountant](https://joinippo.com/listing/tax-accountant-cloud-accountant-staffing-074d8d) | Across Brazil | US$2.1k–US$4.3k/mo | 1 Jan |
-| **Cloud Accountant Staffing** | [Accountant](https://joinippo.com/listing/accountant-cloud-accountant-staffing-d2a96c) | Across Brazil | US$1.6k–US$3.5k/mo | 1 Jan |
-| **Jeeves (business banking)** | [Financial Operations Analyst](https://joinippo.com/listing/financial-operations-analyst-jeeves-business-banking-c23bcc) | São Paulo |  | 1 Jan |
-| **XP** | [Assistente Financeiro \| Banco de Talentos Exclusivo PCD](https://joinippo.com/listing/assistente-financeiro-banco-de-talentos-exclusivo-pcd-xp-c74161) | São Paulo |  | 1 Jan |
-| **XP** | [Analista de Suporte - Serviços Financeiros \| Vaga exclusiva para Pessoa com Deficiência](https://joinippo.com/listing/analista-de-suporte-servicos-financeiros-vaga-exclusiva-para-xp-2fd51a) | São Paulo |  | 1 Jan |
-| **Stone - Linkedin** | [Analista Sênior de Planejamento Financeiro \| Híbrido em SP](https://joinippo.com/listing/analista-senior-de-planejamento-financeiro-hibrido-em-sp-stone-linkedin-461640) | São Paulo |  | 1 Jan |
-
-### Data & AI
-
-Open now on ippo: [69 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/data_analytics_ai).
+Open now on ippo: [12 entry-level jobs](https://joinippo.com/br/fields/accounting_finance/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **LatamCent** | [AI Content Engineer](https://joinippo.com/listing/ai-content-engineer-latamcent-3d2f79) | Across Brazil | 1 Jan |
-| **ESSS** | [Analista de Dados \| Business Intelligence (IA)](https://joinippo.com/listing/analista-de-dados-business-intelligence-ia-esss-fef651) | Florianópolis | 1 Jan |
-| **Toradex** | [AI Business Analyst](https://joinippo.com/listing/ai-business-analyst-toradex-8e67bf) | Campinas | 1 Jan |
-| **Telnyx** | [Machine Learning Engineer, Fraud & Abuse Detection](https://joinippo.com/listing/machine-learning-engineer-fraud-and-abuse-detection-telnyx-3d61f6) | São Paulo | 1 Jan |
-| **R/GA Careers Page** | [Designer, AI Systems](https://joinippo.com/listing/designer-ai-systems-r-ga-careers-page-99510e) | São Paulo | 1 Jan |
-| **DoorDash Brazil** | [Data Engineer - Vaga para mulheres](https://joinippo.com/listing/data-engineer-vaga-para-mulheres-doordash-brazil-173c80) | São Paulo | 1 Jan |
+| **BW Energy** | [Junior Cost Controller](https://joinippo.com/listing/junior-cost-controller-bw-energy-b0539d) | Rio de Janeiro | 1 Jan |
+| **EY** | [Entry Level - Risk Consulting - Internal Audit - Exclusiva PCD](https://joinippo.com/listing/entry-level-risk-consulting-internal-audit-exclusiva-pcd-ey-216015) | Belo Horizonte | 31 Dec |
+| **EY** | [Programa de Entry Level EY Campinas Auditoria](https://joinippo.com/listing/programa-de-entry-level-ey-campinas-auditoria-ey-f4cf2e) | Campinas | 31 Dec |
+| **BTG Pactual** | [Analista de Reconciliação Financeira Jr](https://joinippo.com/listing/analista-de-reconciliacao-financeira-jr-btg-pactual-c08474) | São Paulo | 31 Dec |
+| **Elo** | [Analista Fiscal Junior \| Vaga Afirmativa PcD](https://joinippo.com/listing/analista-fiscal-junior-vaga-afirmativa-pcd-elo-a72158) | Barueri | 31 Dec |
+| **SONDA** | [Analista Fiscal Jr. (Extensiva PcD)](https://joinippo.com/listing/analista-fiscal-jr-extensiva-pcd-sonda-59cea9) | Across Brazil | 30 Dec |
+| **Danfoss** | [Junior Tax Analyst](https://joinippo.com/listing/junior-tax-analyst-danfoss-b6c685) | Caxias do Sul | 30 Dec |
+| **SCOR** | [Junior Accounting Analyst](https://joinippo.com/listing/junior-accounting-analyst-scor-bb9cae) | Rio de Janeiro | 30 Dec |
+| **Lalamove** | [Junior FP&A Analyst](https://joinippo.com/listing/junior-fp-and-a-analyst-lalamove-8376f8) | São Paulo | 30 Dec |
 
 ### Consulting
 
-Open now on ippo: [45 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/consulting_strategy).
+Open now on ippo: [10 entry-level jobs](https://joinippo.com/br/fields/consulting_strategy/entry_level).
 
-| Employer | Job | Where | Who can apply | Added |
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Mobiauto** | [Consultor(a) Comercial Jr - (Campinas/Piracicaba)](https://joinippo.com/listing/consultor-a-comercial-jr-campinas-piracicaba-mobiauto-9553ff) | Campinas | 2 Jan |
+| **Mobiauto** | [Consultor(a) Comercial Jr](https://joinippo.com/listing/consultor-a-comercial-jr-belo-horizonte-mobiauto-05eb04) | Belo Horizonte | 2 Jan |
+| **Platform Science** | [Jr Business Consultant](https://joinippo.com/listing/jr-business-consultant-platform-science-7f7705) | Londrina | 2 Jan |
+| **Rentokil Initial** | [Consultor Comercial Externo Jr.](https://joinippo.com/listing/consultor-comercial-externo-jr-rentokil-initial-ba7dde) | São Luís | 1 Jan |
+| **Banco PAN** | [Consultor(a) Comercial Jr \| Produtos Consignado](https://joinippo.com/listing/consultor-a-comercial-jr-produtos-consignado-banco-pan-c17007) | São Paulo | 1 Jan |
+| **EY** | [Consultor(a) Junior/Pleno de Riscos Operacionais](https://joinippo.com/listing/consultor-a-junior-pleno-de-riscos-operacionais-sao-paulo-ey-47e798) | São Paulo | 31 Dec |
+| **HR Path** | [Consultor(a) SuccessFactors Employee Central Trainee - Brasil](https://joinippo.com/listing/consultor-a-successfactors-employee-central-trainee-brasil-hr-path-e82161) | São Paulo | 30 Dec |
+| **Nestlé** | [Consultoria de Boutique JR (Temporário) \| Nespresso \| Shopping Iguatemi Fortaleza](https://joinippo.com/listing/consultoria-de-boutique-jr-temporario-nespresso-shopping-igu-nestle-762f8b) | Fortaleza | 30 Dec |
+| **Nestlé** | [Consultoria de Vendas JR \| Nespresso \| BH Shopping](https://joinippo.com/listing/consultoria-de-vendas-jr-nespresso-bh-shopping-nestle-e48b94) | Belo Horizonte | 30 Dec |
+
+### Data & AI
+
+Open now on ippo: [9 entry-level jobs](https://joinippo.com/br/fields/data_analytics_ai/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Wildlife Studios** | [Associate Data Engineer](https://joinippo.com/listing/associate-data-engineer-wildlife-studios-f48029) | São Paulo | 2 Jan |
+| **Bask Health** | [Junior Applied AI Engineer](https://joinippo.com/listing/junior-applied-ai-engineer-bask-health-032ba7) | Across Brazil | 2 Jan |
+| **BTG Pactual** | [Analista de Operações Jr \| Enterprise Data Management (EDM)](https://joinippo.com/listing/analista-de-operacoes-jr-enterprise-data-management-edm-btg-pactual-931833) | São Paulo | 31 Dec |
+| **WPP Media** | [Pessoa Analista de BI Junior](https://joinippo.com/listing/pessoa-analista-de-bi-junior-wpp-media-341711) | São Paulo | 30 Dec |
+| **Spiralyze** | [Junior Analytics Specialist](https://joinippo.com/listing/junior-analytics-specialist-spiralyze-8e090d) | Across Brazil | 30 Dec |
+| **Cyncly** | [Junior Data Analyst (Digital Experience)](https://joinippo.com/listing/junior-data-analyst-digital-experience-cyncly-b00226) | Across Brazil | 30 Dec |
+| **Percona** | [MySQL Database Support Engineer (AMERICAS - Remote)](https://joinippo.com/listing/mysql-database-support-engineer-americas-remote-percona-a1bc85) | São Paulo | 30 Dec |
+| **Percona** | [PostgreSQL Database Support Engineer - AMERICAS (Remote)](https://joinippo.com/listing/postgresql-database-support-engineer-americas-remote-percona-9310cc) | São Paulo | 30 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [7 entry-level jobs](https://joinippo.com/br/fields/operations_supply_chain/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **BW Energy** | [Junior Personnel Logistics Analyst](https://joinippo.com/listing/junior-personnel-logistics-analyst-bw-energy-80e0c9) | Rio de Janeiro | 1 Jan |
+| **BTG Pactual** | [Analista de Operações Jr \| WM/Digital](https://joinippo.com/listing/analista-de-operacoes-jr-wm-digital-btg-pactual-31715e) | Rio de Janeiro | 31 Dec |
+| **BTG Pactual** | [Analista de Operações Jr \| Títulos Privados](https://joinippo.com/listing/analista-de-operacoes-jr-titulos-privados-btg-pactual-f143c9) | São Paulo | 31 Dec |
+| **Diebold Nixdorf** | [Analista de Materiais Jr](https://joinippo.com/listing/analista-de-materiais-jr-diebold-nixdorf-391bfd) | Osasco | 30 Dec |
+| **SumUp** | [Junior Business Analyst, Payments Processing (Acquiring)](https://joinippo.com/listing/junior-business-analyst-payments-processing-acquiring-sumup-1ee9b7) | São Paulo | 30 Dec |
+| **TransPerfect** | [Project Coordinator - SP](https://joinippo.com/listing/project-coordinator-sp-transperfect-4a88ce) | São Paulo | 30 Dec |
+
+### Sales
+
+Open now on ippo: [6 entry-level jobs](https://joinippo.com/br/fields/sales_business_development/entry_level), [1 graduate program](https://joinippo.com/br/fields/sales_business_development/graduate_scheme).
+
+| Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Getnet** | [Strategy & Transformation Analyst](https://joinippo.com/listing/strategy-and-transformation-analyst-getnet-4ece6c) | São Paulo |  | 1 Jan |
-| **Massive Rocket** | [CRM Consultant](https://joinippo.com/listing/crm-consultant-massive-rocket-efed84) | Across Brazil | No visa sponsorship | 1 Jan |
-| **Decagon** | [Agent Strategy Manager - Spanish Speaking](https://joinippo.com/listing/agent-strategy-manager-spanish-speaking-decagon-8b0f9d) | São Paulo |  | 1 Jan |
-| **JPMorgan Chase** | [Business Analysis – Payments Ops Transformation Analyst](https://joinippo.com/listing/business-analysis-payments-ops-transformation-analyst-jpmorgan-chase-800159) | São Paulo |  | 31 Dec |
-| **Amazon** | [Transportation Specialist I - DIFAL, ATS Strategy and OPS Excellence](https://joinippo.com/listing/transportation-specialist-i-difal-ats-strategy-and-ops-excel-amazon-a1a742) | São Paulo |  | 31 Dec |
-| **Quartile** | [DSP Strategist](https://joinippo.com/listing/dsp-strategist-quartile-1d7022) | Across Brazil |  | 31 Dec |
+| **Skydropx** | [Vendedor Junior I](https://joinippo.com/listing/vendedor-junior-i-skydropx-528b44) | Curitiba | R$2k/mo | 2 Jan |
+| **Opperate** | [Sales Development Representative (SDR) - Fresh Graduates](https://joinippo.com/listing/sales-development-representative-sdr-fresh-graduates-opperate-2fc796) | Across Brazil |  | 1 Jan |
+| **Opperate** | [Sales Development Representative (SDR) - Entry Level](https://joinippo.com/listing/sales-development-representative-sdr-entry-level-opperate-45d91f) | Across Brazil |  | 1 Jan |
+| **Cisco** | [Associate Sales Representative (Full Time)](https://joinippo.com/listing/associate-sales-representative-full-time-brazil-cisco-aecaac) | São Paulo, Rio de Janeiro |  | 31 Dec |
+| **Reckitt** | [Sales Farma Jr KA - Associativismo (Salvador, BA ou Aracaju, SE) - Reckitt Comercial](https://joinippo.com/listing/sales-farma-jr-ka-associativismo-salvador-ba-ou-aracaju-se-r-reckitt-bc7467) | Salvador |  | 30 Dec |
+| **EF / Hult** | [Junior Commercial Analyst](https://joinippo.com/listing/junior-commercial-analyst-ef-hult-dfff4b) | São Paulo |  | 30 Dec |
+| **TransPerfect** | [Client Services Associate](https://joinippo.com/listing/client-services-associate-sao-paulo-transperfect-4dad57) | São Paulo |  | 30 Dec |
 
-### Engineering
+### Marketing & PR
 
-Open now on ippo: [31 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/engineering).
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/br/fields/marketing_advertising_pr/entry_level).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Sierra Studio** | [Mechanical Engineer](https://joinippo.com/listing/mechanical-engineer-sierra-studio-03c965) | São Paulo | 1 Jan |
-| **Emerson** | [Técnico(a) de Serviços](https://joinippo.com/listing/tecnico-a-de-servicos-emerson-d381ec) | São Paulo | 31 Dec |
-| **Diebold Nixdorf** | [Repair Technician](https://joinippo.com/listing/repair-technician-diebold-nixdorf-6f0dd6) | São Paulo | 31 Dec |
-| **American Bureau of Shipping** | [Engineer I/Naval Architect](https://joinippo.com/listing/engineer-i-naval-architect-american-bureau-of-shipping-1042b1) | Rio de Janeiro | 31 Dec |
-| **Weatherford** | [Técnico de Reparo e Manutenção 3 - Intervention Services](https://joinippo.com/listing/tecnico-de-reparo-e-manutencao-3-intervention-services-weatherford-66c460) | Simões Filho | 31 Dec |
-| **Vertiv** | [Técnico Mecânico Jr (HVAC) - Curitiba](https://joinippo.com/listing/tecnico-mecanico-jr-hvac-curitiba-vertiv-83a74c) | São Paulo | 31 Dec |
-
-### Creative arts & design
-
-Open now on ippo: [28 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/creative_arts_design).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Getnet** | [Web Designer Analyst](https://joinippo.com/listing/web-designer-analyst-getnet-2ef322) | São Paulo | 1 Jan |
-| **Pragmatike** | [UI/UX Designer](https://joinippo.com/listing/ui-ux-designer-pragmatike-1afbc0) | Across Brazil | 1 Jan |
-| **Jellyfish** | [Creative Strategyist & Optimisation Supervisor](https://joinippo.com/listing/creative-strategyist-and-optimisation-supervisor-jellyfish-7915c5) | São Paulo | 1 Jan |
-| **Youtooz** | [Character Modeler (1-year contract)](https://joinippo.com/listing/character-modeler-1-year-contract-youtooz-747bee) | Rio de Janeiro, São Paulo | 31 Dec |
-| **selfpublishing.com** | [Multimedia Graphic Designer (International)](https://joinippo.com/listing/multimedia-graphic-designer-international-selfpublishing-com-5c9ea8) | Across Brazil | 31 Dec |
-| **Aimtal** | [Brand Graphic Designer (Contractor)](https://joinippo.com/listing/brand-graphic-designer-contractor-aimtal-f36168) | Across Brazil | 31 Dec |
-
-### Law
-
-Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/law).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Coins.ph** | [Compliance Analyst](https://joinippo.com/listing/compliance-analyst-coins-ph-11f439) | Vila Velha | 1 Jan |
-| **JPMorgan Chase** | [Legal Specialist / Assistant – Legal](https://joinippo.com/listing/legal-specialist-assistant-legal-jpmorgan-chase-56e7c2) | São Paulo | 31 Dec |
-| **GM Financial** | [Analista Sênior de Risco de Crédito](https://joinippo.com/listing/analista-senior-de-risco-de-credito-gm-financial-io-f9c76f) | São Paulo | 31 Dec |
-| **VTEX** | [Commercial Contracts Specialist - Legal Ops](https://joinippo.com/listing/commercial-contracts-specialist-legal-ops-vtex-75207d) | Rio de Janeiro, São Paulo | 31 Dec |
-| **BTG Pactual** | [Analista de Compliance \| Monitoramento Transacional (PLD/FT)](https://joinippo.com/listing/analista-de-compliance-monitoramento-transacional-pld-ft-btg-pactual-9a78cd) | São Paulo | 31 Dec |
-| **BTG Pactual** | [Analista de Compliance \| Asset Services](https://joinippo.com/listing/analista-de-compliance-asset-services-btg-pactual-69d62e) | São Paulo | 31 Dec |
-
-### Banking & investment
-
-Open now on ippo: [26 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/banking_investment).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **JPMorgan Chase** | [CIB Risk Analyst](https://joinippo.com/listing/cib-risk-analyst-jpmorgan-chase-8764a6) | São Paulo | 31 Dec |
-| **Goldman Sachs** | [GBM - Public Dept -Sao Paulo - Associate - Quantitative Engineering](https://joinippo.com/listing/gbm-public-dept-sao-paulo-associate-quantitative-engineering-goldman-sachs-9521cf) | São Paulo | 31 Dec |
-| **Citi** | [Relationship Support Associate (RSA)](https://joinippo.com/listing/relationship-support-associate-rsa-citi-fce456) | São Paulo | 31 Dec |
-| **GM Financial** | [Analista de Crédito Júnior (Temporário)](https://joinippo.com/listing/analista-de-credito-junior-temporario-gm-financial-io-e7db77) | São Paulo | 31 Dec |
-| **GM Financial** | [Product Owner - CX](https://joinippo.com/listing/product-owner-cx-gm-financial-io-645a3b) | São Paulo | 31 Dec |
-| **Braskem** | [US Credit and Collection Analyst (Analista PL)](https://joinippo.com/listing/us-credit-and-collection-analyst-analista-pl-braskem-4735a7) | São Paulo | 31 Dec |
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Paired** | [Jr. Media Buyer (Meta/DTC) for a US E-commerce brand (Remote)](https://joinippo.com/listing/jr-media-buyer-meta-dtc-for-a-us-e-commerce-brand-remote-paired-eca606) | Across Brazil | US$2.5k–US$4k/mo | 1 Jan |
+| **Elo** | [Analista de Marketing Jr \| Vaga Afirmativa PcD](https://joinippo.com/listing/analista-de-marketing-jr-vaga-afirmativa-pcd-elo-a8c8a5) | Barueri |  | 31 Dec |
+| **COFCO International** | [Analista de Logística Jr - Maringá (PR)](https://joinippo.com/listing/analista-de-logistica-jr-maringa-pr-cofco-international-6ea88a) | Maringá |  | 30 Dec |
+| **David Kennedy Recruitment** | [Junior Performance Marketer - Mainstream & RTB](https://joinippo.com/listing/junior-performance-marketer-mainstream-and-rtb-david-kennedy-recruitment-78f15a) | Vitória |  | 30 Dec |
 
 ### HR & recruitment
 
-Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/hr_recruitment).
+Open now on ippo: [4 entry-level jobs](https://joinippo.com/br/fields/hr_recruitment/entry_level).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Jeeves (business banking)** | [Contract Recruiter, GTM (3–6 month engagement · Immediate start)](https://joinippo.com/listing/contract-recruiter-gtm-3-6-month-engagement-immediate-start-jeeves-business-banking-871aeb) | São Paulo | 1 Jan |
-| **XP** | [Banco de Talentos - Assistente de Atendimento Customer Experience \| Vaga exclusiva para Pessoa com Deficiência](https://joinippo.com/listing/banco-de-talentos-assistente-de-atendimento-customer-experie-xp-0811ea) | São Paulo | 1 Jan |
-| **XP** | [Banco de Talentos \| Assistente de Atendimento Customer Experience](https://joinippo.com/listing/banco-de-talentos-assistente-de-atendimento-customer-experie-xp-21b272) | São Paulo | 1 Jan |
-| **Getnet** | [Culture & Engagement HR Associate](https://joinippo.com/listing/culture-and-engagement-hr-associate-getnet-f48f9a) | Porto Alegre, São Paulo | 1 Jan |
-| **Amazon** | [HR Associate Partner (HR Analyst), ATS PXT Org](https://joinippo.com/listing/hr-associate-partner-hr-analyst-ats-pxt-org-amazon-225109) | São Paulo | 31 Dec |
-| **Diebold Nixdorf** | [Benefits Specialist](https://joinippo.com/listing/benefits-specialist-diebold-nixdorf-557caf) | São Paulo | 31 Dec |
-
-### Media & journalism
-
-Open now on ippo: [18 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/media_journalism_publishing).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Aimtal** | [Video Editor (Contractor)](https://joinippo.com/listing/video-editor-contractor-aimtal-da75a5) | Across Brazil | 31 Dec |
-| **Clipbook** | [Media Intelligence Associate – US/LATAM](https://joinippo.com/listing/media-intelligence-associate-us-latam-clipbook-e9fb6a) | Across Brazil | 31 Dec |
-| **Talent Sam** | [Digital Media Analyst](https://joinippo.com/listing/digital-media-analyst-talent-sam-e4d84d) | Rio de Janeiro | 30 Dec |
-| **Brafton** | [Remote Paid Media Specialist](https://joinippo.com/listing/remote-paid-media-specialist-brazil-brafton-debfe2) | São Paulo | 30 Dec |
-| **WPP Media** | [Pessoa Analista de Produção de Conteúdo Sênior - Influência/Inglês](https://joinippo.com/listing/pessoa-analista-de-producao-de-conteudo-senior-influencia-in-wpp-media-cc617d) | São Paulo | 30 Dec |
-| **WPP Media** | [Analista de Curadoria e Planejamento de Influência Sênior - Inglês](https://joinippo.com/listing/analista-de-curadoria-e-planejamento-de-influencia-senior-in-wpp-media-e6d495) | São Paulo | 30 Dec |
-
-### Retail, FMCG & hospitality
-
-Open now on ippo: [15 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/retail_fmcg_hospitality).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Binance** | [Community and Events Specialist](https://joinippo.com/listing/community-and-events-specialist-binance-2bcca7) | Across Brazil | 1 Jan |
-| **Amazon** | [LATAM OAC Program Manager, BR Stores - VAP](https://joinippo.com/listing/latam-oac-program-manager-br-stores-vap-amazon-6588f3) | São Paulo | 31 Dec |
-| **Belmond** | [Cozinheiro(a) - Sabor do Copa](https://joinippo.com/listing/cozinheiro-a-sabor-do-copa-belmond-7e73f4) | Rio de Janeiro | 31 Dec |
-| **Hilton** | [Event Services - Coordinator](https://joinippo.com/listing/event-services-coordinator-hilton-d7860b) | Embu das Artes | 31 Dec |
-| **Belmond** | [Cozinheiro(a) - Cozinha Asiática MEE](https://joinippo.com/listing/cozinheiro-a-cozinha-asiatica-mee-belmond-ef4ce1) | Rio de Janeiro | 30 Dec |
-| **Soho House & Co** | [Events Coordinator - Soho House Sao Paulo](https://joinippo.com/listing/events-coordinator-soho-house-sao-paulo-soho-house-and-co-319042) | São Paulo | 30 Dec |
-
-### Science & research
-
-Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/science_research).
-
-| Employer | Job | Where | Who can apply | Added |
+| Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
-| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-c9b2bc) | São Paulo |  | 1 Jan |
-| **Sensient** | [Application Scientist I](https://joinippo.com/listing/application-scientist-i-sensient-835651) | São Paulo, Jundiaí | No visa sponsorship | 31 Dec |
-| **Avient** | [Analista de Controle de Qualidade](https://joinippo.com/listing/analista-de-controle-de-qualidade-avient-bf3724) | Itupeva |  | 31 Dec |
-| **Sherwin-Williams** | [Técnico de Laboratório Jr.](https://joinippo.com/listing/tecnico-de-laboratorio-jr-sherwin-williams-7f0bc1) | Across Brazil |  | 31 Dec |
-| **Clariant** | [R&D Applications Analyst Home Care (Analista de Aplicacao II)](https://joinippo.com/listing/r-and-d-applications-analyst-home-care-analista-de-aplicacao-clariant-fb504c) | Suzano |  | 30 Dec |
-| **Major League Hacking** | [Developer Research Coordinator (Contract)](https://joinippo.com/listing/developer-research-coordinator-contract-major-league-hacking-cd6f77) | São Paulo |  | 30 Dec |
+| **International Organization for Migration** | [Junior Human Resources Assistant](https://joinippo.com/listing/junior-human-resources-assistant-brasilia-international-organization-for-migration-760ae3) | Brasília | 10 Jan | 2 Jan |
+| **iFood** | [Especialista TA- Early Talent e Programas](https://joinippo.com/listing/especialista-ta-early-talent-e-programas-ifood-8cfcee) | São Paulo |  | 31 Dec |
+| **Vertiv** | [Banco de Talentos Técnico Mecânico JR (HVAC)](https://joinippo.com/listing/banco-de-talentos-tecnico-mecanico-jr-hvac-vertiv-4c28b5) | São Paulo |  | 30 Dec |
+| **Braskem** | [Banco de talentos - Técnico de Planejamento de Paradas Junior](https://joinippo.com/listing/banco-de-talentos-tecnico-de-planejamento-de-paradas-junior-braskem-8b7861) | Santo Andre |  | 30 Dec |
+
+### Creative arts & design
+
+Open now on ippo: [3 entry-level jobs](https://joinippo.com/br/fields/creative_arts_design/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Bask Health** | [Junior Design Engineer](https://joinippo.com/listing/junior-design-engineer-bask-health-3445f8) | Across Brazil | 2 Jan |
+| **SIHAMCO** | [GenAi Graphic Design Junior](https://joinippo.com/listing/genai-graphic-design-junior-sihamco-e755c8) | São Paulo | 1 Jan |
 
 ### Cyber security
 
-Open now on ippo: [13 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/cyber_security).
+Open now on ippo: [2 entry-level jobs](https://joinippo.com/br/fields/cyber_security/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Pragmatike** | [Security Operation Analyst (Cyber Defense Operation)](https://joinippo.com/listing/security-operation-analyst-cyber-defense-operation-pragmatike-216783) | Across Brazil | 1 Jan |
-| **Legrand Group** | [Security Engineer II](https://joinippo.com/listing/security-engineer-ii-legrand-group-f20778) | Blumenau | 31 Dec |
-| **Kroll** | [Manager, Incident Response](https://joinippo.com/listing/manager-incident-response-kroll-882354) | Across Brazil | 31 Dec |
-| **Manychat** | [Security Operations Analyst](https://joinippo.com/listing/security-operations-analyst-manychat-b57427) | São Paulo | 31 Dec |
-| **ARQ** | [Application Security Engineer](https://joinippo.com/listing/application-security-engineer-arq-efa9b3) | São Paulo | 31 Dec |
-| **ARQ** | [Security Engineer \| Generalist](https://joinippo.com/listing/security-engineer-generalist-arq-c782ab) | São Paulo | 31 Dec |
+| **Capgemini** | [FBS Information Security Analyst Jr (Remote)](https://joinippo.com/listing/fbs-information-security-analyst-jr-remote-capgemini-3f8c4b) | Across Brazil | 1 Jan |
+| **Control Risks** | [GSOC Watch Desk Analyst](https://joinippo.com/listing/gsoc-watch-desk-analyst-control-risks-9bb5a2) | São Paulo | 1 Jan |
 
-### Pharma & biotech
+### Teaching & education
 
-Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/pharma_biotech).
-
-| Employer | Job | Where | Who can apply | Added |
-|---|---|---|---|---|
-| **Fortrea** | [CRA II](https://joinippo.com/listing/cra-ii-fortrea-982d7e) | São Paulo |  | 30 Dec |
-| **TransPerfect** | [CAPA Specialist - Life Sciences](https://joinippo.com/listing/capa-specialist-life-sciences-sao-paulo-transperfect-1a568a) | São Paulo |  | 30 Dec |
-| **Welo Global** | [English &lt;&gt; Mandarin Chinese Consecutive Interpreter – Pharma (Onsite, Brazil)](https://joinippo.com/listing/english-mandarin-chinese-consecutive-interpreter-pharma-onsi-welo-global-52044f) | Across Brazil |  | 30 Dec |
-| **Precision Medicine Group** | [Project Support Specialist II (LATAM)](https://joinippo.com/listing/project-support-specialist-ii-latam-precision-medicine-group-a95a7f) | Rio de Janeiro | No visa sponsorship | 30 Dec |
-| **Fortrea** | [Clinical Trial Manager](https://joinippo.com/listing/clinical-trial-manager-fortrea-b9d582) | São Paulo |  | 30 Dec |
-
-### Construction & property
-
-Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/construction_property).
+Open now on ippo: [1 entry-level job](https://joinippo.com/br/fields/education_teaching/entry_level).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **SpaceX** | [Technical Sales Architect, LatAm](https://joinippo.com/listing/technical-sales-architect-latam-spacex-9b2bbd) | São Paulo | 1 Jan |
-| **Diebold Nixdorf** | [Advanced Real Estate Specialist-Sao Paulo](https://joinippo.com/listing/advanced-real-estate-specialist-sao-paulo-brazil-diebold-nixdorf-3f9e74) | São Paulo | 31 Dec |
-| **BTG Pactual** | [Analista Jurídico \| Real Estate](https://joinippo.com/listing/analista-juridico-real-estate-btg-pactual-989935) | São Paulo | 31 Dec |
-| **Soben part of Accenture** | [Construction Procurement & Contracts Specialist Data Center](https://joinippo.com/listing/construction-procurement-and-contracts-specialist-data-cente-soben-part-of-accenture-3c7e1f) | Campinas | 30 Dec |
-| **Soben part of Accenture** | [Construction Project Safety Advisor - Data Center](https://joinippo.com/listing/construction-project-safety-advisor-data-center-soben-part-of-accenture-cf3469) | Campinas | 30 Dec |
-| **CI&T** | [\[Job 32948\] Analista Administrativo de Facilities Júnior](https://joinippo.com/listing/job-32948-analista-administrativo-de-facilities-junior-ci-and-t-10d3e1) | Belo Horizonte | 30 Dec |
+| **St. Paul's School** | [Junior School Music Teacher (Key Stage 2) - Fixed Term](https://joinippo.com/listing/junior-school-music-teacher-key-stage-2-fixed-term-st-paul-s-school-f8e2d3) | São Paulo | 30 Dec |
+
+### Law
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/br/fields/law/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Cargill** | [Junior Associate - Ethics & Compliance Technology Analyst](https://joinippo.com/listing/junior-associate-ethics-and-compliance-technology-analyst-cargill-3a1218) | Uberlandia | 30 Dec |
+
+### Healthcare
+
+Open now on ippo: [1 entry-level job](https://joinippo.com/br/fields/healthcare_nursing/entry_level).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **TransPerfect** | [Client Services Associate (Medical Writing)](https://joinippo.com/listing/client-services-associate-medical-writing-sao-paulo-transperfect-4067e4) | São Paulo | 30 Dec |
 
 ### Energy & environment
 
-Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/energy_environment).
+Open now on ippo: [1 entry-level job](https://joinippo.com/br/fields/energy_environment/entry_level).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **InfluenceMap** | [Analyst, Climate Change Think Tank, Brazil-Based](https://joinippo.com/listing/analyst-climate-change-think-tank-brazil-based-influencemap-3f14d0) | São Paulo | R$75k/yr | 1 Jan |
+
+## Jobs for 1 to 5 years of experience
+
+### Software & IT
+
+Open now on ippo: [290 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/technology_software).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Insider One** | [Career Revolution: Hi-Tech](https://joinippo.com/listing/career-revolution-hi-tech-brazil-insider-one-13ff25) | São Paulo |  | 2 Jan |
+| **Flash App** | [Analista de transformação digital pleno](https://joinippo.com/listing/analista-de-transformacao-digital-pleno-flash-app-1d86f3) | São Paulo |  | 2 Jan |
+| **Indeed** | [Salesforce Administrator (CST \| PST \| EST Timezone)](https://joinippo.com/listing/salesforce-administrator-cst-pst-est-timezone-indeed-bfb8fb) | Brasília |  | 2 Jan |
+| **Mobiauto** | [Analista de QA Sênior (Quality Assurance)](https://joinippo.com/listing/analista-de-qa-senior-quality-assurance-mobiauto-92ba44) | São Paulo |  | 2 Jan |
+| **Clutch (credit unions)** | [Internal IT Manager](https://joinippo.com/listing/internal-it-manager-clutch-credit-unions-15e94a) | Across Brazil | No visa sponsorship | 2 Jan |
+| **Truelogic** | [Implementation Engineer - Technology Industry](https://joinippo.com/listing/implementation-engineer-technology-industry-truelogic-52609b) | São Paulo |  | 2 Jan |
+
+### Operations & supply chain
+
+Open now on ippo: [246 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/operations_supply_chain).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Insider One** | [Customer Onboarding Manager - (Implementation Project Manager)](https://joinippo.com/listing/customer-onboarding-manager-implementation-project-manager-b-insider-one-dba3db) | São Paulo | 2 Jan |
+| **Despegar** | [Supply Operations Assistant](https://joinippo.com/listing/supply-operations-assistant-despegar-50f2c0) | Alphaville | 2 Jan |
+| **Despegar** | [Air Operations Assistant- Sourcing Air](https://joinippo.com/listing/air-operations-assistant-sourcing-air-despegar-496a33) | Alphaville | 2 Jan |
+| **Alimentiv** | [Project Manager](https://joinippo.com/listing/project-manager-alimentiv-41502d) | São Paulo, Buenos Aires +1 more | 2 Jan |
+| **Wildlife Studios** | [New Games Business Analyst](https://joinippo.com/listing/new-games-business-analyst-wildlife-studios-a8f3b3) | São Paulo | 2 Jan |
+| **Wildlife Studios** | [Ad Monetization Analyst](https://joinippo.com/listing/ad-monetization-analyst-wildlife-studios-29e0aa) | São Paulo | 2 Jan |
+
+### Sales
+
+Open now on ippo: [233 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/sales_business_development).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Insider One** | [Product Sales Expert - Chatbot](https://joinippo.com/listing/product-sales-expert-chatbot-insider-one-7b7c36) | São Paulo |  | 2 Jan |
+| **Insider One** | [Customer Success Manager - Brasil](https://joinippo.com/listing/customer-success-manager-brasil-insider-one-7d1683) | São Paulo |  | 2 Jan |
+| **Flash App** | [Analista de pré-vendas BDR júnior - vaga afirmativa para pessoas com deficiência](https://joinippo.com/listing/analista-de-pre-vendas-bdr-junior-vaga-afirmativa-para-pesso-flash-app-dd6975) | Across Brazil |  | 2 Jan |
+| **Despegar** | [Analista de Planejamento Comercial Júnior](https://joinippo.com/listing/analista-de-planejamento-comercial-junior-despegar-7c9682) | Alphaville |  | 2 Jan |
+| **Caliza** | [Customer Success Manager, Brazil & Southern Cone](https://joinippo.com/listing/customer-success-manager-brazil-and-southern-cone-caliza-b8840c) | Across Brazil | No visa sponsorship | 2 Jan |
+| **Riskified** | [Presales Solutions Architect](https://joinippo.com/listing/presales-solutions-architect-riskified-bf5c9f) | São Paulo |  | 2 Jan |
+
+### Marketing & PR
+
+Open now on ippo: [169 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/marketing_advertising_pr).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Platform Science** | [Analista de Marketing](https://joinippo.com/listing/analista-de-marketing-platform-science-f034f5) | Londrina | 2 Jan |
+| **Manifest OS** | [Growth Associate](https://joinippo.com/listing/growth-associate-manifest-os-953928) | Across Brazil | 2 Jan |
+| **inBeat Agency** | [Influencer Marketing Manager](https://joinippo.com/listing/influencer-marketing-manager-inbeat-agency-5ac14b) | Rio de Janeiro | 2 Jan |
+| **Darkroom** | [Designer, Social & Brand](https://joinippo.com/listing/designer-social-and-brand-darkroom-3797b9) | Across Brazil | 2 Jan |
+| **Darkroom** | [Editor, Marketing](https://joinippo.com/listing/editor-marketing-darkroom-069281) | Curitiba, Florianópolis +2 more | 2 Jan |
+| **Workana** | [Assistente Comercial e Administrativo - PR](https://joinippo.com/listing/assistente-comercial-e-administrativo-curitiba-pr-workana-47b12b) | Curitiba | 1 Jan |
+
+### Data & AI
+
+Open now on ippo: [132 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/data_analytics_ai).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Sezzle** | [Data Engineer II, Credit Reporting](https://joinippo.com/listing/data-engineer-ii-credit-reporting-sezzle-b1ccc4) | Across Brazil | 2 Jan |
+| **Riskified** | [Fraud Data Analyst](https://joinippo.com/listing/fraud-data-analyst-riskified-a15736) | São Paulo | 2 Jan |
+| **Darkroom** | [Data Analyst](https://joinippo.com/listing/data-analyst-darkroom-4226ee) | Across Brazil | 2 Jan |
+| **Skydropx** | [Analista de Dados e Business Intelligence](https://joinippo.com/listing/analista-de-dados-e-business-intelligence-skydropx-bcabf1) | Curitiba | 2 Jan |
+| **Skydropx** | [Conversational Designer & AI Coordinator](https://joinippo.com/listing/conversational-designer-and-ai-coordinator-skydropx-517fff) | Across Brazil | 2 Jan |
+| **Workana** | [Marketing Data & Digital Insights Specialist](https://joinippo.com/listing/marketing-data-and-digital-insights-specialist-workana-375924) | Across Brazil | 1 Jan |
+
+### Accounting & finance
+
+Open now on ippo: [114 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/accounting_finance).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Insider One** | [Payroll Specialist](https://joinippo.com/listing/payroll-specialist-insider-one-47818e) | São Paulo | 2 Jan |
+| **Banco BV** | [Analista de FP&A/Finanças (IA & Analytics)](https://joinippo.com/listing/analista-de-fp-and-a-financas-ia-and-analytics-banco-bv-22ce91) | São Paulo | 2 Jan |
+| **Sterlington, PLLC** | [Accounts Receivable Specialist](https://joinippo.com/listing/accounts-receivable-specialist-sterlington-pllc-25839e) | São Paulo | 2 Jan |
+| **Darkroom** | [Team Travel Associate](https://joinippo.com/listing/team-travel-associate-darkroom-44d888) | Across Brazil | 2 Jan |
+| **World Business Lenders** | [Payroll Analyst](https://joinippo.com/listing/payroll-analyst-world-business-lenders-856986) | Brasília | 1 Jan |
+| **Pavago** | [Payroll Accountant](https://joinippo.com/listing/payroll-accountant-pavago-9b95ea) | Across Brazil | 1 Jan |
+
+### Creative arts & design
+
+Open now on ippo: [55 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/creative_arts_design).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Despegar** | [UX/UI Designer](https://joinippo.com/listing/ux-ui-designer-despegar-2ac50c) | Alphaville | 2 Jan |
+| **Despegar** | [Product Designer](https://joinippo.com/listing/product-designer-despegar-d60ed7) | Alphaville | 2 Jan |
+| **Voldex** | [UGC Artist - NFL Universe Football](https://joinippo.com/listing/ugc-artist-nfl-universe-football-voldex-b5f4a3) | Across Brazil | 2 Jan |
+| **AIOS** | [Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)](https://joinippo.com/listing/web-designer-at-aios-remote-100k-200k-yr-including-equity-aios-12ab27) | Across Brazil | 2 Jan |
+| **Workana** | [Designer Gráfico com Edição Básica de Vídeos \| Remoto \| Part-time](https://joinippo.com/listing/designer-grafico-com-edicao-basica-de-videos-remoto-part-tim-workana-c14fd6) | São Paulo | 1 Jan |
+| **UN/COMMON** | [Email Designer, eCommerce Lifecycle Marketing](https://joinippo.com/listing/email-designer-ecommerce-lifecycle-marketing-un-common-25e8db) | Across Brazil | 1 Jan |
+
+### Consulting
+
+Open now on ippo: [54 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/consulting_strategy).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Vensure Employer Solutions** | [IMMEDIATE HIRE-Ivalua Consultant](https://joinippo.com/listing/immediate-hire-ivalua-consultant-vensure-employer-solutions-1bb6d5) | Across Brazil |  | 2 Jan |
+| **Lean Layer** | [Consultant, Special Projects](https://joinippo.com/listing/consultant-special-projects-lean-layer-b36a6e) | Across Brazil | No visa sponsorship | 2 Jan |
+| **SupportYourApp** | [(Fluent English) L2 Technical Support Consultant (LATAM, Global)](https://joinippo.com/listing/fluent-english-l2-technical-support-consultant-latam-global-supportyourapp-1a60d4) | Brasília |  | 1 Jan |
+| **SupportYourApp** | [(English C1) Customer Support Consultant (remote)](https://joinippo.com/listing/english-c1-customer-support-consultant-remote-supportyourapp-32aa4a) | São Paulo |  | 1 Jan |
+| **RHONDOS** | [PowerConnect Consultant](https://joinippo.com/listing/powerconnect-consultant-rhondos-819196) | Across Brazil |  | 1 Jan |
+| **Rentokil Initial** | [Consultor Comercial Externo](https://joinippo.com/listing/consultor-comercial-externo-rentokil-initial-44b9c0) | Ilhéus |  | 1 Jan |
+
+### HR & recruitment
+
+Open now on ippo: [46 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/hr_recruitment).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Grupo QuintoAndar** | [Analista de Experiência do Candidato - Júnior Afirmativa para PCD](https://joinippo.com/listing/analista-de-experiencia-do-candidato-junior-afirmativa-para-grupo-quintoandar-29b09a) | São Paulo |  | 2 Jan |
+| **Pavago** | [Recruiter Contractor](https://joinippo.com/listing/recruiter-contractor-pavago-f0e376) | Across Brazil |  | 1 Jan |
+| **Crystalia Glass** | [HR Operations Specialist](https://joinippo.com/listing/hr-operations-specialist-crystalia-glass-0acec1) | Across Brazil |  | 1 Jan |
+| **Capgemini** | [FBS - Talent Sourcing Specialist](https://joinippo.com/listing/fbs-talent-sourcing-specialist-capgemini-96470c) | Across Brazil | No visa sponsorship | 1 Jan |
+| **World Business Lenders** | [Talent Acquisition Analyst](https://joinippo.com/listing/talent-acquisition-analyst-world-business-lenders-6453d3) | Brasília de Minas |  | 1 Jan |
+| **Valsoft** | [HR Manager - Brazil (Remote)](https://joinippo.com/listing/hr-manager-brazil-remote-valsoft-1d1a13) | Across Brazil |  | 1 Jan |
+
+### Engineering
+
+Open now on ippo: [39 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/engineering).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Pronto** | [Electrical Engineer - Harness Design](https://joinippo.com/listing/electrical-engineer-harness-design-pronto-1f2ab8) | Belo Horizonte | 2 Jan |
+| **Pronto** | [Robotics Application Engineer](https://joinippo.com/listing/robotics-application-engineer-pronto-20e95e) | Nova Lima | 2 Jan |
+| **Workana** | [AWS Engineer (Systems Engineer)](https://joinippo.com/listing/aws-engineer-systems-engineer-workana-e61ac5) | Across Brazil | 1 Jan |
+| **Uptalent.io** | [Structural Engineer for California Residential Wood-Frame Design](https://joinippo.com/listing/structural-engineer-for-california-residential-wood-frame-de-uptalent-io-1eefac) | Across Brazil | 1 Jan |
+| **Stadium** | [Quality Manager Print and Decoration](https://joinippo.com/listing/quality-manager-print-and-decoration-stadium-0163f9) | Across Brazil | 1 Jan |
+| **NeoWork** | [Mechanical Engineer II](https://joinippo.com/listing/mechanical-engineer-ii-neowork-ef775f) | Across Brazil | 1 Jan |
+
+### Law
+
+Open now on ippo: [34 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/law).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Alimentiv** | [Regulatory Coordinator](https://joinippo.com/listing/regulatory-coordinator-alimentiv-705ed1) | São Paulo, Brasília +3 more | 2 Jan |
+| **Sterlington, PLLC** | [Legal Recruiter](https://joinippo.com/listing/legal-recruiter-sterlington-pllc-473117) | São Paulo | 2 Jan |
+| **World Business Lenders** | [Asset Resolution Counsel](https://joinippo.com/listing/asset-resolution-counsel-world-business-lenders-caba50) | Brasília | 1 Jan |
+| **Pavago** | [Attorney](https://joinippo.com/listing/attorney-pavago-86ece1) | Across Brazil | 1 Jan |
+| **Pavago** | [Compliance Officer](https://joinippo.com/listing/compliance-officer-pavago-131477) | Across Brazil | 1 Jan |
+| **GoGlobal** | [Legal Counsel](https://joinippo.com/listing/legal-counsel-goglobal-d55afc) | Across Brazil | 1 Jan |
+
+### Media & journalism
+
+Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/media_journalism_publishing).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **9fin** | [Reporter, Brazil (Contractor)](https://joinippo.com/listing/reporter-brazil-contractor-9fin-963296) | Across Brazil | 2 Jan |
+| **Workana** | [Editor de Vídeo - Imobiliário e Lifestyle](https://joinippo.com/listing/editor-de-video-imobiliario-e-lifestyle-workana-9d3b57) | Across Brazil | 1 Jan |
+| **Right Hook Digital** | [Google Ads (PPC) Media Buyer](https://joinippo.com/listing/google-ads-ppc-media-buyer-right-hook-digital-2ce5be) | Across Brazil | 1 Jan |
+| **Remote Talent LATAM** | [B2B Paid Media Buyer \| Remote \| LATAM Only \| 90012](https://joinippo.com/listing/b2b-paid-media-buyer-remote-latam-only-90012-remote-talent-latam-ee0305) | Across Brazil | 1 Jan |
+| **Pavago** | [Video Editor](https://joinippo.com/listing/video-editor-pavago-570d19) | Across Brazil | 1 Jan |
+| **Paired** | [Paid Media Specialist / Media Buyer - all LatAm (Remote)](https://joinippo.com/listing/paid-media-specialist-media-buyer-all-latam-remote-paired-30e9bc) | Across Brazil | 1 Jan |
+
+### Banking & investment
+
+Open now on ippo: [32 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/banking_investment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Grupo QuintoAndar** | [Analista de Inside Sales (Home Equity)](https://joinippo.com/listing/grupo-quintoandar-analista-de-inside-sales-home-equity-grupo-quintoandar-95546d) | São Paulo | 2 Jan |
+| **Darkroom** | [Quantitative Analyst - Incentive Compensation](https://joinippo.com/listing/quantitative-analyst-incentive-compensation-darkroom-648be6) | Across Brazil | 2 Jan |
+| **Pavago** | [Investment Banking Associate](https://joinippo.com/listing/investment-banking-associate-pavago-c54950) | Across Brazil | 1 Jan |
+| **Pavago** | [Loan Coordinator](https://joinippo.com/listing/loan-coordinator-pavago-4ba1c1) | Across Brazil | 1 Jan |
+| **Partner One Software** | [Investment Associate](https://joinippo.com/listing/investment-associate-partner-one-software-e8abe9) | Across Brazil | 1 Jan |
+| **JPMorgan Chase** | [CIB Risk Analyst](https://joinippo.com/listing/cib-risk-analyst-jpmorgan-chase-8764a6) | São Paulo | 31 Dec |
+
+### Cyber security
+
+Open now on ippo: [24 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/cyber_security).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Control Risks** | [Cyber Incident Response Analyst - Night Shift](https://joinippo.com/listing/cyber-incident-response-analyst-night-shift-control-risks-234a41) | São Paulo | 1 Jan |
+| **Pavago** | [Cloud / Network / Cybersecurity Engineer](https://joinippo.com/listing/cloud-network-cybersecurity-engineer-pavago-1c0181) | Across Brazil | 1 Jan |
+| **Pavago** | [Network Engineer](https://joinippo.com/listing/network-engineer-pavago-7e6357) | Across Brazil | 1 Jan |
+| **NeoWork** | [Information Security Analyst](https://joinippo.com/listing/information-security-analyst-neowork-f1477b) | Across Brazil | 1 Jan |
+| **Insight Assurance** | [SOC 2 Manager](https://joinippo.com/listing/soc-2-manager-brazil-insight-assurance-73a1a7) | Across Brazil | 1 Jan |
+| **CoverGo** | [ISMS Manager (Fully Remote)](https://joinippo.com/listing/isms-manager-fully-remote-covergo-f8ae51) | Across Brazil | 1 Jan |
+
+### Construction & property
+
+Open now on ippo: [23 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/construction_property).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Grupo QuintoAndar** | [Grupo QuintoAndar I Analista de Real Estate (Contratos)](https://joinippo.com/listing/grupo-quintoandar-i-analista-de-real-estate-contratos-grupo-quintoandar-287e84) | São Paulo |  | 2 Jan |
+| **Pavago** | [Real Estate Specialist](https://joinippo.com/listing/real-estate-specialist-pavago-e7bb76) | Across Brazil |  | 1 Jan |
+| **Utopia** | [MEP BIM Modeler](https://joinippo.com/listing/mep-bim-modeler-utopia-8b9a80) | Across Brazil |  | 1 Jan |
+| **Uptalent.io** | [Construction Project Manager with California Experience](https://joinippo.com/listing/construction-project-manager-with-california-experience-uptalent-io-257cd3) | Across Brazil |  | 1 Jan |
+| **Pavago** | [Assistant Property Manager](https://joinippo.com/listing/assistant-property-manager-pavago-3432de) | Across Brazil |  | 1 Jan |
+| **FreedUp** | [Executive Assistant to a Real Estate Investor - Business Support](https://joinippo.com/listing/executive-assistant-to-a-real-estate-investor-business-suppo-freedup-7663de) | Across Brazil | US$1k–US$1.7k/mo | 1 Jan |
+
+### Science & research
+
+Open now on ippo: [19 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/science_research).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **NeoWork** | [Market Research Analyst](https://joinippo.com/listing/market-research-analyst-neowork-a35d00) | Across Brazil |  | 1 Jan |
+| **Gramian Consulting Group** | [Scientist in Residence - Immunology & Oncology](https://joinippo.com/listing/scientist-in-residence-immunology-and-oncology-gramian-consulting-group-da6494) | Across Brazil |  | 1 Jan |
+| **Capgemini** | [FBS Decision Scientist (MMM)](https://joinippo.com/listing/fbs-decision-scientist-mmm-capgemini-d71f22) | Across Brazil | No visa sponsorship | 1 Jan |
+| **Bask Health** | [Applied Scientist, Patient Intelligence](https://joinippo.com/listing/applied-scientist-patient-intelligence-bask-health-f63b2b) | Across Brazil |  | 1 Jan |
+| **Adaption** | [Research Scientist](https://joinippo.com/listing/research-scientist-adaption-c9b2bc) | São Paulo |  | 1 Jan |
+| **Sensient** | [Application Scientist I](https://joinippo.com/listing/application-scientist-i-sensient-835651) | São Paulo, Jundiaí | No visa sponsorship | 31 Dec |
+
+### Pharma & biotech
+
+Open now on ippo: [17 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/pharma_biotech).
+
+| Employer | Job | Where | Who can apply | Added |
+|---|---|---|---|---|
+| **Alimentiv** | [Study Start-Up Specialist](https://joinippo.com/listing/study-start-up-specialist-alimentiv-fd0c4c) | São Paulo, Rio de Janeiro |  | 2 Jan |
+| **Alimentiv** | [Regulatory Affairs Specialist](https://joinippo.com/listing/regulatory-affairs-specialist-alimentiv-d6e4e8) | São Paulo, Brasília +3 more |  | 2 Jan |
+| **Indeed** | [Clinical Systems Designer (PST/EST/CST Timezone)](https://joinippo.com/listing/clinical-systems-designer-pst-est-cst-timezone-indeed-b9031b) | Brasília |  | 2 Jan |
+| **Precision for Medicine** | [Project Support Specialist II (LATAM)](https://joinippo.com/listing/project-support-specialist-ii-latam-precision-for-medicine-9692f8) | Across Brazil | No visa sponsorship | 2 Jan |
+| **Fortrea** | [CRA II](https://joinippo.com/listing/cra-ii-fortrea-982d7e) | São Paulo |  | 30 Dec |
+| **TransPerfect** | [CAPA Specialist - Life Sciences](https://joinippo.com/listing/capa-specialist-life-sciences-sao-paulo-transperfect-1a568a) | São Paulo |  | 30 Dec |
+
+### Healthcare
+
+Open now on ippo: [14 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/healthcare_nursing).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Pavago** | [Medical Customer Service Representative](https://joinippo.com/listing/medical-customer-service-representative-pavago-93f7b8) | Across Brazil |  | 1 Jan |
+| **Snap Dental Labs** | [Dental CAD Designer - Crowns (exocad / 3Shape)](https://joinippo.com/listing/dental-cad-designer-crowns-exocad-3shape-snap-dental-labs-d0e4c9) | Across Brazil | US$800–US$1.1k/mo | 1 Jan |
+| **Pavago** | [Payment Posting Specialist - eClinicalWorks](https://joinippo.com/listing/payment-posting-specialist-eclinicalworks-pavago-f7a6aa) | Across Brazil |  | 1 Jan |
+| **CrewBloom** | [Spanish Bilingual Appointment Setter - Healthcare](https://joinippo.com/listing/spanish-bilingual-appointment-setter-healthcare-crewbloom-2f4b8a) | Across Brazil |  | 1 Jan |
+| **Bask Health** | [Pharmacy Operations Specialist](https://joinippo.com/listing/pharmacy-operations-specialist-bask-health-656f79) | Across Brazil |  | 1 Jan |
+| **Allucent** | [Site & Patient Engagement Manager II](https://joinippo.com/listing/site-and-patient-engagement-manager-ii-brazil-allucent-f67b99) | Across Brazil |  | 1 Jan |
+
+### Insurance & actuarial
+
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/insurance_actuarial).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Indeed** | [Junior Workers' Compensation Underwriter (EST Timezone)](https://joinippo.com/listing/junior-workers-compensation-underwriter-est-timezone-indeed-033f56) | Brasília | 2 Jan |
+| **World Business Lenders** | [Underwriting Analyst](https://joinippo.com/listing/underwriting-analyst-world-business-lenders-67b80a) | Rio de Janeiro | 1 Jan |
+| **Jeeves (business banking)** | [Underwriter, Brazil](https://joinippo.com/listing/underwriter-brazil-jeeves-business-banking-6277f1) | São Paulo | 1 Jan |
+| **WTW** | [Analista Atuarial](https://joinippo.com/listing/analista-atuarial-wtw-8db325) | Rio de Janeiro | 31 Dec |
+| **Crawford** | [Marine Claims Analyst](https://joinippo.com/listing/marine-claims-analyst-crawford-74050d) | Across Brazil | 31 Dec |
+| **SCOR** | [Claims Technical Analyst](https://joinippo.com/listing/claims-technical-analyst-scor-18e46a) | Porto Alegre | 31 Dec |
+
+### Energy & environment
+
+Open now on ippo: [8 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/energy_environment).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **SupportYourApp** | [(C1 English and B2 Chinese) Product Support Consultant (Water Solutions, global)](https://joinippo.com/listing/c1-english-and-b2-chinese-product-support-consultant-water-s-supportyourapp-318448) | Curitiba, São Paulo | 1 Jan |
 | **Amazon** | [Analista de Meio Ambiente, Environmental Assurance & Protection (EAP)](https://joinippo.com/listing/analista-de-meio-ambiente-environmental-assurance-and-protec-amazon-7ea682) | São Paulo, Nova Santa Rita | 31 Dec |
 | **Amazon** | [Environmental Coordinator, Environmental Assurance & Protection (EAP)](https://joinippo.com/listing/environmental-coordinator-environmental-assurance-and-protec-amazon-e947fc) | Betim | 31 Dec |
 | **Huzzle** | [Administrative Assistant (Loan & Utility Rebate Processing)](https://joinippo.com/listing/administrative-assistant-loan-and-utility-rebate-processing-huzzle-eb8ff0) | Across Brazil | 30 Dec |
 | **Capco** | [Analista de Licitações - Energy / Híbrido / Rio de Janeiro - RJ](https://joinippo.com/listing/analista-de-licitacoes-energy-hibrido-rio-de-janeiro-rj-capco-7b90cc) | Rio de Janeiro | 30 Dec |
 
-### Insurance & actuarial
+### Retail, FMCG & hospitality
 
-Open now on ippo: [5 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/insurance_actuarial).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/retail_fmcg_hospitality).
 
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Jeeves (business banking)** | [Underwriter, Brazil](https://joinippo.com/listing/underwriter-brazil-jeeves-business-banking-6277f1) | São Paulo | 1 Jan |
-| **WTW** | [Analista Atuarial](https://joinippo.com/listing/analista-atuarial-wtw-8db325) | Rio de Janeiro | 31 Dec |
-| **Crawford** | [Marine Claims Analyst](https://joinippo.com/listing/marine-claims-analyst-crawford-74050d) | Across Brazil | 31 Dec |
-| **SCOR** | [Claims Technical Analyst](https://joinippo.com/listing/claims-technical-analyst-scor-18e46a) | Porto Alegre | 31 Dec |
-| **Swiss Re** | [Business Services Associate](https://joinippo.com/listing/business-services-associate-swiss-re-68e41a) | São Paulo | 30 Dec |
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Binance** | [Community and Events Specialist](https://joinippo.com/listing/community-and-events-specialist-binance-2bcca7) | Across Brazil |  | 1 Jan |
+| **Amazon** | [LATAM OAC Program Manager, BR Stores - VAP](https://joinippo.com/listing/latam-oac-program-manager-br-stores-vap-amazon-6588f3) | São Paulo |  | 31 Dec |
+| **Hilton** | [Event Services - Coordinator](https://joinippo.com/listing/event-services-coordinator-hilton-d7860b) | Embu das Artes |  | 31 Dec |
+| **Soho House & Co** | [Events Coordinator - Soho House Sao Paulo](https://joinippo.com/listing/events-coordinator-soho-house-sao-paulo-soho-house-and-co-319042) | São Paulo |  | 30 Dec |
+| **Amcor** | [Category Manager, Travel](https://joinippo.com/listing/category-manager-travel-amcor-ba416e) | São Paulo |  | 30 Dec |
+| **Meliá Hotels International** | [Assistente de Grupos e Eventos - Cluster São Paulo](https://joinippo.com/listing/assistente-de-grupos-e-eventos-cluster-sao-paulo-melia-hotels-international-2ba30d) | São Paulo | 30 Jan | 30 Dec |
 
 ### Teaching & education
 
-Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/education_teaching).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **Amazon** | [Learning Coordinator](https://joinippo.com/listing/learning-coordinator-amazon-ac9921) | Cabo de Santo Agostinho | 31 Dec |
-| **GP Strategies** | [JR Training Instructor](https://joinippo.com/listing/jr-training-instructor-sao-paulo-gp-strategies-5263b1) | São Paulo, Curitiba | 31 Dec |
-| **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-ae9231) | São Paulo | 31 Dec |
-
-### Public sector & policy
-
-Open now on ippo: [3 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/public_sector_policy).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **SpaceX** | [Government Affairs Manager](https://joinippo.com/listing/government-affairs-manager-spacex-1e8660) | Brasilia | 1 Jan |
-
-### Healthcare
-
-Open now on ippo: [2 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/healthcare_nursing).
+Open now on ippo: [6 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/education_teaching).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
-| **Body Techniques** | [Instrutor de Ginástica Laboral no Google (parceria com a Body Techniques)](https://joinippo.com/listing/instrutor-de-ginastica-laboral-no-google-parceria-com-a-body-body-techniques-a123df) | São Paulo | R$100/hr | 30 Dec |
-| **AMBOSS** | [Associate Medical Editor - Portuguese (MD/DO)](https://joinippo.com/listing/associate-medical-editor-portuguese-brazil-md-do-amboss-20396f) | São Paulo |  | 30 Dec |
+| **Scalesource** | [Customer Service Representative, U.S. Swim School - Remote (LATAM)](https://joinippo.com/listing/customer-service-representative-u-s-swim-school-remote-latam-scalesource-fbcc61) | Across Brazil |  | 1 Jan |
+| **Scalesource** | [Administrative Assistant, U.S. Swim School - Remote (LATAM)](https://joinippo.com/listing/administrative-assistant-u-s-swim-school-remote-latam-scalesource-b2476d) | Across Brazil | US$1.3k–US$1.5k/mo | 1 Jan |
+| **Crystalia Glass** | [Training Specialist](https://joinippo.com/listing/training-specialist-crystalia-glass-15e4e9) | Across Brazil |  | 1 Jan |
+| **Amazon** | [Learning Coordinator](https://joinippo.com/listing/learning-coordinator-amazon-ac9921) | Cabo de Santo Agostinho |  | 31 Dec |
+| **GP Strategies** | [JR Training Instructor](https://joinippo.com/listing/jr-training-instructor-sao-paulo-gp-strategies-5263b1) | São Paulo, Curitiba |  | 31 Dec |
+| **TRM Labs** | [Instructional Designer, OSINT Training – TRM Academy](https://joinippo.com/listing/instructional-designer-osint-training-trm-academy-trm-labs-ae9231) | São Paulo |  | 31 Dec |
+
+### Public sector & policy
+
+Open now on ippo: [4 jobs for 1 to 5 years of experience](https://joinippo.com/br/early-careers/public_sector_policy).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Control Risks** | [Intelligence Analyst](https://joinippo.com/listing/intelligence-analyst-control-risks-8d3507) | São Paulo | 1 Jan |
+| **SpaceX** | [Government Affairs Manager](https://joinippo.com/listing/government-affairs-manager-spacex-1e8660) | Brasília | 1 Jan |
 
 ### Charity & NGO
 
@@ -339,7 +479,15 @@ Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/br
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Goodstack** | [Grant Writer](https://joinippo.com/listing/grant-writer-goodstack-2e904b) | Rio de Janeiro, Brasilia | 30 Dec |
+| **Goodstack** | [Grant Writer](https://joinippo.com/listing/grant-writer-goodstack-2e904b) | Rio de Janeiro, Brasília | 30 Dec |
+
+### Agriculture & veterinary
+
+Open now on ippo: [1 job for 1 to 5 years of experience](https://joinippo.com/br/early-careers/agriculture_veterinary).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Scalesource** | [Bilingual Veterinary Receptionist - Remote (LATAM)](https://joinippo.com/listing/bilingual-veterinary-receptionist-remote-latam-scalesource-103beb) | Across Brazil | US$1.3k–US$1.5k/mo | 1 Jan |
 
 ## Apprenticeships
 
@@ -356,18 +504,44 @@ Open now on ippo: [1 degree apprenticeship](https://joinippo.com/br/types/degree
 
 ## Internships and placements
 
+### Software & IT
+
+Open now on ippo: [26 internships](https://joinippo.com/br/fields/technology_software/internship), [1 research internship](https://joinippo.com/br/fields/technology_software/research_internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Wildlife Studios** | [Tech Art Intern](https://joinippo.com/listing/tech-art-intern-wildlife-studios-6b3296) | São Paulo |  | 2 Jan |
+| **Bask Health** | [Product Engineering Intern](https://joinippo.com/listing/product-engineering-intern-bask-health-16f5e2) | Across Brazil |  | 2 Jan |
+| **Bask Health** | [Creative Engineering Intern](https://joinippo.com/listing/creative-engineering-intern-bask-health-26ef58) | Across Brazil |  | 2 Jan |
+| **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisition](https://joinippo.com/listing/software-development-engineer-intern-amazon-university-talen-amazon-bad32b) | São Paulo | R$2k–R$3k/mo | 31 Dec |
+| **Amazon** | [Amazon Intern Program 2027 \| Business & Product Management](https://joinippo.com/listing/amazon-intern-program-2027-business-and-product-management-amazon-c45c4b) | São Paulo |  | 31 Dec |
+| **BTG Pactual** | [Estágio Regular em SRE \| Equipe GoldenBridge](https://joinippo.com/listing/estagio-regular-em-sre-equipe-goldenbridge-btg-pactual-btg-pactual-f5e77c) | São Paulo |  | 31 Dec |
+
 ### HR & recruitment
 
-Open now on ippo: [25 internships](https://joinippo.com/br/fields/hr_recruitment/internship), [2 placement years](https://joinippo.com/br/fields/hr_recruitment/placement_year).
+Open now on ippo: [24 internships](https://joinippo.com/br/fields/hr_recruitment/internship), [2 placement years](https://joinippo.com/br/fields/hr_recruitment/placement_year).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Insider One** | [Workplace & Experience Intern](https://joinippo.com/listing/workplace-and-experience-intern-brazil-insider-one-064b29) | São Paulo | 2 Jan |
+| **JeffreyGroup** | [Venha Trabalhar Conosco - Banco de Talentos (Estágio em Comunicação)](https://joinippo.com/listing/jeffreygroup-venha-trabalhar-conosco-banco-de-talentos-estag-jeffreygroup-9220ed) | São Paulo | 2 Jan |
 | **Jeeves (business banking)** | [Recruiting Intern](https://joinippo.com/listing/recruiting-intern-jeeves-business-banking-14dfe9) | São Paulo | 1 Jan |
 | **Amazon** | [Estágio em Operações - Fortaleza CE, Amazon University Talent Acquisition](https://joinippo.com/listing/estagio-em-operacoes-fortaleza-ce-amazon-university-talent-a-amazon-c6330b) | Fortaleza | 31 Dec |
 | **Amazon** | [Estágio em Operações - MG, Amazon University Talent Acquisition](https://joinippo.com/listing/estagio-em-operacoes-ribeirao-das-neves-mg-amazon-university-amazon-568b94) | Ribeirão das Neves | 31 Dec |
 | **Zippi** | [Banco de Talentos \| Estágio](https://joinippo.com/listing/banco-de-talentos-estagio-zippi-160247) | São Paulo | 31 Dec |
-| **C6 Bank** | [Banco de Talentos \| Pessoa Estagiária](https://joinippo.com/listing/banco-de-talentos-pessoa-estagiaria-c6-bank-e88736) | São Paulo | 31 Dec |
-| **Gerdau** | [Banco de Talentos - Programa de Estágio Universitário](https://joinippo.com/listing/banco-de-talentos-programa-de-estagio-universitario-gerdau-4a4075) | São Paulo | 30 Dec |
+
+### Operations & supply chain
+
+Open now on ippo: [22 internships](https://joinippo.com/br/fields/operations_supply_chain/internship), [3 placement years](https://joinippo.com/br/fields/operations_supply_chain/placement_year).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Pronto** | [Industrial Engineering Intern - Operations & Process Excellence](https://joinippo.com/listing/industrial-engineering-intern-operations-and-process-excelle-pronto-c27a2c) | Nova Lima |  | 2 Jan |
+| **Sezzle** | [Fraud Operations Intern (Estágio em Prevenção a Fraudes)](https://joinippo.com/listing/fraud-operations-intern-estagio-em-prevencao-a-fraudes-sezzle-2890f4) | Across Brazil | US$800/mo | 2 Jan |
+| **BEES** | [Logistics Intern](https://joinippo.com/listing/logistics-intern-bees-286ae3) | São Paulo |  | 1 Jan |
+| **Amazon** | [Amazon Internship Program 2027 \| Operations CAJAMAR](https://joinippo.com/listing/amazon-internship-program-2027-operations-cajamar-amazon-076818) | São Paulo, Cajamar |  | 31 Dec |
+| **Amazon** | [Amazon Internship Program 2027 \| Operations Cabo de Santo Agostinho (PE)](https://joinippo.com/listing/amazon-internship-program-2027-operations-cabo-de-santo-agos-amazon-320365) | Cabo de Santo Agostinho |  | 31 Dec |
+| **Bloomberg** | [Procurement Operations Intern](https://joinippo.com/listing/procurement-operations-intern-bloomberg-c4e51d) | São Paulo |  | 31 Dec |
 
 ### Banking & investment
 
@@ -382,57 +556,44 @@ Open now on ippo: [3 summer internships](https://joinippo.com/br/fields/banking_
 | **Bloomberg** | [BloombergNEF – Country Transition Research Internship](https://joinippo.com/listing/bloombergnef-country-transition-research-internship-sao-paul-bloomberg-d498c9) | São Paulo | 31 Dec |
 | **Bloomberg** | [Sales Internship](https://joinippo.com/listing/sales-internship-sao-paulo-bloomberg-d2feef) | São Paulo | 31 Dec |
 
-### Operations & supply chain
-
-Open now on ippo: [20 internships](https://joinippo.com/br/fields/operations_supply_chain/internship), [2 placement years](https://joinippo.com/br/fields/operations_supply_chain/placement_year).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **BEES** | [Logistics Intern](https://joinippo.com/listing/logistics-intern-bees-286ae3) | São Paulo |  | 1 Jan |
-| **Amazon** | [Amazon Internship Program 2027 \| Operations CAJAMAR](https://joinippo.com/listing/amazon-internship-program-2027-operations-cajamar-amazon-076818) | São Paulo, Cajamar |  | 31 Dec |
-| **Amazon** | [Amazon Internship Program 2027 \| Operations Cabo de Santo Agostinho (PE)](https://joinippo.com/listing/amazon-internship-program-2027-operations-cabo-de-santo-agos-amazon-320365) | Cabo de Santo Agostinho |  | 31 Dec |
-| **Bloomberg** | [Procurement Operations Intern](https://joinippo.com/listing/procurement-operations-intern-bloomberg-c4e51d) | São Paulo |  | 31 Dec |
-| **ONErpm** | [Pessoa Estagiária de Project Management - BU Funk](https://joinippo.com/listing/pessoa-estagiaria-de-project-management-bu-funk-onerpm-8c57f7) | Bela Vista | R$1.5k/mo | 31 Dec |
-| **Brex** | [Operations Intern](https://joinippo.com/listing/operations-intern-brex-6c5914) | São Paulo |  | 31 Dec |
-
-### Software & IT
-
-Open now on ippo: [18 internships](https://joinippo.com/br/fields/technology_software/internship), [1 research internship](https://joinippo.com/br/fields/technology_software/research_internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisition](https://joinippo.com/listing/software-development-engineer-intern-amazon-university-talen-amazon-bad32b) | São Paulo | R$2k–R$3k/mo | 31 Dec |
-| **Amazon** | [Amazon Intern Program 2027 \| Business & Product Management](https://joinippo.com/listing/amazon-intern-program-2027-business-and-product-management-amazon-c45c4b) | São Paulo |  | 31 Dec |
-| **BTG Pactual** | [Estágio Regular em SRE \| Equipe GoldenBridge](https://joinippo.com/listing/estagio-regular-em-sre-equipe-goldenbridge-btg-pactual-btg-pactual-f5e77c) | São Paulo, Rio de Janeiro |  | 31 Dec |
-| **Brex** | [Software Engineer, Internship - 2027](https://joinippo.com/listing/software-engineer-internship-2027-brex-29b6ae) | São Paulo |  | 31 Dec |
-| **JPMorgan Chase** | [Programa de Estágio Brasil (Drive The Future): Ciclo de Março/27 - Technology Roles](https://joinippo.com/listing/programa-de-estagio-brasil-drive-the-future-ciclo-de-marco-2-jpmorgan-chase-1aa796) | São Paulo |  | 30 Dec |
-| **Goldman Sachs** | [2027 \| Americas \| Engineering \| Seasonal/Off Cycle Internship](https://joinippo.com/listing/2027-americas-sao-paulo-engineering-seasonal-off-cycle-inter-goldman-sachs-61f8e0) | São Paulo |  | 30 Dec |
-
 ### Accounting & finance
 
 Open now on ippo: [17 internships](https://joinippo.com/br/fields/accounting_finance/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
+| **Despegar** | [Estagiário de Alianças Financeiras](https://joinippo.com/listing/estagiario-de-aliancas-financeiras-despegar-c4b6c9) | Alphaville | 2 Jan |
 | **XP** | [Estágio em Dados e Soluções em Auditoria Interna](https://joinippo.com/listing/estagio-em-dados-e-solucoes-em-auditoria-interna-xp-593d5c) | São Paulo | 1 Jan |
 | **Amyris** | [Estágio Fiscal](https://joinippo.com/listing/estagio-fiscal-campinas-amyris-decbd5) | Campinas | 1 Jan |
 | **Amazon** | [Amazon Intern Program 2027 \| Finance & Accounting](https://joinippo.com/listing/amazon-intern-program-2027-finance-and-accounting-amazon-5ac21a) | São Paulo | 31 Dec |
 | **JPMorgan Chase** | [Programa de Estágio Brasil (Drive The Future): Ciclo de Março/27 - Finance & Operations Roles](https://joinippo.com/listing/programa-de-estagio-brasil-drive-the-future-ciclo-de-marco-2-jpmorgan-chase-b88223) | São Paulo | 30 Dec |
 | **Volkswagen Group** | [Estagiário Contabilidade](https://joinippo.com/listing/estagiario-contabilidade-volkswagen-group-4aa162) | São Paulo | 30 Dec |
-| **ENGIE** | [Estagiário(a) Fiscal](https://joinippo.com/listing/estagiario-a-fiscal-engie-147677) | Belo Horizonte | 30 Dec |
 
 ### Marketing & PR
 
-Open now on ippo: [8 internships](https://joinippo.com/br/fields/marketing_advertising_pr/internship), [3 placement years](https://joinippo.com/br/fields/marketing_advertising_pr/placement_year).
+Open now on ippo: [10 internships](https://joinippo.com/br/fields/marketing_advertising_pr/internship), [3 placement years](https://joinippo.com/br/fields/marketing_advertising_pr/placement_year).
 
 | Employer | Job | Where | Closes | Added |
 |---|---|---|---|---|
+| **Fanatee** | [Video Content Creator Internship](https://joinippo.com/listing/video-content-creator-internship-fanatee-b4e7dc) | São Paulo |  | 2 Jan |
+| **Wildlife Studios** | [Growth & User Acquisition Intern](https://joinippo.com/listing/growth-and-user-acquisition-intern-wildlife-studios-12e5a9) | São Paulo |  | 2 Jan |
 | **Amazon** | [Amazon Intern Program 2027 \| Marketing & Design](https://joinippo.com/listing/amazon-intern-program-2027-marketing-and-design-amazon-a1018a) | São Paulo |  | 31 Dec |
 | **BMW Group** | [Estágio em Marketing](https://joinippo.com/listing/estagio-em-marketing-bmw-group-b5834a) | São Paulo |  | 30 Dec |
 | **Campari Group** | [Estagiário(a) de Trade Marketing](https://joinippo.com/listing/estagiario-a-de-trade-marketing-campari-group-ff6bbe) | Barueri | 7 Jan | 30 Dec |
 | **Arthrex** | [Estagiário de Marketing & Comunicação](https://joinippo.com/listing/estagiario-de-marketing-and-comunicacao-arthrex-862c3f) | São Paulo |  | 30 Dec |
-| **Braskem** | [Estágio em Marketing Estratégico](https://joinippo.com/listing/estagio-em-marketing-estrategico-braskem-a18b8c) | São Paulo |  | 30 Dec |
-| **Artefact** | [Estágio em Marketing Digital - Vaga afirmativa para pessoas LGBTQIAPN+](https://joinippo.com/listing/estagio-em-marketing-digital-vaga-afirmativa-para-pessoas-lg-artefact-ef6f84) | São Paulo |  | 30 Dec |
+
+### Data & AI
+
+Open now on ippo: [9 internships](https://joinippo.com/br/fields/data_analytics_ai/internship), [1 placement year](https://joinippo.com/br/fields/data_analytics_ai/placement_year), [1 research internship](https://joinippo.com/br/fields/data_analytics_ai/research_internship).
+
+| Employer | Job | Where | Added |
+|---|---|---|---|
+| **Bask Health** | [Machine Learning Engineering Intern](https://joinippo.com/listing/machine-learning-engineering-intern-bask-health-ec745f) | Across Brazil | 1 Jan |
+| **Bask Health** | [AI Engineering Intern](https://joinippo.com/listing/ai-engineering-intern-bask-health-21d15a) | Across Brazil | 1 Jan |
+| **Amazon** | [Amazon Intern Program 2027 \| Data & Analytics](https://joinippo.com/listing/amazon-intern-program-2027-data-and-analytics-amazon-d01a0a) | São Paulo | 31 Dec |
+| **Amazon** | [Amazon Intern Program 2027 \| AWS Tech](https://joinippo.com/listing/amazon-intern-program-2027-aws-tech-amazon-aea2da) | São Paulo | 31 Dec |
+| **LEROY MERLIN BR** | [Estágio em Direito - Data Compliance](https://joinippo.com/listing/estagio-em-direito-data-compliance-leroy-merlin-br-07a64c) | São Paulo | 30 Dec |
+| **Artefact** | [Data Consultant Intern (CL-CO-MX)](https://joinippo.com/listing/data-consultant-intern-cl-co-mx-artefact-2cf59f) | São Paulo | 30 Dec |
 
 ### Sales
 
@@ -447,58 +608,55 @@ Open now on ippo: [11 internships](https://joinippo.com/br/fields/sales_business
 | **UL Solutions** | [Sales Development Intern](https://joinippo.com/listing/sales-development-intern-ul-solutions-920c22) | São Paulo |  | 30 Dec |
 | **Asksuite** | [Estágio em Pré-Vendas/SDR LATAM (Espanhol)](https://joinippo.com/listing/estagio-em-pre-vendas-sdr-latam-espanhol-asksuite-734171) | Florianópolis | R$2k/mo | 30 Dec |
 
-### Data & AI
+### Engineering
 
-Open now on ippo: [7 internships](https://joinippo.com/br/fields/data_analytics_ai/internship), [1 placement year](https://joinippo.com/br/fields/data_analytics_ai/placement_year), [1 research internship](https://joinippo.com/br/fields/data_analytics_ai/research_internship).
+Open now on ippo: [7 internships](https://joinippo.com/br/fields/engineering/internship), [2 placement years](https://joinippo.com/br/fields/engineering/placement_year).
+
+| Employer | Job | Where | Closes | Added |
+|---|---|---|---|---|
+| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://joinippo.com/listing/robotics-and-autonomous-systems-intern-ahs-operations-and-di-pronto-0e10be) | Nova Lima |  | 2 Jan |
+| **Pronto** | [Product Development Intern - Hardware Documentation](https://joinippo.com/listing/product-development-intern-hardware-documentation-pronto-2d0d23) | Nova Lima |  | 2 Jan |
+| **ANDRITZ** | [Estágio BIM Design](https://joinippo.com/listing/estagio-bim-design-andritz-333887) | Barueri | 24 Dec | 30 Dec |
+| **Komatsu** | [Hardware Technician Intern](https://joinippo.com/listing/hardware-technician-intern-komatsu-c3401b) | Belo Horizonte |  | 30 Dec |
+| **Legrand Group** | [Intern Hardware Engineer](https://joinippo.com/listing/intern-hardware-engineer-legrand-group-b2470e) | Blumenau |  | 30 Dec |
+| **American Bureau of Shipping** | [Intern \| Chemical Engineer](https://joinippo.com/listing/intern-chemical-engineer-american-bureau-of-shipping-2a9520) | Rio de Janeiro |  | 30 Dec |
+
+### Consulting
+
+Open now on ippo: [5 internships](https://joinippo.com/br/fields/consulting_strategy/internship).
+
+| Employer | Job | Where | Pay | Added |
+|---|---|---|---|---|
+| **Wildlife Studios** | [Creative Strategy Intern](https://joinippo.com/listing/creative-strategy-intern-wildlife-studios-d62db3) | São Paulo |  | 2 Jan |
+| **ESSS** | [Estágio Administrativo – Strategic Operations / Executive Office](https://joinippo.com/listing/estagio-administrativo-strategic-operations-executive-office-esss-10c28d) | Florianópolis | R$1.5k/mo | 1 Jan |
+
+### Creative arts & design
+
+Open now on ippo: [5 internships](https://joinippo.com/br/fields/creative_arts_design/internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Amazon** | [Amazon Intern Program 2027 \| Data & Analytics](https://joinippo.com/listing/amazon-intern-program-2027-data-and-analytics-amazon-d01a0a) | São Paulo | 31 Dec |
-| **Amazon** | [Amazon Intern Program 2027 \| AWS Tech](https://joinippo.com/listing/amazon-intern-program-2027-aws-tech-amazon-aea2da) | São Paulo | 31 Dec |
-| **LEROY MERLIN BR** | [Estágio em Direito - Data Compliance](https://joinippo.com/listing/estagio-em-direito-data-compliance-leroy-merlin-br-07a64c) | São Paulo | 30 Dec |
-| **Artefact** | [Data Consultant Intern (CL-CO-MX)](https://joinippo.com/listing/data-consultant-intern-cl-co-mx-artefact-2cf59f) | São Paulo | 30 Dec |
-| **Na Prática** | [Estágio - Tecnologia, Dados & BI no Na Prática](https://joinippo.com/listing/estagio-tecnologia-dados-and-bi-no-na-pratica-na-pratica-4b965f) | São Paulo | 30 Dec |
-| **Braze** | [Marketing Data & Analytics Intern, LATAM](https://joinippo.com/listing/marketing-data-and-analytics-intern-latam-braze-0c0a3d) | São Paulo | 30 Dec |
+| **Sezzle** | [Graphic Design Intern](https://joinippo.com/listing/graphic-design-intern-sezzle-cb0c1b) | Across Brazil | 2 Jan |
+| **C6 Bank** | [Pessoa Estagiária em Product Design \| Inovação](https://joinippo.com/listing/pessoa-estagiaria-em-product-design-inovacao-c6-bank-6ccfd5) | São Paulo | 31 Dec |
 
 ### Retail, FMCG & hospitality
 
-Open now on ippo: [8 internships](https://joinippo.com/br/fields/retail_fmcg_hospitality/internship), [1 placement year](https://joinippo.com/br/fields/retail_fmcg_hospitality/placement_year).
+Open now on ippo: [3 internships](https://joinippo.com/br/fields/retail_fmcg_hospitality/internship), [1 placement year](https://joinippo.com/br/fields/retail_fmcg_hospitality/placement_year).
 
 | Employer | Job | Where | Pay | Added |
 |---|---|---|---|---|
 | **Binance** | [Events & Community Intern](https://joinippo.com/listing/events-and-community-intern-brazil-binance-5c9273) | Across Brazil |  | 1 Jan |
 | **Belmond** | [Estágio Turismo e Hotelaria](https://joinippo.com/listing/estagio-turismo-e-hotelaria-belmond-a60e3d) | Rio de Janeiro | R$1.2k/mo | 30 Dec |
-| **Belmond** | [Estágio de Nutrição](https://joinippo.com/listing/estagio-de-nutricao-belmond-37ddf1) | Rio de Janeiro | R$1.2k/mo | 30 Dec |
-
-### Engineering
-
-Open now on ippo: [6 internships](https://joinippo.com/br/fields/engineering/internship), [1 placement year](https://joinippo.com/br/fields/engineering/placement_year).
-
-| Employer | Job | Where | Closes | Added |
-|---|---|---|---|---|
-| **ANDRITZ** | [Estágio BIM Design](https://joinippo.com/listing/estagio-bim-design-andritz-333887) | Barueri | 24 Dec | 30 Dec |
-| **Komatsu** | [Hardware Technician Intern](https://joinippo.com/listing/hardware-technician-intern-komatsu-c3401b) | Belo Horizonte |  | 30 Dec |
-| **Legrand Group** | [Intern Hardware Engineer](https://joinippo.com/listing/intern-hardware-engineer-legrand-group-b2470e) | Blumenau |  | 30 Dec |
-| **American Bureau of Shipping** | [Intern \| Chemical Engineer](https://joinippo.com/listing/intern-chemical-engineer-american-bureau-of-shipping-2a9520) | Rio de Janeiro |  | 30 Dec |
-| **DNV** | [Naval Architect/Engineer Intern \| Plan Approval](https://joinippo.com/listing/naval-architect-engineer-intern-plan-approval-dnv-e1e1c9) | Rio de Janeiro |  | 30 Dec |
-| **Atoms** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://joinippo.com/listing/robotics-and-autonomous-systems-intern-ahs-operations-and-di-atoms-167169) | Nova Lima |  | 30 Dec |
+| **Belmond** | [Estagiário(a) de hospedagem (hotelaria ou turismo)](https://joinippo.com/listing/estagiario-a-de-hospedagem-hotelaria-ou-turismo-belmond-91983b) | Foz do Iguaçu | R$1.3k/mo | 30 Dec |
 
 ### Science & research
 
-Open now on ippo: [3 internships](https://joinippo.com/br/fields/science_research/internship), [2 research internships](https://joinippo.com/br/fields/science_research/research_internship).
+Open now on ippo: [2 internships](https://joinippo.com/br/fields/science_research/internship), [2 research internships](https://joinippo.com/br/fields/science_research/research_internship).
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
 | **Eurasia Group** | [Research Brazil, Intern](https://joinippo.com/listing/research-brazil-intern-eurasia-group-e90524) | São Paulo | 31 Dec |
 | **bioMérieux** | [Estagiário de Biologia Molecular](https://joinippo.com/listing/estagiario-de-biologia-molecular-biomerieux-d23cc8) | Florianópolis | 30 Dec |
-
-### Consulting
-
-Open now on ippo: [4 internships](https://joinippo.com/br/fields/consulting_strategy/internship).
-
-| Employer | Job | Where | Pay | Added |
-|---|---|---|---|---|
-| **ESSS** | [Estágio Administrativo – Strategic Operations / Executive Office](https://joinippo.com/listing/estagio-administrativo-strategic-operations-executive-office-esss-10c28d) | Florianópolis | R$1.5k/mo | 1 Jan |
 
 ### Law
 
@@ -526,14 +684,6 @@ Open now on ippo: [2 internships](https://joinippo.com/br/fields/construction_pr
 |---|---|---|---|
 | **Marsh McLennan** | [Estágio em Resseguros - Property/Power](https://joinippo.com/listing/estagio-em-resseguros-property-power-marsh-mclennan-8a3137) | São Paulo | 31 Dec |
 
-### Creative arts & design
-
-Open now on ippo: [2 internships](https://joinippo.com/br/fields/creative_arts_design/internship).
-
-| Employer | Job | Where | Added |
-|---|---|---|---|
-| **C6 Bank** | [Pessoa Estagiária em Product Design \| Inovação](https://joinippo.com/listing/pessoa-estagiaria-em-product-design-inovacao-c6-bank-6ccfd5) | São Paulo | 31 Dec |
-
 ### Media & journalism
 
 Open now on ippo: [1 internship](https://joinippo.com/br/fields/media_journalism_publishing/internship).
@@ -548,7 +698,7 @@ Open now on ippo: [1 internship](https://joinippo.com/br/fields/public_sector_po
 
 | Employer | Job | Where | Added |
 |---|---|---|---|
-| **Burson** | [Banco de Talentos - Estágio em Public Affairs (Rel. Gov.) - Brasília/DF](https://joinippo.com/listing/banco-de-talentos-estagio-em-public-affairs-rel-gov-brasilia-burson-643803) | Brasilia | 30 Dec |
+| **Burson** | [Banco de Talentos - Estágio em Public Affairs (Rel. Gov.) - Brasília/DF](https://joinippo.com/listing/banco-de-talentos-estagio-em-public-affairs-rel-gov-brasilia-burson-643803) | Brasília | 30 Dec |
 
 ### Teaching & education
 
